@@ -1,0 +1,77 @@
+{
+ "url": "https://www.pravda.sk/spravy/regiony/clanok/2050573-kupele-grossling-cakali-30-rokov-na-obnovu-z-chatrajucej-ikony-bude-opat-bazen-pozname-termin-otvorenia",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Kúpele Grössling sa po vyše 30 rokoch od zatvorenia dočkali veľkej rekonštrukcie",
+   "any": [
+    "Grössling konečne dočkal veľkej rekonštrukcie"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Mesto plánuje práce dokončiť do konca roka 2028",
+   "any": [
+    "práce dokončiť do konca roka"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Časť komplexu sa zmení na pobočku mestskej knižnice",
+   "any": [
+    "zmení na pobočku mestskej knižnice"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "V architektonickej súťaži zvíťazilo talianske štúdio OPPS Architettura",
+   "any": [
+    "zvíťazilo talianske štúdio"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Architekti musia zachovať historické hodnoty národnej kultúrnej pamiatky",
+   "any": [
+    "zachovať historické hodnoty"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f6",
+   "desc": "Súčasťou prác je obnova historického komína",
+   "any": [
+    "obnova historického komína"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Hlavnú fázu rekonštrukcie realizujú Metrostav Slovakia a Adifex",
+   "any": [
+    "Metrostav Slovakia a Adifex"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Významným partnerom financovania je UniCredit Bank",
+   "any": [
+    "Významným partnerom financovania je UniCredit Bank"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

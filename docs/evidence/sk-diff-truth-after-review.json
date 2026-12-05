@@ -1,0 +1,4078 @@
+{
+ "note": "text-only truth decisions per site; before = git HEAD truth.py + HEAD votes + HEAD has_lemma, after = working tree (D12/D13/D15)",
+ "counts": {
+  "before": {
+   "auto": 60,
+   "hold-ear": 37,
+   "conflict": 4
+  },
+  "after": {
+   "auto": 55,
+   "hold-ear": 35,
+   "conflict": 11
+  }
+ },
+ "lost_auto": [
+  {
+   "group": "gold",
+   "word": "beštie",
+   "site": "SOFT@3",
+   "letters": "tie",
+   "before": [
+    "auto",
+    "hard",
+    [
+     "L",
+     "R",
+     "U"
+    ]
+   ],
+   "after": [
+    "hold-ear",
+    "hard",
+    [
+     "L"
+    ]
+   ]
+  },
+  {
+   "group": "gold",
+   "word": "beštie",
+   "site": "HIATUS@4",
+   "letters": "ie",
+   "before": [
+    "auto",
+    "glide",
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ],
+   "after": [
+    "conflict",
+    null,
+    [
+     "E",
+     "L"
+    ]
+   ]
+  },
+  {
+   "group": "gold",
+   "word": "odvtedy",
+   "site": "VOICE@1",
+   "letters": "d",
+   "before": [
+    "auto",
+    "voiceless",
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ],
+   "after": [
+    "conflict",
+    null,
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "gold",
+   "word": "audienciu",
+   "site": "HIATUS@7",
+   "letters": "iu",
+   "before": [
+    "auto",
+    "glide",
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ],
+   "after": [
+    "conflict",
+    null,
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "audienciu",
+   "site": "HIATUS@7",
+   "letters": "iu",
+   "before": [
+    "auto",
+    "glide",
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ],
+   "after": [
+    "conflict",
+    null,
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "odvtedy",
+   "site": "VOICE@1",
+   "letters": "d",
+   "before": [
+    "auto",
+    "voiceless",
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ],
+   "after": [
+    "conflict",
+    null,
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "beštie",
+   "site": "SOFT@3",
+   "letters": "tie",
+   "before": [
+    "auto",
+    "hard",
+    [
+     "L",
+     "R",
+     "U"
+    ]
+   ],
+   "after": [
+    "hold-ear",
+    "hard",
+    [
+     "L"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "beštie",
+   "site": "HIATUS@4",
+   "letters": "ie",
+   "before": [
+    "auto",
+    "glide",
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ],
+   "after": [
+    "conflict",
+    null,
+    [
+     "E",
+     "L"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "teroristami",
+   "site": "SOFT@0",
+   "letters": "te",
+   "before": [
+    "auto",
+    "hard",
+    [
+     "L",
+     "R"
+    ]
+   ],
+   "after": [
+    "hold-ear",
+    "hard",
+    [
+     "L",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "teroristu",
+   "site": "SOFT@0",
+   "letters": "te",
+   "before": [
+    "auto",
+    "hard",
+    [
+     "L",
+     "R"
+    ]
+   ],
+   "after": [
+    "hold-ear",
+    "hard",
+    [
+     "L",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "carrier",
+   "word": "úplne|end",
+   "site": "SOFT@3",
+   "letters": "ne",
+   "before": [
+    "auto",
+    "hard",
+    [
+     "E",
+     "G"
+    ]
+   ],
+   "after": [
+    "hold-ear",
+    "soft",
+    [
+     "E"
+    ]
+   ]
+  },
+  {
+   "group": "carrier",
+   "word": "krásne|end",
+   "site": "SOFT@4",
+   "letters": "ne",
+   "before": [
+    "auto",
+    "hard",
+    [
+     "E",
+     "G",
+     "W"
+    ]
+   ],
+   "after": [
+    "conflict",
+    null,
+    [
+     "E",
+     "G",
+     "W"
+    ]
+   ]
+  },
+  {
+   "group": "carrier",
+   "word": "zvláštne|end",
+   "site": "SOFT@6",
+   "letters": "ne",
+   "before": [
+    "auto",
+    "hard",
+    [
+     "E",
+     "G"
+    ]
+   ],
+   "after": [
+    "hold-ear",
+    null,
+    [
+     "E",
+     "G"
+    ]
+   ]
+  }
+ ],
+ "gained_auto": [
+  {
+   "group": "live",
+   "word": "tunely",
+   "site": "SOFT@2",
+   "letters": "ne",
+   "before": [
+    "hold-ear",
+    "soft",
+    [
+     "E"
+    ]
+   ],
+   "after": [
+    "auto",
+    "hard",
+    [
+     "E",
+     "I"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "tuneli",
+   "site": "SOFT@2",
+   "letters": "ne",
+   "before": [
+    "hold-ear",
+    "soft",
+    [
+     "E"
+    ]
+   ],
+   "after": [
+    "auto",
+    "hard",
+    [
+     "E",
+     "I"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "tunelov",
+   "site": "SOFT@2",
+   "letters": "ne",
+   "before": [
+    "hold-ear",
+    "soft",
+    [
+     "E"
+    ]
+   ],
+   "after": [
+    "auto",
+    "hard",
+    [
+     "E",
+     "I"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "tuneloch",
+   "site": "SOFT@2",
+   "letters": "ne",
+   "before": [
+    "hold-ear",
+    "soft",
+    [
+     "E"
+    ]
+   ],
+   "after": [
+    "auto",
+    "hard",
+    [
+     "E",
+     "I"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "tunelom",
+   "site": "SOFT@2",
+   "letters": "ne",
+   "before": [
+    "hold-ear",
+    "hard",
+    [
+     "R"
+    ]
+   ],
+   "after": [
+    "auto",
+    "hard",
+    [
+     "I",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "tunelu",
+   "site": "SOFT@2",
+   "letters": "ne",
+   "before": [
+    "hold-ear",
+    "hard",
+    [
+     "R"
+    ]
+   ],
+   "after": [
+    "auto",
+    "hard",
+    [
+     "I",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "tunelmi",
+   "site": "SOFT@2",
+   "letters": "ne",
+   "before": [
+    "hold-ear",
+    "hard",
+    [
+     "R"
+    ]
+   ],
+   "after": [
+    "auto",
+    "hard",
+    [
+     "I",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "tunele",
+   "site": "SOFT@2",
+   "letters": "ne",
+   "before": [
+    "hold-ear",
+    "hard",
+    [
+     "R"
+    ]
+   ],
+   "after": [
+    "auto",
+    "hard",
+    [
+     "I",
+     "R"
+    ]
+   ]
+  }
+ ],
+ "changed": [
+  {
+   "group": "gold",
+   "word": "beštie",
+   "site": "SOFT@3",
+   "letters": "tie",
+   "before": [
+    "auto",
+    "hard",
+    [
+     "L",
+     "R",
+     "U"
+    ]
+   ],
+   "after": [
+    "hold-ear",
+    "hard",
+    [
+     "L"
+    ]
+   ]
+  },
+  {
+   "group": "gold",
+   "word": "beštie",
+   "site": "HIATUS@4",
+   "letters": "ie",
+   "before": [
+    "auto",
+    "glide",
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ],
+   "after": [
+    "conflict",
+    null,
+    [
+     "E",
+     "L"
+    ]
+   ]
+  },
+  {
+   "group": "gold",
+   "word": "odvtedy",
+   "site": "VOICE@1",
+   "letters": "d",
+   "before": [
+    "auto",
+    "voiceless",
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ],
+   "after": [
+    "conflict",
+    null,
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "gold",
+   "word": "audienciu",
+   "site": "HIATUS@7",
+   "letters": "iu",
+   "before": [
+    "auto",
+    "glide",
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ],
+   "after": [
+    "conflict",
+    null,
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "tunely",
+   "site": "SOFT@2",
+   "letters": "ne",
+   "before": [
+    "hold-ear",
+    "soft",
+    [
+     "E"
+    ]
+   ],
+   "after": [
+    "auto",
+    "hard",
+    [
+     "E",
+     "I"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "tuneli",
+   "site": "SOFT@2",
+   "letters": "ne",
+   "before": [
+    "hold-ear",
+    "soft",
+    [
+     "E"
+    ]
+   ],
+   "after": [
+    "auto",
+    "hard",
+    [
+     "E",
+     "I"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "tunelov",
+   "site": "SOFT@2",
+   "letters": "ne",
+   "before": [
+    "hold-ear",
+    "soft",
+    [
+     "E"
+    ]
+   ],
+   "after": [
+    "auto",
+    "hard",
+    [
+     "E",
+     "I"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "tuneloch",
+   "site": "SOFT@2",
+   "letters": "ne",
+   "before": [
+    "hold-ear",
+    "soft",
+    [
+     "E"
+    ]
+   ],
+   "after": [
+    "auto",
+    "hard",
+    [
+     "E",
+     "I"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "tunelom",
+   "site": "SOFT@2",
+   "letters": "ne",
+   "before": [
+    "hold-ear",
+    "hard",
+    [
+     "R"
+    ]
+   ],
+   "after": [
+    "auto",
+    "hard",
+    [
+     "I",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "tunelu",
+   "site": "SOFT@2",
+   "letters": "ne",
+   "before": [
+    "hold-ear",
+    "hard",
+    [
+     "R"
+    ]
+   ],
+   "after": [
+    "auto",
+    "hard",
+    [
+     "I",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "tunelmi",
+   "site": "SOFT@2",
+   "letters": "ne",
+   "before": [
+    "hold-ear",
+    "hard",
+    [
+     "R"
+    ]
+   ],
+   "after": [
+    "auto",
+    "hard",
+    [
+     "I",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "tunele",
+   "site": "SOFT@2",
+   "letters": "ne",
+   "before": [
+    "hold-ear",
+    "hard",
+    [
+     "R"
+    ]
+   ],
+   "after": [
+    "auto",
+    "hard",
+    [
+     "I",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "audienciu",
+   "site": "HIATUS@7",
+   "letters": "iu",
+   "before": [
+    "auto",
+    "glide",
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ],
+   "after": [
+    "conflict",
+    null,
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "odvtedy",
+   "site": "VOICE@1",
+   "letters": "d",
+   "before": [
+    "auto",
+    "voiceless",
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ],
+   "after": [
+    "conflict",
+    null,
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "beštie",
+   "site": "SOFT@3",
+   "letters": "tie",
+   "before": [
+    "auto",
+    "hard",
+    [
+     "L",
+     "R",
+     "U"
+    ]
+   ],
+   "after": [
+    "hold-ear",
+    "hard",
+    [
+     "L"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "beštie",
+   "site": "HIATUS@4",
+   "letters": "ie",
+   "before": [
+    "auto",
+    "glide",
+    [
+     "E",
+     "L",
+     "R"
+    ]
+   ],
+   "after": [
+    "conflict",
+    null,
+    [
+     "E",
+     "L"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "teroristami",
+   "site": "SOFT@0",
+   "letters": "te",
+   "before": [
+    "auto",
+    "hard",
+    [
+     "L",
+     "R"
+    ]
+   ],
+   "after": [
+    "hold-ear",
+    "hard",
+    [
+     "L",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "live",
+   "word": "teroristu",
+   "site": "SOFT@0",
+   "letters": "te",
+   "before": [
+    "auto",
+    "hard",
+    [
+     "L",
+     "R"
+    ]
+   ],
+   "after": [
+    "hold-ear",
+    "hard",
+    [
+     "L",
+     "R"
+    ]
+   ]
+  },
+  {
+   "group": "carrier",
+   "word": "úplne|end",
+   "site": "SOFT@3",
+   "letters": "ne",
+   "before": [
+    "auto",
+    "hard",
+    [
+     "E",
+     "G"
+    ]
+   ],
+   "after": [
+    "hold-ear",
+    "soft",
+    [
+     "E"
+    ]
+   ]
+  },
+  {
+   "group": "carrier",
+   "word": "krásne|end",
+   "site": "SOFT@4",
+   "letters": "ne",
+   "before": [
+    "auto",
+    "hard",
+    [
+     "E",
+     "G",
+     "W"
+    ]
+   ],
+   "after": [
+    "conflict",
+    null,
+    [
+     "E",
+     "G",
+     "W"
+    ]
+   ]
+  },
+  {
+   "group": "carrier",
+   "word": "zvláštne|end",
+   "site": "SOFT@6",
+   "letters": "ne",
+   "before": [
+    "auto",
+    "hard",
+    [
+     "E",
+     "G"
+    ]
+   ],
+   "after": [
+    "hold-ear",
+    null,
+    [
+     "E",
+     "G"
+    ]
+   ]
+  }
+ ],
+ "before": {
+  "gold": {
+   "tunika": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "tunike": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "vtedy": [
+    {
+     "class": "VOICE",
+     "letters": "v",
+     "span": [
+      0,
+      1
+     ],
+     "status": "auto",
+     "agreed": "f",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "te",
+     "span": [
+      1,
+      3
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    }
+   ],
+   "beštie": [
+    {
+     "class": "SOFT",
+     "letters": "tie",
+     "span": [
+      3,
+      6
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R",
+      "U"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "ie",
+     "span": [
+      4,
+      6
+     ],
+     "status": "auto",
+     "agreed": "glide",
+     "families": [
+      "E",
+      "L",
+      "R"
+     ]
+    }
+   ],
+   "teurg": [
+    {
+     "class": "SOFT",
+     "letters": "teu",
+     "span": [
+      0,
+      3
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R",
+      "U"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "eu",
+     "span": [
+      1,
+      3
+     ],
+     "status": "hold-ear",
+     "agreed": "two",
+     "families": [
+      "E",
+      "L"
+     ]
+    },
+    {
+     "class": "VOICE",
+     "letters": "g",
+     "span": [
+      4,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "voiceless",
+     "families": [
+      "E",
+      "L"
+     ]
+    }
+   ],
+   "podíde": [
+    {
+     "class": "SOFT",
+     "letters": "dí",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "E",
+      "L",
+      "R",
+      "W"
+     ]
+    },
+    {
+     "class": "LENGTH",
+     "letters": "í",
+     "span": [
+      3,
+      4
+     ],
+     "status": "auto",
+     "agreed": "long",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      4,
+      6
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E",
+      "L"
+     ]
+    }
+   ],
+   "odvtedy": [
+    {
+     "class": "VOICE",
+     "letters": "d",
+     "span": [
+      1,
+      2
+     ],
+     "status": "auto",
+     "agreed": "voiceless",
+     "families": [
+      "E",
+      "L",
+      "R"
+     ]
+    },
+    {
+     "class": "VOICE",
+     "letters": "v",
+     "span": [
+      2,
+      3
+     ],
+     "status": "auto",
+     "agreed": "f",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "te",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    }
+   ],
+   "tunela": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "paniky": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "tunel": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "panike": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "kredencov": [
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R",
+      "U"
+     ]
+    },
+    {
+     "class": "VOICE",
+     "letters": "v",
+     "span": [
+      8,
+      9
+     ],
+     "status": "hold-ear",
+     "agreed": "w",
+     "families": [
+      "E",
+      "L"
+     ]
+    }
+   ],
+   "diaľnicu": [
+    {
+     "class": "SOFT",
+     "letters": "dia",
+     "span": [
+      0,
+      3
+     ],
+     "status": "auto",
+     "agreed": "soft",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "ia",
+     "span": [
+      1,
+      3
+     ],
+     "status": "auto",
+     "agreed": "glide",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      4,
+      6
+     ],
+     "status": "auto",
+     "agreed": "soft",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    }
+   ],
+   "nekropoly": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      0,
+      2
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "zvláštne": [
+    {
+     "class": "LENGTH",
+     "letters": "á",
+     "span": [
+      3,
+      4
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      6,
+      8
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "audienciu": [
+    {
+     "class": "HIATUS",
+     "letters": "au",
+     "span": [
+      0,
+      2
+     ],
+     "status": "auto",
+     "agreed": "two",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "die",
+     "span": [
+      2,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R",
+      "U"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "ie",
+     "span": [
+      3,
+      5
+     ],
+     "status": "conflict",
+     "agreed": null,
+     "families": [
+      "E",
+      "L",
+      "R",
+      "W"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "iu",
+     "span": [
+      7,
+      9
+     ],
+     "status": "auto",
+     "agreed": "glide",
+     "families": [
+      "E",
+      "L",
+      "R"
+     ]
+    }
+   ]
+  },
+  "live": {
+   "tunika": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "tunike": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "tunel": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "tunela": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "paniky": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "panike": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "nekropoly": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      0,
+      2
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "kredencov": [
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R",
+      "U"
+     ]
+    },
+    {
+     "class": "VOICE",
+     "letters": "v",
+     "span": [
+      8,
+      9
+     ],
+     "status": "hold-ear",
+     "agreed": "w",
+     "families": [
+      "E",
+      "L"
+     ]
+    }
+   ],
+   "teurg": [
+    {
+     "class": "SOFT",
+     "letters": "teu",
+     "span": [
+      0,
+      3
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R",
+      "U"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "eu",
+     "span": [
+      1,
+      3
+     ],
+     "status": "hold-ear",
+     "agreed": "two",
+     "families": [
+      "E",
+      "L"
+     ]
+    },
+    {
+     "class": "VOICE",
+     "letters": "g",
+     "span": [
+      4,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "voiceless",
+     "families": [
+      "E",
+      "L"
+     ]
+    }
+   ],
+   "tunely": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "tuneli": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "tunelov": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E"
+     ]
+    },
+    {
+     "class": "VOICE",
+     "letters": "v",
+     "span": [
+      6,
+      7
+     ],
+     "status": "hold-ear",
+     "agreed": "w",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "tuneloch": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "tunelom": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ]
+    }
+   ],
+   "tunelu": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ]
+    }
+   ],
+   "tunelmi": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ]
+    }
+   ],
+   "tunele": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ]
+    }
+   ],
+   "tuniku": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    }
+   ],
+   "tuniky": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    }
+   ],
+   "tunikách": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    },
+    {
+     "class": "LENGTH",
+     "letters": "á",
+     "span": [
+      5,
+      6
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "paniku": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    }
+   ],
+   "panika": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    }
+   ],
+   "kredenc": [
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ]
+    }
+   ],
+   "kredenci": [
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ]
+    }
+   ],
+   "kredenca": [
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ]
+    }
+   ],
+   "kredencom": [
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ]
+    }
+   ],
+   "kredencu": [
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ]
+    }
+   ],
+   "kredence": [
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ]
+    }
+   ],
+   "audienciu": [
+    {
+     "class": "HIATUS",
+     "letters": "au",
+     "span": [
+      0,
+      2
+     ],
+     "status": "auto",
+     "agreed": "two",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "die",
+     "span": [
+      2,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R",
+      "U"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "ie",
+     "span": [
+      3,
+      5
+     ],
+     "status": "conflict",
+     "agreed": null,
+     "families": [
+      "E",
+      "L",
+      "R",
+      "W"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "iu",
+     "span": [
+      7,
+      9
+     ],
+     "status": "auto",
+     "agreed": "glide",
+     "families": [
+      "E",
+      "L",
+      "R"
+     ]
+    }
+   ],
+   "kliniku": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    }
+   ],
+   "klinike": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    }
+   ],
+   "klinika": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    }
+   ],
+   "kliniky": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    }
+   ],
+   "odvtedy": [
+    {
+     "class": "VOICE",
+     "letters": "d",
+     "span": [
+      1,
+      2
+     ],
+     "status": "auto",
+     "agreed": "voiceless",
+     "families": [
+      "E",
+      "L",
+      "R"
+     ]
+    },
+    {
+     "class": "VOICE",
+     "letters": "v",
+     "span": [
+      2,
+      3
+     ],
+     "status": "auto",
+     "agreed": "f",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "te",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    }
+   ],
+   "beštie": [
+    {
+     "class": "SOFT",
+     "letters": "tie",
+     "span": [
+      3,
+      6
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R",
+      "U"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "ie",
+     "span": [
+      4,
+      6
+     ],
+     "status": "auto",
+     "agreed": "glide",
+     "families": [
+      "E",
+      "L",
+      "R"
+     ]
+    }
+   ],
+   "teroristov": [
+    {
+     "class": "SOFT",
+     "letters": "te",
+     "span": [
+      0,
+      2
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R",
+      "W"
+     ]
+    },
+    {
+     "class": "VOICE",
+     "letters": "v",
+     "span": [
+      9,
+      10
+     ],
+     "status": "hold-ear",
+     "agreed": "w",
+     "families": [
+      "E",
+      "L"
+     ]
+    }
+   ],
+   "teroristami": [
+    {
+     "class": "SOFT",
+     "letters": "te",
+     "span": [
+      0,
+      2
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R"
+     ]
+    }
+   ],
+   "teroristu": [
+    {
+     "class": "SOFT",
+     "letters": "te",
+     "span": [
+      0,
+      2
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R"
+     ]
+    }
+   ],
+   "manikúru": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    },
+    {
+     "class": "LENGTH",
+     "letters": "ú",
+     "span": [
+      5,
+      6
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    }
+   ]
+  },
+  "carrier": {
+   "úplne|start": [
+    {
+     "class": "LENGTH",
+     "letters": "ú",
+     "span": [
+      0,
+      1
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "úplne|middle": [
+    {
+     "class": "LENGTH",
+     "letters": "ú",
+     "span": [
+      0,
+      1
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "úplne|end": [
+    {
+     "class": "LENGTH",
+     "letters": "ú",
+     "span": [
+      0,
+      1
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "E",
+      "G"
+     ]
+    }
+   ],
+   "krásne|start": [
+    {
+     "class": "LENGTH",
+     "letters": "á",
+     "span": [
+      2,
+      3
+     ],
+     "status": "auto",
+     "agreed": "long",
+     "families": [
+      "E",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      4,
+      6
+     ],
+     "status": "conflict",
+     "agreed": null,
+     "families": [
+      "E",
+      "W"
+     ]
+    }
+   ],
+   "krásne|middle": [
+    {
+     "class": "LENGTH",
+     "letters": "á",
+     "span": [
+      2,
+      3
+     ],
+     "status": "auto",
+     "agreed": "long",
+     "families": [
+      "E",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      4,
+      6
+     ],
+     "status": "conflict",
+     "agreed": null,
+     "families": [
+      "E",
+      "W"
+     ]
+    }
+   ],
+   "krásne|end": [
+    {
+     "class": "LENGTH",
+     "letters": "á",
+     "span": [
+      2,
+      3
+     ],
+     "status": "auto",
+     "agreed": "long",
+     "families": [
+      "E",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      4,
+      6
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "E",
+      "G",
+      "W"
+     ]
+    }
+   ],
+   "zvláštne|start": [
+    {
+     "class": "LENGTH",
+     "letters": "á",
+     "span": [
+      3,
+      4
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      6,
+      8
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "zvláštne|middle": [
+    {
+     "class": "LENGTH",
+     "letters": "á",
+     "span": [
+      3,
+      4
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      6,
+      8
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "zvláštne|end": [
+    {
+     "class": "LENGTH",
+     "letters": "á",
+     "span": [
+      3,
+      4
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      6,
+      8
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "E",
+      "G"
+     ]
+    }
+   ]
+  }
+ },
+ "after": {
+  "gold": {
+   "tunika": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "tunike": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "vtedy": [
+    {
+     "class": "VOICE",
+     "letters": "v",
+     "span": [
+      0,
+      1
+     ],
+     "status": "auto",
+     "agreed": "f",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "te",
+     "span": [
+      1,
+      3
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    }
+   ],
+   "beštie": [
+    {
+     "class": "SOFT",
+     "letters": "tie",
+     "span": [
+      3,
+      6
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "L"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "ie",
+     "span": [
+      4,
+      6
+     ],
+     "status": "conflict",
+     "agreed": null,
+     "families": [
+      "E",
+      "L"
+     ]
+    }
+   ],
+   "teurg": [
+    {
+     "class": "SOFT",
+     "letters": "teu",
+     "span": [
+      0,
+      3
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R",
+      "U"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "eu",
+     "span": [
+      1,
+      3
+     ],
+     "status": "hold-ear",
+     "agreed": "two",
+     "families": [
+      "E",
+      "L"
+     ]
+    },
+    {
+     "class": "VOICE",
+     "letters": "g",
+     "span": [
+      4,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "voiceless",
+     "families": [
+      "E",
+      "L"
+     ]
+    }
+   ],
+   "podíde": [
+    {
+     "class": "SOFT",
+     "letters": "dí",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "E",
+      "L",
+      "R",
+      "W"
+     ]
+    },
+    {
+     "class": "LENGTH",
+     "letters": "í",
+     "span": [
+      3,
+      4
+     ],
+     "status": "auto",
+     "agreed": "long",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      4,
+      6
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E",
+      "L"
+     ]
+    }
+   ],
+   "odvtedy": [
+    {
+     "class": "VOICE",
+     "letters": "d",
+     "span": [
+      1,
+      2
+     ],
+     "status": "conflict",
+     "agreed": null,
+     "families": [
+      "E",
+      "L",
+      "R"
+     ]
+    },
+    {
+     "class": "VOICE",
+     "letters": "v",
+     "span": [
+      2,
+      3
+     ],
+     "status": "auto",
+     "agreed": "f",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "te",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    }
+   ],
+   "tunela": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "paniky": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "tunel": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "panike": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "kredencov": [
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R",
+      "U"
+     ]
+    },
+    {
+     "class": "VOICE",
+     "letters": "v",
+     "span": [
+      8,
+      9
+     ],
+     "status": "hold-ear",
+     "agreed": "w",
+     "families": [
+      "E",
+      "L"
+     ]
+    }
+   ],
+   "diaľnicu": [
+    {
+     "class": "SOFT",
+     "letters": "dia",
+     "span": [
+      0,
+      3
+     ],
+     "status": "auto",
+     "agreed": "soft",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "ia",
+     "span": [
+      1,
+      3
+     ],
+     "status": "auto",
+     "agreed": "glide",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      4,
+      6
+     ],
+     "status": "auto",
+     "agreed": "soft",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    }
+   ],
+   "nekropoly": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      0,
+      2
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "zvláštne": [
+    {
+     "class": "LENGTH",
+     "letters": "á",
+     "span": [
+      3,
+      4
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      6,
+      8
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "audienciu": [
+    {
+     "class": "HIATUS",
+     "letters": "au",
+     "span": [
+      0,
+      2
+     ],
+     "status": "auto",
+     "agreed": "two",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "die",
+     "span": [
+      2,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R",
+      "U"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "ie",
+     "span": [
+      3,
+      5
+     ],
+     "status": "conflict",
+     "agreed": null,
+     "families": [
+      "E",
+      "L",
+      "R",
+      "W"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "iu",
+     "span": [
+      7,
+      9
+     ],
+     "status": "conflict",
+     "agreed": null,
+     "families": [
+      "E",
+      "L",
+      "R"
+     ]
+    }
+   ]
+  },
+  "live": {
+   "tunika": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "tunike": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "tunel": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "tunela": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "paniky": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "panike": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "nekropoly": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      0,
+      2
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "R",
+      "U"
+     ]
+    }
+   ],
+   "kredencov": [
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R",
+      "U"
+     ]
+    },
+    {
+     "class": "VOICE",
+     "letters": "v",
+     "span": [
+      8,
+      9
+     ],
+     "status": "hold-ear",
+     "agreed": "w",
+     "families": [
+      "E",
+      "L"
+     ]
+    }
+   ],
+   "teurg": [
+    {
+     "class": "SOFT",
+     "letters": "teu",
+     "span": [
+      0,
+      3
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R",
+      "U"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "eu",
+     "span": [
+      1,
+      3
+     ],
+     "status": "hold-ear",
+     "agreed": "two",
+     "families": [
+      "E",
+      "L"
+     ]
+    },
+    {
+     "class": "VOICE",
+     "letters": "g",
+     "span": [
+      4,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "voiceless",
+     "families": [
+      "E",
+      "L"
+     ]
+    }
+   ],
+   "tunely": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "E",
+      "I"
+     ]
+    }
+   ],
+   "tuneli": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "E",
+      "I"
+     ]
+    }
+   ],
+   "tunelov": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "E",
+      "I"
+     ]
+    },
+    {
+     "class": "VOICE",
+     "letters": "v",
+     "span": [
+      6,
+      7
+     ],
+     "status": "hold-ear",
+     "agreed": "w",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "tuneloch": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "E",
+      "I"
+     ]
+    }
+   ],
+   "tunelom": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "I",
+      "R"
+     ]
+    }
+   ],
+   "tunelu": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "I",
+      "R"
+     ]
+    }
+   ],
+   "tunelmi": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "I",
+      "R"
+     ]
+    }
+   ],
+   "tunele": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "I",
+      "R"
+     ]
+    }
+   ],
+   "tuniku": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    }
+   ],
+   "tuniky": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    }
+   ],
+   "tunikách": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    },
+    {
+     "class": "LENGTH",
+     "letters": "á",
+     "span": [
+      5,
+      6
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "paniku": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    }
+   ],
+   "panika": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    }
+   ],
+   "kredenc": [
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ]
+    }
+   ],
+   "kredenci": [
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ]
+    }
+   ],
+   "kredenca": [
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ]
+    }
+   ],
+   "kredencom": [
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ]
+    }
+   ],
+   "kredencu": [
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ]
+    }
+   ],
+   "kredence": [
+    {
+     "class": "SOFT",
+     "letters": "de",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ]
+    }
+   ],
+   "audienciu": [
+    {
+     "class": "HIATUS",
+     "letters": "au",
+     "span": [
+      0,
+      2
+     ],
+     "status": "auto",
+     "agreed": "two",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "die",
+     "span": [
+      2,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R",
+      "U"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "ie",
+     "span": [
+      3,
+      5
+     ],
+     "status": "conflict",
+     "agreed": null,
+     "families": [
+      "E",
+      "L",
+      "R",
+      "W"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "iu",
+     "span": [
+      7,
+      9
+     ],
+     "status": "conflict",
+     "agreed": null,
+     "families": [
+      "E",
+      "L",
+      "R"
+     ]
+    }
+   ],
+   "kliniku": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    }
+   ],
+   "klinike": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    }
+   ],
+   "klinika": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    }
+   ],
+   "kliniky": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    }
+   ],
+   "odvtedy": [
+    {
+     "class": "VOICE",
+     "letters": "d",
+     "span": [
+      1,
+      2
+     ],
+     "status": "conflict",
+     "agreed": null,
+     "families": [
+      "E",
+      "L",
+      "R"
+     ]
+    },
+    {
+     "class": "VOICE",
+     "letters": "v",
+     "span": [
+      2,
+      3
+     ],
+     "status": "auto",
+     "agreed": "f",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "te",
+     "span": [
+      3,
+      5
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "E",
+      "L",
+      "W"
+     ]
+    }
+   ],
+   "beštie": [
+    {
+     "class": "SOFT",
+     "letters": "tie",
+     "span": [
+      3,
+      6
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "L"
+     ]
+    },
+    {
+     "class": "HIATUS",
+     "letters": "ie",
+     "span": [
+      4,
+      6
+     ],
+     "status": "conflict",
+     "agreed": null,
+     "families": [
+      "E",
+      "L"
+     ]
+    }
+   ],
+   "teroristov": [
+    {
+     "class": "SOFT",
+     "letters": "te",
+     "span": [
+      0,
+      2
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R",
+      "W"
+     ]
+    },
+    {
+     "class": "VOICE",
+     "letters": "v",
+     "span": [
+      9,
+      10
+     ],
+     "status": "hold-ear",
+     "agreed": "w",
+     "families": [
+      "E",
+      "L"
+     ]
+    }
+   ],
+   "teroristami": [
+    {
+     "class": "SOFT",
+     "letters": "te",
+     "span": [
+      0,
+      2
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R"
+     ]
+    }
+   ],
+   "teroristu": [
+    {
+     "class": "SOFT",
+     "letters": "te",
+     "span": [
+      0,
+      2
+     ],
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "L",
+      "R"
+     ]
+    }
+   ],
+   "manikúru": [
+    {
+     "class": "SOFT",
+     "letters": "ni",
+     "span": [
+      2,
+      4
+     ],
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ]
+    },
+    {
+     "class": "LENGTH",
+     "letters": "ú",
+     "span": [
+      5,
+      6
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    }
+   ]
+  },
+  "carrier": {
+   "úplne|start": [
+    {
+     "class": "LENGTH",
+     "letters": "ú",
+     "span": [
+      0,
+      1
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "úplne|middle": [
+    {
+     "class": "LENGTH",
+     "letters": "ú",
+     "span": [
+      0,
+      1
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "úplne|end": [
+    {
+     "class": "LENGTH",
+     "letters": "ú",
+     "span": [
+      0,
+      1
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      3,
+      5
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "krásne|start": [
+    {
+     "class": "LENGTH",
+     "letters": "á",
+     "span": [
+      2,
+      3
+     ],
+     "status": "auto",
+     "agreed": "long",
+     "families": [
+      "E",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      4,
+      6
+     ],
+     "status": "conflict",
+     "agreed": null,
+     "families": [
+      "E",
+      "W"
+     ]
+    }
+   ],
+   "krásne|middle": [
+    {
+     "class": "LENGTH",
+     "letters": "á",
+     "span": [
+      2,
+      3
+     ],
+     "status": "auto",
+     "agreed": "long",
+     "families": [
+      "E",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      4,
+      6
+     ],
+     "status": "conflict",
+     "agreed": null,
+     "families": [
+      "E",
+      "W"
+     ]
+    }
+   ],
+   "krásne|end": [
+    {
+     "class": "LENGTH",
+     "letters": "á",
+     "span": [
+      2,
+      3
+     ],
+     "status": "auto",
+     "agreed": "long",
+     "families": [
+      "E",
+      "W"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      4,
+      6
+     ],
+     "status": "conflict",
+     "agreed": null,
+     "families": [
+      "E",
+      "G",
+      "W"
+     ]
+    }
+   ],
+   "zvláštne|start": [
+    {
+     "class": "LENGTH",
+     "letters": "á",
+     "span": [
+      3,
+      4
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      6,
+      8
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "zvláštne|middle": [
+    {
+     "class": "LENGTH",
+     "letters": "á",
+     "span": [
+      3,
+      4
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      6,
+      8
+     ],
+     "status": "hold-ear",
+     "agreed": "soft",
+     "families": [
+      "E"
+     ]
+    }
+   ],
+   "zvláštne|end": [
+    {
+     "class": "LENGTH",
+     "letters": "á",
+     "span": [
+      3,
+      4
+     ],
+     "status": "hold-ear",
+     "agreed": "long",
+     "families": [
+      "E"
+     ]
+    },
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "span": [
+      6,
+      8
+     ],
+     "status": "hold-ear",
+     "agreed": null,
+     "families": [
+      "E",
+      "G"
+     ]
+    }
+   ]
+  }
+ }
+}

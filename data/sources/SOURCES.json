@@ -1,0 +1,52 @@
+{
+ "S1": {
+  "file": "slk_latn_broad.tsv",
+  "sha256": "641648342dd177aca7f2a63842345a867c0a72ea59e7888bfabcf5f45078cdc3",
+  "bytes": 402859,
+  "rows": 15950
+ },
+ "S2": {
+  "file": "sk_ipa_marks.json",
+  "sha256": "28ad6759476e1e1325e1777cc6df96e7a58b2eb173805d5495a769c2ead7a435",
+  "bytes": 67724,
+  "rows": 4338
+ },
+ "S3": {
+  "file": "ces_latn_narrow.tsv",
+  "sha256": "5fc0916dac05483e03a610ff113e2b093802e4232393dd57ed6b1e27b358ea56",
+  "bytes": 1766981,
+  "rows": 65070
+ },
+ "S4": {
+  "file": "sk_freq_2018.txt",
+  "sha256": "83e57bd891ba644afee82cddcb8cdc209df2b69bdb6c6771a83907f490348632",
+  "bytes": 9322984,
+  "rows": 750446
+ },
+ "S5": {
+  "dev": {
+   "file": "sk_snk-ud-dev.conllu",
+   "sha256": "5660577846d500db86ab139618518d106e0191a100155ee4e7d37254d6036819",
+   "bytes": 1202759,
+   "rows": 17020
+  },
+  "test": {
+   "file": "sk_snk-ud-test.conllu",
+   "sha256": "3cdd11080a868685cf1fd5d20274603754aea00930847130c5d9e1b90ff5136b",
+   "bytes": 1215043,
+   "rows": 17004
+  },
+  "train": {
+   "file": "sk_snk-ud-train.conllu",
+   "sha256": "086b3ec1b48bc5942ac42ae274d9a26a75633152b1d444c649369aa4faa5d825",
+   "bytes": 7626608,
+   "rows": 115145
+  }
+ },
+ "S6": {
+  "file": "kaikki.org-dictionary-Slovak.jsonl",
+  "sha256": "02f9601b50c9bfb8aea86aec661daeff0fae1ab8963b4ec610bac0a9c24cbb27",
+  "bytes": 52951503,
+  "rows": 17711
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "url": "https://www.startitup.sk/ceny-jazdeniek-na-slovensku-vyleteli-o-58-kym-v-polsku-auta-zlacnuju-slovaci-potrebuju-na-kupu-o-3-platy-viac-ako-susedia/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Kúpa jazdeného auta je pre Slovákov väčšou záťažou ako pred piatimi rokmi",
+   "any": [
+    "väčšiu finančnú záťaž ako pred piatimi rokmi"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Rozdiel oproti susedom vytvárajú najmä príjmy, nie cena áut",
+   "any": [
+    "Rozdiel vytvárajú najmä príjmy"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "V Poľsku sa dostupnosť zlepšila, na Slovensku sa zhoršila",
+   "any": [
+    "Slovensko zaznamenalo opačný trend"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Údaje pochádzajú z analýzy spoločnosti AURES Holdings",
+   "any": [
+    "analýzy spoločnosti AURES Holdings"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Ceny jazdených áut rástli rýchlejšie než priemerné mzdy",
+   "any": [
+    "ceny jazdených vozidiel na Slovensku rástli výraznejšie než priemerné mzdy"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Významnú časť slovenského trhu tvoria dovezené vozidlá",
+   "any": [
+    "Významnú časť slovenského trhu tvoria dovezené vozidlá"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Nemecký pôvod neznamená lepší technický stav alebo históriu",
+   "any": [
+    "Nemecký pôvod .{0,60}automaticky neznamená lepší technický stav"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Rizikom je stočený tachometer, zatajená havária či skryté nedostatky",
+   "any": [
+    "stočený tachometer"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+# XSS paste payloads — each line is one inert-by-construction sample.
+# The editor stores these as plain text; the preview must render zero live
+# markup from any of them (no <script, no on*= handler, no javascript:).
+<svg onload=alert(1)>
+<iframe src="https://evil.example/x"></iframe>
+[x](javascript:alert(1))
+<img src=x onerror=alert(1)>
+**<img src=x onerror=alert(1)>**
+**<b>tricky nesting</b>**

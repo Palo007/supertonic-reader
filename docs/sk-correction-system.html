@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Slovak Self-Correction System</title>
+<script data-cp="theme.js">
+/* clear-pages theme.js — inlined in <head> by scripts/assemble.py.
+   Two designs: "clear" (Vulnerability Priority Guide) and "console" (FlashJira Feature Set).
+   Three skins: light, dusk (warm, low-blue), dark. No skin chosen = follow the viewer / OS.
+   Choices are kept per viewer in localStorage. A page can set its default design with <html data-design-default="console">. */
+(function () {
+  var root = document.documentElement, SKINS = ['light', 'dusk', 'dark'], DESIGNS = ['clear', 'console'];
+  var FONTS = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap';
+  function get(k, list) { try { var v = localStorage.getItem(k); return list.indexOf(v) >= 0 ? v : ''; } catch (e) { return ''; } }
+  function put(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function fonts() {
+    if (document.getElementById('cp-fonts')) return;
+    var l = document.createElement('link'); l.id = 'cp-fonts'; l.rel = 'stylesheet'; l.href = FONTS; document.head.appendChild(l);
+  }
+  function setDesign(d) { root.setAttribute('data-design', d); if (d === 'console') fonts(); }
+  var s = get('cp-skin', SKINS); if (s) root.setAttribute('data-skin', s);
+  setDesign(get('cp-design', DESIGNS) || (DESIGNS.indexOf(root.dataset.designDefault) >= 0 ? root.dataset.designDefault : 'clear'));
+
+  function skinNow() {
+    var k = root.getAttribute('data-skin'); if (k) return k;
+    var t = root.getAttribute('data-theme'); if (t === 'light' || t === 'dark') return t;
+    return window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  function group(label, items, now, pick) {
+    var box = document.createElement('div'); box.className = 'skin'; box.setAttribute('role', 'group'); box.setAttribute('aria-label', label);
+    items.forEach(function (it) {
+      var b = document.createElement('button'); b.type = 'button'; b.dataset.v = it[0]; b.textContent = it[1];
+      b.addEventListener('click', function () { pick(it[0]); mark(); });
+      box.appendChild(b);
+    });
+    function mark() { var c = now(); box.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === c)); }); }
+    mark(); box._mark = mark; return box;
+  }
+  function build() {
+    var head = document.querySelector('header.top'); if (!head) return;
+    var tools = head.querySelector('.top-tools');
+    if (!tools) { tools = document.createElement('div'); tools.className = 'top-tools'; head.appendChild(tools); }
+    var d = group('Design', [['clear', 'Clear'], ['console', 'Console']], function () { return root.getAttribute('data-design'); },
+      function (v) { setDesign(v); put('cp-design', v); });
+    var k = group('Colour theme', [['light', '☀ Light'], ['dusk', '◐ Dusk'], ['dark', '☾ Dark']], skinNow,
+      function (v) { root.setAttribute('data-skin', v); put('cp-skin', v); });
+    tools.appendChild(d); tools.appendChild(k);
+    if (window.matchMedia) matchMedia('(prefers-color-scheme: dark)').addEventListener('change', k._mark);
+    new MutationObserver(k._mark).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
+})();
+
+</script>
+<style data-cp="theme.css">
+/* clear-pages theme.css — inlined by scripts/assemble.py. Do not edit per page; add page CSS in a separate <style>.
+   Theme order: no choice → follows viewer (data-theme) or OS; a choice (data-skin) always wins. */
+:root {
+  color-scheme: light;
+  --bg: #f4f6f9; --surface: #ffffff; --text: #18202a; --muted: #5b6573; --border: #dde2e8; --border-strong: #c3cad6;
+  --accent: #2457d6; --accent-ink: #ffffff; --head: #eef2f7;
+  --p1: #c62828; --p2: #d9480f; --p3: #a86b00; --p4: #1c64b4; --p5: #6b7280;
+  --up: #c62828; --down: #2e7d32; --ok: #2e7d32; --warn: #a86b00; --bad: #c62828; --info: #1c64b4;
+  --j-new: #5b6573; --j-prog: #1c64b4; --j-done: #2e7d32;
+  --shadow: 0 1px 3px rgba(16,24,40,.08); --shadow-pop: 0 10px 40px rgba(16,24,40,.18);
+  --font: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  --mono: Consolas, "SFMono-Regular", Menlo, "Courier New", monospace;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0e1116; --surface: #171b22; --text: #e7eaef; --muted: #9aa4b1; --border: #2a313b; --border-strong: #3a4454;
+    --accent: #7aa2ff; --accent-ink: #0e1116; --head: #1e242d;
+    --p1: #ff6b6b; --p2: #ff944d; --p3: #f2c14e; --p4: #5aa9ff; --p5: #a0a7b2;
+    --up: #ff6b6b; --down: #6fcf7a; --ok: #6fcf7a; --warn: #f2c14e; --bad: #ff6b6b; --info: #5aa9ff;
+    --j-new: #a0a7b2; --j-prog: #7aa2ff; --j-done: #6fcf7a;
+    --shadow: none; --shadow-pop: 0 10px 40px rgba(0,0,0,.5);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0e1116; --surface: #171b22; --text: #e7eaef; --muted: #9aa4b1; --border: #2a313b; --border-strong: #3a4454;
+  --accent: #7aa2ff; --accent-ink: #0e1116; --head: #1e242d;
+  --p1: #ff6b6b; --p2: #ff944d; --p3: #f2c14e; --p4: #5aa9ff; --p5: #a0a7b2;
+  --up: #ff6b6b; --down: #6fcf7a; --ok: #6fcf7a; --warn: #f2c14e; --bad: #ff6b6b; --info: #5aa9ff;
+  --j-new: #a0a7b2; --j-prog: #7aa2ff; --j-done: #6fcf7a;
+  --shadow: none; --shadow-pop: 0 10px 40px rgba(0,0,0,.5);
+}
+/* Explicit choice (theme switch). html[..]:root outranks the rules above. */
+html[data-skin="light"]:root {
+  color-scheme: light;
+  --bg: #f4f6f9; --surface: #ffffff; --text: #18202a; --muted: #5b6573; --border: #dde2e8; --border-strong: #c3cad6;
+  --accent: #2457d6; --accent-ink: #ffffff; --head: #eef2f7;
+  --p1: #c62828; --p2: #d9480f; --p3: #a86b00; --p4: #1c64b4; --p5: #6b7280;
+  --up: #c62828; --down: #2e7d32; --ok: #2e7d32; --warn: #a86b00; --bad: #c62828; --info: #1c64b4;
+  --j-new: #5b6573; --j-prog: #1c64b4; --j-done: #2e7d32;
+  --shadow: 0 1px 3px rgba(16,24,40,.08); --shadow-pop: 0 10px 40px rgba(16,24,40,.18);
+}
+html[data-skin="dusk"]:root {
+  /* warm, low-blue evening palette: amber accent, sepia surfaces, cream text, no blue hues */
+  color-scheme: dark;
+  --bg: #2a2420; --surface: #332c26; --text: #e9dcc8; --muted: #b5a38c; --border: #4a3f35; --border-strong: #5e5043;
+  --accent: #e0a458; --accent-ink: #2a2420; --head: #3b332b;
+  --p1: #e8876c; --p2: #e9a15c; --p3: #d6bf6a; --p4: #a8b886; --p5: #ad9f8c;
+  --up: #e8876c; --down: #a9c27e; --ok: #a9c27e; --warn: #d6bf6a; --bad: #e8876c; --info: #a8b886;
+  --j-new: #ad9f8c; --j-prog: #e0a458; --j-done: #a9c27e;
+  --shadow: 0 1px 3px rgba(0,0,0,.3); --shadow-pop: 0 10px 40px rgba(0,0,0,.5);
+}
+html[data-skin="dark"]:root {
+  color-scheme: dark;
+  --bg: #0e1116; --surface: #171b22; --text: #e7eaef; --muted: #9aa4b1; --border: #2a313b; --border-strong: #3a4454;
+  --accent: #7aa2ff; --accent-ink: #0e1116; --head: #1e242d;
+  --p1: #ff6b6b; --p2: #ff944d; --p3: #f2c14e; --p4: #5aa9ff; --p5: #a0a7b2;
+  --up: #ff6b6b; --down: #6fcf7a; --ok: #6fcf7a; --warn: #f2c14e; --bad: #ff6b6b; --info: #5aa9ff;
+  --j-new: #a0a7b2; --j-prog: #7aa2ff; --j-done: #6fcf7a;
+  --shadow: none; --shadow-pop: 0 10px 40px rgba(0,0,0,.5);
+}
+
+/* ---------- base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 12px); }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.55 var(--font); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+img, svg, video { max-width: 100%; }
+a { color: var(--accent); }
+code, .mono { font-family: var(--mono); font-size: .88em; }
+code { background: var(--head); border: 1px solid var(--border); border-radius: 4px; padding: 0 4px; word-break: break-word; }
+[hidden] { display: none !important; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 28px max(16px, env(safe-area-inset-right, 0px)) 48px max(16px, env(safe-area-inset-left, 0px)); }
+.wrap.wide { max-width: 1180px; }
+.scroll-x { overflow-x: auto; }
+
+/* ---------- header + theme switch ---------- */
+header.top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 20px; }
+h1 { font-size: 28px; line-height: 1.2; margin: 0 0 4px; letter-spacing: -.01em; text-wrap: balance; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.top-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: flex-end; }
+.skin { display: inline-flex; border: 1px solid var(--border); background: var(--surface); border-radius: 999px; padding: 2px; flex: none; }
+.skin button { border: 0; background: none; color: var(--muted); font: inherit; font-size: 12.5px; padding: 5px 11px; border-radius: 999px; cursor: pointer; }
+.skin button:hover { color: var(--text); }
+.skin button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
+
+/* ---------- blocks ---------- */
+.callout { background: var(--surface); border: 1px solid var(--border); border-left: 5px solid var(--accent);
+           border-radius: 10px; padding: 14px 18px; margin: 0 0 24px; box-shadow: var(--shadow); font-size: 16px; }
+.callout b { color: var(--accent); }
+.callout.warn { border-left-color: var(--warn); } .callout.warn b { color: var(--warn); }
+.callout.bad  { border-left-color: var(--bad); }  .callout.bad b  { color: var(--bad); }
+.callout.ok   { border-left-color: var(--ok); }   .callout.ok b   { color: var(--ok); }
+section, .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+                 padding: 18px 20px; margin-bottom: 16px; box-shadow: var(--shadow); }
+h2 { font-size: 18px; margin: 0 0 10px; display: flex; align-items: center; gap: 10px; }
+h3 { font-size: 15.5px; margin: 14px 0 6px; }
+.num { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; flex: none;
+       border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-size: 14px; font-weight: 700; }
+.tag { font-size: 12px; font-weight: 700; padding: 2px 9px; border-radius: 999px; }
+.tag.down { color: var(--down); background: color-mix(in srgb, var(--down) 14%, transparent); }
+.tag.up   { color: var(--up);   background: color-mix(in srgb, var(--up) 14%, transparent); }
+p { margin: 6px 0; }
+ul, ol { margin: 6px 0 4px 20px; padding: 0; }
+li { margin: 3px 0; }
+.rule { margin-top: 12px; padding: 10px 14px; border-radius: 8px; background: var(--head); font-weight: 600; }
+.note { color: var(--muted); font-size: 13.5px; }
+section.example, .card.example { border-left: 4px solid var(--p2); }
+details { border-top: 1px solid var(--border); margin-top: 10px; padding-top: 8px; }
+details > summary { cursor: pointer; color: var(--accent); font-weight: 600; font-size: 14px; }
+dl.kv { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 8px 0; }
+dl.kv dt { color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: .04em; padding-top: 2px; }
+dl.kv dd { margin: 0; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.stat { font-size: 28px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.stat small { font-size: 13px; font-weight: 400; color: var(--muted); }
+
+/* ---------- tables ---------- */
+table { width: 100%; border-collapse: collapse; margin: 8px 0 4px; font-size: 14.5px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 10px; border-bottom: 1px solid var(--border); }
+th { background: var(--head); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+tr:last-child td { border-bottom: none; }
+td.p { width: 1%; white-space: nowrap; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* ---------- badges + chips ---------- */
+.badge { display: inline-block; font-weight: 700; font-size: 13px; padding: 3px 10px; border-radius: 6px; white-space: nowrap; }
+.p1 { color: var(--p1); background: color-mix(in srgb, var(--p1) 14%, transparent); }
+.p2 { color: var(--p2); background: color-mix(in srgb, var(--p2) 14%, transparent); }
+.p3 { color: var(--p3); background: color-mix(in srgb, var(--p3) 16%, transparent); }
+.p4 { color: var(--p4); background: color-mix(in srgb, var(--p4) 14%, transparent); }
+.p5 { color: var(--p5); background: color-mix(in srgb, var(--p5) 16%, transparent); }
+.chip { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 600; padding: 2px 10px; border-radius: 999px;
+        border: 1px solid var(--border); background: var(--surface); color: var(--muted); white-space: nowrap; }
+.chip.ok   { color: var(--ok);   border-color: color-mix(in srgb, var(--ok) 45%, transparent);   background: color-mix(in srgb, var(--ok) 10%, transparent); }
+.chip.warn { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 45%, transparent); background: color-mix(in srgb, var(--warn) 10%, transparent); }
+.chip.bad  { color: var(--bad);  border-color: color-mix(in srgb, var(--bad) 45%, transparent);  background: color-mix(in srgb, var(--bad) 10%, transparent); }
+.chip.info { color: var(--info); border-color: color-mix(in srgb, var(--info) 45%, transparent); background: color-mix(in srgb, var(--info) 10%, transparent); }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); display: inline-block; flex: none; }
+.dot.live { background: var(--ok); } .dot.warn { background: var(--warn); } .dot.bad { background: var(--bad); }
+.days { font-size: 20px; font-weight: 700; }
+.days small { font-size: 13px; font-weight: 400; color: var(--muted); }
+
+/* ---------- controls ---------- */
+button, input, select, textarea { font: inherit; color: inherit; }
+.btn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--border-strong); background: var(--surface); color: var(--text);
+       border-radius: 8px; padding: 6px 13px; cursor: pointer; white-space: nowrap; font-size: 14px; text-decoration: none; }
+.btn:hover { border-color: var(--accent); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.btn.primary:hover { filter: brightness(1.07); }
+.btn.small { padding: 2px 9px; font-size: 12.5px; border-radius: 6px; }
+.btn[disabled] { opacity: .5; cursor: not-allowed; }
+input[type=text], input:not([type]), select, textarea { background: var(--surface); color: var(--text); border: 1px solid var(--border-strong);
+       border-radius: 8px; padding: 7px 10px; min-width: 0; }
+textarea { width: 100%; resize: vertical; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.toast { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 50;
+         background: var(--text); color: var(--bg); border-radius: 8px; padding: 8px 14px; font-size: 14px; box-shadow: var(--shadow-pop); }
+dialog { border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text); padding: 20px; width: min(640px, calc(100vw - 24px)); box-shadow: var(--shadow-pop); }
+dialog::backdrop { background: rgba(0,0,0,.5); }
+dialog h2 { margin-bottom: 12px; }
+.row-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; align-items: center; margin-top: 12px; }
+
+
+/* ---------- shared extras (both designs) ---------- */
+.eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+.lede { color: var(--muted); font-size: 16px; margin-top: 4px; }
+nav.toc { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 7; background: var(--bg); border-bottom: 1px solid var(--border); margin: -8px 0 20px; }
+nav.toc .in { display: flex; gap: 4px; overflow-x: auto; padding: 8px 0; }
+nav.toc a { flex: none; color: var(--muted); text-decoration: none; font-size: 13px; padding: 5px 10px; border-radius: 6px; white-space: nowrap; }
+nav.toc a:hover { background: var(--head); color: var(--text); }
+nav.toc a b { color: var(--accent); margin-right: 5px; }
+section[id] { scroll-margin-top: 56px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 16px 0; }
+.stats > div { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; display: flex; flex-direction: column; }
+.stats .stat small { display: block; margin-top: 2px; }
+
+@media (max-width: 560px) {
+  header.top { flex-direction: column; }
+  .top-tools { justify-content: flex-start; }
+  h1 { font-size: 23px; }
+  th, td { padding: 8px 6px; }
+  dl.kv { grid-template-columns: 1fr; }
+}
+@media print {
+  .skin, .no-print, .toast { display: none !important; }
+  section, .callout, .card { box-shadow: none; break-inside: avoid; }
+  html:root, html[data-theme]:root, html[data-skin]:root { color-scheme: light; --bg: #fff; --surface: #fff; --text: #000; --muted: #444; --border: #ccc; --head: #f1f1f1; }
+}
+
+</style>
+<style data-cp="design-console.css">
+/* clear-pages design-console.css — the "Console" design (FlashJira Feature Set look). Inlined after theme.css.
+   Active when <html data-design="console">. Same class names as the Clear design; only tokens, type and shapes change.
+   Theme order as in theme.css: no choice → viewer / OS; data-skin wins. */
+html[data-design="console"]:root {
+  color-scheme: light;
+  --bg: #F5F7FA; --surface: #FFFFFF; --head: #F0F3F7; --text: #131A24; --muted: #5B6676; --border: #DCE1E8; --border-strong: #C5CCD6;
+  --accent: #A35F00; --accent-ink: #FFFFFF;
+  --p1: #B3261E; --p2: #C2560F; --p3: #A35F00; --p4: #1D5FBF; --p5: #6B7482;
+  --up: #B3261E; --down: #1B7F4B; --ok: #1B7F4B; --warn: #A35F00; --bad: #B3261E; --info: #1D5FBF;
+  --j-new: #6B7482; --j-prog: #1D5FBF; --j-done: #1B7F4B;
+  --shadow: none; --shadow-pop: 0 10px 40px rgba(16,24,40,.18);
+  --font: "Inter", "Segoe UI", system-ui, sans-serif; --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  html[data-design="console"]:root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0F141B; --surface: #171E28; --head: #1D2633; --text: #E8ECF2; --muted: #9AA6B6; --border: #2A3442; --border-strong: #3A4658;
+    --accent: #FFC24A; --accent-ink: #0F141B;
+    --p1: #FF8A80; --p2: #FFAB6B; --p3: #FFC24A; --p4: #7FB0FF; --p5: #9AA6B6;
+    --up: #FF8A80; --down: #5FD295; --ok: #5FD295; --warn: #FFC24A; --bad: #FF8A80; --info: #7FB0FF;
+    --j-new: #9AA6B6; --j-prog: #7FB0FF; --j-done: #5FD295; --shadow-pop: 0 10px 40px rgba(0,0,0,.5);
+  }
+}
+html[data-design="console"][data-theme="dark"]:root,
+html[data-design="console"][data-skin="dark"]:root {
+  color-scheme: dark;
+  --bg: #0F141B; --surface: #171E28; --head: #1D2633; --text: #E8ECF2; --muted: #9AA6B6; --border: #2A3442; --border-strong: #3A4658;
+  --accent: #FFC24A; --accent-ink: #0F141B;
+  --p1: #FF8A80; --p2: #FFAB6B; --p3: #FFC24A; --p4: #7FB0FF; --p5: #9AA6B6;
+  --up: #FF8A80; --down: #5FD295; --ok: #5FD295; --warn: #FFC24A; --bad: #FF8A80; --info: #7FB0FF;
+  --j-new: #9AA6B6; --j-prog: #7FB0FF; --j-done: #5FD295; --shadow-pop: 0 10px 40px rgba(0,0,0,.5);
+}
+html[data-design="console"][data-skin="light"]:root {
+  color-scheme: light;
+  --bg: #F5F7FA; --surface: #FFFFFF; --head: #F0F3F7; --text: #131A24; --muted: #5B6676; --border: #DCE1E8; --border-strong: #C5CCD6;
+  --accent: #A35F00; --accent-ink: #FFFFFF;
+  --p1: #B3261E; --p2: #C2560F; --p3: #A35F00; --p4: #1D5FBF; --p5: #6B7482;
+  --up: #B3261E; --down: #1B7F4B; --ok: #1B7F4B; --warn: #A35F00; --bad: #B3261E; --info: #1D5FBF;
+  --j-new: #6B7482; --j-prog: #1D5FBF; --j-done: #1B7F4B; --shadow-pop: 0 10px 40px rgba(16,24,40,.18);
+}
+/* Dusk: warm, low-blue, same rule as the Clear design's Dusk */
+html[data-design="console"][data-skin="dusk"]:root {
+  color-scheme: dark;
+  --bg: #241F1B; --surface: #2E2823; --head: #383029; --text: #E9DCC8; --muted: #B5A38C; --border: #463B31; --border-strong: #5A4C3F;
+  --accent: #E8A64A; --accent-ink: #241F1B;
+  --p1: #E8876C; --p2: #E9A15C; --p3: #D6BF6A; --p4: #A8B886; --p5: #AD9F8C;
+  --up: #E8876C; --down: #A9C27E; --ok: #A9C27E; --warn: #D6BF6A; --bad: #E8876C; --info: #A8B886;
+  --j-new: #AD9F8C; --j-prog: #E8A64A; --j-done: #A9C27E; --shadow-pop: 0 10px 40px rgba(0,0,0,.5);
+}
+
+/* ---------- shapes and type ---------- */
+html[data-design="console"] .wrap { max-width: 980px; }
+html[data-design="console"] .wrap.wide { max-width: 1240px; }
+html[data-design="console"] h1 { font: 700 38px/1.08 var(--display); letter-spacing: 0; }
+html[data-design="console"] h2 { font: 700 22px/1.2 var(--display); }
+html[data-design="console"] h3 { font: 600 15px/1.3 var(--font); }
+html[data-design="console"] .meta { font: 12px var(--mono); }
+html[data-design="console"] header.top { margin-bottom: 32px; }
+/* sections are open blocks with air between them; inner cards carry the boxes */
+html[data-design="console"] section { background: none; border: 0; box-shadow: none; padding: 0; border-radius: 0; margin-bottom: 44px; }
+html[data-design="console"] .card, html[data-design="console"] .q-card { border-radius: 6px; box-shadow: none; }
+html[data-design="console"] section.example { border-left: 3px solid var(--p2); padding-left: 16px; }
+html[data-design="console"] .num { background: none; color: var(--accent); width: auto; height: auto; border-radius: 0; font: 500 13px var(--mono); }
+html[data-design="console"] section .num::before { content: "§"; margin-right: 2px; opacity: .7; }
+html[data-design="console"] .q-card .num::before { content: none; }
+html[data-design="console"] .callout { background: var(--head); border: 1px solid var(--border); border-left-width: 1px; border-radius: 6px; box-shadow: none; font-size: 15px; }
+html[data-design="console"] .callout b:first-child { display: block; font: 500 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 4px; }
+html[data-design="console"] .callout.warn { background: color-mix(in srgb, var(--warn) 16%, var(--surface)); border-color: transparent; }
+html[data-design="console"] .callout.ok   { background: color-mix(in srgb, var(--ok) 14%, var(--surface));   border-color: transparent; }
+html[data-design="console"] .callout.bad  { background: color-mix(in srgb, var(--bad) 14%, var(--surface));  border-color: transparent; }
+html[data-design="console"] .callout.info { background: color-mix(in srgb, var(--info) 14%, var(--surface)); border-color: transparent; }
+html[data-design="console"] .badge, html[data-design="console"] .tag, html[data-design="console"] .chip {
+  font: 500 11px var(--mono); letter-spacing: .04em; text-transform: uppercase; border-radius: 3px; padding: 3px 8px; }
+html[data-design="console"] .chip { border-color: transparent; }
+html[data-design="console"] th { font: 500 11px var(--mono); letter-spacing: .06em; background: var(--head); }
+html[data-design="console"] table { border: 1px solid var(--border); border-radius: 6px; border-collapse: separate; border-spacing: 0; overflow: hidden; background: var(--surface); }
+html[data-design="console"] .rule { background: color-mix(in srgb, var(--accent) 14%, var(--surface)); border-radius: 6px; font-weight: 500; }
+html[data-design="console"] .stat { font: 700 32px/1.1 var(--display); }
+html[data-design="console"] .stat small, html[data-design="console"] dl.kv dt { font: 500 11px var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+html[data-design="console"] .btn { border-radius: 4px; }
+html[data-design="console"] .skin, html[data-design="console"] .skin button { border-radius: 4px; }
+html[data-design="console"] .skin button { font: 500 11.5px var(--mono); letter-spacing: .03em; }
+html[data-design="console"] details > summary { font: 500 12px var(--mono); letter-spacing: .04em; text-transform: uppercase; }
+html[data-design="console"] .q-grp > h2 { font: 500 12px var(--mono); color: var(--accent); }
+html[data-design="console"] .q-rec { font-family: var(--mono); border-radius: 3px; }
+html[data-design="console"] .q-opt { border-radius: 6px; }
+html[data-design="console"] .jira-chip { border-radius: 3px; }
+
+html[data-design="console"] .eyebrow { font: 500 12px var(--mono); letter-spacing: .08em; color: var(--accent); }
+html[data-design="console"] nav.toc a { font: 500 12px var(--mono); letter-spacing: .03em; border-radius: 4px; }
+html[data-design="console"] .stats > div { border-radius: 6px; }
+@media (max-width: 560px) { html[data-design="console"] h1 { font-size: 30px; } }
+@media print {
+  html[data-design]:root, html[data-design][data-skin]:root, html[data-design][data-theme]:root {
+    color-scheme: light; --bg: #fff; --surface: #fff; --text: #000; --muted: #444; --border: #ccc; --head: #f1f1f1; }
+}
+
+</style>
+<style>
+  .flow { display: grid; gap: 8px; margin: 12px 0; }
+  .flow .st { display: grid; grid-template-columns: 2.2em 1fr; gap: 10px; align-items: start;
+              padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+  .flow .st .k { font: 600 13px/1.6 var(--mono); color: var(--accent); }
+  .flow .st p { margin: 2px 0; min-width: 0; }
+  .flow .st code { overflow-wrap: anywhere; }
+  .flow .branch { margin-left: 2.6em; padding: 8px 12px; border-left: 3px solid var(--warn); border-radius: 0 8px 8px 0;
+                  background: color-mix(in srgb, var(--warn) 10%, transparent); }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  code { font-family: var(--mono); font-size: .9em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <div>
+    <div class="eyebrow">Report · measured on this PC</div>
+    <h1>Slovak self-correction system</h1>
+    <p class="meta">Branch master (1eb469e) · facts of 19 November 2026</p>
+  </div>
+  <div class="top-tools"></div>
+</header>
+
+<div class="callout ok">
+  <p><b>In one line:</b> <code>tím</code>, <code>kondícia</code> and <code>medit</code> are now read hard <b>in every form</b>, built from your own rulings. The tester alone could not do it: it had <code>no-truth</code> for <code>tímu</code>, <code>tíme</code> and <code>tímom</code>, because only your ear says they are hard. The phone listener confirms the new spellings are heard hard.</p>
+  <p>Running it costs about <b>1.2 GB of RAM</b> while it renders, and <b>~0.2 MB of disk per clip</b> (clip plus listener output). Its cache holds <b>4.7 GB</b> since the clips moved to lossless FLAC (was 9.4 GB). Run only <b>one audio job at a time</b>.</p>
+</div>
+
+<dl class="kv">
+  <dt>What</dt><dd>The sk_diff tester and group fixer (<code>tools/sk_diff/</code>, 33 modules) plus the app’s Slovak text chain (<code>slovak.py</code>)</dd>
+  <dt>Engine</dt><dd>Supertonic 3, ONNX, on the GPU through DirectML (AMD Radeon integrated graphics)</dd>
+  <dt>Method</dt><dd>Disk sizes counted file by file. RAM sampled every 250 ms over three real runs, as working set and private bytes of the python process, plus system commit.</dd>
+  <dt>Not measured</dt><dd>A full group-fixer run (<code>family</code>), and GPU memory</dd>
+</dl>
+
+<nav class="toc"><div class="in">
+  <a href="#s1"><b>1</b>Flow</a><a href="#s2"><b>2</b>Components</a><a href="#s3"><b>3</b>Disk</a>
+  <a href="#s3c"><b>4</b>Smaller clips</a><a href="#s4"><b>5</b>RAM and time</a><a href="#s5"><b>6</b>tím</a><a href="#s6"><b>7</b>Rules</a>
+</div></nav>
+
+<section id="s1">
+  <h2><span class="num">1</span> How does a correction go from your report to the app?</h2>
+  <p>You report one word. The machine checks it, finds every form with the same fault, tries respellings, and keeps only what passes its gate. You only act where the machine says it cannot tell.</p>
+  <div class="flow">
+    <div class="st"><span class="k">1</span><p><b>Report.</b> You name a word or paste a sentence, through the <code>sk-fix-word</code> skill (<code>.claude/skills/sk-fix-word</code>).</p></div>
+    <div class="st"><span class="k">2</span><p><b>Self-test.</b> <code>verdict --selftest</code> replays 20 stored clips. If any listener drifted, every answer becomes CANNOT_TELL.</p></div>
+    <div class="st"><span class="k">3</span><p><b>Truth.</b> <code>truth.py</code> decides how the word <i>should</i> sound by votes from independent sources: espeak, Wiktionary, the Czech table, own rules, your ear verdicts and the grammar rules. A site needs two agreeing sources and no dissent.</p></div>
+    <div class="branch"><p><b>No truth → stops here.</b> The word goes to a listening page. Your choice is stored in <code>data/sk_ear_verdicts.json</code> and becomes truth.</p></div>
+    <div class="st"><span class="k">4</span><p><b>Verdict.</b> <code>verdict</code> renders the word with 2 voices × 3 takes. Two listeners judge each sound: the phone recognizer, plus the acoustic probe for soft/hard (or the letter recognizer for voicing). Both agree → RIGHT or WRONG; otherwise CANNOT_TELL.</p></div>
+    <div class="st"><span class="k">5</span><p><b>Group fix.</b> <code>family "&lt;word&gt;"</code> finds the forms of the same word with the same fault. It moves the respelling that worked (for example <code>i→y</code>) to each form and judges each one again. A dry run first, then <code>--stage</code>.</p></div>
+    <div class="st"><span class="k">6</span><p><b>Gate.</b> A row is staged only if the new spelling is RIGHT, no other sound got worse, and the side-effect guard passes (no audible inserted letter, rest of the word unchanged). It goes to <code>data/sk_fixes.supertonic.diff.staged.json</code>.</p></div>
+    <div class="st"><span class="k">7</span><p><b>Promote (maintainer).</b> <code>verdict --recheck-staged</code>, the full pytest suite, then <code>apply --promote</code>, which re-runs the gate. Rows land in <code>data/sk_fixes.supertonic.diff.json</code> (50 rows live now).</p></div>
+    <div class="st"><span class="k">8</span><p><b>App.</b> <code>slovak.soften()</code> then <code>engine_fixes(…, 'supertonic')</code> read those files on every sentence. The text you see stays unchanged; only the text sent to the engine changes.</p></div>
+  </div>
+  <p class="rule">Where the listeners failed their held-out test (t/d/n before e/é, voicing, vowel length, l/ľ, two vowels), the machine never decides. Those go to you on a listening page.</p>
+</section>
+
+<section id="s2">
+  <h2><span class="num">2</span> Which parts are on this PC?</h2>
+  <div class="scroll-x"><table>
+    <tr><th>Part</th><th>What it does</th><th>Where</th><th class="n">Disk</th></tr>
+    <tr><td><b>Supertonic 3</b></td><td>The engine being tested. It renders every clip.</td><td><code>~\.cache\supertonic3\onnx</code></td><td class="n">380 MB</td></tr>
+    <tr><td><b>Phone recognizer</b> (listener 1)</td><td>wav2vec2-xlsr-53-espeak, int8 ONNX. Forced choice between hard and soft phone strings.</td><td><code>~\.cache\supertonic3\sk_judge</code></td><td class="n">303 MB</td></tr>
+    <tr><td><b>Letter recognizer</b> (listener 2)</td><td>Slovak wav2vec2 (VoxPopuli), ONNX. Used for voicing. Licence CC BY-NC 4.0: non-commercial use only.</td><td><code>out\models\sk-letters</code></td><td class="n">362 MB</td></tr>
+    <tr><td><b>Acoustic probe</b> (listener 3)</td><td>A small logistic model on the sound around one consonant, for hard vs soft. It never reads letters.</td><td><code>data\sk_diff_probe.json</code></td><td class="n">16 KB</td></tr>
+    <tr><td><b>Truth sources</b></td><td>Kaikki/Wiktionary (53 MB), word frequency list (9 MB), UD Slovak treebank (10 MB), WikiPron Slovak and Czech</td><td><code>data\sources</code></td><td class="n">≈ 76 MB</td></tr>
+    <tr><td><b>Control files</b></td><td>Trust table, thresholds, canary, ear verdicts, hard words, staged and live fix rows</td><td><code>data\</code></td><td class="n">90 MB in all</td></tr>
+    <tr><td><b>espeak-ng</b></td><td>The first truth source and the app’s soft/hard rewriter</td><td>in <code>.venv</code> (espeakng_loader)</td><td class="n">—</td></tr>
+    <tr><td><b>Python environment</b></td><td>onnxruntime-directml, numpy, phonemizer, piper. Shared with the app.</td><td><code>.venv</code></td><td class="n">442 MB</td></tr>
+    <tr><td><b>Tester code</b></td><td>verdict, truth, family, apply, guard, probe, letters, ear pages …</td><td><code>tools\sk_diff</code></td><td class="n">1 MB</td></tr>
+    <tr><td><b>Render and listener cache</b></td><td>Every clip and every listener output, keyed by content. Repeat runs are instant.</td><td><code>out\sk-diff</code></td><td class="n">≈ 4.7 GB</td></tr>
+    <tr><td><b>Listening pages</b></td><td>Blind A/B pages. Served over http by the <code>sk-ear-page</code> entry in <code>.claude\launch.json</code> (port 8765).</td><td><code>out\sk-diff\ear*</code></td><td class="n">18 MB</td></tr>
+    <tr><td><b>Evidence and work records</b></td><td>Proof files per run; plans, review ledger with decisions D1–D19, notepads</td><td><code>docs\evidence</code>, <code>.kilo</code></td><td class="n">3 MB</td></tr>
+    <tr><td><b>Instructions</b></td><td>The skill for the maintainer, and the allowed-commands guide for cheaper agents</td><td><code>.claude\skills\sk-fix-word</code>, <code>tools\sk_diff\AGENT_GUIDE.md</code></td><td class="n">small</td></tr>
+  </table></div>
+  <p class="note">The forced aligner (<code>~\.cache\supertonic3\aligner</code>, 303 MB) belongs to the app’s word highlighter. The tester only borrows its resampling function, not its model.</p>
+</section>
+
+<section id="s3">
+  <h2><span class="num">3</span> How much disk does it take, and how fast does it grow?</h2>
+  <div class="stats">
+    <div><span class="stat">≈ 6.5 <small>GB in all</small></span></div>
+    <div><span class="stat">4.7 <small>GB of it is cache</small></span></div>
+    <div><span class="stat">23.1 <small>GB free on C:</small></span></div>
+  </div>
+  <div class="scroll-x"><table>
+    <tr><th>Cache folder</th><th class="n">Size</th><th class="n">Files</th><th class="n">Per file</th></tr>
+    <tr><td>Rendered clips <code>out\sk-diff\wav</code>, lossless FLAC</td><td class="n">2,427 MB</td><td class="n">24,225</td><td class="n">≈ 103 KB</td></tr>
+    <tr><td>Kept as .wav (self-test, listening pages, 5 empty renders)</td><td class="n">42 MB</td><td class="n">146</td><td class="n"></td></tr>
+    <tr><td>Phone listener output <code>logp</code></td><td class="n">2,051 MB</td><td class="n">21,607</td><td class="n">≈ 95 KB</td></tr>
+    <tr><td>Letter listener output <code>logp_letters</code></td><td class="n">121 MB</td><td class="n">10,035</td><td class="n">≈ 12 KB</td></tr>
+    <tr><td>Reference clips <code>ref</code></td><td class="n">47 MB</td><td class="n">1,608</td><td class="n"></td></tr>
+  </table></div>
+  <p><b>Growth: about 0.2 MB per new clip</b> (≈ 103 KB of FLAC plus ≈ 95 KB of listener output; it was 0.4 MB with WAV). One verdict on one word renders 2 voices × 3 takes in each of 3 carrier sentences, so it adds up to ~3.5 MB. A group-fixer run repeats that for every form and every candidate spelling. A 12-form group with a few candidates each is in the hundreds of MB.</p>
+  <p class="rule">The cache is git-ignored, but it <b>cannot be rebuilt identically</b>: the engine is random, and a new render is a new sample. The self-test replays 20 stored clips by key, so deleting the clips breaks it. The listener outputs (<code>logp</code>, 2.1 GB) can be recomputed. Section 4 shows how the clips could be stored smaller.</p>
+</section>
+
+<section id="s3c">
+  <h2><span class="num">4</span> Can the clips be stored smaller without changing what the tester hears?</h2>
+  <div class="callout ok">
+    <p><b>Best format: lossless FLAC at the engine’s own rate.</b> About <b>103 KB a clip, 2.3 GB</b> for the whole clip folder (now 7.2 GB), with exactly the same samples. FLAC at 16 kHz is smaller (45 KB, 1.0 GB) and the closest of the lossy options, but on the full held-out test it pushed one trusted cell below its gate. Done on 19 November: new clips are stored as lossless FLAC, and the 23,260 existing clips were converted and checked sample by sample (7.19 GB → 2.44 GB, 0 failures; <code>docs/evidence/sk-diff-cache-flac.json</code> counts the second pass, after 965 clips done in a first pass). The self-test still passes and a repeated verdict replays without rendering.</p>
+  </div>
+  <p>All three listeners convert every clip to 16 kHz with the same resampler (ffmpeg, through <code>aligner._resample_mono</code>) before they listen. A clip stored as that 16 kHz signal loses only the 16-bit rounding. A lossy codec changes the sound itself, at any bitrate.</p>
+  <p>Measured on 20 random cached clips (seed 11). “Same answer” is the share of audio frames (about 50 per second) where the phone listener’s top answer matches the one it gives for the original clip.</p>
+  <div class="scroll-x"><table>
+    <tr><th>Format</th><th class="n">Per clip</th><th class="n">Clip folder</th><th class="n">Same answer</th><th class="n">Worst clip</th></tr>
+    <tr><td>WAV 44.1 kHz (now)</td><td class="n">318 KB</td><td class="n">7.2 GB</td><td class="n">—</td><td class="n">—</td></tr>
+    <tr><td>FLAC 44.1 kHz, lossless</td><td class="n">103 KB</td><td class="n">2.3 GB</td><td class="n">99.94 %</td><td class="n">98.8 %</td></tr>
+    <tr><td><b>FLAC 16 kHz</b></td><td class="n"><b>45 KB</b></td><td class="n"><b>1.0 GB</b></td><td class="n"><b>99.00 %</b></td><td class="n">97.5 %</td></tr>
+    <tr><td>FLAC 16 kHz, 24-bit</td><td class="n">98 KB</td><td class="n">2.2 GB</td><td class="n">99.43 %</td><td class="n">97.2 %</td></tr>
+    <tr><td>MP3 320 kbit/s (highest)</td><td class="n">140 KB</td><td class="n">3.2 GB</td><td class="n">98.79 %</td><td class="n">97.5 %</td></tr>
+    <tr><td>MP3 V0 (best variable)</td><td class="n">57 KB</td><td class="n">1.3 GB</td><td class="n">98.54 %</td><td class="n">96.6 %</td></tr>
+    <tr><td>MP3 320 kbit/s from 16 kHz</td><td class="n">71 KB</td><td class="n">1.6 GB</td><td class="n">98.20 %</td><td class="n">96.2 %</td></tr>
+    <tr><td>M4A AAC 320 kbit/s (ffmpeg aac)</td><td class="n">74 KB</td><td class="n">1.7 GB</td><td class="n">98.71 %</td><td class="n">96.9 %</td></tr>
+    <tr><td>M4A AAC 192 kbit/s (ffmpeg aac)</td><td class="n">74 KB</td><td class="n">1.7 GB</td><td class="n">98.70 %</td><td class="n">96.9 %</td></tr>
+    <tr><td>M4A AAC 192 kbit/s (Windows encoder)</td><td class="n">85 KB</td><td class="n">1.9 GB</td><td class="n">98.99 %</td><td class="n">97.1 %</td></tr>
+    <tr><td>M4A AAC 256 kbit/s from 16 kHz</td><td class="n">31 KB</td><td class="n">0.7 GB</td><td class="n">98.48 %</td><td class="n">96.4 %</td></tr>
+    <tr><td>Opus ~135 kbit/s</td><td class="n">58 KB</td><td class="n">1.3 GB</td><td class="n">98.41 %</td><td class="n">96.9 %</td></tr>
+    <tr><td>Opus ~96 kbit/s</td><td class="n">42 KB</td><td class="n">0.9 GB</td><td class="n">98.47 %</td><td class="n">95.0 %</td></tr>
+    <tr><td>Opus ~60 kbit/s</td><td class="n">26 KB</td><td class="n">0.6 GB</td><td class="n">97.91 %</td><td class="n">95.0 %</td></tr>
+    <tr><td>Opus ~40 kbit/s</td><td class="n">15 KB</td><td class="n">0.3 GB</td><td class="n">98.22 %</td><td class="n">96.2 %</td></tr>
+    <tr><td>Opus 256 kbit/s from 16 kHz</td><td class="n">123 KB</td><td class="n">2.8 GB</td><td class="n">98.45 %</td><td class="n">95.8 %</td></tr>
+  </table></div>
+  <ul>
+    <li><b>a higher bitrate barely helps:</b> MP3, M4A and Opus all land at 98–99 % whatever the bitrate, because the change comes from how the codec encodes, not from too few bits,</li>
+    <li><b>MP3 at its highest setting is bigger than lossless FLAC</b> and still agrees less,</li>
+    <li><b>the listener has its own noise:</b> even a 24-bit 16 kHz copy gives 99.4 %, not 100 %, so about half a percent of frames flip by themselves. FLAC 16 kHz is close to that floor,</li>
+    <li><b>“FLAC 44.1 kHz” was not fully lossless here:</b> about 1 in 40 clips is stored as 32-bit float and the test rounded it to 16 bits. Saving those as 24-bit FLAC makes it truly lossless.</li>
+  </ul>
+  <p><b>Self-test on transcoded copies</b> (the 20 canary clips, fresh listener output): every format passed. FLAC 44.1 kHz, FLAC 16 kHz, Opus ~40 kbit/s and Opus ~15 kbit/s all scored 1.0 or 0.95 per listener, against a pass mark of 0.9.</p>
+  <p><b>Held-out test on FLAC 16 kHz copies</b> (all 224 entries, 2,628 clips, judged again on 16 kHz FLAC copies of their own clips through a throwaway cache, with the trust rules of the original run). A trial on the original clips reproduced the recorded run exactly (0 of 216 clip decisions differed), so the changes below come from the format.</p>
+  <div class="scroll-x"><table>
+    <tr><th>Cell</th><th class="n">Clip decisions changed</th><th class="n">Accuracy</th><th class="n">Wilson low</th><th class="n">Coverage</th><th>Gate</th></tr>
+    <tr><td>soft_i (soft t/d/n + i)</td><td class="n">8 / 972</td><td class="n">1.0 → 1.0</td><td class="n">0.824 → 0.824</td><td class="n">0.667 → 0.667</td><td><span class="chip ok">pass → pass</span></td></tr>
+    <tr><td><b>hard_y (hard t/d/n + y)</b></td><td class="n">24 / 972</td><td class="n">1.0 → 1.0</td><td class="n"><b>0.816 → 0.796</b></td><td class="n"><b>0.63 → 0.556</b></td><td><span class="chip bad">pass → fail</span></td></tr>
+    <tr><td>soft_e</td><td class="n">8 / 972</td><td class="n">0.85 → 0.895</td><td class="n">0.64 → 0.686</td><td class="n">0.741 → 0.704</td><td><span class="chip">fail → fail</span></td></tr>
+    <tr><td>hard_e</td><td class="n">4 / 972</td><td class="n">0.952 → 0.952</td><td class="n">0.773 → 0.773</td><td class="n">0.778 → 0.778</td><td><span class="chip">fail → fail</span></td></tr>
+    <tr><td>voicing (two cells)</td><td class="n">12 / 1,710</td><td class="n">unchanged</td><td class="n">≈ unchanged</td><td class="n">≈ unchanged</td><td><span class="chip">fail → fail</span></td></tr>
+    <tr><td>loanwords</td><td class="n" colspan="5">not testable: the app now spells these words differently than at the original run, so their clips were not in the cache (1,224 misses)</td></tr>
+  </table></div>
+  <p>In <code>hard_y</code> no word became wrong; two (<code>dnešný</code>, <code>jedných</code>) went from RIGHT to CANNOT_TELL. That is enough to cross the gate (0.8), so 16 kHz would make the tester decide fewer hard-y words. Evidence: the throwaway run and <code>tools/sk_diff/cache.py</code> (<code>STORE_RATE</code>, with this result in its comment).</p>
+  <p class="rule">Lossless FLAC changes nothing the tester hears. 16 kHz saves another 1.3 GB but costs the hard_y gate and the sound above 8 kHz on your listening pages. Listening-page and self-test clips stay as full-rate .wav in either case.</p>
+</section>
+
+<section id="s4">
+  <h2><span class="num">5</span> How much RAM and time does a run take?</h2>
+  <div class="scroll-x"><table>
+    <tr><th>Run (measured today)</th><th class="n">Time</th><th class="n">Peak RAM in use</th><th class="n">Peak private</th><th class="n">System commit added</th></tr>
+    <tr><td>Self-test (20 stored clips, no rendering)</td><td class="n">6.6 s</td><td class="n">175 MB</td><td class="n">660 MB</td><td class="n">+0.7 GB</td></tr>
+    <tr><td>Verdict <code>tímu tíme tímom</code> (stopped at no-truth)</td><td class="n">2.5 s</td><td class="n">137 MB</td><td class="n">595 MB</td><td class="n">+0.6 GB</td></tr>
+    <tr><td>Verdict, new 5-word sentence (renders 6 clips, loads all listeners)</td><td class="n">17.3 s</td><td class="n">1,227 MB</td><td class="n">1,817 MB</td><td class="n">+1.85 GB</td></tr>
+    <tr><td>Group fixer <code>family</code></td><td class="n" colspan="4">not measured. It renders one clip after another, with at most 6 candidates and 600 s per form.</td></tr>
+  </table></div>
+  <div class="callout bad">
+    <p><b>The tight resource is memory, not disk.</b> This PC has 15.4 GB of RAM. The system had already committed <b>17.6 GB</b> before any test ran, so 2.2 GB was already in the page file (9.4 GB allocated, peak use 4.1 GB). Free RAM was 4.1 GB. One rendering job adds ~1.9 GB, which fits. Two at once push more into the page file, which grows on C:. That is why the skill allows only one audio job at a time and stops below 1.5 GB of free disk.</p>
+  </div>
+  <p class="note">CPU: 16 logical cores. The engine runs on the integrated AMD GPU (Windows reports 0.5 GB of dedicated video memory; the rest is shared with system RAM). GPU load was not measured.</p>
+</section>
+
+<section id="s5">
+  <h2><span class="num">6</span> What does this mean for <code>tím</code> and its forms?</h2>
+  <p><b>Fixed on 19 November</b> for <code>tím</code>, <code>kondícia</code> and <code>medit</code>, in every form. What the app now sends, and what the phone listener heard (2 voices × 3 takes, live app chain):</p>
+  <div class="scroll-x"><table>
+    <tr><th>Word</th><th>Before</th><th>Sent now</th><th>Heard</th></tr>
+    <tr><td>tím</td><td><code>týým</code></td><td><code>týým</code></td><td>hard (already right)</td></tr>
+    <tr><td>tímu, tíme, tímom</td><td><code>ťííímu</code> …</td><td><code>týýmu</code>, <code>týýme</code>, <code>týýmom</code></td><td><span class="chip ok">hard 6/6 each</span></td></tr>
+    <tr><td>tímy, tímov, tímoch, tímami, tímový …</td><td><code>ťííímy</code>, <code>tííímový</code> …</td><td><code>týýmy</code>, <code>týýmovýý</code> … (29 forms in all)</td><td>not rendered</td></tr>
+    <tr><td>kondícia, kondície, kondíciu …</td><td><code>konďííícia</code> …</td><td><code>kondýýcia</code>, <code>kondýýcie</code>, <code>kondýýciu</code> … (9 cases)</td><td><span class="chip ok">hard 6/6</span> (kondíciu, kondície)</td></tr>
+    <tr><td>medit, meditácia, meditovať …</td><td><code>meditaácia</code> (read soft)</td><td><code>medyt</code>, <code>Medytaácia</code>, <code>medytovať</code> …</td><td><span class="chip ok">hard 6/6, tester: RIGHT</span> (meditácia)</td></tr>
+  </table></div>
+  <p><b>How it was fixed.</b> Your rulings (the ear verdict for <code>tím</code>, and your Dictionary rows for <code>kondícia</code> and <code>medit</code>) are recorded in <code>data/sk_ear_verdicts.json</code>. The hard-word builder (<code>tools/build_sk_data.py</code>) now ships an ear-hard word’s whole regular paradigm when no dictionary table lists its forms and its stem cannot ship. <code>tím</code> is too short for a stem; <code>kondícia</code>’s stem <code>kondi</code> would also reach the soft word <code>kondis</code>. A generated form that belongs to another word, or is on the soft list, is dropped. <code>medit</code> ships as an ordinary stem. The rule is decision D20, proposed and not yet reviewed.</p>
+  <p><b>What the tester still cannot do:</b> espeak predicts soft for <code>tím</code> and <code>kondícia</code>, and your ruling says hard, so the tester shows these sites as “check by ear” and cannot sign off on them itself. The listener result above is the machine’s confirmation; your ear is the authority.</p>
+  <p class="rule">Untouched on purpose: <code>kondis</code>, <code>Timotej</code>, and the Czech <code>tímto</code>. Side effect: the English word “time” inside Slovak text now goes out as <code>tyme</code> instead of <code>ťime</code>; neither is the English sound.</p>
+  <p class="note">The full step list, and the wider class of words with the same gap, are in <code>.kilo/drafts/sk-hard-paradigms.md</code>. Your Dictionary rows for <code>tím</code>, <code>kondície</code> and <code>medit</code> are now redundant, and the row <code>kondícia → kondýcie</code> changes the case (it should be <code>kondýcia</code>); the Dictionary wins over everything, so that row blocks the new fix for that one word. You decide what to keep.</p>
+</section>
+
+<section id="s6">
+  <h2><span class="num">7</span> Which rules keep it safe?</h2>
+  <ul>
+    <li>one audio job at a time, and at least 1.5 GB free on C:,</li>
+    <li>the self-test must say PASS before any verdict counts,</li>
+    <li>nothing reaches the live fix file except through the gate and <code>apply --promote</code> (D14),</li>
+    <li>the tester never writes your Dictionary (<code>pronunciation.json</code>),</li>
+    <li>no hand edits of the data files, thresholds, trust table or canary,</li>
+    <li>a respelling stays one word made of letters only, so the highlighter can follow it.</li>
+  </ul>
+</section>
+
+<p class="note">You set the final answer on every pronunciation the machine cannot hear. The tester’s rules are the locked decisions D1–D19 in <code>.kilo/plans/sk-phoneme-diff-loop.review-ledger.md</code>. Facts measured 19 November 2026 on this PC.</p>
+
+</div>
+</body>
+</html>

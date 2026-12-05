@@ -1,0 +1,79 @@
+{
+ "url": "https://zive.aktuality.sk/clanok/ki30UxY/microsoft-ma-novy-windows-prinasa-cenne-vylepsenia-ako-velku-aktualizaciu-ziskat-co-najskor/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Windows 11 verzia 26H2",
+   "any": [
+    "26H2"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Aktualizácia sa uvoľňuje postupne, týždne až mesiace",
+   "any": [
+    "postupn\\w*",
+    "týždň\\w*"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Dostupnosť overiť cez Windows Update",
+   "any": [
+    "Windows Update"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "AI agent pre nastavenia v prirodzenom jazyku",
+   "any": [
+    "AI agent"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Panel úloh možno umiestniť na rôzne strany obrazovky",
+   "any": [
+    "umiestnen\\w* na rôznych stran",
+    "rôznych stranách"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Sémantické vyhľadávanie lokálnymi AI modelmi",
+   "any": [
+    "sémantick\\w* vyhľadáv"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Prestaviteľný kláves Copilot",
+   "any": [
+    "Copilot kláves"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Správca úloh pozastaví energeticky náročné procesy",
+   "any": [
+    "pozastavi\\w* energeticky"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

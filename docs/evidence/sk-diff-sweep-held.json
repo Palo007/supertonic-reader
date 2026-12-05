@@ -1,0 +1,96 @@
+{
+ "note": "Sweep rows NOT shipped: the site is before e, where the Czech table cannot tell a loan from a native word, so only the loan rule supports 'hard'. zneužívania is native (soft ň) and shows the risk. Held for the ear.",
+ "rows": {
+  "teroristov": {
+   "from": "ťeroristov",
+   "say": "tèroristov",
+   "class": "SOFT_OVER",
+   "lemma": "teroristov",
+   "lever": "è",
+   "renders": 30,
+   "right_frac": 1.0,
+   "source": "sk_diff.sweep",
+   "date": "2026-11-16"
+  },
+  "neurobia": {
+   "from": "ňeurobia",
+   "say": "nèurobia",
+   "class": "SOFT_OVER",
+   "lemma": "neurobia",
+   "lever": "è",
+   "renders": 30,
+   "right_frac": 0.9333333333333333,
+   "source": "sk_diff.sweep",
+   "date": "2026-11-16"
+  },
+  "teroristami": {
+   "from": "ťeroristami",
+   "say": "tèroristami",
+   "class": "SOFT_OVER",
+   "lemma": "teroristami",
+   "lever": "è",
+   "renders": 30,
+   "right_frac": 1.0,
+   "source": "sk_diff.sweep",
+   "date": "2026-11-16"
+  },
+  "teroristu": {
+   "from": "ťeroristu",
+   "say": "tèroristu",
+   "class": "SOFT_OVER",
+   "lemma": "teroristu",
+   "lever": "è",
+   "renders": 30,
+   "right_frac": 1.0,
+   "source": "sk_diff.sweep",
+   "date": "2026-11-16"
+  },
+  "pneumatiku": {
+   "from": "pneumatyku",
+   "say": "pnèumatiku",
+   "class": "SOFT_OVER",
+   "lemma": "pneumatiku",
+   "lever": "è",
+   "renders": 30,
+   "right_frac": 1.0,
+   "source": "sk_diff.sweep",
+   "date": "2026-11-16"
+  },
+  "zneužívania": {
+   "from": "zňeužívaňia",
+   "say": "znèužívania",
+   "class": "SOFT_OVER",
+   "lemma": "zneužívania",
+   "lever": "è",
+   "renders": 30,
+   "right_frac": 1.0,
+   "source": "sk_diff.sweep",
+   "date": "2026-11-16"
+  }
+ },
+ "rows_unproven_need": {
+  "techniky": {
+   "from": "techniky",
+   "say": "technyky",
+   "class": "SOFT_OVER",
+   "lemma": "techniky",
+   "lever": "y",
+   "renders": 30,
+   "right_frac": 0.9,
+   "source": "sk_diff.sweep",
+   "date": "2026-11-16"
+  },
+  "manikúru": {
+   "from": "manikúru",
+   "say": "manykúru",
+   "class": "SOFT_OVER",
+   "lemma": "manikúru",
+   "lever": "y",
+   "renders": 30,
+   "right_frac": 0.9333333333333333,
+   "source": "sk_diff.sweep",
+   "date": "2026-11-16"
+  }
+ },
+ "note_unproven_need": "soften() leaves these two words unchanged and the raw spelling was never measured; they were flagged with the class-wide -5.5 line that calls a hard n soft, so the fault is unproven. Not shipped."
+}

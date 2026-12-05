@@ -1,0 +1,77 @@
+{
+ "url": "https://www.startitup.sk/slovenske-sanitky-s-umelou-inteligenciou-zamed-nasadil-ai-ultrazvuk-ako-prvy-na-slovensku/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "ZaMED je prva zachranka na Slovensku s ultrazvukom s AI v standardnej vybave",
+   "any": [
+    "prvá na Slovensku, ktorá zaradila ultrazvuk"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "AI nenahradza odborny usudok lekara, je podporny nastroj",
+   "any": [
+    "nenahrádza odborný úsudok"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Zachranari ziskavaju druhy nezavisly nazor od AI kolegu",
+   "any": [
+    "druhý nezávislý názor"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Lekar si nemysli, ze AI nahradi zachranarov robotmi",
+   "any": [
+    "nahradí záchranárov robotmi"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Vscan Air SL zobrazuje vizualne pokyny na umiestnenie sondy",
+   "any": [
+    "vizuálne pokyny na správne umiestnenie"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Software PM Cardio analyzuje EKG a upozornuje na akutny koronarny syndrom",
+   "any": [
+    "analyzuje EKG záznam"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Corpuls CPR preberie stlacanie hrudnika aj pocas transportu",
+   "any": [
+    "preberá stláčanie hrudníka"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Povodne ultrazvuky z posadok RLP putovali do posadok RZP",
+   "any": [
+    "putovali do vybraných posádok RZP"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

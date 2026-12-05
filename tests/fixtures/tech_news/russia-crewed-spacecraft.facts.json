@@ -1,0 +1,85 @@
+{
+ "url": "https://arstechnica.com/space/2026/09/so-whats-happening-with-russias-new-long-delayed-crewed-spacecraft/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Russia's new crewed spacecraft is long delayed after nearly 20 years of work",
+   "any": [
+    "20 years|two decades|potemkin",
+    "long.delayed"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Roscosmos chief Dmitry Bakanov says parachute-system tests begin this fall",
+   "any": [
+    "parachute",
+    "bakanov"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f3",
+   "desc": "The craft is now called PTK NP instead of Eagle",
+   "any": [
+    "ptk np",
+    "\\beagle\\b"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Emergency pad-abort tests this year and max dynamic pressure tests in 2027",
+   "any": [
+    "emergency rescue|pad|abort",
+    "2027|max-q|dynamic pressure"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Crewed debut still targeted for 2028 or 2029, likely on Angara A5M",
+   "any": [
+    "2028",
+    "angara"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Started as a Russia-ESA collaboration; Europe declined and Russia went alone",
+   "any": [
+    "european space agency|\\besa\\b",
+    "europe"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f7",
+   "desc": "Putin spoke confidently four years ago about Eagle and a lunar program that have not materialised",
+   "any": [
+    "putin",
+    "lunar|moon"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Intended to replace Soyuz for low-Earth orbit and fly to the Moon",
+   "any": [
+    "soyuz",
+    "moon"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

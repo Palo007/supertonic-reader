@@ -1,0 +1,116 @@
+{
+ "condition": "dict",
+ "voices": [
+  "F1",
+  "M1"
+ ],
+ "takes": 5,
+ "totals": {
+  "renders": 0,
+  "failed": 0,
+  "seconds": 4.744529724121094e-05,
+  "sec_per_render": 4.744529724121094e-05
+ },
+ "words": {
+  "tunika": {
+   "hypotheses": [
+    "H1"
+   ],
+   "same_as_live": true
+  },
+  "tunike": {
+   "hypotheses": [
+    "H1"
+   ],
+   "same_as_live": true
+  },
+  "vtedy": {
+   "hypotheses": [
+    "H3"
+   ],
+   "same_as_live": true
+  },
+  "beštie": {
+   "hypotheses": [
+    "H2"
+   ],
+   "same_as_live": true
+  },
+  "teurg": {
+   "hypotheses": [
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "same_as_live": true
+  },
+  "podíde": {
+   "hypotheses": [
+    "H5"
+   ],
+   "same_as_live": true
+  },
+  "odvtedy": {
+   "hypotheses": [
+    "H3"
+   ],
+   "same_as_live": true
+  },
+  "tunela": {
+   "hypotheses": [
+    "H1"
+   ],
+   "same_as_live": true
+  },
+  "paniky": {
+   "hypotheses": [
+    "H1"
+   ],
+   "same_as_live": true
+  },
+  "tunel": {
+   "hypotheses": [
+    "H1"
+   ],
+   "same_as_live": true
+  },
+  "panike": {
+   "hypotheses": [
+    "H1"
+   ],
+   "same_as_live": true
+  },
+  "kredencov": {
+   "hypotheses": [
+    "H1"
+   ],
+   "same_as_live": true
+  },
+  "diaľnicu": {
+   "hypotheses": [
+    "H2"
+   ],
+   "same_as_live": true
+  },
+  "nekropoly": {
+   "hypotheses": [
+    "H1"
+   ],
+   "same_as_live": true
+  },
+  "zvláštne": {
+   "hypotheses": [
+    "H4"
+   ],
+   "same_as_live": true
+  },
+  "audienciu": {
+   "hypotheses": [
+    "H1",
+    "H2"
+   ],
+   "same_as_live": true
+  }
+ },
+ "rows": []
+}

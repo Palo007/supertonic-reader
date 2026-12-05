@@ -1,0 +1,77 @@
+{
+ "url": "https://www.bbc.co.uk/news/articles/cv8e30enrkxyo",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Bank of England governor warns AI could trigger financial market shocks",
+   "any": [
+    "could trigger financial market shocks"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Not everybody wins: Netscape analogy",
+   "any": [
+    "Nobody can remember Netscape"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f3",
+   "desc": "Bailey sees some correction of asset prices possible",
+   "any": [
+    "some correction of asset prices"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Nvidia valued at $5.5tn",
+   "any": [
+    "\\$5\\.5tn"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Anthropic and OpenAI preparing share sales",
+   "any": [
+    "preparing to sell shares in their firms"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f6",
+   "desc": "AI is a powerful way of uncovering software vulnerabilities for cyber attacks",
+   "any": [
+    "much more powerful way of uncovering vulnerabilities"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Deepfakes of Bailey and Farage; Bank struggled to trace origin",
+   "any": [
+    "struggled to find out where they came from"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "AI as tool for rate-setters, not decision maker",
+   "any": [
+    "not taking a decision, but it.s a tool"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

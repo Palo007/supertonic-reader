@@ -1,0 +1,83 @@
+{
+ "url": "https://techcrunch.com/2026/09/27/sennheiser-momentum-5-review-great-sound-incredible-battery-life-and-few-compromises/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Verdict: a solid pick at $399.99, great sound and excellent battery with minor downsides",
+   "any": [
+    "399\\.99|\\$400",
+    "solid option"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Battery life rated up to 57 hours, which held up in testing",
+   "any": [
+    "57 hours|57-hour"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f3",
+   "desc": "Cheaper than Sony WH-1000XM6 and AirPods Max 2; battery roughly 2x and 3x theirs",
+   "any": [
+    "xm6",
+    "airpods max"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Sound is balanced with natural vocals and Dolby Atmos support",
+   "any": [
+    "balanced",
+    "atmos"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Microphone count doubled to eight; ANC up to three times more effective on voices and chatter",
+   "any": [
+    "\\beight\\b",
+    "three times"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Battery is user-replaceable",
+   "any": [
+    "replaceable"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "A 10-minute charge gives up to seven hours of playback",
+   "any": [
+    "10.minute",
+    "seven hours|7 hours"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Downsides: heavier and less comfortable than Sony or Apple options",
+   "any": [
+    "heavier",
+    "comfortable|premium-feeling"
+   ],
+   "core": true,
+   "pos": "mid"
+  }
+ ]
+}

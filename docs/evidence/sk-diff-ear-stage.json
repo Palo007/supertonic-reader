@@ -1,0 +1,326 @@
+{
+ "skipped": [
+  {
+   "item": "ear2:01",
+   "title": "pán  (long á)",
+   "reason": "chose lever: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear2:02",
+   "title": "tráva  (long á)",
+   "reason": "no respelling chosen (same)"
+  },
+  {
+   "item": "ear2:03",
+   "title": "téma  (long é)",
+   "reason": "chose lever: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear2:04",
+   "title": "dlhé  (long é)",
+   "reason": "chose lever: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear2:05",
+   "title": "víno  (long í)",
+   "reason": "chose lever: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear2:06",
+   "title": "čítam  (long í)",
+   "reason": "chose lever: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear2:07",
+   "title": "nóta  (long ó)",
+   "reason": "chose lever: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear2:08",
+   "title": "tón  (long ó)",
+   "reason": "chose lever: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear2:09",
+   "title": "múdry  (long ú)",
+   "reason": "chose lever: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear2:10",
+   "title": "dúha  (long ú)",
+   "reason": "chose lever: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear2:11",
+   "title": "dobrý  (long ý)",
+   "reason": "chose lever: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear2:12",
+   "title": "býk  (long ý)",
+   "reason": "chose lever: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear2:13",
+   "title": "podíde: is the d hard (pod + íde) and the í long?",
+   "reason": "chose cand3: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear2:14",
+   "title": "podídem: hard d after the prefix?",
+   "reason": "chose y-spelling: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear2:15",
+   "title": "odísť: hard d after the prefix?",
+   "reason": "chose y-spelling: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear2:18",
+   "title": "zvláštne (adverb)",
+   "reason": "no respelling chosen (yes)"
+  },
+  {
+   "item": "ear2:19",
+   "title": "beštie (current fixed output)",
+   "reason": "no respelling chosen (yes)"
+  },
+  {
+   "item": "ear3:01",
+   "title": "šestnaásteho",
+   "reason": "adjective ending: D17 rule already hardens it"
+  },
+  {
+   "item": "ear3:05",
+   "title": "piateho",
+   "reason": "adjective ending: D17 rule already hardens it"
+  },
+  {
+   "item": "ear3:06",
+   "title": "kraásneho",
+   "reason": "chose live: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear3:07",
+   "title": "Bežným ...",
+   "reason": "no respelling chosen (yes)"
+  },
+  {
+   "item": "ear4:01",
+   "title": "satelyt",
+   "reason": "chose live: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear4:07",
+   "title": "Vzďelaňííí",
+   "reason": "chose hard: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear4:08",
+   "title": "tunèlom",
+   "reason": "chose live: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear4:09",
+   "title": "kredènc",
+   "reason": "no respelling chosen (same)"
+  },
+  {
+   "item": "ear4:10",
+   "title": "nèkropoly",
+   "reason": "chose live: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear4:11",
+   "title": "OtfTedy",
+   "reason": "chose live: not a one-word respelling (rule or unchanged)"
+  },
+  {
+   "item": "ear4:12",
+   "title": "teroristov",
+   "reason": "no respelling chosen (same)"
+  }
+ ],
+ "ear": [
+  "panikou",
+  "techniky",
+  "satelity",
+  "konštelácie",
+  "notebooky",
+  "satelitov",
+  "konštelácia",
+  "notebook",
+  "notebooku"
+ ],
+ "siblings": [],
+ "refused": [],
+ "engine_text": [
+  {
+   "word": "panikou",
+   "engine_word": "paNikou",
+   "clip_word": "paNikou",
+   "equal": true
+  },
+  {
+   "word": "techniky",
+   "engine_word": "technyky",
+   "clip_word": "technyky",
+   "equal": true
+  },
+  {
+   "word": "satelity",
+   "engine_word": "satèlyty",
+   "clip_word": "satèlyty",
+   "equal": true
+  },
+  {
+   "word": "konštelácie",
+   "engine_word": "konštèlaácie",
+   "clip_word": "konštèlaácie",
+   "equal": true
+  },
+  {
+   "word": "notebooky",
+   "engine_word": "noTebooky",
+   "clip_word": "noTebooky",
+   "equal": true
+  },
+  {
+   "word": "satelitov",
+   "engine_word": "satèlytov",
+   "clip_word": "satèlytov",
+   "equal": true
+  },
+  {
+   "word": "konštelácia",
+   "engine_word": "konštèlaácia",
+   "clip_word": "konštèlaácia",
+   "equal": true
+  },
+  {
+   "word": "notebook",
+   "engine_word": "noTebook",
+   "clip_word": "noTebook",
+   "equal": true
+  },
+  {
+   "word": "notebooku",
+   "engine_word": "noTebooku",
+   "clip_word": "noTebooku",
+   "equal": true
+  }
+ ],
+ "sibling_report": [],
+ "needs_ear": [],
+ "collisions": [],
+ "staged": {
+  "panikou": {
+   "from": "paňikou",
+   "say": "paNikou",
+   "class": "SOFT_OVER",
+   "lemma": "panika",
+   "lever": "cap",
+   "source": "ear",
+   "ear_item": "ear4:06",
+   "clip": "paNikou",
+   "date": "2026-11-17",
+   "gate": "ear-override"
+  },
+  "techniky": {
+   "from": "techniky",
+   "say": "technyky",
+   "class": "SOFT_OVER",
+   "lemma": "technika",
+   "lever": "technyky",
+   "source": "ear",
+   "ear_item": "ear2:17",
+   "clip": "technyky",
+   "date": "2026-11-17",
+   "gate": "ear"
+  },
+  "satelity": {
+   "from": "satelyty",
+   "say": "satèlyty",
+   "class": "SOFT_OVER",
+   "lemma": "satelit",
+   "lever": "grave",
+   "source": "ear",
+   "ear_item": "ear3:02",
+   "clip": "satèlyty",
+   "date": "2026-11-17",
+   "gate": "ear"
+  },
+  "konštelácie": {
+   "from": "konšťelácie",
+   "say": "konštèlácie",
+   "class": "SOFT_OVER",
+   "lemma": "konštelácia",
+   "lever": "grave",
+   "source": "ear",
+   "ear_item": "ear3:03",
+   "clip": "konštèlaácie",
+   "date": "2026-11-17",
+   "gate": "ear"
+  },
+  "notebooky": {
+   "from": "noťebooky",
+   "say": "noTebooky",
+   "class": "SOFT_OVER",
+   "lemma": "notebook",
+   "lever": "cap",
+   "source": "ear",
+   "ear_item": "ear3:04",
+   "clip": "noTebooky",
+   "date": "2026-11-17",
+   "gate": "ear"
+  },
+  "satelitov": {
+   "from": "satelytov",
+   "say": "satèlytov",
+   "class": "SOFT_OVER",
+   "lemma": "satelitov",
+   "lever": "grave",
+   "source": "ear",
+   "ear_item": "ear4:02",
+   "clip": "satèlytov",
+   "date": "2026-11-17",
+   "gate": "ear"
+  },
+  "konštelácia": {
+   "from": "konšťelácia",
+   "say": "konštèlácia",
+   "class": "SOFT_OVER",
+   "lemma": "konštelácia",
+   "lever": "grave",
+   "source": "ear",
+   "ear_item": "ear4:03",
+   "clip": "konštèlaácia",
+   "date": "2026-11-17",
+   "gate": "ear"
+  },
+  "notebook": {
+   "from": "noťebook",
+   "say": "noTebook",
+   "class": "SOFT_OVER",
+   "lemma": "notebook",
+   "lever": "cap",
+   "source": "ear",
+   "ear_item": "ear4:04",
+   "clip": "noTebook",
+   "date": "2026-11-17",
+   "gate": "ear"
+  },
+  "notebooku": {
+   "from": "noťebooku",
+   "say": "noTebooku",
+   "class": "SOFT_OVER",
+   "lemma": "notebooku",
+   "lever": "cap",
+   "source": "ear",
+   "ear_item": "ear4:05",
+   "clip": "noTebooku",
+   "date": "2026-11-17",
+   "gate": "ear"
+  }
+ }
+}

@@ -1,0 +1,65 @@
+[
+ {
+  "id": "probe-000",
+  "word": "telefón",
+  "kind": "probe",
+  "a": "[[ tʲˈeʎefoːn ]]",
+  "b": "[[ tˈelefoːn ]]",
+  "voice": "piper:sk_SK-lili-medium",
+  "verdict": "b"
+ },
+ {
+  "id": "probe-001",
+  "word": "hotel",
+  "kind": "probe",
+  "a": "[[ hˈotʲeʎ ]]",
+  "b": "[[ hˈotel ]]",
+  "voice": "piper:sk_SK-lili-medium",
+  "verdict": "b"
+ },
+ {
+  "id": "probe-002",
+  "word": "meter",
+  "kind": "probe",
+  "a": "[[ mˈetʲer ]]",
+  "b": "[[ mˈeter ]]",
+  "voice": "piper:sk_SK-lili-medium",
+  "verdict": "b"
+ },
+ {
+  "id": "probe-003",
+  "word": "v danej veci",
+  "kind": "probe",
+  "a": "[[ v dˈaɲej vˈetsi ]]",
+  "b": "[[ v dˈanej vˈetsi ]]",
+  "voice": "piper:sk_SK-lili-medium",
+  "verdict": "b"
+ },
+ {
+  "id": "probe-004",
+  "word": "je to menej",
+  "kind": "probe",
+  "a": "[[ je tˈo mˈeɲej ]]",
+  "b": "[[ je tˈo mˈenej ]]",
+  "voice": "piper:sk_SK-lili-medium",
+  "verdict": "a"
+ },
+ {
+  "id": "probe-005",
+  "word": "v tej veci",
+  "kind": "probe",
+  "a": "[[ v tʲˈej vˈetsi ]]",
+  "b": "[[ v tˈej vˈetsi ]]",
+  "voice": "piper:sk_SK-lili-medium",
+  "verdict": "b"
+ },
+ {
+  "id": "probe-006",
+  "word": "mladého muža",
+  "kind": "probe",
+  "a": "[[ mlˈadʲeːho mˈuʒa ]]",
+  "b": "[[ mlˈadeːho mˈuʒa ]]",
+  "voice": "piper:sk_SK-lili-medium",
+  "verdict": "b"
+ }
+]

@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "listener": "letters",
+ "model_sha256_prefix": "8e21f0fd9790",
+ "date": "2026-11-17",
+ "thresholds_sha256_numeric": "b9f34f7aaa1025c9bfe3e6a7a982ddc8063887171e31d9f5178cd01e021e9857",
+ "status_rule_version": 2,
+ "soft_e_contrast": "B",
+ "voices": {
+  "fit": [
+   "F1",
+   "M1"
+  ],
+  "heldout": [
+   "F3",
+   "M3"
+  ]
+ },
+ "takes": 2,
+ "n_words": {
+  "HIATUS": {
+   "diph": 40,
+   "hiatus": 40
+  },
+  "LENGTH": {
+   "long": 40,
+   "short": 40
+  },
+  "VOICE": {
+   "assim": 40,
+   "plain": 40
+  },
+  "SOFT": {
+   "hard": 20,
+   "soft": 20
+  },
+  "LSOFT": {
+   "hard": 40,
+   "soft": 40
+  }
+ },
+ "thresholds": {
+  "HIATUS": {
+   "status": "cannot-hear",
+   "kinds": {
+    "iV": {
+     "thr": -8.901,
+     "dir": 1,
+     "margin": "syl",
+     "bal_acc_fit": 0.6597
+    }
+   }
+  },
+  "LENGTH": {
+   "status": "trusted",
+   "kinds": {},
+   "line": {
+    "thr": -1.6529,
+    "dir": 1,
+    "margin": "m",
+    "bal_acc_fit": 0.9816
+   }
+  },
+  "VOICE": {
+   "status": "cannot-hear",
+   "kinds": {},
+   "line": {
+    "thr": 8.9277,
+    "dir": 1,
+    "margin": "m",
+    "bal_acc_fit": 0.7384
+   }
+  },
+  "SOFT": {
+   "status": "trusted",
+   "kinds": {},
+   "line": {
+    "thr": 0.2237,
+    "dir": 1,
+    "margin": "m",
+    "bal_acc_fit": 1.0
+   }
+  },
+  "LSOFT": {
+   "status": "trusted",
+   "kinds": {
+    "a": {
+     "thr": -0.8336,
+     "dir": 1,
+     "margin": "m",
+     "bal_acc_fit": 0.8809,
+     "n_words": {
+      "soft": 22,
+      "hard": 25
+     }
+    }
+   },
+   "line": {
+    "thr": -1.2113,
+    "dir": 1,
+    "margin": "m",
+    "bal_acc_fit": 0.9224
+   },
+   "measure_only": true
+  }
+ }
+}

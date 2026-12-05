@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings redesign — mock-up</title>
+<style>
+/* The app's own tokens, copied from static/index.html so the mock-up is
+   judged on layout, not on a palette it does not have. */
+:root, :root[data-theme="light"] {
+  color-scheme: light;
+  --bg:#f6f7f9; --card:#fff; --fg:#16181d; --muted:#6b7280;
+  --line:#e3e6ea; --accent:#3b5bfd; --accent-fg:#fff; --field:#fbfbfd;
+  --glow:#e8ecff; --warn-fg:#92400e; --warn-bg:#fdf3e3; --warn-line:#edc689;
+  --ok:#16a34a; --code-bg:#eceff4; --shade:rgba(16,18,22,.45);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg:#101216; --card:#181b21; --fg:#e8eaee; --muted:#9aa1ad;
+  --line:#2a2f39; --accent:#6b83ff; --accent-fg:#0b0d11; --field:#12151a;
+  --glow:#1d2440; --warn-fg:#f3bf5c; --warn-bg:#2a2210; --warn-line:#574620;
+  --ok:#4ade80; --code-bg:#22262e; --shade:rgba(0,0,0,.6);
+}
+*{box-sizing:border-box}
+body{margin:0;padding:0;background:var(--bg);color:var(--fg);
+     font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+kbd{font:600 11.5px/1 ui-monospace,SFMono-Regular,Consolas,monospace;
+    background:var(--code-bg);border:1px solid var(--line);border-bottom-width:2px;
+    border-radius:5px;padding:3px 5px;color:var(--fg);white-space:nowrap}
+button{font:inherit;cursor:pointer}
+.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12.5px}
+
+/* ---------- mock-up chrome (not part of the proposal) ---------- */
+.mockbar{position:sticky;top:0;z-index:60;display:flex;gap:12px;align-items:center;
+  flex-wrap:wrap;padding:10px 18px;background:var(--card);border-bottom:1px solid var(--line)}
+.mockbar .tag{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--warn-fg);background:var(--warn-bg);border:1px solid var(--warn-line);
+  border-radius:999px;padding:3px 10px}
+.mockbar .spacer{flex:1}
+.seg{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.seg button{border:0;background:transparent;color:var(--muted);padding:7px 14px;
+  font-size:13px;font-weight:600}
+.seg button.on{background:var(--accent);color:var(--accent-fg)}
+.ghost{border:1px solid var(--line);background:transparent;color:var(--muted);
+  border-radius:9px;padding:7px 12px;font-size:13px;font-weight:600}
+.ghost:hover{color:var(--fg);border-color:var(--accent)}
+
+/* ---------- the faked app behind ---------- */
+.wrap{max-width:760px;margin:0 auto;padding:26px 16px 80px}
+h1{font-size:20px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:13px;margin:0 0 18px}
+.tabs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}
+.tabs button{border:1px solid var(--line);background:transparent;color:var(--muted);
+  border-radius:9px;padding:7px 13px;font-size:13px;font-weight:600}
+.tabs button.on{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:18px;margin-bottom:14px}
+.card h2{font-size:14px;margin:0 0 12px;letter-spacing:-.01em}
+.fakeed{border:1px solid var(--line);border-radius:8px;background:var(--field);
+  padding:12px;min-height:84px;color:var(--muted);font-size:14px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+@media(max-width:560px){.row3{grid-template-columns:1fr}}
+label{display:block;font-size:11px;font-weight:700;color:var(--muted);
+  text-transform:uppercase;letter-spacing:.05em;margin-bottom:5px}
+select,input[type=text],input[type=password],input[type=number],textarea{
+  width:100%;font:inherit;color:var(--fg);background:var(--field);
+  border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.go{background:var(--accent);color:var(--accent-fg);border:0;border-radius:9px;
+  padding:9px 16px;font-weight:700;font-size:14px}
+.hint{color:var(--muted);font-size:12.5px;margin-top:10px}
+.stage{position:relative}
+.stage.blur > .wrap{filter:blur(2px);opacity:.5;pointer-events:none;transition:.16s}
+
+/* ---------- shared settings row ---------- */
+.grp{scroll-margin-top:70px}
+.grp h3{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);
+  margin:22px 0 8px;display:flex;align-items:center;gap:8px}
+.grp h3 .n{font-weight:400;opacity:.65;text-transform:none;letter-spacing:0}
+.srow{display:grid;grid-template-columns:1fr 210px;gap:14px;align-items:center;
+  padding:11px 12px;border:1px solid transparent;border-radius:10px}
+.srow + .srow{border-top:1px solid var(--line);border-radius:0}
+.srow.sel{background:var(--glow);border-color:var(--accent);border-radius:10px}
+/* the hand-over: Ctrl+K → Enter lands you here, and says so for a moment */
+@keyframes flash{0%,100%{box-shadow:0 0 0 0 transparent}
+                 30%{box-shadow:0 0 0 3px var(--accent)}}
+.srow.flash{animation:flash .9s ease}
+/* a row its PARENT has switched off. The drawer can show this, because the
+   parent is the row right above it. A palette shows one row with no parent
+   in sight, so the same grey would have nothing to explain it. */
+.srow.dim{opacity:.42}
+/* TWO LEVELS, and the ring says which one you are in.
+   Level 1 BROWSING: the row is selected, arrows nudge the value in place.
+   Level 2 EDITING : the control itself has focus, so the browser's own
+   keyboard rules apply - a <select> opens its list, a text box takes a
+   caret. Enter goes one step in, Esc goes one step out. */
+.srow.editing{background:var(--glow);border-color:var(--accent);border-radius:10px}
+.srow.editing .kctl{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.srow:focus{outline:none}
+.lvl{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+  color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:1px 8px}
+.vrow{display:flex;align-items:center;gap:9px;padding:10px 12px;border-radius:10px;
+  font-size:14px;font-weight:600}
+.vrow.sel{background:var(--glow)}
+.vrow .of{font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+  border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:1px 7px}
+.vrow .go{margin-left:auto;font-size:11px;color:var(--muted);background:none;border:0;padding:0}
+.vrow .tg{font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+  border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:1px 7px}
+.vrow .now{color:var(--accent)}
+.srow.dim .ctl{pointer-events:none}
+.why{font-size:11px;color:var(--warn-fg);background:var(--warn-bg);
+  border:1px solid var(--warn-line);border-radius:999px;padding:1px 8px;font-weight:600}
+.srow .nm{font-size:14px;font-weight:600;display:flex;align-items:center;gap:7px}
+.srow .hp{font-size:12.5px;color:var(--muted);margin-top:2px}
+.srow .ctl{display:flex;align-items:center;gap:8px;justify-content:flex-end}
+.srow .ctl .val{font-size:12.5px;color:var(--muted);min-width:44px;text-align:right}
+@media(max-width:620px){.srow{grid-template-columns:1fr}.srow .ctl{justify-content:flex-start}}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+.scope{font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+  border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:1px 7px}
+.reset{border:0;background:transparent;color:var(--accent);font-size:12px;
+  font-weight:600;padding:2px 4px;visibility:hidden}
+.srow:hover .reset,.srow.sel .reset{visibility:visible}
+/* On the FULL PAGE nothing hides behind a hover. A hover is not a thing a
+   touch screen has, and "Reset" you cannot see is "Reset" you do not know is
+   there. The drawer keeps it on hover because it is a dense list you are
+   flying through; the page is the one you read. */
+.page .reset{visibility:visible}
+.page .srow{padding:13px 12px}
+.sw{width:42px;height:24px;border-radius:999px;background:var(--line);border:0;
+  position:relative;flex:none;transition:.14s}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;
+  border-radius:50%;background:var(--card);transition:.14s}
+.sw.on{background:var(--accent)}
+.sw.on::after{left:21px}
+.empty{color:var(--muted);font-size:13px;padding:24px 12px;text-align:center}
+
+/* ---------- OPTION A: drawer ---------- */
+.shade{position:fixed;inset:0;background:var(--shade);z-index:70;opacity:0;
+  pointer-events:none;transition:.16s}
+.shade.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(760px,100%);z-index:80;
+  background:var(--card);border-left:1px solid var(--line);display:flex;flex-direction:column;
+  transform:translateX(102%);transition:transform .2s cubic-bezier(.2,.7,.3,1)}
+.drawer.on{transform:none}
+.dhead{padding:14px 18px;border-bottom:1px solid var(--line);display:flex;gap:10px;
+  align-items:center;flex-wrap:wrap}
+.dhead .ttl{font-size:15px;font-weight:700;margin-right:auto}
+.search{display:flex;align-items:center;gap:8px;background:var(--field);
+  border:1px solid var(--line);border-radius:10px;padding:8px 12px;width:100%}
+.search input{border:0;background:transparent;padding:0;font-size:14px}
+.search input:focus{outline:none}
+.chips{display:flex;gap:6px;flex-wrap:wrap;padding:10px 18px 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);
+  border-radius:999px;padding:4px 12px;font-size:12.5px;font-weight:600}
+.chip.on{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.dbody{flex:1;display:flex;min-height:0}
+.rail{width:194px;flex:none;border-right:1px solid var(--line);padding:12px 10px;
+  overflow:auto}
+.rail button{display:flex;width:100%;gap:9px;align-items:center;border:0;background:transparent;
+  color:var(--muted);text-align:left;padding:8px 10px;border-radius:8px;font-size:13px;
+  font-weight:600}
+.rail button.on{background:var(--glow);color:var(--fg)}
+.rail .cnt{margin-left:auto;font-size:11px;opacity:.7;font-weight:600}
+.dlist{flex:1;overflow:auto;padding:4px 16px 24px}
+.dfoot{border-top:1px solid var(--line);padding:10px 18px;display:flex;gap:12px;
+  align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+.dfoot .spacer{flex:1}
+@media(max-width:620px){.rail{display:none}}
+
+/* ---------- OPTION B: palette + flat page ---------- */
+.pal{position:fixed;left:50%;top:9vh;transform:translate(-50%,-14px);z-index:90;
+  width:min(620px,94vw);background:var(--card);border:1px solid var(--line);
+  border-radius:14px;box-shadow:0 22px 60px rgba(0,0,0,.34);opacity:0;pointer-events:none;
+  transition:.15s;overflow:hidden}
+.pal.on{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+.pal .search{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:14px 16px}
+.pal .search input{font-size:16px}
+.pres{max-height:52vh;overflow:auto;padding:6px}
+.pres .srow{grid-template-columns:1fr 200px;padding:10px}
+.pres .srow + .srow{border-top:0}
+.phint{border-top:1px solid var(--line);padding:9px 14px;display:flex;gap:14px;
+  flex-wrap:wrap;font-size:11.5px;color:var(--muted)}
+.act{display:flex;align-items:center;gap:9px;padding:10px 12px;border-radius:10px;
+  font-size:14px;font-weight:600}
+.act.sel{background:var(--glow)}
+.act .k{margin-left:auto;font-size:11px;color:var(--muted)}
+.flatbar{position:sticky;top:0;z-index:20;background:var(--card);
+  border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:6px;
+  display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.flatwrap{display:grid;grid-template-columns:172px 1fr;gap:18px;align-items:start}
+@media(max-width:700px){.flatwrap{grid-template-columns:1fr}.minimap{display:none}}
+.minimap{position:sticky;top:78px}
+.minimap a{display:block;color:var(--muted);text-decoration:none;font-size:12.5px;
+  font-weight:600;padding:5px 9px;border-radius:7px;border-left:2px solid transparent}
+.minimap a.on{color:var(--fg);background:var(--glow);border-left-color:var(--accent)}
+.note{border:1px dashed var(--line);border-radius:10px;padding:12px 14px;
+  color:var(--muted);font-size:12.5px;background:var(--field);margin:14px 0}
+.note b{color:var(--fg)}
+</style>
+</head>
+<body>
+
+<div class="mockbar">
+  <span class="tag">Mock-up · nothing is saved</span>
+  <div class="seg" id="optSeg">
+    <button data-opt="ab" class="on">A + K · both</button>
+    <button data-opt="a">A only · Drawer</button>
+    <button data-opt="b">B only · Palette</button>
+  </div>
+  <span class="spacer"></span>
+  <button class="ghost" id="openBtn">Open settings</button>
+  <button class="ghost" id="themeBtn">Light / dark</button>
+</div>
+
+<!-- =============== the faked app behind =============== -->
+<div class="stage" id="stage">
+  <div class="wrap">
+    <h1>Supertonic TTS</h1>
+    <p class="sub">Paste text, press Speak. <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>S</kbd> reads the clipboard.</p>
+
+    <div class="tabs" id="appTabs">
+      <button class="on">Quick</button>
+      <button>Long text</button>
+      <button>Dictionary</button>
+      <button>Voices</button>
+      <button>History</button>
+      <button id="tabSettings">⚙ Settings</button>
+    </div>
+
+    <div id="paneWork">
+      <div class="card">
+        <label>Text</label>
+        <div class="fakeed">Dobrý deň, toto je test slovenskej syntézy reči.</div>
+        <div style="display:flex;gap:8px;margin-top:12px">
+          <button class="go">Speak</button>
+          <button class="ghost">Summarize &amp; Speak</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>While you read</h2>
+        <div class="row3">
+          <div><label>Language</label><select><option>Auto</option><option selected>Slovak</option></select></div>
+          <div><label>Voice</label><select><option selected>supertonic:M5+F1@30</option></select></div>
+          <div><label>Speed</label><input type="range" min="0.7" max="3" step="0.05" value="1.8"><div class="hint" style="margin:2px 0 0">1.80x</div></div>
+        </div>
+        <div class="hint">
+          Only these three change mid-read. Everything else lives in
+          <b id="whereTxt">Settings — <kbd>Ctrl</kbd>+<kbd>,</kbd></b>.
+        </div>
+      </div>
+
+      <div class="note" id="beforeNote">
+        <b>Today, this screen also holds 27 settings.</b> They sit inside three
+        folds: “More options” → “Summarization” → “AI provider”. The API key and
+        the prompt are two folds down. Both options below take them out of here.
+      </div>
+    </div>
+
+    <!-- Option B's flat settings page lives in the tab strip -->
+    <div id="paneFlat" hidden>
+      <div class="flatbar">
+        <div class="search" style="flex:1;min-width:220px">
+          <span>🔎</span><input id="flatSearch" placeholder="Search every setting…">
+        </div>
+        <button class="chip" id="onlyChanged">Only changed</button>
+        <span class="mono" id="flatCount"></span>
+        <button class="ghost" id="flatReset">Reset all</button>
+      </div>
+      <div class="chips" id="flatProfiles" style="padding:0 0 10px"></div>
+      <div class="flatwrap">
+        <nav class="minimap" id="minimap"></nav>
+        <div id="flatList" class="page"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =============== OPTION A: the drawer =============== -->
+<div class="shade" id="shade"></div>
+<aside class="drawer" id="drawer" aria-label="Settings">
+  <div class="dhead">
+    <span class="ttl">Settings</span>
+    <span class="mono" id="drawerChanged"></span>
+    <button class="ghost" id="closeDrawer">Esc</button>
+    <div class="search">
+      <span>🔎</span>
+      <input id="drawerSearch" placeholder="Type to find any setting…">
+      <span id="kHint" class="mono" style="color:var(--muted);white-space:nowrap">
+        or <kbd>Ctrl</kbd>+<kbd>K</kbd> from anywhere</span>
+    </div>
+  </div>
+  <div class="chips" id="profileChips"></div>
+  <div class="dbody">
+    <nav class="rail" id="rail"></nav>
+    <div class="dlist" id="drawerList"></div>
+  </div>
+  <div class="dfoot">
+    <span id="lvlTag" class="lvl">browsing</span>
+    <span id="keyHint"></span>
+    <span class="spacer"></span>
+    <button class="ghost" id="toPage">Open the full page ↗</button>
+    <button class="ghost" id="resetAll">Reset all</button>
+  </div>
+</aside>
+
+<!-- A long list is not a dropdown. Level 2 for Voice or Language opens THIS
+     instead: the palette, scoped to one setting. Same keys, same shape. -->
+<div class="pal" id="picker" style="z-index:95">
+  <div class="search"><span id="pickWhat">Voice</span>
+    <input id="pickInput" placeholder="Type to narrow the list…"></div>
+  <div class="pres" id="pickRes"></div>
+  <div class="phint">
+    <span id="pickCount"></span>
+    <span><kbd>↑↓</kbd> move</span><span><kbd>Enter</kbd> choose</span>
+    <span><kbd>Esc</kbd> keep what it was</span>
+  </div>
+</div>
+
+<!-- =============== OPTION B: the palette =============== -->
+<div class="pal" id="pal">
+  <div class="search"><span>⌘</span><input id="palInput" placeholder="Type a setting or an action…"></div>
+  <div class="pres" id="palRes"></div>
+  <div class="phint">
+    <span><kbd>↑↓</kbd> move</span><span><kbd>←→</kbd> change value</span>
+    <span><kbd>Space</kbd> toggle</span>
+    <span id="enterHint"><kbd>Enter</kbd> show it in Settings</span>
+    <span><kbd>Esc</kbd> close</span>
+  </div>
+</div>
+
+<script>
+/* ------------------------------------------------------------------
+   One settings model. Both options render from it, so they are two
+   ways to reach the SAME 47 things - which is the point of comparing.
+   Values here are fakes; nothing is fetched and nothing is saved.
+------------------------------------------------------------------ */
+const G = [
+ {id:'reading', icon:'▶', name:'Reading', items:[
+   {k:'lang',  n:'Language', h:'Auto detects from the text.', t:'sel', big:true, v:'auto', d:'sk',
+    o:['auto','sk','en','cs','de','pl','hu','uk','ru','fr','es','it','pt','nl','sv','da','fi','no','tr','ro','el','hr']},
+   {k:'voice', n:'Voice', h:'Engine and voice, or a saved mix.', t:'sel', big:true,
+    v:'supertonic:M5+F1@30', d:'supertonic:F1', o:[
+    'supertonic:F1','supertonic:F2','supertonic:F3','supertonic:M1','supertonic:M2',
+    'supertonic:M3','supertonic:M5','supertonic:M5+F1@30','supertonic:F1+M2@40',
+    'piper:en_US-lessac-medium','piper:en_US-amy-medium','piper:en_US-ryan-high',
+    'piper:en_GB-alan-medium','piper:en_GB-jenny-low','piper:sk_SK-lili-medium',
+    'piper:de_DE-thorsten-medium','piper:cs_CZ-jirka-medium','piper:pl_PL-darkman-medium',
+    'kokoro:af_heart','kokoro:af_bella','kokoro:am_eric','kokoro:bf_emma']},
+   {k:'speed', n:'Speed', h:'0.7x to 3.0x.', t:'num', v:1.8, d:1.0, min:0.7, max:3, st:0.05, u:'x'},
+   {k:'total_steps', n:'Quality', h:'More steps, slower, cleaner.', t:'num', v:8, d:8, min:1, max:16, st:1},
+   {k:'gap', n:'Sentence gap', h:'Silence between sentences.', t:'num', v:0.3, d:0.3, min:0, max:3, st:0.05, u:'s'},
+   {k:'auto_voice_switch', n:'Auto-switch voice by language', h:'Remembers one voice per language.', t:'bool', v:true, d:true},
+   {k:'max_chars', n:'Most characters per read', h:'Longer text is cut.', t:'num', v:5000, d:5000, min:500, max:20000, st:500},
+ ]},
+ {id:'ramp', icon:'〰', name:'Ease into fast speech', items:[
+   {k:'ramp_enabled', n:'Ease in at the start of a read', h:'Opens slower, then reaches your speed.', t:'bool', v:false, d:true},
+   {k:'ramp_threshold', dep:'ramp_enabled', n:'Ease in above', h:'Also the speed it opens at.', t:'num', v:1.3, d:1.3, min:1, max:2.5, st:0.05, u:'x'},
+   {k:'ramp_seconds', dep:'ramp_enabled', n:'Ease-in length', h:'Counted in seconds actually heard.', t:'num', v:8, d:8, min:2, max:30, st:1, u:'s'},
+ ]},
+ {id:'hl', icon:'✎', name:'Word highlight', items:[
+   {k:'word_highlight', n:'Light each word as it is read', h:'Off means no word cursor anywhere.', t:'bool', v:true, d:true},
+   {k:'word_timing_accurate', dep:'word_highlight', n:'Accurate word timing', h:'Needs a 317 MB aligner model.', t:'bool', v:true, d:false},
+ ]},
+ {id:'card', icon:'▭', name:'Reading card (hotkey)', items:[
+   {k:'overlay_enabled', n:'Show a card over other windows', h:'The only screen Ctrl+Alt+S has.', t:'bool', v:true, d:true},
+   {k:'overlay_rich', dep:'overlay_enabled', n:'Draw the card as rich text', h:'Headings and bullets instead of raw marks.', t:'bool', v:true, d:false},
+   {k:'overlay_rows', dep:'overlay_enabled', n:'Card height', h:'1 to 20 rows of text.', t:'num', v:5, d:3, min:1, max:20, st:1, u:' rows'},
+ ]},
+ {id:'text', icon:'¶', name:'Text handling', items:[
+   {k:'preprocess_enabled', n:'Clean markdown and code', h:'Drops marks the voice cannot say.', t:'bool', v:true, d:true},
+   {k:'normalize_enabled', n:'Read numbers, dates, abbreviations', h:'“4. 9. 2026” becomes words.', t:'bool', v:true, d:true},
+   {k:'dict_on', n:'Fix pronunciation before speaking', h:'Uses your Dictionary list.', t:'bool', v:true, d:true},
+   {k:'dict_lang', n:'Dictionary language', h:'Which word list is shown.', t:'sel', v:'sk', d:'sk', o:['sk','en','de']},
+ ]},
+ {id:'sum', icon:'≡', name:'Summarize', items:[
+   {k:'summarize_algorithm', n:'Summarizer', h:'Local maths, or an AI provider.', t:'sel', v:'google', d:'lsa', o:['lsa','lex-rank','text-rank','luhn','nim','google','local']},
+   {k:'summarize_sentences', n:'Sentences', h:'The real length control.', t:'num', v:2, d:3, min:1, max:10, st:1},
+   {k:'summarize_ratio', dep:'summarize_algorithm', n:'Ratio', h:'Only used by the maths summarizers.', t:'num', v:0.2, d:0.2, min:0.05, max:0.5, st:0.05},
+   {k:'prompt_active', n:'Prompt template', h:'The whole prompt sent to the AI.', t:'sel', v:'Bullet brief', d:'Built-in', o:['Built-in','Bullet brief','Plain summary','My strict prompt']},
+   {k:'nim_prompt', n:'Prompt text', h:'Must contain a task line, or the model just tidies the text.', t:'txt', v:'Summarize the text within <source_text>…', d:''},
+ ]},
+ {id:'ai', icon:'☁', name:'AI providers', items:[
+   {k:'nim_api_key', n:'NVIDIA NIM key', h:'Stored on this machine only.', t:'key', v:'', d:''},
+   {k:'nim_model', n:'NIM model', h:'', t:'sel', v:'mistralai/mistral-nemotron', d:'mistralai/mistral-nemotron', o:['mistralai/mistral-nemotron']},
+   {k:'google_api_key', n:'Google key', h:'Stored on this machine only.', t:'key', v:'AIza…Tis44', d:''},
+   {k:'google_model', n:'Google model', h:'', t:'sel', v:'gemini-3.6-flash', d:'gemini-3.6-flash', o:['gemini-3.6-flash']},
+   {k:'local_model_path', n:'Local model file', h:'A GGUF on this machine.', t:'txt', v:'…\\blobs\\sha256-dec96e…', d:''},
+ ]},
+ {id:'keys', icon:'⌨', name:'Hotkeys', nu:'new', items:[
+   {k:'hk_speak', n:'Read the clipboard', h:'', t:'hk', v:'Ctrl+Alt+S', d:'Ctrl+Alt+S'},
+   {k:'hk_pause', n:'Pause and resume', h:'', t:'hk', v:'Ctrl+Alt+P', d:'Ctrl+Alt+P'},
+   {k:'hk_stop', n:'Stop', h:'', t:'hk', v:'Ctrl+Alt+X', d:'Ctrl+Alt+X'},
+   {k:'hk_sum', n:'Summarize and read', h:'', t:'hk', v:'Ctrl+Alt+A', d:'Ctrl+Alt+A'},
+ ]},
+ {id:'view', icon:'◐', name:'History & view', items:[
+   {k:'theme', n:'Theme', h:'', t:'sel', v:'dark', d:'dark', o:['dark','light'], s:'browser'},
+   {k:'hist_rich', n:'Rich text in history cards', h:'', t:'bool', v:true, d:true, s:'browser'},
+   {k:'dict_sort', n:'Dictionary sort', h:'', t:'sel', v:'Z→A', d:'Z→A', o:['A→Z','Z→A','Newest'], s:'browser'},
+   {k:'hist_days', n:'Delete entries older than', h:'', t:'sel', v:'never', d:'never', o:['30 days','90 days','1 year','never'], s:'browser'},
+   {k:'listen_days', n:'Listening chart range', h:'', t:'sel', v:'30', d:'30', o:['30','90','365','all'], s:'browser'},
+ ]},
+ {id:'jobs', icon:'📄', name:'Long text jobs', items:[
+   {k:'job_inherit', n:'Use my reading settings', h:'Off lets a job set its own voice and speed.', t:'bool', v:true, d:true, nu:'new'},
+ ]},
+];
+const ALL = G.flatMap(g => g.items.map(i => ({...i, gid:g.id, gname:g.name})));
+/* The palette holds ACTIONS as well as settings, and that is a whole class of
+   thing the drawer cannot hold at all: a drawer is a place where values live,
+   so "Stop" has no row to be. One key for the whole app is only possible here. */
+const ACTIONS = [
+  {n:'Speak the text', k:'Ctrl+Enter'}, {n:'Stop', k:'Ctrl+Alt+X'},
+  {n:'Profile: Night', k:'', p:'Night'}, {n:'Profile: Article', k:'', p:'Article'},
+  {n:'Profile: Work', k:'', p:'Work'},
+  {n:'Open the settings page', k:'', page:true},
+  {n:'Open Dictionary', k:''}, {n:'Open History', k:''},
+  {n:'Reset every setting to default', k:'', reset:true},
+];
+const PROFILES = ['Default','Article','Night','Work'];
+/* A LIST setting's members are searchable in their own right. You remember
+   what you called the thing - "Bullet brief" - not the setting that holds it.
+   So a template, a profile and a voice each get a palette row of their own. */
+const VALUES = [
+  ...['Built-in','Bullet brief','Plain summary','My strict prompt']
+      .map(n=>({n, of:'Prompt template', set:'prompt_active'})),
+  ...PROFILES.map(n=>({n, of:'Profile', prof:true})),
+  ...['supertonic:F1','supertonic:M2','supertonic:M5+F1@30','piper:en_US-lessac-medium']
+      .map(n=>({n, of:'Voice', set:'voice'})),
+];
+let profile = 'Default';
+
+const changed = i => String(i.v) !== String(i.d);
+const nChanged = () => ALL.filter(changed).length;
+const shown = i => i.t==='key' ? (i.v ? '•••• set' : 'not set')
+                 : i.t==='txt' ? (i.v ? i.v.slice(0,22)+'…' : '—')
+                 : i.t==='bool' ? '' : i.v + (i.u||'');
+
+/* ---------- one row, used by drawer, flat page and palette ---------- */
+function rowEl(i, idx){
+  const r = document.createElement('div');
+  r.className = 'srow'; r.dataset.k = i.k; r.tabIndex = -1;
+  const par = i.dep ? ALL.find(x=>x.k===i.dep) : null;
+  const off = par && (par.t==='bool' ? !par.v : !['nim','google','local'].includes(par.v)===false);
+  const dead = par && (par.t==='bool' ? !par.v : ['nim','google','local'].includes(par.v));
+  if (dead) r.classList.add('dim');
+  const left = document.createElement('div');
+  const nm = document.createElement('div'); nm.className = 'nm';
+  if (changed(i)) { const d = document.createElement('span'); d.className='dot';
+                    d.title='changed from default'; nm.appendChild(d); }
+  nm.appendChild(document.createTextNode(i.n));
+  if (i.nu){ const b=document.createElement('span'); b.className='scope';
+             b.style.color='var(--ok)'; b.style.borderColor='var(--ok)';
+             b.textContent='new'; nm.appendChild(b); }
+  if (i.s==='browser'){ const b=document.createElement('span'); b.className='scope';
+             b.textContent='this browser'; nm.appendChild(b); }
+  left.appendChild(nm);
+  if (dead){ const w=document.createElement('span'); w.className='why';
+             w.textContent='off — '+par.n; nm.appendChild(w); }
+  if (i.h){ const h=document.createElement('div'); h.className='hp'; h.textContent=i.h; left.appendChild(h); }
+  const ctl = document.createElement('div'); ctl.className='ctl';
+
+  if (i.t==='bool'){
+    const b=document.createElement('button'); b.className='sw'+(i.v?' on':'');
+    b.setAttribute('role','switch'); b.setAttribute('aria-checked',String(i.v));
+    b.setAttribute('aria-label',i.n);
+    b.onclick=e=>{e.stopPropagation(); touch(i.k); i.v=!i.v; renderAll();};
+    ctl.appendChild(b);
+  } else if (i.t==='num'){
+    const s=document.createElement('input'); s.type='range';
+    s.min=i.min; s.max=i.max; s.step=i.st; s.value=i.v; s.setAttribute('aria-label',i.n);
+    s.style.width='118px';
+    s.oninput=()=>{ touch(i.k); i.v=+s.value; renderAll(); };
+    const v=document.createElement('span'); v.className='val'; v.textContent=shown(i);
+    ctl.append(s,v);
+  } else if (i.t==='sel' && isBig(i)){
+    /* 68 voices in a native <select> is a scrolling strip you cannot search.
+       So a long list has ONE control in all three views: a button showing what
+       is chosen, which opens the picker. Mouse clicks it, Enter opens it. */
+    const b=document.createElement('button'); b.className='ghost';
+    b.style.cssText='padding:6px 10px;max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap';
+    b.textContent=String(i.v); b.setAttribute('aria-haspopup','listbox');
+    b.setAttribute('aria-label',i.n+': '+i.v+', opens a searchable list');
+    b.onclick=e=>{ e.stopPropagation(); openPicker(i); };
+    ctl.appendChild(b);
+  } else if (i.t==='sel'){
+    const s=document.createElement('select'); s.style.width='150px'; s.setAttribute('aria-label',i.n);
+    i.o.forEach(o=>{ const op=document.createElement('option'); op.textContent=o;
+                     op.selected = String(o)===String(i.v); s.appendChild(op); });
+    s.onchange=()=>{ touch(i.k); i.v=s.value; renderAll(); };
+    ctl.appendChild(s);
+  } else if (i.t==='hk'){
+    const b=document.createElement('button'); b.className='ghost'; b.style.padding='5px 10px';
+    b.textContent=i.v; b.onclick=e=>{e.stopPropagation(); b.textContent='press keys…';};
+    ctl.appendChild(b);
+  } else {
+    const t=document.createElement('input');
+    t.type = i.t==='key' ? 'password' : 'text';
+    t.value = i.v; t.placeholder = i.t==='key' ? 'not set' : '—';
+    t.style.width='150px'; t.setAttribute('aria-label',i.n);
+    t.oninput=()=>{ i.v=t.value; };
+    ctl.appendChild(t);
+  }
+  const rs=document.createElement('button'); rs.className='reset'; rs.textContent='Reset';
+  rs.hidden = !changed(i);
+  rs.onclick=e=>{ e.stopPropagation(); i.v=i.d; renderAll(); };
+  ctl.appendChild(rs);
+  const main = ctl.firstElementChild;          // the control this row is about
+  if (main) main.classList.add('kctl');
+  r.append(left,ctl);
+  return r;
+}
+
+/* ---------- OPTION A ---------- */
+let railSel = 'reading', drawerQ = '', selIdx = 0;
+const $ = id => document.getElementById(id);
+
+function drawerRows(){
+  const q = drawerQ.trim().toLowerCase();
+  if (q) return ALL.filter(i => (i.n+' '+i.gname+' '+i.k+' '+(i.h||'')).toLowerCase().includes(q));
+  return ALL.filter(i => i.gid === railSel);
+}
+function renderDrawer(){
+  const rail = $('rail'); rail.replaceChildren();
+  G.forEach(g=>{
+    const b=document.createElement('button'); b.className = (!drawerQ && g.id===railSel)?'on':'';
+    const c=g.items.filter(changed).length;
+    b.append(document.createTextNode(g.icon+'  '+g.name));
+    const n=document.createElement('span'); n.className='cnt';
+    n.textContent = c ? '● '+c : String(g.items.length);
+    if (c) n.style.color='var(--accent)';
+    b.appendChild(n);
+    b.onclick=()=>{ railSel=g.id; drawerQ=''; $('drawerSearch').value=''; selIdx=0; renderAll(); };
+    rail.appendChild(b);
+  });
+  const list = $('drawerList'); list.replaceChildren();
+  const rows = drawerRows();
+  if (!rows.length){ const e=document.createElement('div'); e.className='empty';
+    e.textContent='Nothing matches “'+drawerQ+'”.'; list.appendChild(e); }
+  let last=null;
+  rows.forEach((i,ix)=>{
+    if (drawerQ && i.gname!==last){
+      last=i.gname;
+      const h=document.createElement('h3'); h.className='grp';
+      h.style.cssText='font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:16px 0 4px';
+      h.textContent=i.gname; list.appendChild(h);
+    }
+    const r=rowEl(i,ix);
+    if (ix===selIdx){ r.classList.add('sel'); r.tabIndex=0;
+                      if (editing) r.classList.add('editing'); }
+    r.onclick=ev=>{ if (ev.target.closest('.kctl,button,select,input')) return;
+                    selIdx=ix; editing=false; renderAll();
+                    selRow()?.focus({preventScroll:true}); };
+    list.appendChild(r);
+  });
+  const c = nChanged();
+  $('drawerChanged').textContent = c ? c+' changed' : 'all default';
+  paintLevel();
+  const chips=$('profileChips'); chips.replaceChildren();
+  PROFILES.forEach(p=>{ const b=document.createElement('button');
+    b.className='chip'+(p===profile?' on':''); b.textContent=p;
+    b.onclick=()=>{profile=p; renderAll();}; chips.appendChild(b); });
+  const add=document.createElement('button'); add.className='chip';
+  add.textContent='+ Save current'; chips.appendChild(add);
+}
+
+/* ---------- OPTION B: flat page + palette ---------- */
+let flatQ='', onlyCh=false, palQ='', palIdx=0, palOpen=false;
+function flatItems(){
+  const q=flatQ.trim().toLowerCase();
+  return ALL.filter(i => (!onlyCh || changed(i)) &&
+    (!q || (i.n+' '+i.gname+' '+i.k+' '+(i.h||'')).toLowerCase().includes(q)));
+}
+function renderFlat(){
+  const items=flatItems(), list=$('flatList'); list.replaceChildren();
+  const fp=$('flatProfiles'); fp.replaceChildren();
+  PROFILES.forEach(p=>{ const b=document.createElement('button');
+    b.className='chip'+(p===profile?' on':''); b.textContent=p;
+    b.onclick=()=>{profile=p; renderAll();}; fp.appendChild(b); });
+  const add=document.createElement('button'); add.className='chip';
+  add.textContent='+ Save current'; fp.appendChild(add);
+  const map=$('minimap'); map.replaceChildren();
+  $('flatCount').textContent = items.length+' of '+ALL.length+' · '+nChanged()+' changed';
+  $('onlyChanged').className = 'chip'+(onlyCh?' on':'');
+  G.forEach(g=>{
+    const mine=items.filter(i=>i.gid===g.id); if(!mine.length) return;
+    const a=document.createElement('a'); a.href='#f_'+g.id; a.textContent=g.name;
+    map.appendChild(a);
+    const sec=document.createElement('section'); sec.className='grp'; sec.id='f_'+g.id;
+    const h=document.createElement('h3');
+    h.append(document.createTextNode(g.icon+' '+g.name));
+    const n=document.createElement('span'); n.className='n'; n.textContent=mine.length+' settings';
+    h.appendChild(n); sec.appendChild(h);
+    const card=document.createElement('div'); card.className='card'; card.style.padding='6px 8px';
+    mine.forEach(i=>card.appendChild(rowEl(i)));
+    sec.appendChild(card); list.appendChild(sec);
+  });
+  if(!items.length){ const e=document.createElement('div'); e.className='empty';
+    e.textContent='Nothing matches.'; list.appendChild(e); }
+}
+/* The palette and the drawer share ONE index - ALL - so a setting can never
+   be findable in one and missing from the other. That is the whole reason
+   they are safe to have both. */
+let RECENT = ['speed','overlay_rows','summarize_algorithm'];
+const touch = k => { RECENT = [k, ...RECENT.filter(x=>x!==k)].slice(0,5); };
+
+function palItems(){
+  const q=palQ.trim().toLowerCase();
+  if(!q){  // nothing typed yet: the things you actually keep changing
+    const rec = RECENT.map(k=>ALL.find(i=>i.k===k)).filter(Boolean).map(i=>({kind:'set',i}));
+    return [...rec, ...ACTIONS.slice(0,3).map(x=>({kind:'act',x}))];
+  }
+  const v=VALUES.filter(x=>x.n.toLowerCase().includes(q)).map(x=>({kind:'val',x}));
+  const s=ALL.filter(i=>(i.n+' '+i.gname+' '+i.k).toLowerCase().includes(q))
+            .map(i=>({kind:'set',i}));
+  const a=ACTIONS.filter(x=>x.n.toLowerCase().includes(q)).map(x=>({kind:'act',x}));
+  // a NAMED thing you asked for by name is the most specific answer there is
+  return [...v,...a,...s].slice(0,9);
+}
+function renderPal(){
+  const res=$('palRes'); res.replaceChildren();
+  const rows=palItems();
+  if(!palQ.trim()){
+    const h=document.createElement('div');
+    h.style.cssText='font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:8px 12px 2px';
+    h.textContent='Recent'; res.appendChild(h);
+  }
+  if(!rows.length){ const e=document.createElement('div'); e.className='empty';
+    e.textContent='Nothing matches.'; res.appendChild(e); return; }
+  rows.forEach((r,ix)=>{
+    if(r.kind==='val'){
+      const d=document.createElement('div'); d.className='vrow'+(ix===palIdx?' sel':'');
+      d.append(document.createTextNode(r.x.n));
+      const of=document.createElement('span'); of.className='of'; of.textContent=r.x.of;
+      const go=document.createElement('button'); go.className='go';
+      go.textContent = isValueOn(r.x) ? 'in use' : 'Enter — use it';
+      d.append(of,go); d.onclick=()=>useValue(r.x); res.appendChild(d);
+    } else if(r.kind==='act'){
+      const d=document.createElement('div'); d.className='act'+(ix===palIdx?' sel':'');
+      d.append(document.createTextNode('▸  '+r.x.n));
+      const k=document.createElement('span'); k.className='k'; k.textContent=r.x.k;
+      d.appendChild(k); d.onclick=()=>runAction(r.x); res.appendChild(d);
+    } else {
+      const e=rowEl(r.i); if(ix===palIdx) e.classList.add('sel');
+      const g=document.createElement('div'); g.className='hp';
+      g.style.cssText='font-size:11px;opacity:.7';
+      g.textContent = 'Settings › '+r.i.gname;   // says where it lives
+      e.firstChild.appendChild(g);
+      e.onclick = ev => { if(ev.target.closest('input,select,button')) return;
+                          reveal(r.i); };
+      res.appendChild(e);
+    }
+  });
+}
+
+/* ---------- switching, theme, keys ---------- */
+let opt='a';
+function renderAll(){ renderDrawer(); renderFlat(); renderPal(); }
+function setOpt(o){
+  opt=o;
+  document.querySelectorAll('#optSeg button').forEach(b=>b.classList.toggle('on',b.dataset.opt===o));
+  $('tabSettings').hidden = false;   // the full page is a door in EVERY mode:
+                                     // a mouse has no Ctrl+K and no Ctrl+,
+  $('openBtn').textContent = o==='b' ? 'Open palette (Ctrl+K)' : 'Open drawer (Ctrl+,)';
+  $('kHint').hidden = o!=='ab';
+  $('enterHint').hidden = o!=='ab';
+  $('whereTxt').innerHTML =
+    o==='ab' ? 'Settings — <kbd>Ctrl</kbd>+<kbd>,</kbd> to browse, <kbd>Ctrl</kbd>+<kbd>K</kbd> to jump'
+  : o==='a'  ? 'the Settings drawer — <kbd>Ctrl</kbd>+<kbd>,</kbd>'
+             : 'the Settings tab, or <kbd>Ctrl</kbd>+<kbd>K</kbd>';
+  closeDrawer(); closePal(); showWork();
+  renderAll();
+}
+
+const isValueOn = x => x.prof ? profile===x.n
+                              : String(ALL.find(i=>i.k===x.set).v)===String(x.n);
+function useValue(x){
+  if (x.prof) profile = x.n;
+  else { const i=ALL.find(y=>y.k===x.set); i.v=x.n; touch(i.k); }
+  closePal(); renderAll();
+}
+function runAction(x){
+  if (x.p) profile = x.p;                 // switching a profile is ONE trip here
+  if (x.reset) ALL.forEach(i=>i.v=i.d);
+  closePal(); renderAll();
+  if (x.page) showFlat();
+}
+
+/* The hand-over. Enter in the palette does NOT just set the value - it
+   OPENS the drawer on that row. So the fast door teaches you the slow one,
+   and after a week you know where everything lives without being told. */
+function reveal(i){
+  closePal();
+  railSel = i.gid; drawerQ=''; $('drawerSearch').value='';
+  const rows = drawerRows(); selIdx = Math.max(0, rows.findIndex(r=>r.k===i.k));
+  openDrawer(false); renderAll();
+  /* setTimeout, NOT requestAnimationFrame: rAF does not fire in a hidden or
+     background window, and this app runs inside a WebView2 window that is
+     hidden the moment it is not in front. The speed ramp already had to
+     learn this. A focus move that silently never happens is the worst kind
+     of keyboard bug - everything looks right and nothing answers the keys. */
+  setTimeout(()=>{
+    const el = $('drawerList').querySelector('.srow.sel');
+    if(!el) return;
+    el.scrollIntoView({block:'center'});
+    el.focus({preventScroll:true});
+    el.classList.add('flash'); setTimeout(()=>el.classList.remove('flash'),900);
+  });
+}
+function showWork(){ $('paneWork').hidden=false; $('paneFlat').hidden=true;
+  [...$('appTabs').children].forEach((b,ix)=>b.classList.toggle('on',ix===0)); }
+function showFlat(){ $('paneWork').hidden=true; $('paneFlat').hidden=false;
+  [...$('appTabs').children].forEach(b=>b.classList.remove('on'));
+  $('tabSettings').classList.add('on'); }
+/* Opened on its own, the drawer focuses its search box: you came to look, so
+   you may want to type. Opened BY the palette you already typed, and you are
+   being shown one row - so focus lands on THAT ROW, and the next Enter is
+   aimed where you are looking. Focus must never be somewhere the eye is not. */
+function openDrawer(focusSearch=true){ editing=false;
+  $('drawer').classList.add('on'); $('shade').classList.add('on');
+  $('stage').classList.add('blur');
+  clearTimeout(focusT);
+  if (focusSearch) focusT=setTimeout(()=>$('drawerSearch').focus(),60); }
+function closeDrawer(){ $('drawer').classList.remove('on'); $('shade').classList.remove('on');
+  $('stage').classList.remove('blur'); }
+/* A focus set on a timer MUST be cancellable. The palette focuses its input
+   60 ms after opening; open it and hand over to the drawer inside that window
+   and the late timer steals focus back out of the drawer, onto a box nobody
+   can see. Measured here, not imagined - it is why `focusT` exists. */
+let focusT = 0;
+function openPal(){ palOpen=true; $('pal').classList.add('on'); $('stage').classList.add('blur');
+  clearTimeout(focusT); focusT=setTimeout(()=>$('palInput').focus(),60); }
+function closePal(){ palOpen=false; clearTimeout(focusT);
+  $('pal').classList.remove('on'); $('stage').classList.remove('blur'); }
+
+$('optSeg').onclick = e => { if(e.target.dataset.opt) setOpt(e.target.dataset.opt); };
+$('openBtn').onclick = () => opt==='b' ? openPal() : openDrawer();
+$('closeDrawer').onclick = closeDrawer;
+$('shade').onclick = closeDrawer;
+$('tabSettings').onclick = showFlat;
+[...$('appTabs').children].forEach((b,ix)=>{ if(ix===0) b.onclick=showWork; });
+$('themeBtn').onclick = () => {
+  const d = document.documentElement.getAttribute('data-theme')==='dark';
+  document.documentElement.setAttribute('data-theme', d?'light':'dark');
+};
+$('resetAll').onclick = () => { ALL.forEach(i=>i.v=i.d); renderAll(); };
+$('flatReset').onclick = () => { ALL.forEach(i=>i.v=i.d); renderAll(); };
+/* Leaving the drawer for the page keeps the group you were reading. Three
+   views of one list is only an idea if they land you in the same place. */
+$('toPage').onclick = () => {
+  const g = railSel; closeDrawer(); showFlat();
+  setTimeout(()=>document.getElementById('f_'+g)?.scrollIntoView({block:'start'}), 40);
+};
+$('drawerSearch').oninput = e => { drawerQ=e.target.value; selIdx=0; renderDrawer(); };
+$('flatSearch').oninput = e => { flatQ=e.target.value; renderFlat(); };
+$('onlyChanged').onclick = () => { onlyCh=!onlyCh; renderFlat(); };
+$('palInput').oninput = e => { palQ=e.target.value; palIdx=0; renderPal(); };
+$('pickInput').oninput = e => { pickQ=e.target.value; pickIdx=0; renderPicker(); };
+
+/* =================== ENTER GOES IN, ESC COMES OUT ====================
+   The ONE rule the whole keyboard map is built from. Enter is always one
+   step deeper into the thing under the cursor; Esc is always one step back
+   out of it. Nothing else has to be remembered.
+
+     palette row  --Enter-->  drawer row  --Enter-->  the control itself
+     palette      <--Esc---   drawer      <--Esc---   the control
+
+   Level 2 is REAL DOM FOCUS on the control, not a fake mode. So once you
+   are in it, the browser's own rules apply and we add nothing: a <select>
+   opens its list and ↑↓ walk the options, a text box takes a caret and
+   Ctrl+A works, a range takes Home/End/PageUp. That is the point - the
+   second level is not a keyboard map we invented, it is the standard one. */
+let editing = false;
+
+function selRow(){ return $('drawerList').querySelector('.srow.sel'); }
+
+/* ---- a long list is not a dropdown ----------------------------------------
+   A native <select> is fine for 3 choices and useless for 22: no search, and
+   on Windows it is a scrolling strip you cannot filter. Voice and Language
+   are already long and only grow - the Piper catalogue alone is 176 voices -
+   so for those, level 2 opens a PICKER: the palette, scoped to one setting.
+   Same keys, same look, nothing new to learn. `big:true` is the switch, and
+   a list over PICK_AT items gets one whether it asked or not. */
+const PICK_AT = 8;
+const isBig = i => i.t==='sel' && (i.big || i.o.length > PICK_AT);
+let pickFor = null, pickQ = '', pickIdx = 0;
+
+const pickTag = o => o.includes(':') ? o.split(':')[0] : '';
+const pickName = o => o.includes(':') ? o.split(':').slice(1).join(':') : o;
+function pickRows(){
+  const q = pickQ.trim().toLowerCase();
+  return pickFor.o.filter(o => !q || o.toLowerCase().includes(q));
+}
+function openPicker(i){
+  pickFor = i; pickQ=''; $('pickInput').value='';
+  pickIdx = Math.max(0, i.o.findIndex(o=>String(o)===String(i.v)));
+  $('pickWhat').textContent = i.n;
+  $('picker').classList.add('on'); renderPicker();
+  clearTimeout(focusT); focusT=setTimeout(()=>$('pickInput').focus(),40);
+}
+function closePicker(take){
+  if (take && pickFor){ const o=pickRows()[pickIdx];
+    if (o!==undefined){ pickFor.v=o; touch(pickFor.k); } }
+  $('picker').classList.remove('on'); pickFor=null;
+  renderAll(); leaveEdit();
+}
+function renderPicker(){
+  const res=$('pickRes'); res.replaceChildren();
+  const rows=pickRows();
+  $('pickCount').textContent = rows.length+' of '+pickFor.o.length;
+  if(!rows.length){ const e=document.createElement('div'); e.className='empty';
+    e.textContent='Nothing matches.'; res.appendChild(e); return; }
+  rows.forEach((o,ix)=>{
+    const d=document.createElement('div'); d.className='vrow'+(ix===pickIdx?' sel':'');
+    const t=pickTag(o);
+    if(t){ const g=document.createElement('span'); g.className='tg'; g.textContent=t; d.appendChild(g); }
+    d.appendChild(document.createTextNode(pickName(o)));
+    if(String(o)===String(pickFor.v)){ const n=document.createElement('span');
+      n.className='go now'; n.textContent='in use now'; d.appendChild(n); }
+    d.onclick=()=>{ pickIdx=ix; closePicker(true); };
+    res.appendChild(d);
+  });
+}
+function enterEdit(){
+  const row = selRow(); if (!row || row.classList.contains('dim')) return;
+  const it = ALL.find(x=>x.k===row.dataset.k);
+  if (it && isBig(it)){ editing=true; row.classList.add('editing');
+                        paintLevel(); openPicker(it); return; }
+  const c = row.querySelector('.kctl'); if (!c) return;
+  editing = true; row.classList.add('editing');
+  c.focus({preventScroll:true});
+  // a <select> should visibly drop open, the way Enter on one always does
+  if (c.tagName==='SELECT' && c.showPicker) { try { c.showPicker(); } catch(_){} }
+  paintLevel();
+}
+function leaveEdit(){
+  editing = false;
+  const row = selRow();
+  if (row){ row.classList.remove('editing'); row.focus({preventScroll:true}); }
+  paintLevel();
+}
+function paintLevel(){
+  $('lvlTag').textContent = editing ? 'editing' : 'browsing';
+  $('keyHint').innerHTML = editing
+    ? '<kbd>Enter</kbd> done &nbsp;<kbd>Esc</kbd> back to the list &nbsp;· the control has focus, so its normal keys work'
+    : '<kbd>↑↓</kbd> row &nbsp;<kbd>←→</kbd> nudge &nbsp;<kbd>Space</kbd> toggle &nbsp;<kbd>Enter</kbd> open it &nbsp;<kbd>Esc</kbd> close';
+}
+
+function step(i, dir){
+  touch(i.k);
+  if(i.t==='bool'){ i.v=!i.v; }
+  else if(i.t==='num'){ i.v=Math.round(Math.min(i.max,Math.max(i.min,i.v+dir*i.st))*100)/100; }
+  else if(i.t==='sel'){ const ix=i.o.findIndex(o=>String(o)===String(i.v));
+    i.v=i.o[Math.min(i.o.length-1,Math.max(0,(ix<0?0:ix)+dir))]; }
+  renderAll();
+}
+addEventListener('keydown', e => {
+  const k=e.key;
+  if (e.ctrlKey && k===',' ){ e.preventDefault();
+    if(opt==='b') setOpt('a'); closePal(); openDrawer(); return; }
+  if (e.ctrlKey && (k==='k'||k==='K')){ e.preventDefault();
+    if(opt==='a') setOpt('b'); closeDrawer(); openPal(); return; }
+  const inDrawer = $('drawer').classList.contains('on');
+  if (!inDrawer && !palOpen) return;
+
+  /* LEVEL 2. The control owns the keyboard now. We claim exactly two keys
+     back - Enter to commit, Esc to step out - and touch nothing else, so
+     typing, Ctrl+A, the open <select> list and Home/End all behave as the
+     browser always makes them behave. Esc here does NOT close the drawer:
+     one key, one step, or Esc becomes a key you are afraid of. */
+  if (pickFor){                       // the picker owns every key while it is up
+    if (k==='Escape'){ e.preventDefault(); closePicker(false); return; }
+    if (k==='Enter'){  e.preventDefault(); closePicker(true);  return; }
+    const n=pickRows().length;
+    if (k==='ArrowDown'){ e.preventDefault(); pickIdx=Math.min(n-1,pickIdx+1); renderPicker(); }
+    else if (k==='ArrowUp'){ e.preventDefault(); pickIdx=Math.max(0,pickIdx-1); renderPicker(); }
+    return;
+  }
+  if (editing){
+    if (k==='Escape' || k==='Enter'){ e.preventDefault(); e.stopPropagation();
+      renderAll(); leaveEdit(); }
+    return;
+  }
+
+  if (k==='Escape'){ e.preventDefault(); inDrawer?closeDrawer():closePal(); return; }
+  if (k==='Enter' && palOpen){
+    const r = palItems()[palIdx];
+    if (r && r.kind==='set'){ e.preventDefault(); touch(r.i.k); reveal(r.i); }
+    else if (r && r.kind==='act'){ e.preventDefault(); runAction(r.x); }
+    else if (r && r.kind==='val'){ e.preventDefault();
+      if (e.altKey && r.x.set) reveal(ALL.find(i=>i.k===r.x.set));   // show me where it lives
+      else useValue(r.x); }
+    return;
+  }
+  // one index per surface; an ACTION row is a null slot, so ←→ skips it
+  const rows = inDrawer ? drawerRows() : palItems().map(r => r.kind==='set' ? r.i : null);
+  if (!rows.length) return;
+  let idx = inDrawer ? selIdx : palIdx;
+  if (k==='ArrowDown'){ e.preventDefault(); idx=Math.min(rows.length-1,idx+1); }
+  else if (k==='ArrowUp'){ e.preventDefault(); idx=Math.max(0,idx-1); }
+  else if ((k==='ArrowRight'||k==='ArrowLeft') && rows[idx]){
+    e.preventDefault(); step(rows[idx], k==='ArrowRight'?1:-1); }
+  else if (k===' ' && rows[idx] && rows[idx].t==='bool'){ e.preventDefault(); step(rows[idx],1); }
+  else if (k==='Enter' && inDrawer){ e.preventDefault(); enterEdit(); return; }
+  // any other printable key goes to the search box, so you never have to aim
+  // at it: start typing from anywhere in the list and it filters.
+  else if (inDrawer && k.length===1 && !e.ctrlKey && !e.altKey && !e.metaKey){
+    $('drawerSearch').focus(); return; }
+  else return;
+  if (inDrawer) selIdx=idx; else palIdx=idx;
+  renderAll();
+  // the row that had focus was just rebuilt, so put focus back on its
+  // replacement - otherwise focus lands on <body> and the next key is lost
+  if (inDrawer && !editing) selRow()?.focus({preventScroll:true});
+});
+
+setOpt('ab');
+</script>
+</body>
+</html>

@@ -1,0 +1,4849 @@
+{
+ "condition": "live",
+ "voices": [
+  "F1",
+  "M1"
+ ],
+ "takes": 5,
+ "totals": {
+  "renders": 480,
+  "failed": 0,
+  "seconds": 5.2214062213897705,
+  "sec_per_render": 0.010877929627895355
+ },
+ "words": {
+  "tunika": {
+   "hypotheses": [
+    "H1"
+   ],
+   "sent_as": [
+    "tunyka"
+   ],
+   "espeak_phones": [
+    "t u n i k a"
+   ],
+   "positions": [
+    {
+     "base": "n",
+     "n": 30,
+     "frac_soft": 0.0,
+     "mean_margin": -4.560236344476522,
+     "threshold": -2.3565,
+     "espeak_soft": false,
+     "old_judge_flags": false
+    }
+   ]
+  },
+  "tunike": {
+   "hypotheses": [
+    "H1"
+   ],
+   "sent_as": [
+    "tunyke"
+   ],
+   "espeak_phones": [
+    "t u n i k e"
+   ],
+   "positions": [
+    {
+     "base": "n",
+     "n": 30,
+     "frac_soft": 0.1,
+     "mean_margin": -4.365734695578755,
+     "threshold": -2.3565,
+     "espeak_soft": false,
+     "old_judge_flags": false
+    }
+   ]
+  },
+  "vtedy": {
+   "hypotheses": [
+    "H3"
+   ],
+   "sent_as": [
+    "ftedy"
+   ],
+   "espeak_phones": [
+    "f tʲ e d i"
+   ],
+   "positions": [
+    {
+     "base": "t",
+     "n": 30,
+     "frac_soft": 0.0,
+     "mean_margin": -6.995359285450748,
+     "threshold": -5.0055,
+     "espeak_soft": true,
+     "old_judge_flags": true
+    },
+    {
+     "base": "d",
+     "n": 30,
+     "frac_soft": 0.8333333333333334,
+     "mean_margin": -5.365787489653475,
+     "threshold": -6.094,
+     "espeak_soft": false,
+     "old_judge_flags": true
+    }
+   ]
+  },
+  "beštie": {
+   "hypotheses": [
+    "H2"
+   ],
+   "sent_as": [
+    "bešťie"
+   ],
+   "espeak_phones": [
+    "b e ʃ tʲ i e"
+   ],
+   "positions": [
+    {
+     "base": "t",
+     "n": 30,
+     "frac_soft": 1.0,
+     "mean_margin": -1.822289649876436,
+     "threshold": -5.0055,
+     "espeak_soft": true,
+     "old_judge_flags": false
+    }
+   ]
+  },
+  "teurg": {
+   "hypotheses": [
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "sent_as": [
+    "tèurg"
+   ],
+   "espeak_phones": [
+    "tʲ e u r k"
+   ],
+   "positions": [
+    {
+     "base": "t",
+     "n": 30,
+     "frac_soft": 0.03333333333333333,
+     "mean_margin": -6.545574204486008,
+     "threshold": -5.0055,
+     "espeak_soft": true,
+     "old_judge_flags": true
+    }
+   ]
+  },
+  "podíde": {
+   "hypotheses": [
+    "H5"
+   ],
+   "sent_as": [
+    "podíde"
+   ],
+   "espeak_phones": [
+    "p o d iː dʲ e"
+   ],
+   "positions": [
+    {
+     "base": "d",
+     "n": 30,
+     "frac_soft": 1.0,
+     "mean_margin": 0.4236962469878465,
+     "threshold": -6.094,
+     "espeak_soft": false,
+     "old_judge_flags": true
+    },
+    {
+     "base": "d",
+     "n": 30,
+     "frac_soft": 1.0,
+     "mean_margin": 0.45060501789394686,
+     "threshold": -6.094,
+     "espeak_soft": true,
+     "old_judge_flags": false
+    }
+   ]
+  },
+  "odvtedy": {
+   "hypotheses": [
+    "H3"
+   ],
+   "sent_as": [
+    "odvťedy"
+   ],
+   "espeak_phones": [
+    "o d f tʲ e d i"
+   ],
+   "positions": [
+    {
+     "base": "t",
+     "n": 30,
+     "frac_soft": 1.0,
+     "mean_margin": 0.1977420568356561,
+     "threshold": -5.0055,
+     "espeak_soft": true,
+     "old_judge_flags": false
+    },
+    {
+     "base": "d",
+     "n": 30,
+     "frac_soft": 0.4666666666666667,
+     "mean_margin": -6.2547497799562555,
+     "threshold": -6.094,
+     "espeak_soft": false,
+     "old_judge_flags": false
+    }
+   ]
+  },
+  "tunela": {
+   "hypotheses": [
+    "H1"
+   ],
+   "sent_as": [
+    "tunèla"
+   ],
+   "espeak_phones": [
+    "t u ɲ e l a"
+   ],
+   "positions": [
+    {
+     "base": "n",
+     "n": 30,
+     "frac_soft": 0.0,
+     "mean_margin": -6.676039899360626,
+     "threshold": -2.3565,
+     "espeak_soft": true,
+     "old_judge_flags": true
+    }
+   ]
+  },
+  "paniky": {
+   "hypotheses": [
+    "H1"
+   ],
+   "sent_as": [
+    "panyky"
+   ],
+   "espeak_phones": [
+    "p a n i k i"
+   ],
+   "positions": [
+    {
+     "base": "n",
+     "n": 30,
+     "frac_soft": 0.1,
+     "mean_margin": -3.913842671721514,
+     "threshold": -2.3565,
+     "espeak_soft": false,
+     "old_judge_flags": false
+    }
+   ]
+  },
+  "tunel": {
+   "hypotheses": [
+    "H1"
+   ],
+   "sent_as": [
+    "tunèl"
+   ],
+   "espeak_phones": [
+    "t u ɲ e l"
+   ],
+   "positions": [
+    {
+     "base": "n",
+     "n": 30,
+     "frac_soft": 0.0,
+     "mean_margin": -6.7030709387427985,
+     "threshold": -2.3565,
+     "espeak_soft": true,
+     "old_judge_flags": true
+    }
+   ]
+  },
+  "panike": {
+   "hypotheses": [
+    "H1"
+   ],
+   "sent_as": [
+    "panyke"
+   ],
+   "espeak_phones": [
+    "p a n i k e"
+   ],
+   "positions": [
+    {
+     "base": "n",
+     "n": 30,
+     "frac_soft": 0.0,
+     "mean_margin": -4.1450706670952355,
+     "threshold": -2.3565,
+     "espeak_soft": false,
+     "old_judge_flags": false
+    }
+   ]
+  },
+  "kredencov": {
+   "hypotheses": [
+    "H1"
+   ],
+   "sent_as": [
+    "kredèncov"
+   ],
+   "espeak_phones": [
+    "k r e dʲ e n ts o w"
+   ],
+   "positions": [
+    {
+     "base": "d",
+     "n": 30,
+     "frac_soft": 0.0,
+     "mean_margin": -7.619601611649326,
+     "threshold": -6.094,
+     "espeak_soft": true,
+     "old_judge_flags": true
+    }
+   ]
+  },
+  "diaľnicu": {
+   "hypotheses": [
+    "H2"
+   ],
+   "sent_as": [
+    "diaľňicu"
+   ],
+   "espeak_phones": [
+    "d i a ʎ ɲ i ts u"
+   ],
+   "positions": [
+    {
+     "base": "d",
+     "n": 30,
+     "frac_soft": 0.9333333333333333,
+     "mean_margin": -4.899849335426234,
+     "threshold": -6.094,
+     "espeak_soft": false,
+     "old_judge_flags": true
+    },
+    {
+     "base": "n",
+     "n": 30,
+     "frac_soft": 1.0,
+     "mean_margin": 2.1043696733569175,
+     "threshold": -2.3565,
+     "espeak_soft": true,
+     "old_judge_flags": false
+    }
+   ]
+  },
+  "nekropoly": {
+   "hypotheses": [
+    "H1"
+   ],
+   "sent_as": [
+    "nèkropoly"
+   ],
+   "espeak_phones": [
+    "ɲ e k r o p o l i"
+   ],
+   "positions": [
+    {
+     "base": "n",
+     "n": 30,
+     "frac_soft": 0.0,
+     "mean_margin": -6.7261441494219865,
+     "threshold": -2.3565,
+     "espeak_soft": true,
+     "old_judge_flags": true
+    }
+   ]
+  },
+  "zvláštne": {
+   "hypotheses": [
+    "H4"
+   ],
+   "sent_as": [
+    "zvláštňe"
+   ],
+   "espeak_phones": [
+    "z v l aː ʃ t ɲ e"
+   ],
+   "positions": [
+    {
+     "base": "n",
+     "n": 30,
+     "frac_soft": 1.0,
+     "mean_margin": 3.1233973481546777,
+     "threshold": -2.3565,
+     "espeak_soft": true,
+     "old_judge_flags": false
+    }
+   ]
+  },
+  "audienciu": {
+   "hypotheses": [
+    "H1",
+    "H2"
+   ],
+   "sent_as": [
+    "audienciu"
+   ],
+   "espeak_phones": [
+    "a u d i e n ts i u"
+   ],
+   "positions": [
+    {
+     "base": "d",
+     "n": 30,
+     "frac_soft": 1.0,
+     "mean_margin": -4.630062548143005,
+     "threshold": -6.094,
+     "espeak_soft": false,
+     "old_judge_flags": true
+    }
+   ]
+  }
+ },
+ "rows": [
+  {
+   "word": "tunika",
+   "ci": 0,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -5.605264014785897
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 0,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -4.857748386632137
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 0,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -5.5635071344069225
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 0,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -5.302982741152643
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 0,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -5.691998166495756
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 0,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -4.738518358069612
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 0,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -5.234376380474151
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 0,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -5.81167821758674
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 0,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -5.409807377324531
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 0,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -5.792273867907673
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 1,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -5.2739714730310645
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 1,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -6.153847650803151
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 1,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -4.376707055848845
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 1,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -5.700771149285465
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 1,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -5.123186088304859
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 1,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -5.901795195064013
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 1,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -5.536480829884827
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 1,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -5.122038191805689
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 1,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -5.315368376672907
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 1,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -3.888635879006557
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 2,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -2.753372421572683
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 2,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -2.5003259033177656
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 2,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -2.3652602395478777
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 2,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -2.963480987789163
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 2,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -2.929293261419348
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 2,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -3.2171151229749277
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 2,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -2.9708838544307046
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 2,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -4.1632072720635005
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 2,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -2.916189689621614
+   ]
+  },
+  {
+   "word": "tunika",
+   "ci": 2,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -3.6270050470146113
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 0,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -3.8866460394299907
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 0,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -5.3636871570021825
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 0,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -4.7340268278726825
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 0,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -5.911067499065302
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 0,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -5.097916997413174
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 0,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -5.6412277734351886
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 0,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -4.7072795513189085
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 0,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -6.379222511810372
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 0,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -5.840942882230813
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 1,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -4.274773552531018
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 0,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -5.2827945382366455
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 1,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -4.406102927345586
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 1,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -5.367960769502069
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 1,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -5.079167009857789
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 1,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -4.777259198431118
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 1,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -5.390484730269531
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 1,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -4.76678000958459
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 1,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -4.291641486372139
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 1,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -4.884739631235693
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 1,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -5.549257398320481
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 2,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -4.276003831877006
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 2,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -1.5696696828044274
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 2,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -3.2711079398484166
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 2,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -2.3153018930792797
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 2,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -3.850734003142467
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 2,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -0.7677937549448295
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 2,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -3.0917366776134934
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 2,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -3.2684563377690132
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 2,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -2.8792290531512297
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 0,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -8.357804030689183,
+    -5.734411638085451
+   ]
+  },
+  {
+   "word": "tunike",
+   "ci": 2,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -4.049029201867217
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 0,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -7.666375243235377,
+    -6.563632253075127
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 0,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -7.498692036634127,
+    -5.553209961684676
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 0,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -7.366101547918756,
+    -5.674140560200264
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 0,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -7.620779355047512,
+    -5.83829494721704
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 0,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -7.319983417270443,
+    -7.587594148271972
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 0,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -7.5686470519561375,
+    -5.840427087181183
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 0,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -7.201900870343772,
+    -6.200230452796344
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 0,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -6.609055293755567,
+    -5.62998056043298
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 0,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -7.117010639668795,
+    -5.820863948955637
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 1,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -7.557250259873463,
+    -5.147810325990985
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 1,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -7.487461170877609,
+    -5.037378556437108
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 1,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -6.823618389704988,
+    -4.787803892831768
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 1,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -6.886530889030329,
+    -5.498386307921592
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 1,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -8.041505606024847,
+    -5.590831237466599
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 1,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -7.098964426625871,
+    -5.649887395411252
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 1,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -6.804248913708861,
+    -5.460943142647217
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 1,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -7.856142189469207,
+    -5.573071428054359
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 1,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -7.283654803071556,
+    -6.684143383736295
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 2,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -5.639847279701234,
+    -4.60319243453927
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 1,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -7.52636810767596,
+    -6.151907201782137
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 2,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -6.129591175766041,
+    -4.905444317224752
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 2,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -5.814771768901705,
+    -4.751196349685863
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 2,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -5.61594853651842,
+    -5.418514872181799
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 2,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -5.944701713442258,
+    -3.8589175700623457
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 2,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -6.6035108083045095,
+    -3.8807949096994
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 2,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -7.250371864653371,
+    -4.665226604073258
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 2,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -6.596852005132195,
+    -4.048845044373412
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 2,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -6.753306259828086,
+    -4.223672815141761
+   ]
+  },
+  {
+   "word": "vtedy",
+   "ci": 2,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -5.819782908692272,
+    -4.592871342442422
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 0,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -2.9020388655774934
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 0,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -0.26028145842989403
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 0,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -1.2555026170423034
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 0,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -0.025616226453688995
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 0,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -1.6144211985662515
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 0,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -3.879834897718773
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 0,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -2.842271767628173
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 0,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -3.2250552682307614
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 0,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -0.8677321495168027
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 0,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -2.8915913112589084
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 1,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -0.478842770291914
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 1,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -2.1136229490118446
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 1,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -1.668967499001404
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 1,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -4.878336756866354
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 1,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -1.056273394139847
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 1,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -4.320349963733918
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 1,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -1.8101476610240415
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 1,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -4.516854748002011
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 1,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -4.289227010138706
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 1,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -3.089980735051892
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 2,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    0.5078420825405345
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 2,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    1.505519722849506
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 2,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -0.027906862081191974
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 2,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    0.1743031227228009
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 2,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    1.3195349393553784
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 2,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -3.0479955636029743
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 2,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -2.010992958780463
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 2,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -1.502879111137723
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 2,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -1.0983224907585374
+   ]
+  },
+  {
+   "word": "beštie",
+   "ci": 2,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -2.500843129715431
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 0,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -7.839900676087815
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 0,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -7.159969837864363
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 0,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -6.597021103325485
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 0,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -5.746446299182217
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 0,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -7.503670797823151
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 0,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -6.884196326053935
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 0,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -7.363901869049592
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 0,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -7.592548554634078
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 0,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -7.745563299007333
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 0,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -7.462598484231993
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 1,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -6.592232605902424
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 1,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -6.972369464190695
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 1,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -6.900410093457552
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 1,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -6.635849136376473
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 1,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -6.479024436411883
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 1,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -7.220462451167961
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 1,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -7.376193856849373
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 1,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -6.640856485851128
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 1,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -7.067938503570009
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 2,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -5.902629145204042
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 1,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -7.073757548482888
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 2,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -5.540572000124948
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 2,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -4.822080079486408
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 2,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -5.043117223947062
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 2,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -5.090704234577881
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 2,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -6.357119817564765
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 2,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -5.075285287616724
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 2,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -5.92071666149927
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 2,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -5.676672635858072
+   ]
+  },
+  {
+   "word": "teurg",
+   "ci": 2,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -6.083417219180717
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 0,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -0.7907589125022039,
+    1.1912558943768463
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 0,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -1.25349311641809,
+    0.8802501608589228
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 0,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    0.32927962061277505,
+    0.7575154767826948
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 0,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -1.004269481401579,
+    0.17746735113307643
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 0,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    0.09234622807130144,
+    0.9116300614580446
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 0,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    0.6695095185801101,
+    -0.6581333365995139
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 0,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    0.22615815397106154,
+    -0.07255448861681657
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 0,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    0.06966518114403186,
+    -0.2587578515620592
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 0,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -0.06299824002576493,
+    -0.9384871324200486
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 0,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -0.7878046170928616,
+    -0.4217216549799918
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 1,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    1.060506418699461,
+    -0.23265756541453442
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 1,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -0.37343725196645394,
+    -1.3552840044159886
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 1,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    1.0148248767280172,
+    0.3610953944132582
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 1,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -0.4883076328111322,
+    0.21266073897390214
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 1,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    1.0817466957637265,
+    0.9023919920991474
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 1,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -0.26198566226619846,
+    0.4838690000868269
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 1,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -0.5017356647427533,
+    -0.6375170038913254
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 1,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -0.39797202662955655,
+    0.7125310798925533
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 1,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -0.3145857358667783,
+    -0.39524617845089693
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 1,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -0.7690978227123892,
+    -0.10777137626385525
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 2,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    1.517355654573425,
+    1.2087009571155036
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 2,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    2.028081610294201,
+    1.4274344121450504
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 2,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    1.433657221188298,
+    2.0583095119101955
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 2,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    1.6792220569128418,
+    0.9206698931978714
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 2,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    1.954871345022017,
+    2.160046848254847
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 2,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    0.38228593363923125,
+    0.49587087872906466
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 2,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    1.7429805518159078,
+    1.0430745675075919
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 2,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    1.6217329334153305,
+    1.067992027164955
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 2,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    1.2273839128618071,
+    0.5261051427268697
+   ]
+  },
+  {
+   "word": "podíde",
+   "ci": 2,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    1.5857256607776122,
+    1.0974097406062135
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 0,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -0.2523650856567947,
+    -7.092789833029416
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 0,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    0.30817238936728586,
+    -6.689327080108942
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 0,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    0.5600634224633012,
+    -6.595759433650711
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 0,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    0.3657554593328314,
+    -6.649258409143869
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 0,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    0.9961079994602837,
+    -6.8218762743374946
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 0,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    0.022472975286962793,
+    -7.0239890762645665
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 0,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    0.7867387286413532,
+    -6.604060038882075
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 0,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    0.5613372288044616,
+    -6.814742455735015
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 0,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    0.24934936977639666,
+    -7.025306433770208
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 0,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    1.1240463360511868,
+    -6.106621361758901
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 1,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -1.6266696550845872,
+    -5.945146467853881
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 1,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -1.9178954448548602,
+    -6.724778164881357
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 1,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    0.0752535840015014,
+    -6.052116082980451
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 1,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    0.002645352498031883,
+    -6.868017655103284
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 1,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    0.18072637391942692,
+    -5.9799494822296175
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 1,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    0.2006183708852305,
+    -7.4304906045523715
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 1,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    0.3771330756055953,
+    -5.820324649245336
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 1,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -0.5119608154549411,
+    -6.971674699329522
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 1,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -0.20871724984875328,
+    -6.593561083799507
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 1,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    0.762170410642419,
+    -6.133575931103707
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 2,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    1.0342660217437043,
+    -5.643692829853794
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 2,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    1.2979356473076145,
+    -4.799564143220795
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 2,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -0.021698644159108937,
+    -5.964257732406036
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 2,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    0.8273059272049466,
+    -5.411757123267307
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 2,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -1.128048478392632,
+    -5.879561021305097
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 2,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    0.3993208767412746,
+    -5.090249336420737
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 2,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -0.05026020431649769,
+    -5.908631776955531
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 2,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    0.92503818120408,
+    -5.646528474203798
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 2,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -0.049706456573726854,
+    -5.837652194670248
+   ]
+  },
+  {
+   "word": "odvtedy",
+   "ci": 2,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    0.6431260084736969,
+    -5.51723354862408
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 0,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -7.459868266050929
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 0,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -7.406138141789798
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 0,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -6.873243292556472
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 0,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -6.489392712142141
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 0,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -7.179577440431231
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 0,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -6.122058566062332
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 0,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -7.53054402178001
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 0,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -6.821303152898581
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 0,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -7.321015077545255
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 0,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -6.827480038876029
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 1,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -7.510394268658297
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 1,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -6.463012818202483
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 1,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -7.16250831779827
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 1,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -6.2834058274399
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 1,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -7.337472712543116
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 1,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -7.4627190190468955
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 1,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -7.125662515274097
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 1,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -6.826306721886542
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 1,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -6.9879766154427045
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 1,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -6.365449793684553
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 2,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -5.7118976853741525
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 2,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -6.982364479439237
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 2,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -6.121191283637806
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 2,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -5.03804036493424
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 2,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -7.025139206255531
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 2,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -5.733813503519823
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 2,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -5.745220914868613
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 2,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -6.792116282729793
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 2,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -5.866138096357343
+   ]
+  },
+  {
+   "word": "tunela",
+   "ci": 2,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -5.709745843592593
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 0,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -4.390364813240861
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 0,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -4.407954080620639
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 0,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -2.997203550229978
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 0,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -4.29303544485926
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 0,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -3.7946846677920654
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 0,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -7.3299569549668355
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 0,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -4.288349857718044
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 0,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -5.3328892855606185
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 0,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -4.655840829994567
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 0,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -4.737505324050067
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 1,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -3.6020613881745547
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 1,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -4.313691257358995
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 1,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -3.7034666446946147
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 1,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -3.7634771316616877
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 1,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -3.118137440284123
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 1,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -4.145601414820323
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 1,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -4.679640474569519
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 1,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -5.6673771694543085
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 1,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -4.349259457001029
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 1,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -4.424077992682189
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 2,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -3.971306016284247
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 2,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -1.929292005228156
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 2,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -2.058462088837876
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 2,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -1.7044492563509337
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 2,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -3.1613431690835085
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 2,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -2.6816400060026933
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 2,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -3.1921356854413645
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 2,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -3.2774165173782492
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 2,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -3.5599567226511475
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 0,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -6.737189205133584
+   ]
+  },
+  {
+   "word": "paniky",
+   "ci": 2,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -3.884703504652961
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 0,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -6.901307430683438
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 0,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -7.127899316028467
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 0,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -8.007706255612645
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 0,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -6.457217461557436
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 0,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -6.565024899288112
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 0,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -5.704233375164343
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 0,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -6.498228210317723
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 0,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -6.988029981534089
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 0,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -5.404096595805299
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 1,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -7.757626403704814
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 1,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -7.6231182264971125
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 1,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -7.502496650561243
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 1,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -6.542329344576364
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 1,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -7.307993020662369
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 1,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -6.994278246140745
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 1,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -7.75704805444685
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 1,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -7.284982884847288
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 1,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -7.39950452006725
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 1,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -7.644472606239692
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 2,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -6.657119953217592
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 2,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -5.8210406979255325
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 2,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -5.764324492738176
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 2,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -5.604614616482829
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 2,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -6.854153243128
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 2,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -5.602355986716459
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 2,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -6.673784970480703
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 2,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -5.658825621166178
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 2,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -6.191593152213931
+   ]
+  },
+  {
+   "word": "tunel",
+   "ci": 2,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -6.0595327393457
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 0,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -4.816620640360602
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 0,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -4.51152850555655
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 0,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -4.656282305885341
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 0,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -4.360108447625075
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 0,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -4.75409042885981
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 0,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -3.9715792325943067
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 0,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -5.395747150442787
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 0,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -4.421857161671156
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 0,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -5.337838979786568
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 1,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -4.298185147443711
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 0,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -4.921773521346218
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 1,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -3.858625420603069
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 1,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -3.914335518355811
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 1,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -5.696652306649121
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 1,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -3.50438666672464
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 1,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -3.3522316763452054
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 1,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -4.032826544991305
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 1,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -4.60940634478311
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 1,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -4.2428062529659645
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 2,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -3.3892160877695225
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 1,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -5.054210976373831
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 2,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -4.2130875489119735
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 2,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -2.817181169765176
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 2,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -4.0174813651836345
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 2,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -3.580151638407923
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 2,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -2.893476896832441
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 2,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -2.6187187000277845
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 2,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -4.406223154948179
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 2,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -3.5355703087842585
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 0,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -7.434909174758719
+   ]
+  },
+  {
+   "word": "panike",
+   "ci": 2,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -3.1699199128619924
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 0,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -7.573043173426623
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 0,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -7.397398162171864
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 0,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -7.533922130222177
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 0,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -8.220820121333627
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 0,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -8.169049318043268
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 0,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -7.960178138841819
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 0,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -8.006565243878503
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 0,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -7.915024760894465
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 0,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -7.997737171684697
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 1,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -7.947869395659783
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 1,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -7.581219483443373
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 1,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -7.537245493926758
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 1,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -7.201843653118868
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 1,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -7.501075736751432
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 1,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -7.477499349841594
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 1,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -7.892553020822344
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 1,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -7.331598339810952
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 1,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -7.682549012697219
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 1,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -7.415972240751898
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 2,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -7.587895442996789
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 2,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -7.393386344341902
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 2,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -7.579615426778819
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 2,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -7.198901863705101
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 2,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -7.394285112508552
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 2,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -7.371276629920885
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 2,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -7.582400627457677
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 2,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -7.376703195522111
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 2,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -7.62802306589267
+   ]
+  },
+  {
+   "word": "kredencov",
+   "ci": 2,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -7.697487518275302
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 0,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -5.001486279911511,
+    2.2182800988105456
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 0,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -4.654324850858039,
+    3.366581883429099
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 0,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -5.015699562620561,
+    1.9453102457602967
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 0,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -4.611297157282628,
+    2.8783351853019354
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 0,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -5.201228545367872,
+    2.811233840939238
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 0,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -5.8616541431868825,
+    2.1800746257023214
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 0,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -6.173608633364022,
+    0.24404631817222366
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 0,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -5.597070756491693,
+    1.9290834402568038
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 0,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -5.205514440964649,
+    -0.5369448159283223
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 0,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -6.027244260471683,
+    2.8376246357474884
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 1,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -4.388177851365626,
+    1.7003759942474161
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 1,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -4.20133785263268,
+    2.898040227303003
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 1,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -4.542090559915383,
+    1.983305435017897
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 1,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -4.4983301849275215,
+    2.1961167240878083
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 1,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -4.317747051194424,
+    2.194582842728366
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 1,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -4.437598126449483,
+    1.0447268236990546
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 1,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -2.8952646276022485,
+    0.46488118327380334
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 1,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -5.274410219062869,
+    1.7639517348249356
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 1,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -3.968583998261561,
+    1.102632294135546
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 1,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -4.2566024757272665,
+    2.691363315847944
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 2,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -4.417150240964201,
+    3.4599170602877685
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 2,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -6.6982276216609264,
+    2.4072881158870025
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 2,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -5.600949134178677,
+    2.6453260579155184
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 2,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -4.465515364393774,
+    3.1122958139433727
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 2,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -4.2365576652847,
+    2.989949873571348
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 2,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -5.615173239883095,
+    1.0226455503166285
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 2,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -3.7379826587744063,
+    3.383916803182391
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 2,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -5.714231107394507,
+    0.9227907815633074
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 2,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -5.156507401727275,
+    3.569190638670065
+   ]
+  },
+  {
+   "word": "diaľnicu",
+   "ci": 2,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -5.223914050866842,
+    1.7041674720127205
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 0,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -7.217448411462522
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 0,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -8.683891309656417
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 0,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -6.852461737642155
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 0,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -7.323592469556962
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 0,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -7.332015220235904
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 0,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -7.0227002316008615
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 0,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -6.9742024574459105
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 0,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -6.9259486724718595
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 0,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -9.719499977396511
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 0,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -7.006358045790602
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 1,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -6.640181262314414
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 1,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -7.368939573082423
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 1,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -8.067760257212555
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 1,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -7.139179522377733
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 1,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -6.690570950172475
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 1,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -6.906688947819539
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 1,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -7.158736591083866
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 1,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -9.118427542726632
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 1,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -7.080811468629754
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 1,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -5.695467102689198
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 2,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -6.1165238171787735
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 2,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -5.126043942704012
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 2,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -4.903855868627453
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 2,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -5.448980499048009
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 2,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -5.934046817884827
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 2,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -5.692613919979673
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 2,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -7.724357848297512
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 2,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -3.786085390883624
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 2,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -5.461118063394748
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 0,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    2.5700419937263064
+   ]
+  },
+  {
+   "word": "nekropoly",
+   "ci": 2,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -4.665816563292669
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 0,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    2.4302887955141834
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 0,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    3.296973982861225
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 0,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    2.4899488598085
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 0,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    3.0018306953450704
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 0,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    3.691753830452363
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 0,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    2.909569930330388
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 0,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    3.4825646113392104
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 0,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    3.100390802276385
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 0,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    3.6856515210452887
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 1,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    1.2706674643742986
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 1,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    2.3932458910163845
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 1,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    2.4605747642379967
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 1,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    1.3508375541072901
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 1,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    1.6692054291453076
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 1,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    2.48154451282279
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 1,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    4.064869571612411
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 1,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    3.5764960304451936
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 1,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    3.732247121712156
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 1,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    3.2964246182727557
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 2,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    3.2595541471244474
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 2,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    3.189400677842819
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 2,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    3.5811914979374
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 2,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    3.7591783573095157
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 2,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    3.1661451367506857
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 2,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    4.383571172152166
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 2,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    3.4284487672433954
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 2,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    4.436156250334097
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 2,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    3.698360747478894
+   ]
+  },
+  {
+   "word": "zvláštne",
+   "ci": 2,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    3.8447857100214193
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 0,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -5.570968936299362
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 0,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -5.1844579038966145
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 0,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -5.719964715044174
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 0,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -4.234259217702686
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 0,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -3.8763471441242245
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 0,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -5.1682080547687725
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 0,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -5.230004801754905
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 0,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -3.2878072947498467
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 0,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -4.18381207015025
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 1,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -5.505014844777847
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 0,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -4.263833578185299
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 1,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -5.554252196952589
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 1,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -5.385015276124598
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 1,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -4.038419023394614
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 1,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -5.087594313861949
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 1,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -5.408522678373679
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 1,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -5.610688603669455
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 1,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -5.630589273737698
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 1,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -5.023721446298239
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 1,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -5.368020032927099
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 2,
+   "voice": "F1",
+   "take": 0,
+   "margins": [
+    -4.978492966795322
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 2,
+   "voice": "F1",
+   "take": 1,
+   "margins": [
+    -4.6604063551290835
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 2,
+   "voice": "F1",
+   "take": 2,
+   "margins": [
+    -2.505904860707016
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 2,
+   "voice": "F1",
+   "take": 3,
+   "margins": [
+    -4.716504984592966
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 2,
+   "voice": "F1",
+   "take": 4,
+   "margins": [
+    -1.390863227611554
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 2,
+   "voice": "M1",
+   "take": 0,
+   "margins": [
+    -4.911295960853515
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 2,
+   "voice": "M1",
+   "take": 1,
+   "margins": [
+    -5.458119757613517
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 2,
+   "voice": "M1",
+   "take": 2,
+   "margins": [
+    -4.209021452870431
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 2,
+   "voice": "M1",
+   "take": 3,
+   "margins": [
+    -3.5282059555976275
+   ]
+  },
+  {
+   "word": "audienciu",
+   "ci": 2,
+   "voice": "M1",
+   "take": 4,
+   "margins": [
+    -3.2115595157252415
+   ]
+  }
+ ]
+}

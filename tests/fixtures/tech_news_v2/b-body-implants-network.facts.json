@@ -1,0 +1,79 @@
+{
+ "url": "https://arstechnica.com/science/2026/09/scientists-built-implants-that-talk-to-each-other-through-body-tissue/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Georgia Tech built a network sending signals through body tissue instead of radio antennas",
+   "any": [
+    "networking system that sends signals through body tissue instead of antennas"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Radio waves travel poorly through the body and Bluetooth drains implant batteries",
+   "any": [
+    "radio waves don.t travel well through the body",
+    "cut an implant.s battery life"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "SWANS mimics the nervous system using ionic conduction",
+   "any": [
+    "relies on ionic conduction just like neurons",
+    "our system mimics that"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Wearable hub drives a microneedle patch that delivers pulses to injectable implants",
+   "any": [
+    "patch of stainless-steel microneedles"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Only the targeted implant reacts, via voltage and pulse-length thresholds",
+   "any": [
+    "only the right one\\(s\\) react"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Passive-component implants draw almost no power while listening",
+   "any": [
+    "draw almost no power while listening"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Tested in chicken breasts, pork belly and living rats",
+   "any": [
+    "chicken breasts, skin-on, bone-in pork bellies, and living rats"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Limitation: can't send much data and untested in humans",
+   "any": [
+    "can.t send much data"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

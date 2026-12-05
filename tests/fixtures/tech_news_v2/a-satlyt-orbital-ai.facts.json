@@ -1,0 +1,78 @@
+{
+ "url": "https://techcrunch.com/2026/10/01/satlyt-founded-by-a-former-google-and-spacex-product-manager-raises-8m-to-run-ai-on-satellites/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Satlyt raises seed to build software running AI on satellites",
+   "any": [
+    "build software for satellites",
+    "software to operate AI models on satellites"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Satlyt will not build spacecraft; pitches itself as the Android of orbital compute",
+   "any": [
+    "build Android as a horizontally integrated, open ecosystem"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f3",
+   "desc": "Founder's pitch rejected at SpaceX and Google",
+   "any": [
+    "I tried to pitch this internally"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Gemma model onboard a Momentus spacecraft cut error transmissions",
+   "any": [
+    "Gemma AI model onboard a spacecraft"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Launch on SpaceX rocket alongside Google's Project Suncatcher prototype",
+   "any": [
+    "Project Suncatcher"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f6",
+   "desc": "Mission carries NASA test and TakeMe2Space hardware",
+   "any": [
+    "TakeMe2Space, an Indian startup"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Next goal: shared computing cloud spanning two satellites",
+   "any": [
+    "shared computing system"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Investor says Satlyt does not depend on space data centers",
+   "any": [
+    "We don.t need data centers in space for Rama"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

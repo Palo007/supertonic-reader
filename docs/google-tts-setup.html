@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Voices Setup</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--fg:#16181d;--muted:#6b7280;--line:#e3e6ea;--accent:#3b5bfd;--good:#15803d;--bad:#b91c1c;--warn-bg:#fdf3e3;--warn-line:#edc689;--ok-bg:#e8f5ec;--ok-line:#9fd3b0}
+@media (prefers-color-scheme:dark){:root{--bg:#101216;--card:#181b21;--fg:#e8eaee;--muted:#9aa1ad;--line:#2a2f39;--accent:#6b83ff;--good:#4ade80;--bad:#f87171;--warn-bg:#2a2210;--warn-line:#574620;--ok-bg:#10261a;--ok-line:#24553a}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 system-ui,Segoe UI,sans-serif}
+main{max-width:920px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:26px;margin:0 0 4px}
+h2{font-size:20px;margin:38px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px}
+h3{font-size:16px;margin:22px 0 6px}
+.meta{color:var(--muted);margin-bottom:18px}
+.note{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:8px;padding:10px 14px;margin:10px 0}
+.box{background:var(--ok-bg);border:1px solid var(--ok-line);border-radius:8px;padding:10px 14px;margin:10px 0}
+table{width:100%;border-collapse:collapse;background:var(--card);margin:8px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--bg)}
+.wrap{overflow-x:auto}
+code,pre{background:var(--line);border-radius:4px;font-size:13px}
+code{padding:0 4px;overflow-wrap:anywhere}
+pre{padding:8px 10px;overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+ol li,ul li{margin:4px 0}
+</style>
+</head>
+<body><main>
+
+<h1>Google Voices Setup</h1>
+<div class="meta">How to use Google's voices in this app, and stay free · for people first, with a full section for an AI helper at the end · updated 2026-10-23</div>
+
+<div class="box"><strong>What you get.</strong> Google has very good voices, also in Slovak. Each month, Google gives you a large number of characters free. A novel is about 500,000 characters. This app counts every character, and it stops before you reach the free limit. So you do not pay.</div>
+
+<div class="note"><strong>Important.</strong> Google asks for a payment card, even for free use. Google itself cannot set a hard limit on your bill. This setup adds 3 locks that keep you inside the free amount. See <a href="#locks">The 3 locks</a>.</div>
+
+<h2>Before you start</h2>
+<ul>
+<li>A Windows PC with this app on it.</li>
+<li>A Google account that has a <strong>billing account</strong>. A billing account is your payment card, stored at Google. If you do not have one, step 3 tells you how to make one.</li>
+<li>About 20 minutes.</li>
+</ul>
+<p>You type commands in <strong>PowerShell</strong>. To open it: press the <strong>Windows key</strong>, type <code>powershell</code>, and press <strong>Enter</strong>. To run a command, copy it, right-click in the PowerShell window to paste it, then press <strong>Enter</strong>.</p>
+
+<h2>Step 1 — Install the Google tool</h2>
+<p>The tool is called <strong>gcloud</strong>. Paste this into PowerShell:</p>
+<pre>winget install --id Google.CloudSDK -e</pre>
+<p>If Windows asks "Do you want to allow this app to make changes?", click <strong>Yes</strong>. When it says "Successfully installed", <strong>close PowerShell and open it again</strong>. A new window is needed, or it will not find gcloud.</p>
+<p>Check it: <code>gcloud --version</code> must show a version number.</p>
+
+<h2>Step 2 — Sign in to Google</h2>
+<pre>gcloud auth login</pre>
+<ol>
+<li>Your browser opens.</li>
+<li>Pick the Google account that has the billing account. If you see the wrong account, click <strong>Use another account</strong>.</li>
+<li>Click <strong>Allow</strong>.</li>
+<li>Go back to PowerShell. It says "You are now logged in as ...".</li>
+</ol>
+
+<h2>Step 3 — Find your billing account ID</h2>
+<pre>gcloud billing accounts list</pre>
+<p>You see a table like this:</p>
+<pre>ACCOUNT_ID            NAME                OPEN  CURRENCY_CODE
+0X0X0X-0X0X0X-0X0X0X  My Billing Account  True  EUR</pre>
+<p>Write down the <strong>ACCOUNT_ID</strong> and the <strong>CURRENCY_CODE</strong>. <code>OPEN</code> must say <code>True</code>.</p>
+<p><strong>It says "Listed 0 items"?</strong> Then this Google account has no billing account. Do one of these:</p>
+<ul>
+<li>Your card is on a different Google account: do step 2 again with that account.</li>
+<li>You have no billing account at all: open <a href="https://console.cloud.google.com/billing">console.cloud.google.com/billing</a>, click <strong>Create account</strong>, and type your card details. Then do this step again.</li>
+</ul>
+
+<h2>Step 4 — Pick a project name</h2>
+<p>A <strong>project</strong> is a box in Google Cloud. The app gets a new, empty box of its own, so the locks cannot break anything else you have.</p>
+<ul>
+<li>Pick a name like <code>tts-free-</code> plus 6 numbers, for example <code>tts-free-482913</code>.</li>
+<li>Use small letters, numbers and <code>-</code> only, 6 to 30 characters.</li>
+<li>The name must be new in all of Google. If it is taken, the next step says so. Then pick other numbers.</li>
+</ul>
+
+<div class="box"><strong>Your 3 values.</strong> In the next steps, replace these placeholders with your own values:
+<div class="wrap"><table>
+<tr><th>Placeholder</th><th>Your value</th><th>From</th></tr>
+<tr><td><code>tts-free-482913</code></td><td>your project name</td><td>step 4</td></tr>
+<tr><td><code>0X0X0X-0X0X0X-0X0X0X</code></td><td>your ACCOUNT_ID</td><td>step 3</td></tr>
+<tr><td><code>EUR</code></td><td>your CURRENCY_CODE</td><td>step 3</td></tr>
+</table></div></div>
+
+<h2>Step 5 — Run the setup (test mode)</h2>
+<p>This one command does all the Google work. It takes about 5 minutes.</p>
+<pre>powershell -ExecutionPolicy Bypass -File "C:\Backup\Tools\TTS\tools\google-billing-killswitch\setup.ps1" -ProjectId tts-free-482913 -BillingAccount 0X0X0X-0X0X0X-0X0X0X -Currency EUR -DryRun</pre>
+<p>What it does:</p>
+<ol>
+<li>It makes the project and connects it to your billing account.</li>
+<li>It turns on Text-to-Speech, and the services the kill switch needs.</li>
+<li>It makes a <strong>key</strong> that can only use Text-to-Speech. The key is like a password for the app.</li>
+<li>It makes a budget of 1 (in your currency). The budget only reports the cost. It does not limit it.</li>
+<li>It uploads the <strong>kill switch</strong> in test mode. The kill switch is a small program at Google that turns off billing.</li>
+</ol>
+<p>At the end it shows <strong>"Done. Your key:"</strong> and a line that starts with <code>AIza</code>. That line is your key. Keep it secret. You need it in step 8.</p>
+<div class="note"><strong>If it stops with an error:</strong> do not run it again from the start. It would make a second key and a second budget. Look up the error in <a href="#trouble">If something goes wrong</a>.</div>
+
+<h2>Step 6 — Test the kill switch</h2>
+<p>This sends a fake cost of 5. In test mode, the kill switch only writes a line. It does not turn anything off.</p>
+<pre>powershell -ExecutionPolicy Bypass -File "C:\Backup\Tools\TTS\tools\google-billing-killswitch\setup.ps1" -ProjectId tts-free-482913 -Test</pre>
+<p>Wait about 40 seconds. You must see this line:</p>
+<pre>DRY_RUN: would remove billing from tts-free-482913</pre>
+<p>Do not see it? Run the same command again. Google can be slow the first time.</p>
+
+<h2>Step 7 — Arm the kill switch</h2>
+<p>Now the kill switch does it for real. It turns off billing at the first cent of cost.</p>
+<pre>powershell -ExecutionPolicy Bypass -File "C:\Backup\Tools\TTS\tools\google-billing-killswitch\setup.ps1" -ProjectId tts-free-482913 -Arm</pre>
+<p>It ends with <strong>"Kill switch armed."</strong> After this, the <code>-Test</code> command refuses to run, so a test can never turn off your billing.</p>
+
+<h2>Step 8 — Put the key in the app</h2>
+<ol>
+<li>Start the app. If it was open, close it and start it again.</li>
+<li>Click <strong>⚙ Settings</strong>.</li>
+<li>In the list on the left, click <strong>AI providers</strong>.</li>
+<li>Find <strong>Google Cloud TTS key</strong>. Paste your key there. This is <em>not</em> the "Google key" field above it, which is for summaries.</li>
+<li>In the next row, <strong>Google voice languages</strong>, type <code>sk, en</code>. You can add other language codes, for example <code>de</code> or <code>cs</code>.</li>
+<li>Click <strong>Refresh voices</strong> in that row. This costs nothing.</li>
+<li>Under the button you see one bar for each voice type. The bars show how much you used this month.</li>
+<li>In the next row, <strong>Google Cloud project</strong>, type your project name from step 4, for example <code>tts-free-482913</code>. The two Google buttons use it.</li>
+</ol>
+<p>Lost the key? Get it again with these two commands. The first one shows a long name. Put that name into the second one.</p>
+<pre>gcloud services api-keys list --project=tts-free-482913 --format="value(name)"
+gcloud services api-keys get-key-string THE-NAME-FROM-ABOVE --format="value(keyString)"</pre>
+
+<h2>Step 9 — Use a Google voice</h2>
+<ol>
+<li>Open the <strong>Voice</strong> box.</li>
+<li>Pick a Google voice. Names look like <strong>Kore (chirp3-hd, sk-SK) — female</strong>. The part in brackets is the voice type and the language.</li>
+<li>Read text as usual.</li>
+</ol>
+<p>The app never picks a Google voice by itself. Only you can pick one. Do not see Google voices? Press <strong>Ctrl+F5</strong> to load the page again.</p>
+
+<h2>See how much you used</h2>
+<p><strong>In the app.</strong> There are two places:</p>
+<ul>
+<li>Under the <strong>Voice</strong> box. When you pick a Google voice, a line shows how much of that voice type you used this month, for example "Google chirp3-hd: 648 of 900,000 free characters used this month (0 %). 899,352 left."</li>
+<li>In <strong>⚙ Settings › AI providers</strong>, under <strong>Refresh voices</strong>. There is one bar for each voice type. A full bar means the app stops. The bar turns orange at 75 % and red when it is full.</li>
+</ul>
+<p>The numbers update every 30 seconds.</p>
+<p><strong>At Google.</strong> In the <strong>Google Cloud project</strong> row there are two buttons. They open Google's pages in your normal browser:</p>
+<ul>
+<li><strong>Google billing report ↗</strong> shows cost per item. The free characters show as a cost, with a credit of the same size, so the total stays 0. Google's report can be a day late.</li>
+<li><strong>Google API traffic ↗</strong> shows the number of requests and errors. It does not show characters.</li>
+</ul>
+<p>The app's own numbers are the ones that count for the stop. Google's numbers can be a little higher, because they also count tests in the Google Cloud website.</p>
+
+<h2>Which voice type to pick</h2>
+<div class="wrap"><table>
+<tr><th>Voice type</th><th>Sound</th><th>Free each month</th><th>The app stops at</th></tr>
+<tr><td><strong>chirp3-hd</strong></td><td>best, very natural</td><td>1,000,000 characters</td><td>900,000</td></tr>
+<tr><td>wavenet</td><td>good</td><td>1,000,000</td><td>900,000</td></tr>
+<tr><td>neural2</td><td>good</td><td>1,000,000</td><td>900,000</td></tr>
+<tr><td>standard</td><td>plainer</td><td>4,000,000</td><td>3,600,000</td></tr>
+</table></div>
+<ul>
+<li>Each type has its own free amount. Using chirp3-hd does not use up the standard amount.</li>
+<li>The month starts again on the 1st, US Pacific time. In Slovakia, that is 09:00 on the 1st.</li>
+<li>A sentence the app already read is saved on your PC. Reading it again costs nothing.</li>
+<li>Google also has Studio, Polyglot, Chirp HD and Gemini voices. They have no free amount, so the app does not show them.</li>
+</ul>
+
+<h2 id="locks">The 3 locks</h2>
+<div class="wrap"><table>
+<tr><th>Lock</th><th>What it does</th></tr>
+<tr><td><strong>1. The counter in the app</strong> (the main lock)</td><td>It counts the characters <em>before</em> it sends them. At 90 % of the free amount it refuses, and it sends nothing. A failed request still counts.</td></tr>
+<tr><td><strong>2. The restricted key</strong></td><td>The key can only make speech. It sits in a project that has nothing else in it.</td></tr>
+<tr><td><strong>3. The kill switch</strong> (the backup lock)</td><td>Google sends the project's cost to it several times a day. At a cost of 0.01, it turns off billing for the project. Google says these reports can come hours late. That is why this lock is only the backup.</td></tr>
+</table></div>
+<p><strong>What the locks cannot see.</strong> The counter only sees this app. These things use the same free amount, but the counter cannot see them:</p>
+<ul>
+<li>a test in the Google Cloud website,</li>
+<li>another program that uses the same key.</li>
+</ul>
+<p>So keep the key in this app only.</p>
+
+<h2 id="trouble">If something goes wrong</h2>
+<div class="wrap"><table>
+<tr><th>You see</th><th>Why</th><th>Do this</th></tr>
+<tr><td><code>gcloud</code> "is not recognized"</td><td>PowerShell was open before the install.</td><td>Close PowerShell and open it again. The setup script finds gcloud by itself.</td></tr>
+<tr><td>"running scripts is disabled on this system"</td><td>Windows blocks <code>.ps1</code> files by default.</td><td>Use the full <code>powershell -ExecutionPolicy Bypass -File ...</code> command from this guide.</td></tr>
+<tr><td>"Listed 0 items" in step 3</td><td>This Google account has no billing account.</td><td>See step 3.</td></tr>
+<tr><td>"The project ID you specified is already in use"</td><td>Someone else has this name.</td><td>Pick other numbers in step 4.</td></tr>
+<tr><td>"cannot be created ... due to an organization policy" (Pub/Sub topic)</td><td>A new project needs a few minutes to get ready. The script already avoids this.</td><td>Ask an AI helper to finish the steps that are left (see the next section).</td></tr>
+<tr><td>"SERVICE_DISABLED" or "requires a quota project" (budget)</td><td>The budget service did not know which project to charge. The script already avoids this.</td><td>Same as above.</td></tr>
+<tr><td>In the app: "free limit reached for 2026-10"</td><td>Lock 1 worked. Nothing was sent.</td><td>Wait for the next month, use another voice type, or use a local voice.</td></tr>
+<tr><td>In the app: "cloud_usage.json is damaged"</td><td>The counter cannot be trusted, so the app blocks Google.</td><td>Ask an AI helper to repair the file. Do not delete it. A deleted file starts the counter at 0 again.</td></tr>
+<tr><td>Google says "billing disabled" (HTTP 403)</td><td>Lock 3 worked. Something cost money, probably outside the app.</td><td>1. Open <strong>Billing › Reports</strong> in the Google Cloud website and look at what used it. 2. Make a new key. 3. Turn billing on again: <code>gcloud billing projects link tts-free-482913 --billing-account=0X0X0X-0X0X0X-0X0X0X</code></td></tr>
+</table></div>
+
+<h2>To remove it all</h2>
+<p>This deletes the project: the key, the budget topic and the kill switch. Google keeps it for 30 days, and then it is gone.</p>
+<pre>gcloud projects delete tts-free-482913</pre>
+<p>Then also delete the budget. Open <strong>Billing › Budgets &amp; alerts</strong> in the Google Cloud website, find <code>tts-killswitch-tts-free-482913</code>, and delete it. Remove the key from the app's Settings too.</p>
+
+<h2 id="ai">For an AI helper</h2>
+<p>Give this page to an AI assistant (for example Claude Code) that runs on this PC. This section has the facts it needs. Humans can skip it.</p>
+
+<h3>Files</h3>
+<div class="wrap"><table>
+<tr><th>Path</th><th>Role</th></tr>
+<tr><td><code>engines/google_tts.py</code></td><td><code>GoogleTTSEngine</code>: REST v1 <code>text:synthesize</code> and <code>voices</code> with an API key; lists only the free tiers.</td></tr>
+<tr><td><code>cloud_quota.py</code></td><td><code>MonthlyQuota</code>, <code>FREE_PER_MONTH</code> (chirp3-hd / wavenet / neural2 = 1,000,000; standard = 4,000,000), <code>DEFAULT_SHARE = 0.9</code>. <code>reserve(tier, chars)</code> runs before each request. Months are Pacific Time (<code>billing_months()</code>).</td></tr>
+<tr><td><code>cloud_usage.json</code> (repo root, git-ignored)</td><td>The counter. A corrupt file blocks all Google requests by design. Never reset or delete it to "fix" a block. Repair it from Billing › Reports if needed.</td></tr>
+<tr><td><code>google_voices.json</code> (git-ignored)</td><td>Cached voice list, filled by <strong>Refresh voices</strong>.</td></tr>
+<tr><td><code>clipboard.json</code> (git-ignored)</td><td>Settings store. Keys: <code>gcloud_tts_api_key</code>, <code>gcloud_tts_langs</code> (list, default <code>["sk","en"]</code>). Never commit it, it holds the key.</td></tr>
+<tr><td><code>app.py</code></td><td>Registers the engine (search <code>_google_tts</code>). <code>GET /api/google-tts/usage</code> returns <code>{month, tiers: {tier: {used, limit, free}}, voices, key_set, project}</code>. <code>POST /api/google-tts/console/{billing|traffic}</code> opens a fixed Console URL (<code>GOOGLE_CONSOLE_PAGES</code>) with <code>?project=</code> in the system browser via <code>webbrowser.open</code>, because the Neutralino window has no <code>os.open</code> in its allow list. <code>_gcloud_project_id()</code> validates the id.</td></tr>
+<tr><td><code>static/index.html</code></td><td>Settings rows in the registry group <code>id: "ai"</code>: <code>gttsKey</code>; <code>gttsLangs</code> + button <code>gttsRefresh</code>, note <code>gttsUsage</code>, view <code>paintGoogleQuota</code> (the meters); <code>gttsProject</code> (setting <code>gcloud_tts_project</code>) + buttons <code>gttsOpenBilling</code>, <code>gttsOpenTraffic</code>. Under the Voice box: <code>#gttsQuotaLine</code>, shown only for a <code>google:</code> voice. <code>showGoogleTtsUsage()</code> polls every 30 s. Notes are copied as plain text, so the meters must be a <code>view</code>, not HTML in the note.</td></tr>
+<tr><td><code>tools/google-billing-killswitch/setup.ps1</code></td><td>One-shot setup. Switches: <code>-DryRun</code> (first deploy logs only), <code>-Test</code> (publishes a fake cost; refuses unless the deployed <code>DRY_RUN</code> is <code>1</code>), <code>-Arm</code> (redeploys with <code>DRY_RUN=0</code> only).</td></tr>
+<tr><td><code>tools/google-billing-killswitch/main.py</code></td><td>Cloud Run function <code>stop_billing</code> (gen2, python312). Env: <code>TARGET_PROJECT</code>, <code>THRESHOLD</code> (0.01), <code>DRY_RUN</code>. Unlinks billing with <code>update_project_billing_info(billing_account_name="")</code>.</td></tr>
+</table></div>
+
+<h3>Google Cloud resources the setup makes</h3>
+<ul>
+<li>Project <code>&lt;id&gt;</code>, linked to the billing account. Region for everything: <code>europe-west1</code>.</li>
+<li>APIs: texttospeech, apikeys, pubsub, cloudfunctions, run, cloudbuild, eventarc, artifactregistry, billingbudgets, cloudbilling.</li>
+<li>API key <code>tts-app</code>, restricted with <code>--api-target=service=texttospeech.googleapis.com</code>.</li>
+<li>Pub/Sub topic <code>billing-killswitch</code>, with <code>--message-storage-policy-allowed-regions=europe-west1</code>.</li>
+<li>Budget <code>tts-killswitch-&lt;id&gt;</code>: amount 1.00 in the account currency, filtered to the project, threshold 1 %, posts to the topic.</li>
+<li>Function <code>tts-killswitch</code>, trigger topic <code>billing-killswitch</code>, runs as <code>&lt;project-number&gt;-compute@developer.gserviceaccount.com</code>.</li>
+<li>IAM: that service account has <code>roles/billing.projectManager</code> on the project only (can unlink, cannot link, no account access).</li>
+</ul>
+
+<h3>Known traps (all measured on 2026-10-23)</h3>
+<ul>
+<li><strong>Topic refused by "organization policy"</strong> on a new project with no organisation: create it with <code>--message-storage-policy-allowed-regions=europe-west1</code>. The script does this now.</li>
+<li><strong>Budget create fails with SERVICE_DISABLED / "requires a quota project"</strong>: add <code>--billing-project=&lt;id&gt;</code>. The script does this now.</li>
+<li><strong>setup.ps1 is not re-runnable.</strong> A second full run fails at "topic already exists" after it has already made a second API key. When a run fails part-way, run the remaining gcloud commands from the script by hand, in order, from the failed step on.</li>
+<li><strong>Quoting the fake-cost message.</strong> <code>gcloud</code> on Windows is <code>gcloud.cmd</code>. From PowerShell 5.1 and 7, the form that works is <code>'--message={\"costAmount\":5,\"budgetAmount\":1}'</code> (single quotes outside, <code>\"</code> inside). A double-quoted string breaks in 5.1.</li>
+<li><strong>Never send a fake cost to an armed function.</strong> It removes billing for real. Check first: <code>gcloud functions describe tts-killswitch --gen2 --region=europe-west1 --project=&lt;id&gt; --format="value(serviceConfig.environmentVariables.DRY_RUN)"</code> must print <code>1</code>.</li>
+<li>gcloud installs per user to <code>%LOCALAPPDATA%\Google\Cloud SDK\google-cloud-sdk\bin</code>. Shells started before the install lack it on PATH.</li>
+<li>Function deploy: pass <code>--quiet</code> when not interactive.</li>
+<li>A project <em>locked</em> to a billing account cannot have billing removed, so the kill switch cannot work there. A new project made by the script is not locked.</li>
+</ul>
+
+<h3>Check commands</h3>
+<pre>gcloud billing projects describe &lt;id&gt; --format="value(billingEnabled)"
+gcloud functions describe tts-killswitch --gen2 --region=europe-west1 --project=&lt;id&gt; --format="value(state,serviceConfig.environmentVariables.DRY_RUN)"
+gcloud functions logs read tts-killswitch --gen2 --region=europe-west1 --project=&lt;id&gt; --limit=20
+gcloud billing budgets list --billing-account=&lt;account&gt; --billing-project=&lt;id&gt;</pre>
+<p>Healthy, armed state: <code>billingEnabled = True</code>, function <code>ACTIVE</code> with <code>DRY_RUN = 0</code>, and one budget named <code>tts-killswitch-&lt;id&gt;</code>.</p>
+
+<h3>Rules for the helper</h3>
+<ul>
+<li>Do not print, log or commit the API key. Do not place it anywhere other than the app's settings.</li>
+<li>Ask the user before you create, link, arm or delete anything in Google Cloud. Those actions touch their bill.</li>
+<li>The user must sign in (<code>gcloud auth login</code>) and type card details themselves.</li>
+<li>Run <code>python -m pytest tests/test_google_tts.py -q</code> after code changes.</li>
+</ul>
+
+</main></body>
+</html>

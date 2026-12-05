@@ -1,0 +1,200 @@
+{
+ "word": "pneumatiku",
+ "sentence": null,
+ "date": "2026-11-17",
+ "stage": true,
+ "diagnosis": {
+  "verdict": "CANNOT_TELL",
+  "reason": "no-truth",
+  "stem": "pneumatik",
+  "lemmas": [
+   "pneumatika"
+  ],
+  "live_row": null,
+  "tracked": [
+   {
+    "class": "SOFT",
+    "letters": "neu",
+    "pos": "stem-internal",
+    "span": [
+     1,
+     4
+    ],
+    "verdict": "CANNOT_TELL",
+    "agreed": "hard"
+   }
+  ]
+ },
+ "lever_from": null,
+ "borrowed_from": null,
+ "lever_kinds": {},
+ "group": {
+  "stem": "pneumatik",
+  "lemmas": [
+   "pneumatika"
+  ],
+  "excluded_other_truth": 0,
+  "truncated": 8
+ },
+ "members": [
+  {
+   "member": "pneumatiku",
+   "kind": "reported",
+   "site": "SOFT:neu@stem-internal+SOFT:ti@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "pneumatiky",
+   "kind": "inflected",
+   "site": "SOFT:neu@stem-internal+SOFT:ti@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "pneumatika",
+   "kind": "inflected",
+   "site": "SOFT:neu@stem-internal+SOFT:ti@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "pneumatikách",
+   "kind": "inflected",
+   "site": "SOFT:neu@stem-internal+SOFT:ti@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "pneumatike",
+   "kind": "inflected",
+   "site": "SOFT:neu@stem-internal+SOFT:ti@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "pneumatikou",
+   "kind": "inflected",
+   "site": "SOFT:neu@stem-internal+SOFT:ti@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "pneumatikami",
+   "kind": "inflected",
+   "site": "SOFT:neu@stem-internal+SOFT:ti@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "pneumatik",
+   "kind": "inflected",
+   "site": "SOFT:neu@stem-internal+SOFT:ti@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "pneumatikám",
+   "kind": "inflected",
+   "site": "SOFT:neu@stem-internal+SOFT:ti@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "pneumatické",
+   "kind": "derived",
+   "site": "SOFT:neu@stem-internal+SOFT:ti@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "pneumatikovú",
+   "kind": "derived",
+   "site": "SOFT:neu@stem-internal+SOFT:ti@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "pneumatický",
+   "kind": "derived",
+   "site": "SOFT:neu@stem-internal+SOFT:ti@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "pneumatikový",
+   "kind": "derived",
+   "site": "SOFT:neu@stem-internal+SOFT:ti@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  }
+ ],
+ "counts": {
+  "no-truth": 13
+ }
+}

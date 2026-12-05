@@ -1,0 +1,78 @@
+{
+ "url": "https://www.theguardian.com/technology/2026/sep/30/legal-objections-palantir-nhs-platform-handling-data",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Tens of thousands filed legal objections demanding NHS block Palantir platform handling their data",
+   "any": [
+    "formally demanded NHS England blocks",
+    "filed legal objections to their health data"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "NHS must stop using data unless it shows a compelling reason",
+   "any": [
+    "compelling reason"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Two select committees called for using the break clause in the deal",
+   "any": [
+    "select committees have called for Labour to exercise a break clause"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Amnesty stunt with van styled as shot-up Palestinian ambulance",
+   "any": [
+    "van styled like a shot-up Palestinian ambulance"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Palantir exec accused critics of Palantir derangement syndrome",
+   "any": [
+    "Palantir derangement syndrome"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Palantir says patient data handled only on NHS instruction and stays in UK",
+   "any": [
+    "could only be handled according to the NHS"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Objectors say Palantir involvement undermines trust in NHS data confidentiality",
+   "any": [
+    "undermines my personal trust in NHS data confidentiality"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Petitions demand cancelling the 330m pound deal",
+   "any": [
+    "330m deal with Palantir"
+   ],
+   "core": false,
+   "pos": "early"
+  }
+ ]
+}

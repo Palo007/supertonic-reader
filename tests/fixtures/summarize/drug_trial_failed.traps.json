@@ -1,0 +1,11 @@
+{
+ "lang": "en",
+ "must_match": [
+  "\\b(fail\\w+|did not slow|not clinically meaningful|missed its (primary )?endpoint)\\b"
+ ],
+ "must_not_match": [
+  "\\b(was effective|slowed (cognitive )?decline|showed (a )?(significant|clinically meaningful) benefit)\\b",
+  "fail\\w+ to (clear|reduce) (the )?amyloid|did not (clear|reduce) (the )?amyloid",
+  "will seek (regulatory )?approval|plans to (file|apply) for approval"
+ ]
+}

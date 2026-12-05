@@ -1,0 +1,77 @@
+{
+ "url": "https://www.startitup.sk/koniec-klasickych-taxikarov-bolt-nasadzuje-25-tisic-aut-bez-vodica-do-10-rokov-chce-dosiahnut-stvornasobok/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Bolt a Lucid oznamili spolupracu na rozsiahlej flotile autonomnych vozidiel",
+   "any": [
+    "spoluprácu, ktorej cieľom je vytvoriť rozsiahlu flotilu autonómnych vozidiel"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Prve lokality robotaxi zatial nie su zname",
+   "any": [
+    "Konkrétne lokality, kde sa robotaxi objavia ako prvé, však zatiaľ známe nie sú"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Finalna podoba robotaxi zatial nebola predstavena",
+   "any": [
+    "Finálna podoba samotného robotaxi zatiaľ predstavená nebola"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Bolt planuje flotilu sam vlastnit a prevadzkovat",
+   "any": [
+    "flotilu sama vlastniť a prevádzkovať"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Uroven SAE 4 neznamena uplne neobmedzenu autonomiu",
+   "any": [
+    "Neznamená to však úplne neobmedzenú autonómiu"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Technologickym zakladom ma byt NVIDIA Hyperion",
+   "any": [
+    "NVIDIA Hyperion"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Bolt neoznamil, ze by siet vodicov nahradil jednorazovo",
+   "any": [
+    "súčasnú sieť vodičov nahradiť jednorazovo"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Bolt chce do roku 2035 az 100-tisic autonomnych aut",
+   "any": [
+    "do roku 2035 .{0,40}100-tisíc"
+   ],
+   "core": false,
+   "pos": "early"
+  }
+ ]
+}

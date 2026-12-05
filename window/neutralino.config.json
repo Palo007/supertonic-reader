@@ -1,0 +1,33 @@
+{
+  "applicationId": "tts.local",
+  "defaultMode": "window",
+  "url": "http://127.0.0.1:7860/",
+  "enableServer": true,
+  "enableNativeAPI": true,
+  "port": 0,
+  "tokenSecurity": "none",
+  "nativeAllowList": [
+    "app.*",
+    "window.*",
+    "events.*",
+    "os.setTray"
+  ],
+  "modes": {
+    "window": {
+      "title": "Supertonic TTS",
+      "width": 1100,
+      "height": 800,
+      "resizable": true,
+      "center": true,
+      "useSavedState": false,
+      "webviewArgs": "--single-process --disable-gpu",
+      "icon": "/icon.png",
+      "exitProcessOnClose": false,
+      "injectGlobals": true,
+      "injectClientLibrary": true
+    }
+  },
+  "cli": {
+    "clientLibrary": "/neutralino.js"
+  }
+}

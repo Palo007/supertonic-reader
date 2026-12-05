@@ -1,0 +1,80 @@
+{
+ "url": "https://zive.aktuality.sk/clanok/RLwFzyh/prve-skusenosti-s-iphonom-duo-8-detailov-ktore-pri-predstaveni-lahko-unikli/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Prvý skladací iPhone Duo",
+   "any": [
+    "iPhon\\w* Duo",
+    "skladac\\w* iPhone"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Priehyb displeja je viditeľný, ale takmer nehmatateľný",
+   "any": [
+    "priehyb",
+    "priehlbin"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Kamera pod displejom je viditeľná na tmavom obsahu",
+   "any": [
+    "pod displejom"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Split View: okná nemožno meniť",
+   "any": [
+    "Split View"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "StandBy funguje bez nabíjania",
+   "any": [
+    "StandBy"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Funkcia Smart Take",
+   "any": [
+    "Smart Take"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "USB 3 do 10 Gb/s a DisplayPort",
+   "any": [
+    "10\\s?Gb",
+    "USB\\s?3"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Video výstup až 4K HDR",
+   "any": [
+    "4K\\s?HDR"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

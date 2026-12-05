@@ -1,0 +1,16 @@
+{
+  "kokoro_verdict": {
+    "verdict": "SWAP",
+    "reason": "pred_dur + exact linear math (measured divisor 600, spread 0.0000, 10/10 EN+SK) + offline + SK token-native (vocab cov 1.00 via espeak-sk; no misaki in this stack, kokoro-onnx 0.6.1 is espeak-only) + create_timed join spans monotonic; plan's hypothesized 80 does NOT match this export's 25 ms duration grid - port must use 600",
+    "by": "todo-2",
+    "at": "2026-09-10"
+  },
+  "aligner_choice": {
+    "aligner": "mms-300m-1130-forced-aligner",
+    "model": "mms-300m-1130-forced-aligner-quantized.onnx",
+    "verdict": "GO",
+    "by": "todo-4",
+    "at": "2026-09-10",
+    "reason": "todo-3 default aligner implemented torch-free (aligner.py: ONNX CTC + Viterbi with inter-word blanks, _MIN_LETTER_HIT 0.3); frozen fixtures: EN 6/6 starts within 80 ms of energy onset (worst 24 ms), SK 8/10 (count/monotonic/inside asserted); backends _run_piper_aligner_backend (post-ffmpeg audio) and _run_supertonic_aligner_backend (trimmed audio) wired in app.py"
+  }
+}

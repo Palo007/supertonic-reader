@@ -1,0 +1,8 @@
+# The fetched pronunciation sources are checked against a sha256 recorded in
+# data/sources/SOURCES.json. Git's line-ending conversion would rewrite them on
+# checkout and every checksum would then be wrong on Windows, so these files
+# are handed through untouched.
+data/sources/* -text
+
+# Vendored bundles are pinned by byte size in tests; never convert their line endings.
+static/vendor/* -text

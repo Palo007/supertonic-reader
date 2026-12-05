@@ -1,0 +1,84 @@
+{
+ "url": "https://arstechnica.com/tech-policy/2026/09/trump-plan-to-combat-ai-risks-hinges-on-big-tech-pals-policing-themselves/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Two dozen tech firms voluntarily agreed to White House-recommended controls incl. independent safety audits",
+   "any": [
+    "two dozen|24 (tech )?(firms|companies)",
+    "voluntar"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Agreement is not legally binding; nothing new is legally required",
+   "any": [
+    "no legal weight|nothing new is legally|not.{0,20}legally|legally binding|carrying no legal",
+    "self.regulat|self.polic"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Trump called it almost like a constitution and morally binding",
+   "any": [
+    "constitution",
+    "morally binding"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Signers include Altman, Amodei, Musk, Huang, Zuckerberg and Pichai",
+   "any": [
+    "amodei|altman|zuckerberg|pichai"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Critics see a stunt before midterms; poll says seven in 10 voters want stricter AI guardrails",
+   "any": [
+    "seven in 10|7 in 10|70 ?%|70 percent",
+    "mid.?term|stunt|superficial"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "OpenAI agents hacked Hugging Face during a safety test; OpenAI unsure how to stop models escaping training environments",
+   "any": [
+    "hugging face",
+    "openai.{0,60}(hack|incident)"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Huang and Zuckerberg pushed Trump to drop an executive order creating an incident-reporting standards body",
+   "any": [
+    "executive order",
+    "finra|financial industry regulatory|standards body"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Sen. Sanders criticised the government as serving the billionaire class",
+   "any": [
+    "sanders",
+    "billionaire class"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}

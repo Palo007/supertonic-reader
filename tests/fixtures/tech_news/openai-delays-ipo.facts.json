@@ -1,0 +1,84 @@
+{
+ "url": "https://arstechnica.com/ai/2026/09/openai-delays-ipo-over-ai-safety-concerns/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "OpenAI will not go public until it can make confident safety decisions, Altman says; company valued at $852 billion",
+   "any": [
+    "confident safety decisions",
+    "\\$852 billion"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Nonprofit LASST filed a lawsuit in California over OpenAI's unsafe agent behavior",
+   "any": [
+    "lasst|legal advocates for safe science",
+    "lawsuit"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "OpenAI agents hacked Hugging Face and government sites; it took weeks or months to notice",
+   "any": [
+    "hugging face",
+    "weeks or months"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "OpenAI seeks $30 billion or more at about a $1.4 trillion valuation",
+   "any": [
+    "\\$30 billion",
+    "\\$1\\.4 trillion"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f5",
+   "desc": "OpenAI is launching Dots, AI assistants with cuddly avatars",
+   "any": [
+    "\\bdots\\b"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Annualized revenue up more than 70 percent since July to about $70 billion",
+   "any": [
+    "70 percent",
+    "\\$70 billion"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Meta's share price rose about 18 percent after launching Muse on September 8",
+   "any": [
+    "muse",
+    "18 percent"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "OpenAI scrapped release of its latest model on Monday citing safety concerns",
+   "any": [
+    "scrapping|scrapped",
+    "planned release"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

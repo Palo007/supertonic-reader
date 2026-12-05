@@ -1,0 +1,78 @@
+{
+ "url": "https://arstechnica.com/science/2026/09/dinosaur-killing-impact-crater-might-have-been-teeming-with-life/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "New analysis: Chicxulub hydrothermal system's scale and duration were underestimated",
+   "any": [
+    "both the scale of this hydrothermal system and how long it lasted had previously been underestimated"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "The hydrothermal system may have been a hotbed of life",
+   "any": [
+    "may have been a hotbed of life"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Study does not answer whether the system was actually inhabited",
+   "any": [
+    "doesn.t answer whether the hydrothermal system in that crater was actually inhabited"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Signs of life in impact hydrothermal systems are hard to find",
+   "any": [
+    "signs of life have been hard to find"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Dated with potassium-argon radioisotope measurements of feldspar",
+   "any": [
+    "potassium-argon dating",
+    "radioisotopic measurements of feldspar"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Simulations matched the isotope-derived rock age",
+   "any": [
+    "results matched the rock age found by isotope analysis"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Larger impacts could have made even longer-lived habitable hydrothermal systems",
+   "any": [
+    "larger impacts could have created even longer-lived hydrothermal systems"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Previously thought to last only 2 million years",
+   "any": [
+    "thought to have been around for only 2 million years"
+   ],
+   "core": false,
+   "pos": "early"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "word": "kabinete",
+ "sentence": null,
+ "date": "2026-11-17",
+ "stage": false,
+ "diagnosis": {
+  "verdict": "CANNOT_TELL",
+  "reason": "no-truth",
+  "stem": "kabinet",
+  "lemmas": [],
+  "live_row": null,
+  "tracked": [
+   {
+    "class": "SOFT",
+    "letters": "ne",
+    "pos": "stem-internal",
+    "span": [
+     4,
+     6
+    ],
+    "verdict": "CANNOT_TELL",
+    "agreed": "soft"
+   },
+   {
+    "class": "SOFT",
+    "letters": "te",
+    "pos": "stem-final+ending",
+    "span": [
+     6,
+     8
+    ],
+    "verdict": "CANNOT_TELL",
+    "agreed": "soft"
+   }
+  ]
+ },
+ "lever_from": null,
+ "lever_kinds": {},
+ "group": {
+  "stem": "kabinet",
+  "lemmas": [],
+  "excluded_other_truth": 0,
+  "truncated": 0
+ },
+ "members": [
+  {
+   "member": "kabinete",
+   "kind": "reported",
+   "site": "SOFT:ne@stem-internal+SOFT:te@stem-final+ending",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "kabinetu",
+   "kind": "inflected",
+   "site": "SOFT:ne@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "kabinet",
+   "kind": "inflected",
+   "site": "SOFT:ne@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "kabinetom",
+   "kind": "inflected",
+   "site": "SOFT:ne@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "kabinetoch",
+   "kind": "inflected",
+   "site": "SOFT:ne@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "kabinetných",
+   "kind": "derived",
+   "site": "SOFT:ne@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  }
+ ],
+ "counts": {
+  "no-truth": 6
+ }
+}

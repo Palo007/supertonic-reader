@@ -1,0 +1,77 @@
+{
+ "url": "https://www.pravda.sk/spravy/ekonomika/clanok/2050489-slovenska-ekonomika-ma-prekvapit-vlada-hovori-o-zlepseni-prognozy-o-20-percent-cisla-vsak-ukazuju-aj-druhu-stranku",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Ministerstvo financií zlepšilo prognózu rastu ekonomiky na rok 2027",
+   "any": [
+    "v roku 2027 nabrať o niečo vyššie tempo"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Úrad vlády predstavil zmenu ako zvýšenie prognózy o pätinu, ide však o malý posun",
+   "any": [
+    "Úrad vlády SR zmenu prezentoval"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Zlepšenie výhľadu má priniesť oživenie spotreby domácností a zahraničného obchodu",
+   "any": [
+    "oživenie spotreby domácností a zahraničného obchodu"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Impulzom je nábeh produkcie automobilky Volvo",
+   "any": [
+    "nábeh produkcie automobilky Volvo"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Rizikami sú obchodné konflikty, americké clá a drahé energie",
+   "any": [
+    "obchodné konflikty, americké clá"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Reálne mzdy majú stúpať a inflácia spomaliť",
+   "any": [
+    "Reálne mzdy, teda zárobky očistené o rast cien, by mali stúpnuť"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "OECD bola vo svojej prognóze opatrnejšia",
+   "any": [
+    "OECD bola .{0,40}opatrnejšia"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Rada pre rozpočtovú zodpovednosť upozornila na potrebu dodatočnej konsolidácie",
+   "any": [
+    "dodatočnej konsolidácie"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

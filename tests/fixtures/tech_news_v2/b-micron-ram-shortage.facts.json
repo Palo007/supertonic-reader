@@ -1,0 +1,78 @@
+{
+ "url": "https://www.tomshardware.com/pc-components/dram/micron-projects-tightening-ram-shortages-through-2028-as-it-generates-record-profit-record-86-25-percent-gross-margin-drives-over-usd53-billion-in-quarterly-profit",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Micron says supply-demand will only get tighter with no line of sight to balance",
+   "any": [
+    "supply-demand environment is only getting tighter",
+    "do not have line of sight to when supply and demand will return to balance"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Micron has sold most of next year's capacity; customers will pay more",
+   "any": [
+    "already sold most of its capacity"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Industry output growth is not enough; supply constrained in both years",
+   "any": [
+    "remain supply constrained in both years"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Makers prioritising HBM for AI data centers",
+   "any": [
+    "prioritizing HBM demand for AI data centers"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "New factories will take years to produce chips",
+   "any": [
+    "going to take years before they can start producing chips"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Micron workers in Taiwan threatened to strike for a bigger share",
+   "any": [
+    "threatening to strike"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Contradicts Acer CEO's prediction that PC prices will decline",
+   "any": [
+    "Acer CEO.s prediction that PC prices will decline"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Guidance of record $61.5 billion quarterly revenue",
+   "any": [
+    "record \\$61\\.5 billion FQ1 revenue"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}

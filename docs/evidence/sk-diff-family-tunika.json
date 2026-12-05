@@ -1,0 +1,102 @@
+{
+ "word": "tunika",
+ "sentence": null,
+ "date": "2026-11-17",
+ "stage": false,
+ "diagnosis": {
+  "verdict": "RIGHT",
+  "reason": null,
+  "stem": "tunik",
+  "lemmas": [],
+  "live_row": "tunyka",
+  "tracked": [
+   {
+    "class": "SOFT",
+    "letters": "ni",
+    "pos": "stem-internal",
+    "span": [
+     2,
+     4
+    ],
+    "verdict": "RIGHT",
+    "agreed": "hard"
+   }
+  ]
+ },
+ "lever_from": "tunyka",
+ "lever_kinds": {
+  "SOFT|ni|0": "lever"
+ },
+ "group": {
+  "stem": "tunik",
+  "lemmas": [],
+  "excluded_other_truth": 0,
+  "truncated": 0
+ },
+ "members": [
+  {
+   "member": "tunika",
+   "kind": "reported",
+   "site": "SOFT:ni@stem-internal",
+   "live": "RIGHT",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "already-right",
+   "reasons": []
+  },
+  {
+   "member": "tuniku",
+   "kind": "inflected",
+   "site": "SOFT:ni",
+   "live": "RIGHT",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "already-right",
+   "reasons": []
+  },
+  {
+   "member": "tuniky",
+   "kind": "inflected",
+   "site": "SOFT:ni",
+   "live": "RIGHT",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "already-right",
+   "reasons": []
+  },
+  {
+   "member": "tunike",
+   "kind": "inflected",
+   "site": "SOFT:ni",
+   "live": "RIGHT",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "already-right",
+   "reasons": []
+  },
+  {
+   "member": "tunikách",
+   "kind": "inflected",
+   "site": "SOFT:ni",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  }
+ ],
+ "counts": {
+  "already-right": 4,
+  "no-truth": 1
+ }
+}

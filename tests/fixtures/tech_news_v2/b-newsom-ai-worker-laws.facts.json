@@ -1,0 +1,77 @@
+{
+ "url": "https://www.theguardian.com/us-news/2026/sep/30/gavin-newsom-california-ai-threat",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Newsom signed laws protecting California workers from AI job loss and surveillance",
+   "any": [
+    "protecting California workers from the threats of artificial intelligence"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Law bans employers relying on AI to decide to fire someone",
+   "any": [
+    "ban employers from relying on AI to decide to fire someone"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Written notice required when AI is responsible for mass layoffs",
+   "any": [
+    "written notices to workers if AI is responsible for mass layoffs"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Executive order: keep saying artificial intelligence not super intelligence",
+   "any": [
+    "instead of the term .super intelligence."
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Trump said tech leaders signed voluntary accord to self-police AI; Newsom criticised lack of federal rules",
+   "any": [
+    "voluntary accord to .self-police. AI"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f6",
+   "desc": "Earlier law requires chatbot operators to run risk assessments",
+   "any": [
+    "requiring operators of AI chatbots to perform risk assessments"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Newsom left open calling lawmakers back for a special session on AI",
+   "any": [
+    "special session"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Newsom opposes the billionaire tax measure on the November ballot",
+   "any": [
+    "temporarily raise taxes on billionaires"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

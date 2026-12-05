@@ -1,0 +1,7 @@
+# gitleaks config: default rules, minus known false positives.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "sk_diff_canary.json 'key' fields are SHA-1 cache keys, not secrets"
+paths = ['''data/sk_diff_canary\.json''']

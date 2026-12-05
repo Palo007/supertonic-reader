@@ -1,0 +1,79 @@
+{
+ "url": "https://www.aktuality.sk/clanok/6PHERNy/zdielat-ci-nezdielat-s-partnerom-heslo-od-mobilu-odpoved-vas-zrejme-prekvapi/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Okolo 55 % Slovákov zdieľa heslo k telefónu s partnerom",
+   "any": [
+    "55\\s?percent"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Výskum SAV a Univerzity Komenského",
+   "any": [
+    "Slovensk\\w+ akadémi\\w+ vied",
+    "Univerzit\\w+ Komenského"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Veronika Valkovičová",
+   "any": [
+    "Valkovičov"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Technológie vnímané ako starostlivosť 47,5 % a pomoc 49,6 %",
+   "any": [
+    "47,5",
+    "49,6"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Kontrolu technológiami uviedlo 6,8 %",
+   "any": [
+    "6,8"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Erotické fotky: 33 % populácie vs 59,5 % mladých",
+   "any": [
+    "59,5"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Najrizikovejšie je odchádzanie z násilného vzťahu",
+   "any": [
+    "odchádzan\\w* z násilného"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Mladí potajomky nazerajú partnerovi do mobilu",
+   "any": [
+    "potajomky"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

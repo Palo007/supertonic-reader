@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dead Ends</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--fg:#16181d;--muted:#6b7280;--line:#e3e6ea;--accent:#3b5bfd;--good:#15803d;--bad:#b91c1c;--warn-bg:#fdf3e3;--warn-line:#edc689}
+@media (prefers-color-scheme:dark){:root{--bg:#101216;--card:#181b21;--fg:#e8eaee;--muted:#9aa1ad;--line:#2a2f39;--accent:#6b83ff;--good:#4ade80;--bad:#f87171;--warn-bg:#2a2210;--warn-line:#574620}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,Segoe UI,sans-serif}
+main{max-width:920px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:34px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px}h3{font-size:16px;margin:20px 0 6px}
+.meta{color:var(--muted);margin-bottom:18px}
+.note{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:8px;padding:10px 14px}
+table{width:100%;border-collapse:collapse;background:var(--card);margin:8px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--bg)}
+.wrap{overflow-x:auto}
+.g{color:var(--good);font-weight:600}.b{color:var(--bad);font-weight:600}
+code{background:var(--line);border-radius:4px;padding:0 4px;font-size:13px}
+</style>
+</head>
+<body><main>
+
+<h1>Dead Ends</h1>
+<div class="meta">Supertonic TTS · ideas that were measured and dropped, and what to check before trying them again · last updated 2026-10-24</div>
+
+<div class="note"><strong>Why this page exists.</strong> Each idea below looked like a clear win on paper, and each cost hours or days to measure. Read the "Try again only if" line before you start one of them again.</div>
+
+<h2>1. Rewrite the app in Rust (or C#, C++, Go)</h2>
+<p><strong>Idea:</strong> a native rewrite makes the app faster, lighter and more stable. <strong>Status:</strong> dropped 2026-09-25.</p>
+<div class="wrap"><table>
+<tr><th>Question</th><th>Measured answer</th></tr>
+<tr><td>Is speech faster?</td><td class="b">No. ONNX Runtime does 99.8–99.9 % of the synthesis time. Rust and Python replayed the same 22 model calls on ONNX Runtime 1.24.4: CPU 4.00 vs 3.85 s, GPU 1.48 vs 1.46 s.</td></tr>
+<tr><td>How much RAM does it save?</td><td>About 85 MB of ~620 MB (14 %). The window + tray + hotkeys in Rust: 237 MB, against 260 MB today. WebView2 stays ~200 MB in any shell.</td></tr>
+<tr><td>What does it save that Python cannot?</td><td>About 0.9 s of cold start, and compile-time protection against data races.</td></tr>
+<tr><td>What did Python fixes give instead?</td><td class="g">More than the rewrite: <code>OPENBLAS_NUM_THREADS=1</code> (−482 MB reserved), freeing the idle CPU model copy (−~400 MB RAM), and the hotkeys as a server thread (−42 MB, one process fewer).</td></tr>
+</table></div>
+<p><strong>Try again only if:</strong> the app gets a native UI with no WebView, or ONNX Runtime stops being the bottleneck (for example a much faster model).</p>
+<p><strong>Traps found</strong> (they cost hours; keep them):</p>
+<ul>
+<li><code>ort</code> 2.0.0-rc.13: <code>GraphOptimizationLevel::Level3</code> is layout-only; use <code>::All</code> to match Python.</li>
+<li><code>ort</code> rc.13's DirectML helper asks for API version 0, which ONNX Runtime refuses. Register DirectML yourself with the real API version.</li>
+<li>The venv's <code>onnxruntime/capi/onnxruntime.dll</code> is a stray 1.29 CPU build. Python never loads it; do not use it for native tests.</li>
+<li>Rust on Windows needs a full C toolchain: MSVC Build Tools (~7 GB) or MinGW binutils. Rust's GNU toolchain alone builds window apps that crash before <code>main</code>.</li>
+<li>A Garmin SDK <code>shell.exe</code> is on PATH. Never name a test program <code>shell.exe</code>.</li>
+</ul>
+<p>Full report: <code>docs/rewrite-feasibility.html</code>. Code of the test apps: <code>tools/rust_spike/</code> (the Rust toolchain was uninstalled afterwards).</p>
+
+<h2>2. A second front end in PySide6 / Qt (<code>ui_qt/</code>)</h2>
+<p><strong>Idea:</strong> a native Qt window uses far less memory than the WebView2 window. <strong>Status:</strong> built to scope 1 on 2026-09-11, removed 2026-09-25.</p>
+<div class="wrap"><table>
+<tr><th>Question</th><th>Measured answer</th></tr>
+<tr><td>Is Qt lighter?</td><td>Yes, in proportion: after a real read the Qt client used 31.3 MB USS against 110.9 MB for the WebView client (28 %). But the saving is only <strong>79.6 MB</strong>; the plan's own gate asked for 120 MB.</td></tr>
+<tr><td>Can Qt do the speed ramp?</td><td class="b">Not with <code>QMediaPlayer</code>. <code>setPlaybackRate()</code> stops playback: 0 of 3 runs survived at the 80 ms cadence the ramp needs, on both Qt media backends. The control run (same timer, no rate call) survived 3 of 3.</td></tr>
+<tr><td>Is there a way around it?</td><td class="g">Yes: bake the ramp into the audio with WSOLA and never change the player's rate. It is pitch-true, 9.3× faster than real time, and changes speed every ~12 ms.</td></tr>
+<tr><td>Why stop then?</td><td>Parity cost. The Qt window had 4 controls; the web UI has 6 tabs, a rich-text editor, word highlight, settings drawer and palette. Every one would need a Qt copy, and baked audio also means warping every word timing. All that for ~80 MB.</td></tr>
+</table></div>
+<p><strong>What survived and ships today:</strong></p>
+<ul>
+<li><code>stretch.py</code> (repo root): the WSOLA stretcher. The hotkey lane bakes its ease-in ramp with it.</li>
+<li>Two bugs the Qt work found in <code>stretch.py</code>: the pacing drift (a "1.7×" render was really 1.51×) and the truncation below 1.0× speed. Both are fixed and tested.</li>
+<li>The rule "wait for <code>MediaStatus.LoadedMedia</code> before <code>play()</code>": playing straight after <code>setSource()</code> stops after ~0.5 s with no error.</li>
+</ul>
+<p><strong>Try again only if:</strong> you accept dropping the web UI entirely (one UI, not two), and the saving needed is under ~80 MB of client memory. A Qt UI with no ramp is strictly worse than the web one.</p>
+<p>Full measurements: <code>docs/evidence/qt-ui-spike-findings.md</code> (the former <code>ui_qt/README.md</code>). Plan: <code>docs/parallel-qt-ui-plan.md</code>. The code is in git history before the removal commit.</p>
+
+<h2>3. Turn the female Google Standard voice into a male voice</h2>
+<p><strong>Idea:</strong> Slovak Google Standard has only a female voice (<code>sk-SK-Standard-B</code>), but its free pool is 4 million characters a month. Convert it to a male voice and get a free male Slovak voice. <strong>Status:</strong> dropped 2026-10-24 after an ear test. For a male voice, use a Chirp3 HD male voice directly (Charon, Puck, Fenrir, …); it has its own, smaller free pool.</p>
+<h3>Why the pitch slider alone cannot do it</h3>
+<p>A voice has a <em>pitch</em> (vocal cords: woman ~200 Hz, man ~110 Hz) and <em>formants</em> (the resonances of the throat and mouth; a man's are ~15–20 % lower). The app's pitch shift (<code>app._pitch_shift</code>, <code>asetrate</code>) moves both by the same amount. At −10 semitones it lowers the formants by 44 %, which sounds like a giant, not a man.</p>
+<div class="wrap"><table>
+<tr><th>Method (same sentence, Standard-B at 203 Hz)</th><th>Measured</th><th>Ear verdict</th></tr>
+<tr><td>App pitch shift −10 st (pitch and formants together)</td><td>114 Hz</td><td class="b">Giant / monster</td></tr>
+<tr><td>Pitch only −10 st, formants kept (<code>rubberband … formant=preserved</code>)</td><td>114 Hz</td><td class="b">Deep woman</td></tr>
+<tr><td>Pitch −10 st + formants 10 / 14 / 18 % lower (<code>asetrate</code> for the formants, then <code>rubberband</code> for the rest of the pitch)</td><td>115 Hz</td><td class="b">None sounded like a real man</td></tr>
+<tr><td>Neural conversion: OpenVoice V2 tone-colour converter, voice print from ~17 s of a Chirp3 HD male voice</td><td>103–125 Hz (it lowers the pitch by itself), CPU 0.35–0.46 s per second of audio</td><td class="b">Male, but wobbly; quality clearly lower than the source</td></tr>
+</table></div>
+<p>How the neural chain works: Google Standard-B reads the text (words, accents, rhythm). OpenVoice keeps the words and the timing, and replaces only the voice colour with that of a male sample. The male sample is needed once, to make a voice print; after that every sentence is Standard-B → OpenVoice. A converter rebuilds the whole sound, so the older Standard voice's small faults get louder, and the converter adds its own.</p>
+<h3>Options not tried, measured on this PC (Ryzen 7 5800H, 15 GB RAM, AMD iGPU, no NVIDIA)</h3>
+<ul>
+<li><strong>kNN-VC</strong> (MIT): ~1.3 GB of models (WavLM-Large + vocoder), runs on CPU, no training, needs 5–8 minutes of the male voice (~5,000 Chirp characters, once). Output is 16 kHz, so duller than the source.</li>
+<li><strong>RVC</strong>: best quality in theory. Running it needs ~0.5 GB of models, but training a voice needs an NVIDIA GPU (hours to days on this CPU). Downloaded RVC voices mostly copy real, famous people, with unclear rights; do not use them.</li>
+</ul>
+<p><strong>Try again only if:</strong> you need more male Slovak audio than the Chirp3 HD free pool gives, or a much better zero-shot converter appears. Start with kNN-VC, and compare against a real Chirp male voice, not against the female source.</p>
+<p><strong>Traps found:</strong></p>
+<ul>
+<li>OpenVoice: <code>ToneColorConverter(..., enable_watermark=False)</code> crashes, because the base class refuses the keyword. Stub <code>wavmark</code> in <code>sys.modules</code> and set <code>watermark_model = None</code> after construction.</li>
+<li>OpenVoice: the converter never reads text. Stub <code>openvoice.text</code> to skip jieba, pypinyin and the rest of its text front end.</li>
+<li>Do not test in the app's <code>.venv</code>: CPU torch next to <code>onnxruntime-directml</code> is a risk. The test used its own venv (PyTorch CPU + OpenVoice + converter = 1.2 GB).</li>
+<li>The ffmpeg on PATH (winget) has the <code>rubberband</code> filter. The app's own downloaded ffmpeg may not; check <code>ffmpeg -filters</code> first.</li>
+</ul>
+<p>Test code and the two listening pages: <code>tools/voice_conversion_test/</code>. To rerun: make a venv with CPU torch, <code>numpy librosa soundfile huggingface_hub</code>, clone <code>github.com/myshell-ai/OpenVoice</code>, download <code>converter/checkpoint.pth</code> and <code>converter/config.json</code> from HF <code>myshell-ai/OpenVoiceV2</code>, then fix the paths at the top of each script. <code>vc_clips.py</code> and <code>male_test.py</code> run in the app venv (they call Google, ~2,000 characters); <code>vc_convert.py</code> runs in the OpenVoice venv. The clips, venv and models were deleted to free disk space.</p>
+
+<h2>4. The common lesson</h2>
+<p>For sections 1 and 2: in this app, time and memory go to three things that do not change with the language or the UI toolkit: the ONNX models, the WebView2 engine, and the model weights in RAM. Measure where the cost is <em>before</em> changing the stack. Both dead ends were decided in hours once the first profile existed, and both spent days before it did.</p>
+
+</main></body></html>

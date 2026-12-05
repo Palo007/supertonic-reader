@@ -1,0 +1,169 @@
+{
+ "word": "manikúru",
+ "sentence": null,
+ "date": "2026-11-17",
+ "stage": true,
+ "diagnosis": {
+  "verdict": "RIGHT",
+  "reason": null,
+  "stem": "manikúr",
+  "lemmas": [],
+  "live_row": "maNikúru",
+  "tracked": [
+   {
+    "class": "SOFT",
+    "letters": "ni",
+    "pos": "stem-internal",
+    "span": [
+     2,
+     4
+    ],
+    "verdict": "RIGHT",
+    "agreed": "hard"
+   }
+  ]
+ },
+ "lever_from": "maNikúru",
+ "borrowed_from": null,
+ "lever_kinds": {
+  "SOFT|ni": "cap"
+ },
+ "group": {
+  "stem": "manikúr",
+  "lemmas": [],
+  "excluded_other_truth": 0,
+  "truncated": 0
+ },
+ "members": [
+  {
+   "member": "manikúru",
+   "kind": "reported",
+   "site": "SOFT:ni@stem-internal",
+   "live": "RIGHT",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "already-right",
+   "reasons": []
+  },
+  {
+   "member": "manikúra",
+   "kind": "inflected",
+   "site": "SOFT:ni@stem-internal",
+   "live": "WRONG",
+   "lever": "cap:ni>Ni",
+   "candidate": "maNikúra",
+   "cand_verdict": "RIGHT",
+   "guard": "pass",
+   "status": "staged",
+   "reasons": []
+  },
+  {
+   "member": "manikúre",
+   "kind": "inflected",
+   "site": "SOFT:ni@stem-internal",
+   "live": "WRONG",
+   "lever": "cap:ni>Ni",
+   "candidate": "maNikúre",
+   "cand_verdict": "RIGHT",
+   "guard": "pass",
+   "status": "staged",
+   "reasons": []
+  },
+  {
+   "member": "manikúrou",
+   "kind": "inflected",
+   "site": "SOFT:ni@stem-internal",
+   "live": "CANNOT_TELL(listeners-disagree)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "cannot-tell",
+   "reasons": [
+    "live verdict CANNOT_TELL(listeners-disagree)"
+   ]
+  },
+  {
+   "member": "manikúry",
+   "kind": "inflected",
+   "site": "SOFT:ni@stem-internal",
+   "live": "CANNOT_TELL(unstable)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "cannot-tell",
+   "reasons": [
+    "live verdict CANNOT_TELL(unstable)"
+   ]
+  },
+  {
+   "member": "manikúri",
+   "kind": "inflected",
+   "site": "SOFT:ni@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "manikúrka",
+   "kind": "derived",
+   "site": "SOFT:ni@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "manikúrovaných",
+   "kind": "derived",
+   "site": "SOFT:ni@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "manikúrky",
+   "kind": "derived",
+   "site": "SOFT:ni@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "manikúrové",
+   "kind": "derived",
+   "site": "SOFT:ni@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  }
+ ],
+ "counts": {
+  "already-right": 1,
+  "staged": 2,
+  "cannot-tell": 2,
+  "no-truth": 5
+ }
+}

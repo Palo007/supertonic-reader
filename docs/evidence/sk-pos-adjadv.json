@@ -1,0 +1,139 @@
+{
+  "thresholds": {
+    "hi": 0.9,
+    "lo": 0.08
+  },
+  "all": {
+    "n": 865,
+    "n_ADJ": 616,
+    "n_ADV": 249,
+    "confusion_true_by_decision": {
+      "ADJ": {
+        "ADJ": 399,
+        "ADV": 4,
+        "abstain": 213
+      },
+      "ADV": {
+        "ADJ": 19,
+        "ADV": 61,
+        "abstain": 169
+      }
+    },
+    "precision_ADJ": 0.9545,
+    "acted_ADJ": 418,
+    "precision_ADV": 0.9385,
+    "acted_ADV": 65,
+    "coverage": 0.5584
+  },
+  "ambiguous": {
+    "n": 91,
+    "n_ADJ": 53,
+    "n_ADV": 38,
+    "confusion_true_by_decision": {
+      "ADJ": {
+        "ADJ": 40,
+        "ADV": 0,
+        "abstain": 13
+      },
+      "ADV": {
+        "ADJ": 1,
+        "ADV": 3,
+        "abstain": 34
+      }
+    },
+    "precision_ADJ": 0.9756,
+    "acted_ADJ": 41,
+    "precision_ADV": 1.0,
+    "acted_ADV": 3,
+    "coverage": 0.4835
+  },
+  "gate": {
+    "precision_ADJ>=0.95": true,
+    "precision_ADV>=0.95": false,
+    "coverage>=0.60": false,
+    "pass": false
+  },
+  "heldout": "dev+test of UD Slovak SNK",
+  "model_meta": {
+    "lambda": 0.001,
+    "n_features": 2034,
+    "n_fit": 1797,
+    "n_val": 448,
+    "split_mod": 5,
+    "target_precision": 0.95,
+    "val_adj_share": 0.5179,
+    "val_logloss": 0.3093
+  },
+  "sentences": {
+    "To je zvláštne mesto.": [
+      {
+        "token": "zvláštne",
+        "decision": "ADJ",
+        "p_adj": 0.9993
+      }
+    ],
+    "Správa sa zvláštne.": [
+      {
+        "token": "zvláštne",
+        "decision": null,
+        "p_adj": 0.0981
+      }
+    ],
+    "Videl krásne more.": [
+      {
+        "token": "krásne",
+        "decision": "ADJ",
+        "p_adj": 0.9925
+      }
+    ],
+    "Spieva krásne.": [
+      {
+        "token": "krásne",
+        "decision": null,
+        "p_adj": 0.1422
+      }
+    ],
+    "Odpovedal správne.": [
+      {
+        "token": "správne",
+        "decision": "ADV",
+        "p_adj": 0.0785
+      }
+    ],
+    "To je správne riešenie.": [
+      {
+        "token": "správne",
+        "decision": "ADJ",
+        "p_adj": 0.9999
+      }
+    ],
+    "Je to zvláštne.": [
+      {
+        "token": "zvláštne",
+        "decision": "ADJ",
+        "p_adj": 0.9694
+      }
+    ],
+    "Vyzerá to vážne.": [
+      {
+        "token": "vážne",
+        "decision": null,
+        "p_adj": 0.6264
+      }
+    ],
+    "Mal vážne zranenie.": [
+      {
+        "token": "vážne",
+        "decision": "ADJ",
+        "p_adj": 0.9442
+      }
+    ],
+    "Slávne mestá sú ďaleko.": [
+      {
+        "token": "Slávne",
+        "decision": "ADJ",
+        "p_adj": 0.955
+      }
+    ]
+  }
+}

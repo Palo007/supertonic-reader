@@ -1,0 +1,77 @@
+{
+ "url": "https://touchit.sk/pixel-11-pro-xl-po-mesiaci-pouzivania/917496/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Vyrobcovia zdrazuju telefony, lebo komponenty skupuju pre AI datove centra",
+   "any": [
+    "skupujú tieto komponenty pre AI dátové centrá"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Alza dava zlavu az 400 eur na Pixel 11 Pro XL",
+   "any": [
+    "zľava do výšky 400 eur"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Google slubuje 7 rokov aktualizacii",
+   "any": [
+    "Google sľubuje 7 rokov"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Funkcie Androidu na Pixeloch funguju tak, ako ich Google navrhol",
+   "any": [
+    "fungujú tak, ako ich Google navrhol"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Pri strihani videa je iPhone na uplne inej urovni",
+   "any": [
+    "iPhone je z hľadiska optimalizácie"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Vydrz baterie je priemerna",
+   "any": [
+    "výdrž batérie, ktorá je priemerná"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Nova odparovacia komora dobre chladi, prehrievanie nenastalo",
+   "any": [
+    "odparovacia komora"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Cloudove spracovanie velkych videosuborov trva niekedy hodiny",
+   "any": [
+    "cloudové spracovanie"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "url": "https://www.techbyte.sk/2026/09/mina-ulozisko-mobile-netreba-hned-mazat-aplikacie/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Na iPhone staci zapnut optimalizaciu uloziska pre Fotky na iCloude",
+   "any": [
+    "zapnúť optimalizáciu úložiska"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Podobne riesenie ponuka aplikacia Fotky Google pre Androidy",
+   "any": [
+    "Fotky Google pre Androidy"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Pozor na rozdiel medzi velkostou aplikacie a velkostou jej dat",
+   "any": [
+    "rozdiel medzi veľkosťou samotnej aplikácie a veľkosťou jej dát"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Vymazanie celeho uloziska aplikacie trvalo zmaze vsetky udaje",
+   "any": [
+    "trvale zmaže všetky vaše údaje"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "V priecinku so stiahnutymi suborami lezia stare PDF a instalacne subory",
+   "any": [
+    "inštalačné súbory"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Obsah stiahnuty na pozeranie bez internetu zaberie velke miesto",
+   "any": [
+    "stiahli na pozeranie bez internetu"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Miesto v komunikacnych aplikaciach zaberaju foto a videa, nie textove spravy",
+   "any": [
+    "textové správy, keďže tie zaberajú len minimum"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Vo WhatsAppe staci vybrat len najvacsie konverzacie",
+   "any": [
+    "vybrať len tie najväčšie konverzácie"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

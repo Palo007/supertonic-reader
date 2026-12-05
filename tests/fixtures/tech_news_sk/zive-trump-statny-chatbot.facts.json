@@ -1,0 +1,81 @@
+{
+ "url": "https://zive.aktuality.sk/clanok/ZESaICM/donald-trump-spustil-statneho-chatbota-niektore-odpovede-vzbudili-pozornost/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Platforma America.gov s umelou inteligenciou",
+   "any": [
+    "America\\.gov"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Projekt vedie Joe Gebbia, American National Design Studio",
+   "any": [
+    "Gebbi",
+    "National Design Studio"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f3",
+   "desc": "Služby: pasy, zdravotné poistenie, študentské pôžičky",
+   "any": [
+    "študentsk\\w* pôžičk",
+    "predĺžen\\w* platnosti pasov"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Jediný vstupný bod do federálnej správy",
+   "any": [
+    "jedin\\w+ východisk",
+    "na jednom mieste"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Chatbot vyvrátil tvrdenie o 25 miliónoch migrantov",
+   "any": [
+    "25 milión"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Odpovedal na citlivé otázky, voľby 2020, Epstein",
+   "any": [
+    "Epstein",
+    "prezidentských volieb"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Neskôr začal odmietať politické otázky",
+   "any": [
+    "nebude zaoberať"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Trump: ak je to najlepšie, bol som zlý prezident",
+   "any": [
+    "zlý prezident"
+   ],
+   "core": false,
+   "pos": "early"
+  }
+ ]
+}

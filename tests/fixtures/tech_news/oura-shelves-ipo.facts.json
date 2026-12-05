@@ -1,0 +1,84 @@
+{
+ "url": "https://techcrunch.com/2026/09/29/oura-shelves-its-2-2b-ipo-citing-uncertainty-in-the-market/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Oura postponed its IPO indefinitely",
+   "any": [
+    "postpone|shelve|delay|pull|scrap"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Reason given: uncertainty in the IPO market",
+   "any": [
+    "uncertain"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "IPO was up to $2.2 billion, 55 million shares at $40-$44, valuing Oura at up to $15 billion",
+   "any": [
+    "\\$2\\.2 ?b",
+    "\\$15 ?b",
+    "55 million"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "CEO Tom Hale said Oura has the luxury of choosing its moment",
+   "any": [
+    "\\bhale\\b",
+    "choosing (our|its|the) moment|luxury"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "5.7 million paying members, up from 5 million in June; Oura Ring 5 well received",
+   "any": [
+    "5\\.7 million",
+    "ring 5"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Revenue expected to grow 90 percent in 2026 from $907.9 million",
+   "any": [
+    "90 ?%|90 percent",
+    "907"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Forerunner Ventures was to sell its whole 9.3 percent stake for about $1.2 billion",
+   "any": [
+    "forerunner",
+    "9\\.3"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "IPO proceeds were meant to pay tax obligations on employee share grants",
+   "any": [
+    "tax (obligations|bills|liabilit)",
+    "employee"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}

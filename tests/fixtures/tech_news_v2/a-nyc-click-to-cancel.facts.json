@@ -1,0 +1,81 @@
+{
+ "url": "https://www.theverge.com/policy/1003426/nyc-click-to-cancel-subscriptions-rule",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "NYC click-to-cancel rule takes effect: cancelling must be as easy as signing up",
+   "any": [
+    "click-to-cancel rule has taken effect",
+    "as easy to cancel a subscription as it is to sign up"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "First municipality after appeals court struck down federal version",
+   "any": [
+    "first municipality",
+    "appeals court struck down a federal"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Levine was FTC consumer protection chief under Khan",
+   "any": [
+    "Levine was the Federal Trade Commission consumer protection chief"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "City expects annual savings of $21.5M-$162.5M",
+   "any": [
+    "21\\.5 million to \\$162\\.5 million"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Consumers file complaints on portal; DCWP reviews and may recover money",
+   "any": [
+    "DCWP will review it",
+    "try to get consumers. money back"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Fines start at $525 per violation",
+   "any": [
+    "fines starting at \\$525"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Portal staffed by real people, not a chatbot doom loop",
+   "any": [
+    "not going to be diverted into a chatbot doom loop",
+    "actual people whose full-time job"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Levine betting more municipalities act before the FTC",
+   "any": [
+    "betting that more municipalities will do so first"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}

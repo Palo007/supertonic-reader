@@ -1,0 +1,78 @@
+{
+ "url": "https://arstechnica.com/tech-policy/2026/09/immigration-advocate-sues-border-agents-for-demanding-his-cell-phone/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Government can search phones at the border without a warrant (border exception)",
+   "any": [
+    "searched without a warrant",
+    "border exception"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f2",
+   "desc": "Writer Kennedy sued demanding deletion of data he believes was copied from his phone",
+   "any": [
+    "demanding that it delete data"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Agent threatened longer interrogation and indefinite retention of the phone",
+   "any": [
+    "retain my phone indefinitely"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Kennedy believes CBP flagged him for his political organizing",
+   "any": [
+    "flagged me because of my organizing and political work"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "CBP says it may copy data with probable cause or if related to enforcement matters",
+   "any": [
+    "if there is probable cause to believe that the information contains evidence"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "CBP says device searches are very rare",
+   "any": [
+    "searches of electronic devices are very rare"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Earlier 2017 SFO incident where agents allegedly threatened to be dicks",
+   "any": [
+    "be dicks"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "CBP searched devices of 55,318 travelers in fiscal 2025",
+   "any": [
+    "only searched the electronic devices of 55,318"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

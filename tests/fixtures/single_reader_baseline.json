@@ -1,0 +1,73 @@
+{
+  "request": {
+    "text": "# Reader baseline\nSome **bold** text with `code`.\n\n- first item\n- second item\n\nSee [docs](https://example.com/x) for more.\n\n```\ncode = 1\n```\n",
+    "lang": "en"
+  },
+  "response": {
+    "segments": [
+      "Reader baseline",
+      "Some bold text with code.",
+      "first item",
+      "second item",
+      "See [docs]() for more."
+    ],
+    "pauses": [
+      3.5,
+      1.6,
+      1.6,
+      2.5,
+      1.0
+    ],
+    "removed": 0,
+    "respelling_applied": true,
+    "respelling_replacements": 0,
+    "caps_normalized": 0,
+    "langs": [
+      "en",
+      "en",
+      "en",
+      "en",
+      "en"
+    ],
+    "display": [
+      "# Reader baseline",
+      "Some **bold** text with `code`.",
+      "- first item",
+      "- second item",
+      "See [docs]() for more."
+    ],
+    "words": [
+      [
+        "Reader",
+        "baseline"
+      ],
+      [
+        "Some",
+        "bold",
+        "text",
+        "with",
+        "code."
+      ],
+      [
+        "first",
+        "item"
+      ],
+      [
+        "second",
+        "item"
+      ],
+      [
+        "See",
+        "[docs]()",
+        "for",
+        "more."
+      ]
+    ]
+  },
+  "perf": {
+    "jump_latency_p50_s": 0.004554600003757514,
+    "samples": 11,
+    "cap_s": 2.0,
+    "note": "p50 of 11x POST /api/segments for the pinned fixture (pre-render cost before jumpTo can play); todos 5,6 assert against jump_latency_p50_s with 2s absolute cap"
+  }
+}

@@ -1,0 +1,77 @@
+{
+ "url": "https://www.theregister.com/security/2026/10/01/englands-schools-are-getting-better-at-mopping-up-cyber-incidents/5300465",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Ofqual survey finds slightly fewer incidents and faster recovery in England's secondary schools",
+   "any": [
+    "slightly fewer cybersecurity incidents and faster recovery"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Ofqual says cybersecurity is a leadership responsibility, not solely IT",
+   "any": [
+    "leadership responsibility rather than solely an IT problem"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f3",
+   "desc": "Phishing was the most commonly reported incident type",
+   "any": [
+    "Phishing was the most commonly reported type of incident"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Ofqual could not explain what drove the improvement; critical damage undefined",
+   "any": [
+    "could not explain what had driven the apparent improvement"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Most teachers could not say what security improvements their school made",
+   "any": [
+    "selected .I don.t know."
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Most trained teachers made no changes as a result of training",
+   "any": [
+    "made no changes as a result"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Government survey far higher but not directly comparable",
+   "any": [
+    "not directly comparable"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "27% of schools reported an incident in 2025/26, down from prior years",
+   "any": [
+    "Twenty-seven percent of schools reported an incident"
+   ],
+   "core": false,
+   "pos": "early"
+  }
+ ]
+}

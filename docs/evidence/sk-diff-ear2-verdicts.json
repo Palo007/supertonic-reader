@@ -1,0 +1,113 @@
+{
+ "source": "sk-diff-ear2-verdicts.json",
+ "items": {
+  "01": {
+   "title": "pán  (long á)",
+   "choice": "A",
+   "label": "lever",
+   "spell": "paán"
+  },
+  "02": {
+   "title": "tráva  (long á)",
+   "choice": "same"
+  },
+  "03": {
+   "title": "téma  (long é)",
+   "choice": "B",
+   "label": "lever",
+   "spell": "tééma"
+  },
+  "04": {
+   "title": "dlhé  (long é)",
+   "choice": "A",
+   "label": "lever",
+   "spell": "dlhéé"
+  },
+  "05": {
+   "title": "víno  (long í)",
+   "choice": "B",
+   "label": "lever",
+   "spell": "víííno"
+  },
+  "06": {
+   "title": "čítam  (long í)",
+   "choice": "B",
+   "label": "lever",
+   "spell": "čííítam"
+  },
+  "07": {
+   "title": "nóta  (long ó)",
+   "choice": "A",
+   "label": "lever",
+   "spell": "nóóta"
+  },
+  "08": {
+   "title": "tón  (long ó)",
+   "choice": "A",
+   "label": "lever",
+   "spell": "tóón"
+  },
+  "09": {
+   "title": "múdry  (long ú)",
+   "choice": "A",
+   "label": "lever",
+   "spell": "múúdry"
+  },
+  "10": {
+   "title": "dúha  (long ú)",
+   "choice": "B",
+   "label": "lever",
+   "spell": "dúúha"
+  },
+  "11": {
+   "title": "dobrý  (long ý)",
+   "choice": "B",
+   "label": "lever",
+   "spell": "dobrýý"
+  },
+  "12": {
+   "title": "býk  (long ý)",
+   "choice": "A",
+   "label": "lever",
+   "spell": "býýk"
+  },
+  "13": {
+   "title": "podíde: is the d hard (pod + íde) and the í long?",
+   "choice": "C",
+   "label": "cand3",
+   "spell": "pod-íde"
+  },
+  "14": {
+   "title": "podídem: hard d after the prefix?",
+   "choice": "A",
+   "label": "y-spelling",
+   "spell": "podýdem"
+  },
+  "15": {
+   "title": "odísť: hard d after the prefix?",
+   "choice": "A",
+   "label": "y-spelling",
+   "spell": "odýsť"
+  },
+  "16": {
+   "title": "panikou",
+   "choice": "B",
+   "label": "panykou",
+   "spell": "panykou"
+  },
+  "17": {
+   "title": "techniky",
+   "choice": "B",
+   "label": "technyky",
+   "spell": "technyky"
+  },
+  "18": {
+   "title": "zvláštne (adverb)",
+   "choice": "yes"
+  },
+  "19": {
+   "title": "beštie (current fixed output)",
+   "choice": "yes"
+  }
+ }
+}

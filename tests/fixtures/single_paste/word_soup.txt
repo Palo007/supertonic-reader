@@ -1,0 +1,10 @@
+Quarterly report with inline styles and italic words.
+
+Some bold claims with inline code, plus a report link.
+
+| Name | Age | City |
+| --- | --- | --- |
+| Alice | 30 | Paris |
+| Bob | 25 | Rome |
+
+Plain words after the table, with unicode soup: café naïve.

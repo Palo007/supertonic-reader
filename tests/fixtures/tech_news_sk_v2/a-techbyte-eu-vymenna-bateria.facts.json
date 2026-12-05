@@ -1,0 +1,77 @@
+{
+ "url": "https://www.techbyte.sk/2026/09/eu-odklepla-tvrdu-zmenu-pre-telefony-tyka-sa-vsetkych-aj-slovakov/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Pouzivatel bude musiet vediet vymenit bateriu v zariadeni sam",
+   "any": [
+    "batériu vo svojom zariadení vymeniť úplne sám"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Na vymenu musia stacit bezne dostupne nastroje ako skrutkovac",
+   "any": [
+    "bežne dostupné nástroje, ako napríklad skrutkovač"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Specialny nastroj musi vyrobca dodat zadarmo",
+   "any": [
+    "dodať zadarmo"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Nahradne baterie sa musia predavat aspon pat rokov po stiahnuti modelu",
+   "any": [
+    "náhradné batérie minimálne päť rokov"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Vynimka: ak je vymena dostupna cez nezavisly autorizovany servis",
+   "any": [
+    "stačí, ak je výmena dostupná cez nezávislý autorizovaný servis"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Cielom je znizit mnozstvo elektronickeho odpadu a posilnit obehove hospodarstvo",
+   "any": [
+    "znížiť rastúce množstvo elektronického odpadu"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Zavedie sa digitalny pas baterie dostupny cez QR kod",
+   "any": [
+    "digitálneho pasu batérie"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Existuje riziko, ze naklady sa premietnu do vyssich cien novych modelov",
+   "any": [
+    "premietnu do vyšších cien nových modelov"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

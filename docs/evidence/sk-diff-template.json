@@ -1,0 +1,2004 @@
+{
+ "date": "2026-11-16",
+ "voices": {
+  "fit": [
+   "F1",
+   "M1"
+  ],
+  "heldout": [
+   "F3",
+   "M3"
+  ]
+ },
+ "takes": 2,
+ "obs": 2592,
+ "skipped": 0,
+ "rerendered_clips": 0,
+ "method": {
+  "espeak": "espeakng_loader ctypes, voice sk, plain-text respelling, synchronous callback; 22.05 kHz -> 16 kHz FFT resample; silence trimmed; cached out/sk-diff/ref/",
+  "clip": "aligner.align word span of the cached Supertonic sentence, +-40 ms, frames cut from the cached sentence log-probs (no re-judge)",
+  "features": "blank column removed + renormalised ('nb'), or also blank-argmax frames dropped ('nbd')",
+  "distance": "DTW / (n+m) over symmetric KL ('skl') or cosine of posteriors ('cos')",
+  "margin": "dist(clip, NEG ref) - dist(clip, POS ref); one threshold, direction +1"
+ },
+ "classes": {
+  "HIATUS": {
+   "status": "cannot-hear",
+   "variant": {
+    "style": "dash",
+    "rate": 130,
+    "features": "nb",
+    "dist": "cos",
+    "thr": 0.0159,
+    "dir": 1
+   },
+   "fit": {
+    "n_words": {
+     "hiatus": 40,
+     "diph": 40
+    },
+    "agree": {
+     "hiatus": 0.45,
+     "diph": 0.725
+    },
+    "overall": 0.588,
+    "ci95": [
+     0.478,
+     0.689
+    ],
+    "n": 80,
+    "obs_agree": 0.603,
+    "disagreements": [
+     {
+      "word": "akcia",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "baktérie",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 16
+     },
+     {
+      "word": "cieľ",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "daniela",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "diamant",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "dievča",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "gabriela",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "hovoria",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "génius",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "história",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "idiot",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "lekcia",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "miesto",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "miriam",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "musieť",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "mária",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "niekto",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "piano",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "polícia",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "premiér",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "premiéra",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "priorita",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "revolúciu",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "rádio",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "rádiu",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "rádia",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "seriál",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "situáciu",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "vidieť",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "vziať",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "zatiaľ",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "zomrieť",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "šťastia",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     }
+    ]
+   },
+   "heldout": {
+    "n_words": {
+     "hiatus": 40,
+     "diph": 40
+    },
+    "agree": {
+     "hiatus": 0.45,
+     "diph": 0.725
+    },
+    "overall": 0.588,
+    "ci95": [
+     0.478,
+     0.689
+    ],
+    "n": 80,
+    "obs_agree": 0.586,
+    "disagreements": [
+     {
+      "word": "akcia",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "baktérie",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 16
+     },
+     {
+      "word": "cieľ",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "daniela",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "diamant",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "dievča",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "gabriela",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "hovoria",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "génius",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "história",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "idiot",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "lekcia",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "miesto",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "miriam",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "musieť",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "mária",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "niekto",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "piano",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "polícia",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "premiér",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "premiéra",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "priorita",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "revolúciu",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "rádio",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "rádiu",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "rádia",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "seriál",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "situáciu",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "vidieť",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "vziať",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "zatiaľ",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "zomrieť",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "šťastia",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     }
+    ]
+   },
+   "texts": {
+    "akcia": {
+     "hiatus": "akci-a",
+     "diph": "akcja"
+    },
+    "baktérie": {
+     "hiatus": "baktéri-e",
+     "diph": "baktérje"
+    },
+    "batéria": {
+     "hiatus": "batéri-a",
+     "diph": "batérja"
+    },
+    "chcieť": {
+     "hiatus": "chci-eť",
+     "diph": "chcjeť"
+    },
+    "cieľ": {
+     "hiatus": "ci-eľ",
+     "diph": "cjeľ"
+    },
+    "daniela": {
+     "hiatus": "dani-ela",
+     "diph": "danjela"
+    },
+    "demokracia": {
+     "hiatus": "demokraci-a",
+     "diph": "demokracja"
+    },
+    "diamant": {
+     "hiatus": "di-amant",
+     "diph": "djamant"
+    },
+    "diana": {
+     "hiatus": "di-ana",
+     "diph": "djana"
+    },
+    "dievča": {
+     "hiatus": "di-evča",
+     "diph": "djevča"
+    },
+    "dievčatá": {
+     "hiatus": "di-evčatá",
+     "diph": "djevčatá"
+    },
+    "dieťa": {
+     "hiatus": "di-eťa",
+     "diph": "djeťa"
+    },
+    "fotografia": {
+     "hiatus": "fotografi-a",
+     "diph": "fotografja"
+    },
+    "gabriela": {
+     "hiatus": "gabri-ela",
+     "diph": "gabrjela"
+    },
+    "galaxie": {
+     "hiatus": "galaxi-e",
+     "diph": "galaxje"
+    },
+    "generácia": {
+     "hiatus": "generáci-a",
+     "diph": "generácja"
+    },
+    "gravitácia": {
+     "hiatus": "gravitáci-a",
+     "diph": "gravitácja"
+    },
+    "génius": {
+     "hiatus": "géni-us",
+     "diph": "génjus"
+    },
+    "história": {
+     "hiatus": "históri-a",
+     "diph": "histórja"
+    },
+    "hovoria": {
+     "hiatus": "hovori-a",
+     "diph": "hovorja"
+    },
+    "idiot": {
+     "hiatus": "idi-ot",
+     "diph": "idjot"
+    },
+    "india": {
+     "hiatus": "indi-a",
+     "diph": "indja"
+    },
+    "informácia": {
+     "hiatus": "informáci-a",
+     "diph": "informácja"
+    },
+    "išiel": {
+     "hiatus": "iši-el",
+     "diph": "išjel"
+    },
+    "júlia": {
+     "hiatus": "júli-a",
+     "diph": "júlja"
+    },
+    "kalifornia": {
+     "hiatus": "kaliforni-a",
+     "diph": "kalifornja"
+    },
+    "koniec": {
+     "hiatus": "koni-ec",
+     "diph": "konjec"
+    },
+    "lekcia": {
+     "hiatus": "lekci-a",
+     "diph": "lekcja"
+    },
+    "lietadlo": {
+     "hiatus": "li-etadlo",
+     "diph": "ljetadlo"
+    },
+    "lucia": {
+     "hiatus": "luci-a",
+     "diph": "lucja"
+    },
+    "mesiac": {
+     "hiatus": "mesi-ac",
+     "diph": "mesjac"
+    },
+    "miesto": {
+     "hiatus": "mi-esto",
+     "diph": "mjesto"
+    },
+    "miriam": {
+     "hiatus": "miri-am",
+     "diph": "mirjam"
+    },
+    "musieť": {
+     "hiatus": "musi-eť",
+     "diph": "musjeť"
+    },
+    "myslieť": {
+     "hiatus": "mysli-eť",
+     "diph": "mysljeť"
+    },
+    "mária": {
+     "hiatus": "mári-a",
+     "diph": "márja"
+    },
+    "najviac": {
+     "hiatus": "najvi-ac",
+     "diph": "najvjac"
+    },
+    "napriek": {
+     "hiatus": "napri-ek",
+     "diph": "naprjek"
+    },
+    "nerozumiem": {
+     "hiatus": "nerozumi-em",
+     "diph": "nerozumjem"
+    },
+    "niekoľko": {
+     "hiatus": "ni-ekoľko",
+     "diph": "njekoľko"
+    },
+    "niekto": {
+     "hiatus": "ni-ekto",
+     "diph": "njekto"
+    },
+    "niečo": {
+     "hiatus": "ni-ečo",
+     "diph": "nječo"
+    },
+    "peniaze": {
+     "hiatus": "peni-aze",
+     "diph": "penjaze"
+    },
+    "piano": {
+     "hiatus": "pi-ano",
+     "diph": "pjano"
+    },
+    "polícia": {
+     "hiatus": "políci-a",
+     "diph": "polícja"
+    },
+    "premiér": {
+     "hiatus": "premi-ér",
+     "diph": "premjér"
+    },
+    "premiéra": {
+     "hiatus": "premi-éra",
+     "diph": "premjéra"
+    },
+    "priateľ": {
+     "hiatus": "pri-ateľ",
+     "diph": "prjateľ"
+    },
+    "priateľka": {
+     "hiatus": "pri-ateľka",
+     "diph": "prjateľka"
+    },
+    "priorita": {
+     "hiatus": "pri-orita",
+     "diph": "prjorita"
+    },
+    "prišiel": {
+     "hiatus": "priši-el",
+     "diph": "prišjel"
+    },
+    "revolúcia": {
+     "hiatus": "revolúci-a",
+     "diph": "revolúcja"
+    },
+    "revolúciu": {
+     "hiatus": "revolúci-u",
+     "diph": "revolúcju"
+    },
+    "robia": {
+     "hiatus": "robi-a",
+     "diph": "robja"
+    },
+    "rádia": {
+     "hiatus": "rádi-a",
+     "diph": "rádja"
+    },
+    "rádio": {
+     "hiatus": "rádi-o",
+     "diph": "rádjo"
+    },
+    "rádiu": {
+     "hiatus": "rádi-u",
+     "diph": "rádju"
+    },
+    "sedieť": {
+     "hiatus": "sedi-eť",
+     "diph": "sedjeť"
+    },
+    "seriál": {
+     "hiatus": "seri-ál",
+     "diph": "serjál"
+    },
+    "situácia": {
+     "hiatus": "situáci-a",
+     "diph": "situácja"
+    },
+    "situáciu": {
+     "hiatus": "situáci-u",
+     "diph": "situácju"
+    },
+    "sofia": {
+     "hiatus": "sofi-a",
+     "diph": "sofja"
+    },
+    "stretnutie": {
+     "hiatus": "stretnuti-e",
+     "diph": "stretnutje"
+    },
+    "televízia": {
+     "hiatus": "televízi-a",
+     "diph": "televízja"
+    },
+    "teritórium": {
+     "hiatus": "teritóri-um",
+     "diph": "teritórjum"
+    },
+    "teória": {
+     "hiatus": "teóri-a",
+     "diph": "teórja"
+    },
+    "tiež": {
+     "hiatus": "ti-ež",
+     "diph": "tjež"
+    },
+    "vedieť": {
+     "hiatus": "vedi-eť",
+     "diph": "vedjeť"
+    },
+    "viac": {
+     "hiatus": "vi-ac",
+     "diph": "vjac"
+    },
+    "vianoce": {
+     "hiatus": "vi-anoce",
+     "diph": "vjanoce"
+    },
+    "vidieť": {
+     "hiatus": "vidi-eť",
+     "diph": "vidjeť"
+    },
+    "vziať": {
+     "hiatus": "vzi-ať",
+     "diph": "vzjať"
+    },
+    "zatiaľ": {
+     "hiatus": "zati-aľ",
+     "diph": "zatjaľ"
+    },
+    "zomrieť": {
+     "hiatus": "zomri-eť",
+     "diph": "zomrjeť"
+    },
+    "ľudia": {
+     "hiatus": "ľudi-a",
+     "diph": "ľudja"
+    },
+    "šiel": {
+     "hiatus": "ši-el",
+     "diph": "šjel"
+    },
+    "šťastia": {
+     "hiatus": "šťasti-a",
+     "diph": "šťastja"
+    },
+    "šťastie": {
+     "hiatus": "šťasti-e",
+     "diph": "šťastje"
+    },
+    "žiaden": {
+     "hiatus": "ži-aden",
+     "diph": "žjaden"
+    },
+    "žiadny": {
+     "hiatus": "ži-adny",
+     "diph": "žjadny"
+    }
+   },
+   "grid_fit": [
+    {
+     "style": "ij",
+     "rate": null,
+     "features": "nb",
+     "dist": "skl",
+     "thr": 1.3234,
+     "bal_acc_fit_obs": 0.5054
+    },
+    {
+     "style": "ij",
+     "rate": null,
+     "features": "nb",
+     "dist": "cos",
+     "thr": 0.0308,
+     "bal_acc_fit_obs": 0.5447
+    },
+    {
+     "style": "ij",
+     "rate": null,
+     "features": "nbd",
+     "dist": "skl",
+     "thr": -2.3077,
+     "bal_acc_fit_obs": 0.505
+    },
+    {
+     "style": "ij",
+     "rate": null,
+     "features": "nbd",
+     "dist": "cos",
+     "thr": 0.6197,
+     "bal_acc_fit_obs": 0.5075
+    },
+    {
+     "style": "ij",
+     "rate": 130,
+     "features": "nb",
+     "dist": "skl",
+     "thr": -0.1034,
+     "bal_acc_fit_obs": 0.6011
+    },
+    {
+     "style": "ij",
+     "rate": 130,
+     "features": "nb",
+     "dist": "cos",
+     "thr": 0.0056,
+     "bal_acc_fit_obs": 0.5932
+    },
+    {
+     "style": "ij",
+     "rate": 130,
+     "features": "nbd",
+     "dist": "skl",
+     "thr": -0.5651,
+     "bal_acc_fit_obs": 0.5881
+    },
+    {
+     "style": "ij",
+     "rate": 130,
+     "features": "nbd",
+     "dist": "cos",
+     "thr": 0.0271,
+     "bal_acc_fit_obs": 0.5803
+    },
+    {
+     "style": "dash",
+     "rate": null,
+     "features": "nb",
+     "dist": "skl",
+     "thr": -2.7261,
+     "bal_acc_fit_obs": 0.5
+    },
+    {
+     "style": "dash",
+     "rate": null,
+     "features": "nb",
+     "dist": "cos",
+     "thr": -0.0443,
+     "bal_acc_fit_obs": 0.5489
+    },
+    {
+     "style": "dash",
+     "rate": null,
+     "features": "nbd",
+     "dist": "skl",
+     "thr": -1.8064,
+     "bal_acc_fit_obs": 0.5349
+    },
+    {
+     "style": "dash",
+     "rate": null,
+     "features": "nbd",
+     "dist": "cos",
+     "thr": 0.0766,
+     "bal_acc_fit_obs": 0.5319
+    },
+    {
+     "style": "dash",
+     "rate": 130,
+     "features": "nb",
+     "dist": "skl",
+     "thr": 0.4687,
+     "bal_acc_fit_obs": 0.567
+    },
+    {
+     "style": "dash",
+     "rate": 130,
+     "features": "nb",
+     "dist": "cos",
+     "thr": 0.0159,
+     "bal_acc_fit_obs": 0.6053
+    },
+    {
+     "style": "dash",
+     "rate": 130,
+     "features": "nbd",
+     "dist": "skl",
+     "thr": 2.3561,
+     "bal_acc_fit_obs": 0.5715
+    },
+    {
+     "style": "dash",
+     "rate": 130,
+     "features": "nbd",
+     "dist": "cos",
+     "thr": 0.0084,
+     "bal_acc_fit_obs": 0.6039
+    }
+   ]
+  },
+  "LENGTH": {
+   "status": "cannot-hear",
+   "variant": {
+    "style": "ij",
+    "rate": 130,
+    "features": "nb",
+    "dist": "skl",
+    "thr": 0.4605,
+    "dir": 1
+   },
+   "fit": {
+    "n_words": {
+     "long": 40,
+     "short": 40
+    },
+    "agree": {
+     "long": 0.3,
+     "short": 0.9
+    },
+    "overall": 0.6,
+    "ci95": [
+     0.49,
+     0.7
+    ],
+    "n": 80,
+    "obs_agree": 0.603,
+    "disagreements": [
+     {
+      "word": "baktérie",
+      "pole": "long",
+      "kind": "e",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 16
+     },
+     {
+      "word": "celé",
+      "pole": "long",
+      "kind": "e",
+      "truth": "long",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "celú",
+      "pole": "long",
+      "kind": "u",
+      "truth": "long",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "chcú",
+      "pole": "long",
+      "kind": "u",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "dievčatá",
+      "pole": "long",
+      "kind": "a",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "dobrú",
+      "pole": "long",
+      "kind": "u",
+      "truth": "long",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "európe",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "európy",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "génius",
+      "pole": "long",
+      "kind": "e",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "história",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "júlia",
+      "pole": "long",
+      "kind": "u",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "ktorý",
+      "pole": "long",
+      "kind": "i",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "majú",
+      "pole": "long",
+      "kind": "u",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "milión",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "mária",
+      "pole": "long",
+      "kind": "a",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "máme",
+      "pole": "long",
+      "kind": "a",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "nerozumiem",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "nervózny",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "niekto",
+      "pole": "short",
+      "kind": "o",
+      "truth": "short",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "polícia",
+      "pole": "long",
+      "kind": "i",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "prosím",
+      "pole": "long",
+      "kind": "i",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "revolúcia",
+      "pole": "long",
+      "kind": "u",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "revolúciu",
+      "pole": "long",
+      "kind": "u",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "robíš",
+      "pole": "long",
+      "kind": "i",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "rádio",
+      "pole": "long",
+      "kind": "a",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "rádia",
+      "pole": "long",
+      "kind": "a",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "sedieť",
+      "pole": "short",
+      "kind": "e",
+      "truth": "short",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "stále",
+      "pole": "long",
+      "kind": "a",
+      "truth": "long",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "teória",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "teritórium",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "šampión",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "šťastie",
+      "pole": "short",
+      "kind": "a",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     }
+    ]
+   },
+   "heldout": {
+    "n_words": {
+     "long": 40,
+     "short": 40
+    },
+    "agree": {
+     "long": 0.3,
+     "short": 0.9
+    },
+    "overall": 0.6,
+    "ci95": [
+     0.49,
+     0.7
+    ],
+    "n": 80,
+    "obs_agree": 0.583,
+    "disagreements": [
+     {
+      "word": "baktérie",
+      "pole": "long",
+      "kind": "e",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 16
+     },
+     {
+      "word": "celé",
+      "pole": "long",
+      "kind": "e",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "celú",
+      "pole": "long",
+      "kind": "u",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "chcú",
+      "pole": "long",
+      "kind": "u",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "dievčatá",
+      "pole": "long",
+      "kind": "a",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "dobrú",
+      "pole": "long",
+      "kind": "u",
+      "truth": "long",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "európe",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "európy",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "génius",
+      "pole": "long",
+      "kind": "e",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "história",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "júlia",
+      "pole": "long",
+      "kind": "u",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "ktorý",
+      "pole": "long",
+      "kind": "i",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "majú",
+      "pole": "long",
+      "kind": "u",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "milión",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "mária",
+      "pole": "long",
+      "kind": "a",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "máme",
+      "pole": "long",
+      "kind": "a",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "nerozumiem",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "nervózny",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "niekto",
+      "pole": "short",
+      "kind": "o",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "polícia",
+      "pole": "long",
+      "kind": "i",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "prosím",
+      "pole": "long",
+      "kind": "i",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "revolúcia",
+      "pole": "long",
+      "kind": "u",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "revolúciu",
+      "pole": "long",
+      "kind": "u",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "robíš",
+      "pole": "long",
+      "kind": "i",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "rádio",
+      "pole": "long",
+      "kind": "a",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "rádia",
+      "pole": "long",
+      "kind": "a",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "sedieť",
+      "pole": "short",
+      "kind": "e",
+      "truth": "short",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "stále",
+      "pole": "long",
+      "kind": "a",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "teória",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "teritórium",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "šampión",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "šťastie",
+      "pole": "short",
+      "kind": "a",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     }
+    ]
+   },
+   "texts": {
+    "baktérie": {
+     "long": "baktérie",
+     "short": "bakterie"
+    },
+    "batéria": {
+     "long": "batéria",
+     "short": "bateria"
+    },
+    "bude": {
+     "long": "búde",
+     "short": "bude"
+    },
+    "budeš": {
+     "long": "búdeš",
+     "short": "budeš"
+    },
+    "budú": {
+     "long": "budú",
+     "short": "budu"
+    },
+    "celé": {
+     "long": "celé",
+     "short": "cele"
+    },
+    "celú": {
+     "long": "celú",
+     "short": "celu"
+    },
+    "celý": {
+     "long": "celý",
+     "short": "cely"
+    },
+    "chcú": {
+     "long": "chcú",
+     "short": "chcu"
+    },
+    "dievča": {
+     "long": "dievčá",
+     "short": "dievča"
+    },
+    "dievčatá": {
+     "long": "dievčatá",
+     "short": "dievčata"
+    },
+    "dieťa": {
+     "long": "dieťá",
+     "short": "dieťa"
+    },
+    "dobré": {
+     "long": "dobré",
+     "short": "dobre"
+    },
+    "dobrú": {
+     "long": "dobrú",
+     "short": "dobru"
+    },
+    "dobrý": {
+     "long": "dobrý",
+     "short": "dobry"
+    },
+    "európe": {
+     "long": "európe",
+     "short": "europe"
+    },
+    "európy": {
+     "long": "európy",
+     "short": "europy"
+    },
+    "génius": {
+     "long": "génius",
+     "short": "genius"
+    },
+    "história": {
+     "long": "história",
+     "short": "historia"
+    },
+    "hovoria": {
+     "long": "hóvoria",
+     "short": "hovoria"
+    },
+    "idiot": {
+     "long": "ídiot",
+     "short": "idiot"
+    },
+    "india": {
+     "long": "índia",
+     "short": "india"
+    },
+    "išiel": {
+     "long": "íšiel",
+     "short": "išiel"
+    },
+    "jedného": {
+     "long": "jedného",
+     "short": "jedneho"
+    },
+    "júlia": {
+     "long": "júlia",
+     "short": "julia"
+    },
+    "kalifornia": {
+     "long": "kalífornia",
+     "short": "kalifornia"
+    },
+    "každý": {
+     "long": "každý",
+     "short": "každy"
+    },
+    "koniec": {
+     "long": "kóniec",
+     "short": "koniec"
+    },
+    "ktorý": {
+     "long": "ktorý",
+     "short": "ktory"
+    },
+    "lietadlo": {
+     "long": "lietádlo",
+     "short": "lietadlo"
+    },
+    "lucia": {
+     "long": "lúcia",
+     "short": "lucia"
+    },
+    "majú": {
+     "long": "majú",
+     "short": "maju"
+    },
+    "mesiac": {
+     "long": "mésiac",
+     "short": "mesiac"
+    },
+    "miesto": {
+     "long": "miestó",
+     "short": "miesto"
+    },
+    "milión": {
+     "long": "milión",
+     "short": "milion"
+    },
+    "musieť": {
+     "long": "músieť",
+     "short": "musieť"
+    },
+    "myslieť": {
+     "long": "mýslieť",
+     "short": "myslieť"
+    },
+    "máme": {
+     "long": "máme",
+     "short": "mame"
+    },
+    "mária": {
+     "long": "mária",
+     "short": "maria"
+    },
+    "najviac": {
+     "long": "nájviac",
+     "short": "najviac"
+    },
+    "napriek": {
+     "long": "nápriek",
+     "short": "napriek"
+    },
+    "nerozumiem": {
+     "long": "nerozúmiem",
+     "short": "nerozumiem"
+    },
+    "nervózny": {
+     "long": "nervózny",
+     "short": "nervozny"
+    },
+    "niekoľko": {
+     "long": "niekóľko",
+     "short": "niekoľko"
+    },
+    "niekto": {
+     "long": "niektó",
+     "short": "niekto"
+    },
+    "niečo": {
+     "long": "niečó",
+     "short": "niečo"
+    },
+    "pekné": {
+     "long": "pekné",
+     "short": "pekne"
+    },
+    "peniaze": {
+     "long": "péniaze",
+     "short": "peniaze"
+    },
+    "polícia": {
+     "long": "polícia",
+     "short": "policia"
+    },
+    "priateľ": {
+     "long": "priatéľ",
+     "short": "priateľ"
+    },
+    "priateľka": {
+     "long": "priatéľka",
+     "short": "priateľka"
+    },
+    "prišiel": {
+     "long": "príšiel",
+     "short": "prišiel"
+    },
+    "problém": {
+     "long": "problém",
+     "short": "problem"
+    },
+    "prosím": {
+     "long": "prosím",
+     "short": "prosim"
+    },
+    "práve": {
+     "long": "práve",
+     "short": "prave"
+    },
+    "revolúcia": {
+     "long": "revolúcia",
+     "short": "revolucia"
+    },
+    "revolúciu": {
+     "long": "revolúciu",
+     "short": "revoluciu"
+    },
+    "robia": {
+     "long": "róbia",
+     "short": "robia"
+    },
+    "robíš": {
+     "long": "robíš",
+     "short": "robiš"
+    },
+    "rádia": {
+     "long": "rádia",
+     "short": "radia"
+    },
+    "rádio": {
+     "long": "rádio",
+     "short": "radio"
+    },
+    "rádiu": {
+     "long": "rádiu",
+     "short": "radiu"
+    },
+    "sedieť": {
+     "long": "sédieť",
+     "short": "sedieť"
+    },
+    "stretnutie": {
+     "long": "stretnútie",
+     "short": "stretnutie"
+    },
+    "stále": {
+     "long": "stále",
+     "short": "stale"
+    },
+    "teritórium": {
+     "long": "teritórium",
+     "short": "teritorium"
+    },
+    "teória": {
+     "long": "teória",
+     "short": "teoria"
+    },
+    "vedieť": {
+     "long": "védieť",
+     "short": "vedieť"
+    },
+    "vianoce": {
+     "long": "vianocé",
+     "short": "vianoce"
+    },
+    "vidieť": {
+     "long": "vídieť",
+     "short": "vidieť"
+    },
+    "zatiaľ": {
+     "long": "zátiaľ",
+     "short": "zatiaľ"
+    },
+    "zomrieť": {
+     "long": "zómrieť",
+     "short": "zomrieť"
+    },
+    "ďakujem": {
+     "long": "ďakújem",
+     "short": "ďakujem"
+    },
+    "ľudia": {
+     "long": "ľúdia",
+     "short": "ľudia"
+    },
+    "ľudí": {
+     "long": "ľudí",
+     "short": "ľudi"
+    },
+    "šampión": {
+     "long": "šampión",
+     "short": "šampion"
+    },
+    "šťastia": {
+     "long": "šťástia",
+     "short": "šťastia"
+    },
+    "šťastie": {
+     "long": "šťástie",
+     "short": "šťastie"
+    },
+    "žiaden": {
+     "long": "žiadén",
+     "short": "žiaden"
+    },
+    "žiadny": {
+     "long": "žiadný",
+     "short": "žiadny"
+    }
+   },
+   "grid_fit": [
+    {
+     "style": "ij",
+     "rate": null,
+     "features": "nb",
+     "dist": "skl",
+     "thr": 0.4215,
+     "bal_acc_fit_obs": 0.5586
+    },
+    {
+     "style": "ij",
+     "rate": null,
+     "features": "nb",
+     "dist": "cos",
+     "thr": 0.0742,
+     "bal_acc_fit_obs": 0.6041
+    },
+    {
+     "style": "ij",
+     "rate": null,
+     "features": "nbd",
+     "dist": "skl",
+     "thr": 4.3412,
+     "bal_acc_fit_obs": 0.5335
+    },
+    {
+     "style": "ij",
+     "rate": null,
+     "features": "nbd",
+     "dist": "cos",
+     "thr": 0.1085,
+     "bal_acc_fit_obs": 0.549
+    },
+    {
+     "style": "ij",
+     "rate": 130,
+     "features": "nb",
+     "dist": "skl",
+     "thr": 0.4605,
+     "bal_acc_fit_obs": 0.6071
+    },
+    {
+     "style": "ij",
+     "rate": 130,
+     "features": "nb",
+     "dist": "cos",
+     "thr": 0.0404,
+     "bal_acc_fit_obs": 0.5912
+    },
+    {
+     "style": "ij",
+     "rate": 130,
+     "features": "nbd",
+     "dist": "skl",
+     "thr": 0.96,
+     "bal_acc_fit_obs": 0.5518
+    },
+    {
+     "style": "ij",
+     "rate": 130,
+     "features": "nbd",
+     "dist": "cos",
+     "thr": 0.0554,
+     "bal_acc_fit_obs": 0.5684
+    }
+   ]
+  }
+ }
+}

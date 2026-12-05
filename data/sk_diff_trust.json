@@ -1,0 +1,184 @@
+{
+ "version": 1,
+ "note": "The single table that says which fault classes the tester may answer and how. Read by tools/sk_diff/verdict.py. A class not listed, or listed with rule 'cannot-tell', always yields CANNOT_TELL. Change a rule only together with new held-out evidence. Ear-confirmed rows (source 'ear') bypass the listener gate, see D18 in .kilo/plans/sk-phoneme-diff-loop.review-ledger.md.",
+ "classes": {
+  "SOFT": {
+   "rule": "both-agree",
+   "listeners": [
+    "phones",
+    "probe"
+   ],
+   "held_out": {
+    "sites_first_calibration": {
+     "probe_words": 75,
+     "probe_word_accuracy": 0.987,
+     "probe_wilson_low": 0.928,
+     "phones_accuracy": 0.95
+    },
+    "words_per_cell": {
+     "soft_e": {
+      "n_words": 27,
+      "accuracy": 0.85,
+      "wilson_low": 0.64,
+      "coverage": 0.741,
+      "gate_pass": false,
+      "right": 17,
+      "wrong": 3,
+      "cannot_tell": 7
+     },
+     "hard_e": {
+      "n_words": 27,
+      "accuracy": 0.952,
+      "wilson_low": 0.773,
+      "coverage": 0.778,
+      "gate_pass": false,
+      "right": 20,
+      "wrong": 1,
+      "cannot_tell": 6
+     },
+     "soft_i": {
+      "n_words": 27,
+      "accuracy": 1.0,
+      "wilson_low": 0.824,
+      "coverage": 0.667,
+      "gate_pass": true,
+      "right": 18,
+      "wrong": 0,
+      "cannot_tell": 9
+     },
+     "hard_y": {
+      "n_words": 27,
+      "accuracy": 1.0,
+      "wilson_low": 0.816,
+      "coverage": 0.63,
+      "gate_pass": true,
+      "right": 17,
+      "wrong": 0,
+      "cannot_tell": 10
+     },
+     "loan_hard_app_now": {
+      "n_words": 49,
+      "accuracy": 0.944,
+      "wilson_low": 0.819,
+      "coverage": 0.735,
+      "gate_pass": true,
+      "right": 34,
+      "wrong": 2,
+      "cannot_tell": 13
+     },
+     "loan_hard_fixed_only": {
+      "n_words": 19,
+      "accuracy": 1.0,
+      "wilson_low": 0.816,
+      "coverage": 0.895,
+      "gate_pass": false,
+      "right": 17,
+      "wrong": 0,
+      "cannot_tell": 2
+     },
+     "loan_hard_unfixed": {
+      "n_words": 19,
+      "accuracy": 0.0,
+      "wilson_low": 0.0,
+      "coverage": 0.368,
+      "gate_pass": false,
+      "right": 0,
+      "wrong": 7,
+      "cannot_tell": 12
+     }
+    },
+    "voices": [
+     "F3",
+     "M3",
+     "F2"
+    ],
+    "takes": 2,
+    "gate": {
+     "accuracy": 0.9,
+     "wilson_low": 0.8,
+     "coverage": 0.6
+    },
+    "source": "docs/evidence/sk-diff-heldout-words.json (proposal.SOFT)"
+   },
+   "why": "probe measures the sound around the consonant and knows no spelling; the letters listener answers soft for every loanword (spelling memory) and is not used for this class. Caveat: probe training and held-out clips were kept only where the phone listener agreed with the spelling label, so the two are not fully independent. Held-out re-measurement per cell: trusted only before i/í/y/ý; nothing before e/é.",
+   "evidence": "docs/evidence/sk-diff-probe-calibration.json",
+   "rule_cells": {
+    "soft_e": false,
+    "hard_e": false,
+    "soft_i": true,
+    "hard_y": true,
+    "loan_hard_app_now": true
+   },
+   "untrusted_vowels": [
+    "e",
+    "é"
+   ],
+   "untrusted_vowels_why": "Held-out word cells soft_e (wilson_low 0.64) and hard_e (0.773) fail the gate (0.8). Loanword sites cannot be told from native ones at site level, so every SOFT site whose following vowel is e/é yields CANNOT_TELL(class-untrusted). Sites before i/í/y/ý keep both-agree (soft_i, hard_y, loan_hard_app_now pass)."
+  },
+  "VOICE": {
+   "rule": "cannot-tell",
+   "evidence": "docs/evidence/sk-diff-heldout-words.json",
+   "held_out_first_calibration": {
+    "n": 80,
+    "agree_accuracy": 0.967,
+    "coverage": 0.76
+   },
+   "held_out": {
+    "words_per_pole": {
+     "voice_voiced": {
+      "n_words": 21,
+      "accuracy": 0.0,
+      "wilson_low": 0.0,
+      "coverage": 0.095,
+      "gate_pass": false,
+      "right": 0,
+      "wrong": 2,
+      "cannot_tell": 19
+     },
+     "voice_voiceless": {
+      "n_words": 27,
+      "accuracy": 1.0,
+      "wilson_low": 0.757,
+      "coverage": 0.444,
+      "gate_pass": false,
+      "right": 12,
+      "wrong": 0,
+      "cannot_tell": 15
+     }
+    },
+    "voices": [
+     "F3",
+     "M3",
+     "F2"
+    ],
+    "takes": 2,
+    "source": "docs/evidence/sk-diff-heldout-words.json (proposal.VOICE)"
+   },
+   "why": "Held-out words: voiced pole 0/2 right at 0.095 coverage, voiceless 12/12 at 0.444 coverage; both poles fail the gate. The letters listener reads the spelling, so it cannot judge voicing the engine actually produces."
+  },
+  "LENGTH": {
+   "rule": "cannot-tell",
+   "why": "letters scored 1.00 on control words but 0.74 on 24 minimal pairs (sud/súd): it partly remembers spelling. Phones 0.60, duration 0.675. The engine lengthens long vowels only about 25 percent.",
+   "evidence": "docs/evidence/sk-diff-length-minimal-pairs.json"
+  },
+  "HIATUS": {
+   "rule": "cannot-tell",
+   "why": "phones 0.69, letters 0.60, duration 0.625; both-agree 0.857 at 0.44 coverage. The engine renders i-j-e as one hump.",
+   "evidence": "docs/evidence/sk-diff-duration-calibration.json"
+  },
+  "LSOFT": {
+   "rule": "cannot-tell",
+   "why": "letters 0.925 but labels came from spelling, so a spelling prior is suspected (see LENGTH); locked decision: never act on l/ľ.",
+   "evidence": "docs/evidence/sk-diff-letters-calibration.json"
+  }
+ },
+ "fix_requires": [
+  "verdict RIGHT under the class rule",
+  "guard pass (tools/sk_diff/guard.py)",
+  "raw or live spelling measured WRONG first"
+ ],
+ "selftest": {
+  "min_match": 0.9,
+  "canary": "data/sk_diff_canary.json"
+ }
+}

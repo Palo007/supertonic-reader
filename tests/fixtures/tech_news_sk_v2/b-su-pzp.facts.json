@@ -1,0 +1,77 @@
+{
+ "url": "https://www.startitup.sk/pokuta-300-eur-za-osobne-auto-od-oktobra-stat-meni-kontrolu-vozidiel/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Od októbra štát spúšťa automatizovaný systém prepájajúci evidenciu vozidiel s databázou poistiek",
+   "any": [
+    "automatizovaný systém, ktorý prepojí evidenciu vozidiel"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Nepoistené vozidlá odhalí bez zastavovania policajnými hliadkami",
+   "any": [
+    "bez toho, aby ich policajné hliadky museli fyzicky zastaviť"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Okresné úrady budú automaticky generovať pokuty za chýbajúce PZP",
+   "any": [
+    "okresné úrady začnú automaticky generovať pokuty"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Škody spôsobené vinníkom bez PZP môžu dosiahnuť tisíce eur",
+   "any": [
+    "Škody zosobnené vinníkovi bez PZP"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Pri zmene poisťovne treba výpoveď doručiť pred výročím zmluvy",
+   "any": [
+    "výpoveď musíte pôvodnej inštitúcii doručiť"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Pri rýchlej úhrade sa pokuta zníži na dve tretiny, pri dojednaní poistky na tretinu",
+   "any": [
+    "zaplatíte len dve tretiny"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Chýbajúce poistenie zabráni technickej aj emisnej kontrole",
+   "any": [
+    "zabráni vykonaniu technickej aj emisnej kontroly"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Za bežné osobné auto je pokuta 300 eur",
+   "any": [
+    "do 3,5 tony je pokuta 300 eur"
+   ],
+   "core": false,
+   "pos": "early"
+  }
+ ]
+}

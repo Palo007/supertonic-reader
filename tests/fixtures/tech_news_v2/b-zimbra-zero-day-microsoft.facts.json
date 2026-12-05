@@ -1,0 +1,78 @@
+{
+ "url": "https://www.theregister.com/security/2026/10/01/microsoft-catches-hackers-exploiting-zimbra-bug-before-disclosure/5300543",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Attackers exploited critical Zimbra bug weeks before public disclosure",
+   "any": [
+    "weeks before it was publicly disclosed"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Unauthenticated command injection triggered by a crafted email",
+   "any": [
+    "specially crafted email to a vulnerable internet-facing server"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Only affects servers with optional SNMP monitoring package and notifications enabled",
+   "any": [
+    "optional SNMP monitoring package with notifications enabled"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Attackers deployed web shells and reverse shells and escalated privileges",
+   "any": [
+    "deploying web shells and reverse shells"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Attackers restored directory permissions afterward to hide tampering",
+   "any": [
+    "restored the original settings afterward"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Mailbox backup exfiltration via AzCopy attempted; success unconfirmed",
+   "any": [
+    "couldn.t confirm from the evidence available whether the transfer actually succeeded",
+    "AzCopy"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Microsoft has not attributed the activity to a particular group",
+   "any": [
+    "hasn.t attributed the activity to a particular crew"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Zimbra fixed flaw in 10.1.20 on July 20",
+   "any": [
+    "fixed the flaw in version 10\\.1\\.20 on July 20"
+   ],
+   "core": false,
+   "pos": "early"
+  }
+ ]
+}

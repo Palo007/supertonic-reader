@@ -1,0 +1,80 @@
+{
+ "url": "https://www.aktuality.sk/clanok/eiD2a8e/prelom-v-patrani-po-zivote-na-marse-nasli-sa-stopy-pobrezia-s-vlnobitim/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Kráter Jezero a rover Perseverance",
+   "any": [
+    "Jezero",
+    "Perseverance"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Štúdia v JGR Planets",
+   "any": [
+    "JGR Planets"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Okrajová jednotka (Margin unit), rok prieskumu",
+   "any": [
+    "okrajov\\w* jednotk",
+    "Margin unit"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Horniny bohaté na karbonáty",
+   "any": [
+    "karbonát"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Východná časť: vrstvené pieskovce so zaoblenými zrnami z vĺn",
+   "any": [
+    "pieskovc"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f6",
+   "desc": "Západná časť magmatického pôvodu, zmenená podzemnou vodou",
+   "any": [
+    "magmatick",
+    "podzemn\\w* vod"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f7",
+   "desc": "Prvý autor Alexander Jones",
+   "any": [
+    "Jones"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Vzorky majú byť dopravené na Zem",
+   "any": [
+    "vzor(iek|k)\\w*.{0,80}Zem"
+   ],
+   "core": true,
+   "pos": "late"
+  }
+ ]
+}

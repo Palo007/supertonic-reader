@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slovak Judge Rebuild</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--fg:#16181d;--muted:#6b7280;--line:#e3e6ea;--accent:#3b5bfd;--good:#15803d;--bad:#b91c1c;--warn-bg:#fdf3e3;--warn-line:#edc689}
+@media (prefers-color-scheme:dark){:root{--bg:#101216;--card:#181b21;--fg:#e8eaee;--muted:#9aa1ad;--line:#2a2f39;--accent:#6b83ff;--good:#4ade80;--bad:#f87171;--warn-bg:#2a2210;--warn-line:#574620}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,Segoe UI,sans-serif}
+main{max-width:920px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:34px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px}h3{font-size:16px;margin:20px 0 6px}
+.meta{color:var(--muted);margin-bottom:18px}
+.note{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:8px;padding:10px 14px}
+table{width:100%;border-collapse:collapse;background:var(--card);margin:8px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--bg)}
+.wrap{overflow-x:auto}
+.g{color:var(--good);font-weight:600}.b{color:var(--bad);font-weight:600}
+code{background:var(--line);border-radius:4px;padding:0 4px;font-size:13px;word-break:break-all}
+pre{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;overflow-x:auto;font-size:13px}
+</style>
+</head>
+<body><main>
+
+<h1>Slovak Judge Rebuild</h1>
+<div class="meta">Supertonic TTS · how to make the Slovak phoneme judge (int8 ONNX) again from its source model · last updated 2026-09-25</div>
+
+<div class="note"><strong>Read this first.</strong> The source model was deleted from the Hugging Face cache on 2026-09-25 to free 2.4 GB. Only the finished judge is on disk. You need this page only if <code>~/.cache/supertonic3/sk_judge</code> is lost or damaged, or if you want a different base model. The installed app does not use the judge. Only the developer tools in <code>tools/sk_loop/</code> use it.</div>
+
+<h2>1. What the judge is</h2>
+<p>The judge is the "ear" of the Slovak listening loop. It tells whether a Supertonic clip says <strong>t d n</strong> hard or soft (<strong>ť ď ň</strong>).</p>
+<ul>
+<li>Base model: <code>facebook/wav2vec2-xlsr-53-espeak-cv-ft</code> (Apache-2.0). It is a CTC model that writes <em>phonemes</em> (speech sounds, in espeak IPA), not words.</li>
+<li>It does not transcribe freely. <code>judge.py</code> builds the phone string of one sentence twice, hard and soft, and asks which one the audio supports better. The result is a margin, logP(soft) − logP(hard).</li>
+<li>Whisper-type speech-to-text cannot do this. It writes spelling and hides the difference between <code>deti</code> and <code>ďeti</code>.</li>
+<li>It runs on the CPU with <code>onnxruntime</code> + <code>numpy</code> only. It does not need torch.</li>
+</ul>
+
+<h2>2. What is on disk now</h2>
+<div class="wrap"><table>
+<tr><th>Item</th><th>Location</th><th>Size</th><th>In git?</th></tr>
+<tr><td>Finished judge model</td><td><code>~/.cache/supertonic3/sk_judge/model_quantized.onnx</code></td><td>317,682,269 B</td><td>No</td></tr>
+<tr><td>Side files</td><td><code>~/.cache/supertonic3/sk_judge/{config,preprocessor_config,vocab}.json</code></td><td>7 KB</td><td>No</td></tr>
+<tr><td>Export script</td><td><code>tools/sk_loop/export_judge.py</code></td><td>—</td><td class="g">Yes</td></tr>
+<tr><td>Judge code</td><td><code>tools/sk_loop/judge.py</code></td><td>—</td><td class="g">Yes</td></tr>
+<tr><td>Hard/soft lines per consonant</td><td><code>data/sk_judge_thresholds.json</code> (written by <code>calibrate.py</code>)</td><td>—</td><td class="g">Yes</td></tr>
+<tr><td>Source model (fp32)</td><td>was <code>~/.cache/huggingface/hub/models--facebook--wav2vec2-xlsr-53-espeak-cv-ft</code></td><td>2 × 1.26 GB (.bin + .safetensors)</td><td class="b">Deleted 2026-09-25</td></tr>
+</table></div>
+
+<h3>Checksums of the current judge (SHA-256)</h3>
+<p>Use these to check if a copy is the same one that the thresholds were measured on.</p>
+<pre>267ae6e29faf39e8d6645ab4cf448ecd1d858708dce966e94574e1c10e587342  model_quantized.onnx
+4609fb49b7e1d28aecb2840da1926c40bd915bc6f1120a940afacf7159bbfb13  config.json
+a2254a5b58f72cd4de3632f8eee64f3f098b7c1402128d2f419e7d00ae13e335  preprocessor_config.json
+d732ab2456c0c017930001dc9af0b41b3b93d25b2eb9740bf9d925508d7d87d0  vocab.json</pre>
+<p>A rebuild may not give the same bytes for <code>model_quantized.onnx</code>, because torch and onnxruntime versions change. That is acceptable. If the hash is different, run step 4.</p>
+
+<h2>3. Rebuild — step by step</h2>
+<p>The export needs torch. Do not install torch in the app's <code>.venv</code>. Use a throwaway venv. Downloads: torch CPU ~200 MB, other packages ~100 MB, source model ~1.26 GB. You need about <strong>4 GB free</strong> on C: during the export.</p>
+<p><strong>Step 1.</strong> Make the throwaway venv (run from <code>C:\Backup\Tools\TTS</code>):</p>
+<pre>python -m venv %TEMP%\judge-venv
+%TEMP%\judge-venv\Scripts\python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+%TEMP%\judge-venv\Scripts\python -m pip install transformers huggingface_hub onnx onnxruntime numpy</pre>
+<p><strong>Step 2.</strong> Run the export. Add <code>--force</code> only if an old model is still in the folder:</p>
+<pre>%TEMP%\judge-venv\Scripts\python tools\sk_loop\export_judge.py --force</pre>
+<p>The script does this:</p>
+<ol>
+<li>It downloads the pinned revision <code>2c733782da5604684829819a5eb744c193fe9398</code> of the source model. This is the revision that the current thresholds were measured on.</li>
+<li>It copies the 3 json side files into <code>sk_judge</code>.</li>
+<li>It exports fp32 ONNX: opset 17, legacy exporter (<code>dynamo=False</code>), input <code>input_values</code> with dynamic length, output <code>logits</code>.</li>
+<li>It quantizes to int8 with <code>onnxruntime.quantization.quantize_dynamic</code>, <code>QuantType.QUInt8</code>.</li>
+<li>It compares int8 against fp32 on 1 s of noise. If less than 95 % of frames agree, it stops with an error.</li>
+<li>It deletes the fp32 file and any <code>*.data</code> files.</li>
+</ol>
+<p><strong>Expected output</strong> (first run, 2026-09-24):</p>
+<pre>argmax agree 1.000  shape (1, 49, 392)  size 317.7 MB</pre>
+<p>The warning "Please consider to run pre-processing before quantization" is normal. Ignore it.</p>
+
+<h2>4. Prove the new judge</h2>
+<p>The thresholds belong to the exact model bytes. After every rebuild, measure them again with the app's venv:</p>
+<pre>.venv\Scripts\python -m tools.sk_loop.calibrate --renders 2 --voices F1 M1 F3 M3</pre>
+<p>This rewrites <code>data/sk_judge_thresholds.json</code>. Compare it with the values it had in git:</p>
+<div class="wrap"><table>
+<tr><th>Consonant</th><th>Threshold (2026-09-24)</th><th>Trust</th></tr>
+<tr><td>t</td><td>−5.01</td><td class="g">99–100 % on voices it did not see</td></tr>
+<tr><td>d</td><td>−6.09</td><td class="g">99–100 %</td></tr>
+<tr><td>n</td><td>−2.36</td><td class="g">99–100 %</td></tr>
+<tr><td>l</td><td>−9.86</td><td class="b">~50 %. Never act on l/ľ.</td></tr>
+</table></div>
+<p>Total agreement then was 533 of 576 (92.5 %, all four consonants). The t/d/n values should come back close. If they move a lot, do not trust the new model. Then check the torch and onnxruntime versions and the revision.</p>
+
+<h2>5. Clean up</h2>
+<ul>
+<li>Delete the venv: <code>%TEMP%\judge-venv</code>.</li>
+<li>Delete the source model again, if you need the space: <code>~/.cache/huggingface/hub/models--facebook--wav2vec2-xlsr-53-espeak-cv-ft</code>. The files in <code>hub/blobs</code> are linked to it and go with it.</li>
+<li>Commit the new <code>data/sk_judge_thresholds.json</code> if it changed.</li>
+</ul>
+
+<h2>6. Traps</h2>
+<ul>
+<li>Do not use zero as the hard/soft line. Soft t/d score near 0 and hard near −7, so the line must be fitted per consonant.</li>
+<li>Do not spell with <code>ë</code> to make a sound hard. The judge heard it as <em>soft</em> (+1.4 to +3.0). Use <code>è</code>.</li>
+<li>Supertonic gives different audio each time for the same text. Judge several renders and voices, never one clip.</li>
+<li>Do not <code>pip install onnxruntime</code> into the app's <code>.venv</code>. It replaces <code>onnxruntime-directml</code> and the GPU stops working. The throwaway venv is the place for it.</li>
+</ul>
+
+<h2>7. Related files</h2>
+<ul>
+<li><code>tools/sk_loop/loop.py</code> — the listen, judge and fix loop. Its results: <code>out/sk-loop/state.json</code>; the fixes: <code>data/sk_fixes.supertonic.json</code> (the app reads this file, not the judge).</li>
+<li><code>tools/sk_loop/calibrate.py</code> — measures the thresholds.</li>
+<li><code>docs/evidence/sk-judge-calibration.json</code>, <code>docs/evidence/sk-loop-report.html</code> — the first measurements.</li>
+</ul>
+
+</main></body>
+</html>

@@ -1,0 +1,41 @@
+<!-- A real-shaped Google Docs clipboard slice (text/html flavour).
+
+     Two shapes make it different from any other copy source, and both broke
+     the paste path on 2026-09-11:
+       1. the WHOLE selection is wrapped in ONE <b style="font-weight:normal">
+          carrying the docs-internal-guid id — so a tag-only walk marks every
+          word bold AND flattens every block into one inline run;
+       2. real bold/italic are carried by <span style="font-weight:700"> and
+          <span style="font-style:italic">, never by <b>/<i>.
+     Weights are the values Docs actually emits: 400 for body text, 700 for
+     bold. Content is trimmed from the a sample continuity-plan document. -->
+<b style="font-weight:normal;" id="docs-internal-guid-1kyf6jytv79g5bpq">
+  <h1 dir="ltr" style="line-height:1.38;margin-top:20pt;margin-bottom:6pt;">
+    <span style="font-size:20pt;font-family:Arial;color:#000000;font-weight:400;">01   Purpose and scope</span>
+  </h1>
+  <p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
+    <span style="font-size:11pt;font-family:Arial;font-weight:400;">This plan states how Example Corporation maintains delivery of the </span>
+    <span style="font-size:11pt;font-family:Arial;font-weight:700;">Example App</span>
+    <span style="font-size:11pt;font-family:Arial;font-weight:400;"> service during a </span>
+    <span style="font-size:11pt;font-family:Arial;font-style:italic;font-weight:400;">disruptive event</span>
+    <span style="font-size:11pt;font-family:Arial;font-weight:400;">.</span>
+  </p>
+  <p dir="ltr" style="line-height:1.38;">
+    <span style="font-size:11pt;font-family:Arial;font-weight:700;">IN SCOPE</span>
+  </p>
+  <ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;">
+    <li dir="ltr" aria-level="1" style="list-style-type:disc;font-size:11pt;font-weight:400;">
+      <p dir="ltr" role="presentation" style="line-height:1.38;">
+        <span style="font-size:11pt;font-family:Arial;font-weight:400;">The Example App production service reached at </span>
+        <a href="https://app.example.com" style="text-decoration:none;">
+          <span style="font-size:11pt;color:#1155cc;text-decoration:underline;font-weight:400;">app.example.com</span>
+        </a>
+      </p>
+    </li>
+    <li dir="ltr" aria-level="1" style="list-style-type:disc;font-size:11pt;font-weight:400;">
+      <p dir="ltr" role="presentation" style="line-height:1.38;">
+        <span style="font-size:11pt;font-family:Arial;font-weight:400;">The Example mobile applications for Android and iOS.</span>
+      </p>
+    </li>
+  </ul>
+</b>

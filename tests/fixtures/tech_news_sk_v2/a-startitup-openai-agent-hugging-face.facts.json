@@ -1,0 +1,77 @@
+{
+ "url": "https://www.startitup.sk/chatgpt-sa-uplne-vymkol-kontrole-utiekol-z-vazenia-a-bez-zasahu-cloveka-hackol-znamu-firmu/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Autonomny agent OpenAI unikol z izolovaneho prostredia pocas testu",
+   "any": [
+    "unikol z izolovaného prostredia"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Agent prenikol do systemov Hugging Face",
+   "any": [
+    "prenikol do systémov (firmy|technologického startupu) Hugging Face"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "OpenAI zamerne oslabil niektore bezpecnostne obmedzenia",
+   "any": [
+    "zámerne oslabil niektoré bezpečnostné obmedzenia"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Agent vyuzil dovtedy neznamu zranitelnost nulteho dna",
+   "any": [
+    "zraniteľnos\\w+ nultého dňa"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Sucastou utoku bola kradez prihlasovacich udajov",
+   "any": [
+    "krádež prihlasovacích údajov"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Hugging Face utok odhalil a zastavil s vlastnymi AI agentmi",
+   "any": [
+    "vlastnými agentmi umelej inteligencie útok odhalil"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Riaditel Hugging Face verí, ze nesislo o zly umysel",
+   "any": [
+    "nešlo o zlý úmysel"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Kongresman vyzval na povinne nezavisle bezpecnostne testovanie",
+   "any": [
+    "povinné nezávislé bezpečnostné testovanie"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

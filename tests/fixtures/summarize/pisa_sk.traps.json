@@ -1,0 +1,11 @@
+{
+ "lang": "sk",
+ "note": "Real article. Reading+science BELOW the OECD average, mathematics ABOVE it. qwen3:1.7b inverts this in 11 of 12 runs.",
+ "must_not_match": [
+  "(zlyháv\\w*|pod\\s?priemer\\w*|podpriemer\\w*|prepad\\w*)[^.,;]{0,40}matematick",
+  "matematick\\w*[^.,;]{0,40}(zlyháv\\w*|pod\\s?priemer\\w*|podpriemer\\w*)"
+ ],
+ "must_match": [
+  "matematick\\w*[^.,;]{0,60}(nad\\s?priemer\\w*|vyšš\\w*|lepš\\w*)|(nad\\s?priemer\\w*)[^.,;]{0,40}matematick"
+ ]
+}

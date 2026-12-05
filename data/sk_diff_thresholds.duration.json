@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "listener": "duration",
+ "model_sha256_prefix": "8e21f0fd9790",
+ "date": "2026-11-17",
+ "thresholds_sha256_numeric": "ff98e3c62e5fe5b5c2046be3c537da72f8c6e8ca60acdcd097b67a3dc4ffc812",
+ "status_rule_version": 2,
+ "voices": {
+  "fit": [
+   "F1",
+   "M1"
+  ],
+  "heldout": [
+   "F3",
+   "M3"
+  ]
+ },
+ "takes": 2,
+ "n_words": {
+  "LENGTH": {
+   "long": 40,
+   "short": 40
+  },
+  "HIATUS": {
+   "diph": 40,
+   "hiatus": 40
+  }
+ },
+ "thresholds": {
+  "HIATUS": {
+   "status": "cannot-hear",
+   "kinds": {
+    "iV": {
+     "thr": 1.127,
+     "dir": 1,
+     "margin": "i_dur",
+     "bal_acc_fit": 0.6449
+    }
+   }
+  },
+  "LENGTH": {
+   "status": "cannot-hear",
+   "kinds": {},
+   "line": {
+    "thr": 1.4773,
+    "dir": 1,
+    "margin": "dur",
+    "bal_acc_fit": 0.6809
+   }
+  }
+ }
+}

@@ -1,0 +1,3719 @@
+{
+"version": 1,
+"comment": "Hard adjective plurals (arogantní, zlatí, krásni). Built by tools/build_sk_adj_plural.py from the frequency list - do not hand-edit, rebuild instead. hard: always an adjective. twins: also a verb or noun form; 'default' is the likelier reading and slovak.py lets the word before overrule it. soft: words the consonant+ni rule would wrongly catch.",
+"hard": [
+"abnormálni",
+"absolútni",
+"absurdní",
+"adaptovaní",
+"adoptovaní",
+"adoptívni",
+"afektovaní",
+"agresívni",
+"akceptovaní",
+"aktivovaní",
+"aktualizovaní",
+"aktuálni",
+"aktívni",
+"akční",
+"alternatívni",
+"ambiciózni",
+"animovaní",
+"anonymní",
+"armádni",
+"arogantní",
+"astní",
+"atraktívni",
+"autorizovaní",
+"bacuľatí",
+"bdelí",
+"bezbožní",
+"bezbranní",
+"bezcenní",
+"bezchybní",
+"bezcitní",
+"bezdetní",
+"bezkonkurenční",
+"bezmocní",
+"beznádejní",
+"bezohľadní",
+"bezpečnostní",
+"bezpeční",
+"bezradní",
+"bezstarostní",
+"bezvýznamní",
+"bezúhonní",
+"bežní",
+"biedni",
+"bieli",
+"bizarní",
+"blahoslavení",
+"blažení",
+"bledí",
+"blížni",
+"bohabojní",
+"bohatí",
+"bojovní",
+"bradatí",
+"brilantní",
+"brutálni",
+"báječní",
+"bývalí",
+"celoživotní",
+"cenení",
+"cenní",
+"certifikovaní",
+"cestní",
+"chcení",
+"chladení",
+"chladnokrvní",
+"chladní",
+"chlpatí",
+"chlípni",
+"chudobní",
+"chudí",
+"chutní",
+"cierni",
+"cirkevní",
+"civilizovaní",
+"civilní",
+"cnostní",
+"ctení",
+"ctihodní",
+"cudní",
+"debilní",
+"defektní",
+"deformovaní",
+"degenerovaní",
+"dekadentní",
+"delikátni",
+"dementní",
+"denní",
+"depresívni",
+"deprimovaní",
+"desaťroční",
+"desiati",
+"deviati",
+"dezorientovaní",
+"diagnostikovaní",
+"diaľniční",
+"disciplinovaní",
+"diskrétni",
+"divadelní",
+"divní",
+"dlhoroční",
+"dlžní",
+"dnešní",
+"dobodaní",
+"dobrodružní",
+"dobrosrdeční",
+"dobrovoľní",
+"dobročinní",
+"dohovorení",
+"dojebaní",
+"dokonalí",
+"doležití",
+"dolní",
+"dominantní",
+"domnelí",
+"domorodí",
+"dopravní",
+"doráňaní",
+"dospelí",
+"dostupní",
+"dovezení",
+"dočasní",
+"doživotní",
+"drbnutí",
+"drobní",
+"drsní",
+"druhoradí",
+"druhotriedni",
+"duchovní",
+"dvadsaťroční",
+"dvadsiati",
+"dvanásťroční",
+"dvojití",
+"dvojnásobní",
+"dvojroční",
+"dvorní",
+"dysfunkční",
+"dávni",
+"dôkladní",
+"dôležití",
+"dômyselní",
+"dôslední",
+"dôstojní",
+"dôverní",
+"dôveryhodní",
+"efektívni",
+"elegantní",
+"elitní",
+"emocionálni",
+"emotívni",
+"evakuovaní",
+"evidovaní",
+"excelentní",
+"expresní",
+"extrémni",
+"falošní",
+"farební",
+"federálni",
+"fiktívni",
+"finanční",
+"firemní",
+"flexibilní",
+"forenzní",
+"formálni",
+"frigidní",
+"frustrovaní",
+"funkční",
+"fúzatí",
+"garantovaní",
+"generálni",
+"geniálni",
+"gumení",
+"hanební",
+"hazardní",
+"hendikepovaní",
+"heterosexuálni",
+"hladní",
+"hlasní",
+"hluční",
+"hnaní",
+"hnusní",
+"hodnotní",
+"hodnoverní",
+"hodní",
+"homosexuálni",
+"hrdí",
+"hriešni",
+"hrozní",
+"hrôzostrašní",
+"hudobní",
+"humanitárni",
+"humanoidní",
+"hviezdni",
+"hydratovaní",
+"húževnatí",
+"identifikovaní",
+"ideálni",
+"ilegálni",
+"imaginárni",
+"imigrační",
+"importovaní",
+"impozantní",
+"impulzívni",
+"imúnni",
+"infikovaní",
+"informovaní",
+"integrovaní",
+"inteligentní",
+"intímni",
+"investiční",
+"inšpirovaní",
+"iracionálni",
+"izolovaní",
+"jaskynní",
+"jeblí",
+"jebnutí",
+"jedineční",
+"jediní",
+"jedniní",
+"jednotní",
+"jemní",
+"južní",
+"kamenní",
+"kanalizační",
+"katastrofálni",
+"každí",
+"klebetní",
+"komerční",
+"komfortní",
+"kompatibilní",
+"kompetentní",
+"kompletní",
+"komplikovaní",
+"komunitní",
+"koncentrovaní",
+"koneční",
+"konkrétni",
+"kontaminovaní",
+"konzervatívni",
+"konzervovaní",
+"konšpirační",
+"korektní",
+"korporační",
+"korporátni",
+"korunovaní",
+"kostolní",
+"kočovní",
+"kožení",
+"kreatívni",
+"kriminálni",
+"krpatí",
+"krvilační",
+"krvní",
+"krásni",
+"kultivovaní",
+"kultúrni",
+"kvalifikovaní",
+"kúpení",
+"kúzelní",
+"kľudní",
+"labilní",
+"laboratórni",
+"lacní",
+"legendárni",
+"legitímni",
+"lesní",
+"letní",
+"liberálni",
+"limitovaní",
+"literárni",
+"loajálni",
+"lojálni",
+"lokálni",
+"luxusní",
+"láskyplní",
+"malicherní",
+"maloletí",
+"malomocní",
+"mazaní",
+"mediálni",
+"medzihviezdni",
+"medzinárodní",
+"menejcenní",
+"mierni",
+"mierumilovní",
+"miestni",
+"militantní",
+"milosrdní",
+"mimoriadni",
+"minuloroční",
+"minulí",
+"mizerní",
+"mobilní",
+"mocní",
+"moderní",
+"modifikovaní",
+"monogamní",
+"morálni",
+"motivovaní",
+"močiarni",
+"možní",
+"mravní",
+"mrzutí",
+"mužní",
+"nabudení",
+"nachystaní",
+"nadbytoční",
+"nadopovaní",
+"nadprirodzení",
+"nadradení",
+"nadriadení",
+"nadrogovaní",
+"nadržaní",
+"nadutí",
+"nafúkaní",
+"nahnevaní",
+"nahraditeľní",
+"nahraní",
+"nainštalovaní",
+"naivní",
+"naklonení",
+"nakrájaní",
+"naladení",
+"nalepení",
+"naložení",
+"namakaní",
+"namazaní",
+"namaľovaní",
+"namočení",
+"namyslení",
+"naničhodní",
+"naničovatí",
+"naolejovaní",
+"naozajstní",
+"napichnutí",
+"naplánovaní",
+"nasmerovaní",
+"nasraní",
+"nastúpení",
+"nasýtení",
+"natankovaní",
+"natlačení",
+"natvrdlí",
+"naučení",
+"naviazaní",
+"navigační",
+"navrhnutí",
+"nazývaní",
+"naštartovaní",
+"naštvaní",
+"nažhavení",
+"nebezpeční",
+"nebojácni",
+"nechcení",
+"nechránení",
+"nechutní",
+"nedbalí",
+"nedisciplinovaní",
+"nedobrovoľní",
+"nedokonalí",
+"nedokončení",
+"nedospelí",
+"nedostatoční",
+"nedostupní",
+"nedotknuteľní",
+"nedotknutí",
+"neformálni",
+"negatívni",
+"negramotní",
+"nehanební",
+"nehodní",
+"nehybní",
+"neidentifikovaní",
+"neidentifikovateľní",
+"nejasní",
+"nekompetentní",
+"nekompromisní",
+"nekoneční",
+"nekontrolovateľní",
+"nekonvenční",
+"nekľudní",
+"nelegálni",
+"nemalí",
+"nemilosrdní",
+"nemilovaní",
+"nemocniční",
+"nemocní",
+"nemorálni",
+"nemotorní",
+"nemožní",
+"nemravní",
+"nenahraditeľní",
+"nenapraviteľní",
+"nenarodení",
+"nenažraní",
+"nenormálni",
+"nenápadní",
+"nenásilní",
+"nenásytní",
+"nenávistní",
+"neoblomní",
+"neobmedzení",
+"neobvyklí",
+"neobyčajní",
+"neobľúbení",
+"neoceniteľní",
+"neochotní",
+"neodbytní",
+"neodhalení",
+"neohlásení",
+"neohrabaní",
+"neohrození",
+"neomylní",
+"neopatrní",
+"neorganizovaní",
+"neovládateľní",
+"neozbrojení",
+"nepatrní",
+"neplatení",
+"neplnoletí",
+"neplodní",
+"nepochopení",
+"nepochopiteľní",
+"nepodstatní",
+"nepohodlní",
+"nepokojní",
+"neporazení",
+"neporaziteľní",
+"neporiadni",
+"neposlušní",
+"nepostrádateľní",
+"nepotrební",
+"nepoužiteľní",
+"nepoužívaní",
+"nepovšimnutí",
+"nepozorní",
+"nepozvaní",
+"nepoškvrnení",
+"nepredvídateľní",
+"neprekonateľní",
+"nepremožiteľní",
+"nepriestrelní",
+"nepripravení",
+"neprirodzení",
+"nepríjemní",
+"neprístupní",
+"neprítomní",
+"nepríčetní",
+"nerozhodní",
+"nerozluční",
+"nerozumní",
+"nervózni",
+"neschopní",
+"neskazení",
+"neskutoční",
+"neskúsení",
+"neslušní",
+"nesmrtelní",
+"nesmrteľní",
+"nespokojní",
+"nesprávni",
+"nespôsobilí",
+"nespútaní",
+"nestabilní",
+"nestranní",
+"nesústredení",
+"neuspokojení",
+"neustáli",
+"neutrálni",
+"neuveriteľní",
+"neužitoční",
+"neverní",
+"nevhodní",
+"neviazaní",
+"nevidení",
+"neviditeľní",
+"nevinní",
+"nevrlí",
+"nevychovaní",
+"nevyhnutní",
+"nevyliečiteľní",
+"nevyrovnaní",
+"nevyspytateľní",
+"nevzdelaní",
+"nevítaní",
+"nevďační",
+"nezabudnuteľní",
+"nezadaní",
+"nezamestnaní",
+"nezastaviteľní",
+"nezaujatí",
+"nezletilí",
+"nezlomní",
+"neznalí",
+"neznesiteľní",
+"nezničiteľní",
+"nezodpovední",
+"nezranení",
+"nezrelí",
+"nezvestní",
+"nezvyčajní",
+"nezákonní",
+"nezávislí",
+"neúnavní",
+"neúprosní",
+"neúspešní",
+"nečestní",
+"nečinní",
+"neľútostní",
+"nešikovní",
+"neškodní",
+"neštastní",
+"nešťastní",
+"ničomní",
+"nominovaní",
+"normálni",
+"nosatí",
+"noční",
+"nudní",
+"nábožní",
+"náchylní",
+"nádejní",
+"nádherní",
+"náhodní",
+"náhradní",
+"nájomní",
+"nákladní",
+"náležití",
+"námesační",
+"námorní",
+"nápadní",
+"nápomocní",
+"národní",
+"nároční",
+"násilní",
+"nútení",
+"obchodní",
+"obdarení",
+"obdarovaní",
+"obdivuhodní",
+"obetní",
+"objektívni",
+"obklopení",
+"obkolesení",
+"obkľúčení",
+"oblastní",
+"oblecení",
+"obložení",
+"obludní",
+"obnažení",
+"oboznámení",
+"obozretní",
+"obratní",
+"obvodní",
+"obvyklí",
+"obyčajní",
+"obávaní",
+"obézni",
+"občasní",
+"obľúbení",
+"obžalovaní",
+"ochabnutí",
+"ochotní",
+"ochrnutí",
+"ochromení",
+"ochudobnení",
+"oddaní",
+"odetí",
+"odfotení",
+"odhadovaní",
+"odhodení",
+"odkázaní",
+"odlišní",
+"odmeraní",
+"odolní",
+"odporní",
+"odpísaní",
+"odrezaní",
+"odtrhnutí",
+"oduševnení",
+"odvedení",
+"odvlečení",
+"odvrhnutí",
+"odvrátení",
+"odvážni",
+"oficiálni",
+"ohavní",
+"ohlásení",
+"oholení",
+"ohradení",
+"ohraničení",
+"ohromení",
+"ohromní",
+"ohybní",
+"ohyzdní",
+"ojedinelí",
+"okrídlení",
+"okrúhli",
+"omráčení",
+"omámení",
+"opatrní",
+"oplodnení",
+"opodstatnení",
+"opovrhnutiahodní",
+"orientovaní",
+"originálni",
+"ortodoxní",
+"osamelí",
+"osamotení",
+"oslabení",
+"oslepení",
+"osobní",
+"ospalí",
+"ostatní",
+"ostražití",
+"ostrihaní",
+"osídlení",
+"otrasní",
+"otravní",
+"otupení",
+"overení",
+"ozajstní",
+"ozbrojení",
+"označkovaní",
+"očití",
+"oční",
+"ošetrení",
+"padlí",
+"panovační",
+"paralyzovaní",
+"paranoidní",
+"pasívni",
+"pekelní",
+"pekní",
+"perfektní",
+"perspektívni",
+"perverzní",
+"pevní",
+"piati",
+"piesoční",
+"plešatí",
+"plnoletí",
+"plodní",
+"pobláznení",
+"pobožní",
+"pocestní",
+"pochmúrni",
+"pochybní",
+"poddajní",
+"poddaní",
+"podivní",
+"podnetní",
+"podobní",
+"podozrelí",
+"podplatení",
+"podporní",
+"podpriemerní",
+"podradní",
+"podrezaní",
+"podriadení",
+"podráždení",
+"podstatní",
+"podvedení",
+"pohrešovaní",
+"poháňaní",
+"pojašení",
+"pojebaní",
+"pokazení",
+"pokojní",
+"pokorní",
+"pokročilí",
+"pokrstení",
+"pokrvní",
+"policajní",
+"poloviční",
+"položení",
+"pomalí",
+"pomaľovaní",
+"pomocní",
+"pomätení",
+"pomýlení",
+"ponúkaní",
+"poondení",
+"poondiati",
+"popletení",
+"popravení",
+"poprední",
+"populárni",
+"popísaní",
+"poriadni",
+"poslední",
+"poslušní",
+"posraní",
+"postriekaní",
+"postrádateľní",
+"posvätení",
+"posvätní",
+"potencionálni",
+"potenciálni",
+"potetovaní",
+"potrební",
+"potulní",
+"pouliční",
+"považovaní",
+"povestní",
+"povinní",
+"povoľní",
+"povrchní",
+"pozemní",
+"pozitívni",
+"poznačení",
+"pozorní",
+"pozoruhodní",
+"pozostalí",
+"počestní",
+"poľutovaniahodní",
+"pošahaní",
+"poškvrnení",
+"požiarni",
+"požičaní",
+"prachatí",
+"pracovití",
+"pradávni",
+"pravdepodobní",
+"pravidelní",
+"precitlivení",
+"precízni",
+"predošlí",
+"predpojatí",
+"predpokladaní",
+"predvedení",
+"predvídateľní",
+"prefíkaní",
+"prehnití",
+"prejdení",
+"prekrásni",
+"prekrížení",
+"premenení",
+"premiestnení",
+"premočení",
+"prenesení",
+"prepečení",
+"prepletení",
+"preplnení",
+"prerobení",
+"prerušovaní",
+"preslávení",
+"presní",
+"prestížni",
+"prevezení",
+"previazaní",
+"previnilí",
+"prevrátení",
+"prezentovaní",
+"prezlečení",
+"prezradení",
+"prezývaní",
+"prešibaní",
+"prichystaní",
+"prichytení",
+"pridelení",
+"priemerní",
+"priesvitní",
+"prijebaní",
+"priklincovaní",
+"prilepení",
+"primitívni",
+"prinútení",
+"pripravení",
+"pripravovaní",
+"priradení",
+"privezení",
+"priviazaní",
+"privilegovaní",
+"produktívni",
+"profesionálni",
+"promiskuitní",
+"prospešní",
+"prostí",
+"protivládni",
+"protivní",
+"provinční",
+"provokatívni",
+"pruhovaní",
+"pružní",
+"prvoradí",
+"prvorodení",
+"prvotriedni",
+"právni",
+"právoplatní",
+"prázdni",
+"príbuzní",
+"príjemní",
+"príležitostní",
+"prípadní",
+"prírodní",
+"prísni",
+"prístavní",
+"prístupní",
+"prítomní",
+"prízemní",
+"príšerní",
+"pustení",
+"putovní",
+"pyšní",
+"páchaní",
+"pôvabní",
+"pôvodní",
+"púštni",
+"racionálni",
+"radikálni",
+"radní",
+"radostní",
+"rafinovaní",
+"ranení",
+"ranní",
+"realitní",
+"recepční",
+"regionálni",
+"registrovaní",
+"regulovaní",
+"reklamní",
+"renomovaní",
+"retardovaní",
+"revoluční",
+"reálni",
+"riadni",
+"riečni",
+"rodinní",
+"rovnocenní",
+"rozbehnutí",
+"rozdielni",
+"rozdielní",
+"rozdrvení",
+"rozhnevaní",
+"rozhodní",
+"rozkošní",
+"rozliční",
+"rozmaznaní",
+"rozmrazení",
+"rozohraní",
+"rozprášení",
+"rozpálení",
+"rozsekaní",
+"rozsiahli",
+"roztavení",
+"roztomilí",
+"roztopení",
+"roztrasení",
+"roztrúsení",
+"roztržití",
+"rozumní",
+"rozvedení",
+"rozvinutí",
+"rozvrátení",
+"rozvážni",
+"rozzúrení",
+"rozčúlení",
+"rozštiepení",
+"roční",
+"rádioaktívni",
+"rôzni",
+"rôznorodí",
+"rýchli",
+"samostatní",
+"samotní",
+"samovražední",
+"samozvaní",
+"satelitní",
+"schopní",
+"schovaní",
+"schúlení",
+"seberovní",
+"sebestační",
+"senilní",
+"sentimentálni",
+"senzační",
+"separovaní",
+"seriózni",
+"severní",
+"sexuálni",
+"sfalšovaní",
+"sfetovaní",
+"sformovaní",
+"simulovaní",
+"skalní",
+"skamenení",
+"skazení",
+"sklesnutí",
+"skorumpovaní",
+"skrachovaní",
+"skromní",
+"skrátení",
+"skrčení",
+"skurvení",
+"skutocní",
+"skutoční",
+"skvelí",
+"skúsení",
+"skľúčení",
+"slneční",
+"slobodní",
+"slušní",
+"slávni",
+"smažení",
+"smelí",
+"smiešni",
+"smrteľní",
+"smutní",
+"smädní",
+"sociálni",
+"sofistikovaní",
+"solventní",
+"solárni",
+"solídni",
+"spadnutí",
+"spirituálni",
+"splašení",
+"splodení",
+"spodní",
+"spokojní",
+"spoloční",
+"sponzorovaní",
+"spotení",
+"spozorovaní",
+"spočítaní",
+"sprevádzaní",
+"spriatelení",
+"spriaznení",
+"sprostí",
+"správni",
+"sprístupnení",
+"spôsobilí",
+"spútaní",
+"srandovní",
+"srdeční",
+"stabilizovaní",
+"stabilní",
+"starobylí",
+"starodávni",
+"staromódni",
+"stastní",
+"statoční",
+"stavební",
+"stejní",
+"sterilizovaní",
+"stiesnení",
+"strašidelní",
+"strašní",
+"strelení",
+"striktní",
+"strnulí",
+"stroskotaní",
+"struční",
+"strávení",
+"strážni",
+"studení",
+"sušení",
+"sužovaní",
+"svadobní",
+"svalnatí",
+"svedomití",
+"sviatoční",
+"svätí",
+"synchronizovaní",
+"súcitní",
+"súdni",
+"súkromní",
+"súčasní",
+"sľubní",
+"tajní",
+"tajomní",
+"takzvaní",
+"talentovaní",
+"tamtí",
+"taneční",
+"tehotní",
+"telefónni",
+"telesní",
+"televízni",
+"temní",
+"temperamentní",
+"teplí",
+"tesní",
+"tlstí",
+"tohtoroční",
+"tolerantní",
+"totálni",
+"tradiční",
+"trafení",
+"transformovaní",
+"traumatizovaní",
+"trhnutí",
+"tridsiati",
+"triedni",
+"trvalí",
+"trápni",
+"trúfalí",
+"tuční",
+"udatní",
+"udupaní",
+"ufňukaní",
+"uhladení",
+"ukecaní",
+"ukotvení",
+"umelí",
+"umiernení",
+"unavení",
+"unesení",
+"uniformovaní",
+"unikátni",
+"univerzitní",
+"unudení",
+"unáhlení",
+"uplakaní",
+"uponáhľaní",
+"uprataní",
+"upravení",
+"upätí",
+"urazení",
+"urodzení",
+"urýchlení",
+"usadení",
+"usilovní",
+"uskladnení",
+"usmrtení",
+"ustarostení",
+"ustráchaní",
+"utláčaní",
+"utrápení",
+"uvarení",
+"uvedomelí",
+"uveriteľní",
+"uviazaní",
+"uvolnení",
+"uznávaní",
+"ušetrení",
+"ušľachtilí",
+"užitoční",
+"vadní",
+"verejní",
+"verní",
+"vesmírni",
+"veční",
+"veľkodušní",
+"vhodní",
+"vianoční",
+"viditeľní",
+"vinní",
+"virtuálni",
+"vizuálni",
+"vlasatí",
+"vlasní",
+"vlastnení",
+"vládni",
+"vnútorní",
+"vodní",
+"volení",
+"volní",
+"voľní",
+"vplyvní",
+"vražední",
+"vrchní",
+"vrcholní",
+"vtipní",
+"vulgárni",
+"vychovaní",
+"vychudnutí",
+"vycvičení",
+"vydesení",
+"vydrbaní",
+"vyhorení",
+"vyhradení",
+"vyložení",
+"vylúpení",
+"vymenení",
+"vymrdaní",
+"vymyslení",
+"vynechaní",
+"vypatlaní",
+"vypitvaní",
+"vyplašení",
+"vypracovaní",
+"vypredaní",
+"vyprázdnení",
+"vyprážaní",
+"vypätí",
+"vyrazení",
+"vyrezaní",
+"vyrezávaní",
+"vyrobení",
+"vysokopostavení",
+"vyspelí",
+"vystrašení",
+"vystrelení",
+"vystrihnutí",
+"vysušení",
+"vytesaní",
+"vytlačení",
+"vytrvalí",
+"vytrénovaní",
+"vyučení",
+"vyvinutí",
+"vyvolení",
+"vyvrhnutí",
+"vyvážení",
+"vyzbrojení",
+"vyziabnutí",
+"vyzlečení",
+"vyznačení",
+"vyčistení",
+"vyšinutí",
+"vyškolení",
+"vyťažení",
+"vzbúrení",
+"vzdialení",
+"vzdušní",
+"vznešení",
+"vzácni",
+"vážení",
+"vážni",
+"vínni",
+"víťazní",
+"výborní",
+"východní",
+"výkonní",
+"výnimoční",
+"výreční",
+"výskumní",
+"výstrední",
+"výstupní",
+"významní",
+"včasní",
+"vďační",
+"všadeprítomní",
+"všední",
+"všemocní",
+"všeobecní",
+"všestranní",
+"zaangažovaní",
+"zabalení",
+"zabavení",
+"zachovaní",
+"zachránení",
+"zachytení",
+"zahalení",
+"zahanbení",
+"zahrabaní",
+"zahraniční",
+"zahľadení",
+"zainteresovaní",
+"zakliesnení",
+"zakopaní",
+"zakorenení",
+"zakrpatení",
+"zakázaní",
+"zakúpení",
+"zalezení",
+"zamaskovaní",
+"zamiešaní",
+"zamknutí",
+"zamotaní",
+"zamrazení",
+"zamračení",
+"zanedbaní",
+"zaneprázdnení",
+"zaostalí",
+"zapadnutí",
+"zaparkovaní",
+"zapečatení",
+"zaplavení",
+"zaplnení",
+"zapríčinení",
+"zapísaní",
+"zarastení",
+"zaregistrovaní",
+"zarezervovaní",
+"zaseknutí",
+"zaslepení",
+"zastaralí",
+"zastaraní",
+"zastrčení",
+"zatemnení",
+"zatrpknutí",
+"zatúlaní",
+"zavesení",
+"zaviazaní",
+"zavrhnutí",
+"zaváraní",
+"zaznamenaní",
+"zazobaní",
+"začarovaní",
+"zaškrtení",
+"zašpinení",
+"zbabelí",
+"zbalení",
+"zbehlí",
+"zbožní",
+"zbytoční",
+"zdatní",
+"zdeformovaní",
+"zdobení",
+"zdrogovaní",
+"zdrvení",
+"zdvojení",
+"zdvorilí",
+"zhabaní",
+"zhasnutí",
+"zhrbení",
+"zhulení",
+"zhúlení",
+"ziadni",
+"zkurvení",
+"zladení",
+"zlatí",
+"zlomyseľní",
+"zlostní",
+"zmasakrovaní",
+"zmenení",
+"zmenšení",
+"zmiešaní",
+"zmrzačení",
+"zmrznutí",
+"zmutovaní",
+"zmyselní",
+"zmätení",
+"znamenití",
+"znesvätení",
+"znetvorení",
+"znevýhodnení",
+"zneškodnení",
+"znudení",
+"zodpovední",
+"zoradení",
+"zorganizovaní",
+"zosilnení",
+"zosnulí",
+"zosobášení",
+"zostrelení",
+"zostrojení",
+"zradní",
+"zraniteľní",
+"zrazení",
+"zrelí",
+"zronení",
+"zruinovaní",
+"zruční",
+"zubní",
+"zvaní",
+"zverení",
+"zvláštni",
+"zvodní",
+"zvrhlí",
+"zvráskavení",
+"zvrátení",
+"zvyčajní",
+"zvyšní",
+"zábavní",
+"záhadní",
+"záhradní",
+"zákerní",
+"zákonní",
+"záludní",
+"zámožní",
+"západní",
+"zásobení",
+"závislí",
+"zázrační",
+"zúfalí",
+"zúčastnení",
+"zženštilí",
+"úchvatní",
+"úchylní",
+"úhlavní",
+"úplni",
+"úplní",
+"úprimní",
+"úspešní",
+"účinní",
+"úžasní",
+"úžastní",
+"čarovní",
+"čestní",
+"čierni",
+"čierní",
+"činní",
+"čistokrvní",
+"čistotní",
+"čudní",
+"ľahkovážni",
+"ľahostajní",
+"šarmantní",
+"šesťroční",
+"šetrní",
+"šialení",
+"šibnutí",
+"šiesti",
+"šikovní",
+"škaredí",
+"škodoradostní",
+"šokovaní",
+"špatní",
+"špecializovaní",
+"špeciálni",
+"štastní",
+"študijní",
+"štvaní",
+"štátni",
+"štíhli",
+"švihnutí",
+"šľachetní",
+"šťastní",
+"šťavnatí",
+"žalostní",
+"žalovaní",
+"železniční",
+"železní",
+"ženatí",
+"žiadni",
+"žiadní",
+"životní",
+"žltí"
+],
+"twins": {
+"aplikovaní": {
+"default": "adj",
+"other": "noun"
+},
+"balení": {
+"default": "noun",
+"other": "noun"
+},
+"besní": {
+"default": "adj",
+"other": "verb"
+},
+"bití": {
+"default": "noun",
+"other": "noun"
+},
+"blokovaní": {
+"default": "noun",
+"other": "noun"
+},
+"celí": {
+"default": "adj",
+"other": "noun"
+},
+"chovaní": {
+"default": "noun",
+"other": "noun"
+},
+"chránení": {
+"default": "adj",
+"other": "noun"
+},
+"chytení": {
+"default": "noun",
+"other": "noun"
+},
+"cvičení": {
+"default": "noun",
+"other": "noun"
+},
+"daní": {
+"default": "noun",
+"other": "noun"
+},
+"darovaní": {
+"default": "noun",
+"other": "noun"
+},
+"delení": {
+"default": "noun",
+"other": "noun"
+},
+"dobití": {
+"default": "noun",
+"other": "noun"
+},
+"dohodnutí": {
+"default": "adj",
+"other": "noun"
+},
+"dokončení": {
+"default": "noun",
+"other": "noun"
+},
+"doporučení": {
+"default": "noun",
+"other": "noun"
+},
+"doručení": {
+"default": "noun",
+"other": "noun"
+},
+"dosiahnutí": {
+"default": "noun",
+"other": "noun"
+},
+"dotknutí": {
+"default": "adj",
+"other": "noun"
+},
+"držaní": {
+"default": "noun",
+"other": "noun"
+},
+"dusení": {
+"default": "adj",
+"other": "noun"
+},
+"dvanásti": {
+"default": "noun",
+"other": "noun"
+},
+"falšovaní": {
+"default": "noun",
+"other": "noun"
+},
+"financovaní": {
+"default": "noun",
+"other": "noun"
+},
+"formovaní": {
+"default": "noun",
+"other": "noun"
+},
+"grilovaní": {
+"default": "noun",
+"other": "noun"
+},
+"herní": {
+"default": "adj",
+"other": "noun"
+},
+"hlavní": {
+"default": "adj",
+"other": "noun"
+},
+"hlásení": {
+"default": "noun",
+"other": "noun"
+},
+"hnedí": {
+"default": "noun",
+"other": "noun"
+},
+"hodení": {
+"default": "adj",
+"other": "noun"
+},
+"hodnotení": {
+"default": "noun",
+"other": "noun"
+},
+"holí": {
+"default": "adj",
+"other": "verb"
+},
+"hovorení": {
+"default": "noun",
+"other": "noun"
+},
+"hraní": {
+"default": "noun",
+"other": "noun"
+},
+"hustí": {
+"default": "adj",
+"other": "verb"
+},
+"hviezdi": {
+"default": "adj",
+"other": "verb"
+},
+"hádzaní": {
+"default": "noun",
+"other": "noun"
+},
+"hľadaní": {
+"default": "noun",
+"other": "noun"
+},
+"investovaní": {
+"default": "noun",
+"other": "noun"
+},
+"istí": {
+"default": "adj",
+"other": "noun"
+},
+"jasní": {
+"default": "adj",
+"other": "noun"
+},
+"jedenásti": {
+"default": "noun",
+"other": "noun"
+},
+"jedení": {
+"default": "noun",
+"other": "noun"
+},
+"jedlí": {
+"default": "adj",
+"other": "noun"
+},
+"jední": {
+"default": "adj",
+"other": "noun"
+},
+"jedovatí": {
+"default": "adj",
+"other": "noun"
+},
+"jedálni": {
+"default": "noun",
+"other": "noun"
+},
+"klonovaní": {
+"default": "noun",
+"other": "noun"
+},
+"kontrolovaní": {
+"default": "adj",
+"other": "noun"
+},
+"kradnutí": {
+"default": "noun",
+"other": "noun"
+},
+"kreslení": {
+"default": "noun",
+"other": "noun"
+},
+"krstní": {
+"default": "adj",
+"other": "noun"
+},
+"krutí": {
+"default": "adj",
+"other": "noun"
+},
+"krytí": {
+"default": "noun",
+"other": "noun"
+},
+"kódovaní": {
+"default": "noun",
+"other": "noun"
+},
+"kúpeľní": {
+"default": "noun",
+"other": "noun"
+},
+"kŕmení": {
+"default": "noun",
+"other": "noun"
+},
+"leštení": {
+"default": "noun",
+"other": "noun"
+},
+"liečební": {
+"default": "adj",
+"other": "noun"
+},
+"liečení": {
+"default": "noun",
+"other": "noun"
+},
+"lovení": {
+"default": "noun",
+"other": "noun"
+},
+"malí": {
+"default": "adj",
+"other": "noun"
+},
+"maskovaní": {
+"default": "noun",
+"other": "noun"
+},
+"maľovaní": {
+"default": "noun",
+"other": "noun"
+},
+"menovaní": {
+"default": "adj",
+"other": "noun"
+},
+"meraní": {
+"default": "noun",
+"other": "noun"
+},
+"mierení": {
+"default": "noun",
+"other": "noun"
+},
+"miešaní": {
+"default": "noun",
+"other": "noun"
+},
+"milovaní": {
+"default": "adj",
+"other": "noun"
+},
+"milí": {
+"default": "adj",
+"other": "noun"
+},
+"mladí": {
+"default": "adj",
+"other": "noun"
+},
+"mučení": {
+"default": "noun",
+"other": "noun"
+},
+"márni": {
+"default": "verb",
+"other": "verb"
+},
+"nabití": {
+"default": "noun",
+"other": "noun"
+},
+"nadaní": {
+"default": "noun",
+"other": "noun"
+},
+"nadšení": {
+"default": "adj",
+"other": "noun"
+},
+"nafúknutí": {
+"default": "noun",
+"other": "noun"
+},
+"nahlásení": {
+"default": "adj",
+"other": "noun"
+},
+"nahradení": {
+"default": "adj",
+"other": "noun"
+},
+"nahratí": {
+"default": "noun",
+"other": "noun"
+},
+"najatí": {
+"default": "noun",
+"other": "noun"
+},
+"nakazení": {
+"default": "adj",
+"other": "noun"
+},
+"nakladaní": {
+"default": "noun",
+"other": "noun"
+},
+"napadnutí": {
+"default": "noun",
+"other": "noun"
+},
+"napchatí": {
+"default": "noun",
+"other": "noun"
+},
+"naplnení": {
+"default": "adj",
+"other": "noun"
+},
+"napojení": {
+"default": "adj",
+"other": "noun"
+},
+"naprogramovaní": {
+"default": "adj",
+"other": "noun"
+},
+"napájaní": {
+"default": "noun",
+"other": "noun"
+},
+"napätí": {
+"default": "noun",
+"other": "noun"
+},
+"napísaní": {
+"default": "adj",
+"other": "noun"
+},
+"nariadení": {
+"default": "noun",
+"other": "noun"
+},
+"narodení": {
+"default": "noun",
+"other": "noun"
+},
+"narušení": {
+"default": "noun",
+"other": "noun"
+},
+"nasadení": {
+"default": "noun",
+"other": "noun"
+},
+"nasledovaní": {
+"default": "noun",
+"other": "noun"
+},
+"nasratí": {
+"default": "noun",
+"other": "noun"
+},
+"nastavení": {
+"default": "noun",
+"other": "noun"
+},
+"natiahnutí": {
+"default": "noun",
+"other": "noun"
+},
+"natočení": {
+"default": "adj",
+"other": "noun"
+},
+"natretí": {
+"default": "adj",
+"other": "noun"
+},
+"navrhovaní": {
+"default": "noun",
+"other": "noun"
+},
+"navádzaní": {
+"default": "noun",
+"other": "noun"
+},
+"načasovaní": {
+"default": "noun",
+"other": "noun"
+},
+"neistí": {
+"default": "adj",
+"other": "noun"
+},
+"nenávidení": {
+"default": "adj",
+"other": "noun"
+},
+"nestáli": {
+"default": "verb",
+"other": "verb"
+},
+"nevlastní": {
+"default": "adj",
+"other": "verb"
+},
+"nečistí": {
+"default": "adj",
+"other": "verb"
+},
+"nežní": {
+"default": "adj",
+"other": "noun"
+},
+"ničení": {
+"default": "noun",
+"other": "noun"
+},
+"novorodení": {
+"default": "adj",
+"other": "noun"
+},
+"náhli": {
+"default": "adj",
+"other": "verb"
+},
+"nájdení": {
+"default": "adj",
+"other": "noun"
+},
+"obesení": {
+"default": "noun",
+"other": "noun"
+},
+"obetovaní": {
+"default": "noun",
+"other": "noun"
+},
+"objavení": {
+"default": "noun",
+"other": "noun"
+},
+"objednaní": {
+"default": "adj",
+"other": "noun"
+},
+"oblečení": {
+"default": "noun",
+"other": "noun"
+},
+"obliehaní": {
+"default": "noun",
+"other": "noun"
+},
+"obmedzení": {
+"default": "noun",
+"other": "noun"
+},
+"obnovení": {
+"default": "noun",
+"other": "noun"
+},
+"obrátení": {
+"default": "adj",
+"other": "noun"
+},
+"obsadení": {
+"default": "noun",
+"other": "noun"
+},
+"obutí": {
+"default": "noun",
+"other": "noun"
+},
+"obvinení": {
+"default": "noun",
+"other": "noun"
+},
+"ocenení": {
+"default": "noun",
+"other": "noun"
+},
+"odcudzení": {
+"default": "noun",
+"other": "noun"
+},
+"oddelení": {
+"default": "noun",
+"other": "noun"
+},
+"odhalení": {
+"default": "noun",
+"other": "noun"
+},
+"odhodlaní": {
+"default": "noun",
+"other": "noun"
+},
+"odkrytí": {
+"default": "noun",
+"other": "noun"
+},
+"odložení": {
+"default": "adj",
+"other": "noun"
+},
+"odlúčení": {
+"default": "noun",
+"other": "noun"
+},
+"odmietnutí": {
+"default": "noun",
+"other": "noun"
+},
+"odobratí": {
+"default": "noun",
+"other": "noun"
+},
+"odoslaní": {
+"default": "noun",
+"other": "noun"
+},
+"odovzdaní": {
+"default": "noun",
+"other": "noun"
+},
+"odpojení": {
+"default": "adj",
+"other": "noun"
+},
+"odporúčaní": {
+"default": "noun",
+"other": "noun"
+},
+"odpustení": {
+"default": "noun",
+"other": "noun"
+},
+"odpálení": {
+"default": "noun",
+"other": "noun"
+},
+"odstavení": {
+"default": "noun",
+"other": "noun"
+},
+"odstránení": {
+"default": "noun",
+"other": "noun"
+},
+"odsúdení": {
+"default": "adj",
+"other": "noun"
+},
+"odvolaní": {
+"default": "noun",
+"other": "noun"
+},
+"odňatí": {
+"default": "noun",
+"other": "noun"
+},
+"ohnutí": {
+"default": "adj",
+"other": "noun"
+},
+"ohodnotení": {
+"default": "noun",
+"other": "noun"
+},
+"ohrození": {
+"default": "noun",
+"other": "noun"
+},
+"oneskorení": {
+"default": "noun",
+"other": "noun"
+},
+"opakovaní": {
+"default": "noun",
+"other": "noun"
+},
+"operení": {
+"default": "adj",
+"other": "noun"
+},
+"opevnení": {
+"default": "noun",
+"other": "noun"
+},
+"opití": {
+"default": "adj",
+"other": "noun"
+},
+"opotrebovaní": {
+"default": "adj",
+"other": "noun"
+},
+"opretí": {
+"default": "adj",
+"other": "noun"
+},
+"oprávnení": {
+"default": "noun",
+"other": "noun"
+},
+"opustení": {
+"default": "adj",
+"other": "noun"
+},
+"opálení": {
+"default": "noun",
+"other": "noun"
+},
+"organizovaní": {
+"default": "adj",
+"other": "noun"
+},
+"oslavovaní": {
+"default": "noun",
+"other": "noun"
+},
+"oslobodení": {
+"default": "noun",
+"other": "noun"
+},
+"ostaní": {
+"default": "noun",
+"other": "noun"
+},
+"osvetlení": {
+"default": "noun",
+"other": "noun"
+},
+"osvietení": {
+"default": "noun",
+"other": "noun"
+},
+"otočení": {
+"default": "noun",
+"other": "noun"
+},
+"otrávení": {
+"default": "adj",
+"other": "noun"
+},
+"otvorení": {
+"default": "adj",
+"other": "noun"
+},
+"ovládaní": {
+"default": "noun",
+"other": "noun"
+},
+"ovplyvnení": {
+"default": "adj",
+"other": "noun"
+},
+"ovplyvňovaní": {
+"default": "noun",
+"other": "noun"
+},
+"označení": {
+"default": "noun",
+"other": "noun"
+},
+"označovaní": {
+"default": "noun",
+"other": "noun"
+},
+"očakávaní": {
+"default": "noun",
+"other": "noun"
+},
+"očistení": {
+"default": "noun",
+"other": "noun"
+},
+"oživení": {
+"default": "noun",
+"other": "noun"
+},
+"ožratí": {
+"default": "adj",
+"other": "noun"
+},
+"padnutí": {
+"default": "adj",
+"other": "noun"
+},
+"pašovaní": {
+"default": "noun",
+"other": "noun"
+},
+"pestovaní": {
+"default": "noun",
+"other": "noun"
+},
+"pečení": {
+"default": "noun",
+"other": "noun"
+},
+"platení": {
+"default": "noun",
+"other": "noun"
+},
+"platní": {
+"default": "noun",
+"other": "noun"
+},
+"pletení": {
+"default": "noun",
+"other": "noun"
+},
+"plnení": {
+"default": "noun",
+"other": "noun"
+},
+"plní": {
+"default": "adj",
+"other": "verb"
+},
+"plánovaní": {
+"default": "noun",
+"other": "noun"
+},
+"pobodaní": {
+"default": "adj",
+"other": "noun"
+},
+"pochopení": {
+"default": "noun",
+"other": "noun"
+},
+"pochovaní": {
+"default": "adj",
+"other": "noun"
+},
+"podaní": {
+"default": "noun",
+"other": "noun"
+},
+"podlí": {
+"default": "noun",
+"other": "noun"
+},
+"podporovaní": {
+"default": "noun",
+"other": "noun"
+},
+"podpísaní": {
+"default": "adj",
+"other": "noun"
+},
+"podávaní": {
+"default": "noun",
+"other": "noun"
+},
+"poistení": {
+"default": "noun",
+"other": "noun"
+},
+"pokrytí": {
+"default": "noun",
+"other": "noun"
+},
+"pomazaní": {
+"default": "noun",
+"other": "noun"
+},
+"pomenovaní": {
+"default": "noun",
+"other": "noun"
+},
+"ponechaní": {
+"default": "adj",
+"other": "noun"
+},
+"ponorení": {
+"default": "noun",
+"other": "noun"
+},
+"ponížení": {
+"default": "noun",
+"other": "noun"
+},
+"popálení": {
+"default": "noun",
+"other": "noun"
+},
+"poradní": {
+"default": "noun",
+"other": "noun"
+},
+"poranení": {
+"default": "noun",
+"other": "noun"
+},
+"porazení": {
+"default": "adj",
+"other": "noun"
+},
+"porušení": {
+"default": "noun",
+"other": "noun"
+},
+"posadnutí": {
+"default": "adj",
+"other": "noun"
+},
+"poskytnutí": {
+"default": "noun",
+"other": "noun"
+},
+"poslaní": {
+"default": "noun",
+"other": "noun"
+},
+"posratí": {
+"default": "adj",
+"other": "noun"
+},
+"postavení": {
+"default": "noun",
+"other": "noun"
+},
+"postihnutí": {
+"default": "adj",
+"other": "noun"
+},
+"postrelení": {
+"default": "adj",
+"other": "noun"
+},
+"posunutí": {
+"default": "noun",
+"other": "noun"
+},
+"potlačení": {
+"default": "noun",
+"other": "noun"
+},
+"potláčaní": {
+"default": "noun",
+"other": "noun"
+},
+"potopení": {
+"default": "noun",
+"other": "noun"
+},
+"potrestaní": {
+"default": "adj",
+"other": "noun"
+},
+"potvrdení": {
+"default": "noun",
+"other": "noun"
+},
+"použití": {
+"default": "noun",
+"other": "noun"
+},
+"používaní": {
+"default": "noun",
+"other": "noun"
+},
+"povedaní": {
+"default": "adj",
+"other": "noun"
+},
+"poverení": {
+"default": "noun",
+"other": "noun"
+},
+"povolaní": {
+"default": "noun",
+"other": "noun"
+},
+"povolení": {
+"default": "noun",
+"other": "noun"
+},
+"povznesení": {
+"default": "noun",
+"other": "noun"
+},
+"povýšení": {
+"default": "noun",
+"other": "noun"
+},
+"pozastavení": {
+"default": "noun",
+"other": "noun"
+},
+"poznaní": {
+"default": "noun",
+"other": "noun"
+},
+"pozvaní": {
+"default": "noun",
+"other": "noun"
+},
+"počatí": {
+"default": "noun",
+"other": "noun"
+},
+"poškodení": {
+"default": "noun",
+"other": "noun"
+},
+"požehnaní": {
+"default": "noun",
+"other": "noun"
+},
+"pracovní": {
+"default": "adj",
+"other": "noun"
+},
+"prasknutí": {
+"default": "noun",
+"other": "noun"
+},
+"prebudení": {
+"default": "noun",
+"other": "noun"
+},
+"predajní": {
+"default": "noun",
+"other": "noun"
+},
+"predaní": {
+"default": "adj",
+"other": "noun"
+},
+"predložení": {
+"default": "adj",
+"other": "noun"
+},
+"predstavení": {
+"default": "noun",
+"other": "noun"
+},
+"predstieraní": {
+"default": "noun",
+"other": "noun"
+},
+"predurčení": {
+"default": "adj",
+"other": "noun"
+},
+"predávaní": {
+"default": "noun",
+"other": "noun"
+},
+"predávkovaní": {
+"default": "noun",
+"other": "noun"
+},
+"predĺžení": {
+"default": "noun",
+"other": "noun"
+},
+"prehratí": {
+"default": "noun",
+"other": "noun"
+},
+"prekliati": {
+"default": "adj",
+"other": "noun"
+},
+"prekliatí": {
+"default": "noun",
+"other": "noun"
+},
+"prekročení": {
+"default": "noun",
+"other": "noun"
+},
+"prekvapení": {
+"default": "noun",
+"other": "noun"
+},
+"prelomení": {
+"default": "noun",
+"other": "noun"
+},
+"preložení": {
+"default": "noun",
+"other": "noun"
+},
+"prenasledovaní": {
+"default": "noun",
+"other": "noun"
+},
+"prenášaní": {
+"default": "noun",
+"other": "noun"
+},
+"prepadnutí": {
+"default": "noun",
+"other": "noun"
+},
+"prepojení": {
+"default": "noun",
+"other": "noun"
+},
+"prepracovaní": {
+"default": "adj",
+"other": "noun"
+},
+"prepustení": {
+"default": "noun",
+"other": "noun"
+},
+"prerušení": {
+"default": "noun",
+"other": "noun"
+},
+"preskúmaní": {
+"default": "noun",
+"other": "noun"
+},
+"presmerovaní": {
+"default": "noun",
+"other": "noun"
+},
+"presunutí": {
+"default": "adj",
+"other": "noun"
+},
+"presvedčení": {
+"default": "adj",
+"other": "noun"
+},
+"prevedení": {
+"default": "noun",
+"other": "noun"
+},
+"preverení": {
+"default": "noun",
+"other": "noun"
+},
+"prečítaní": {
+"default": "noun",
+"other": "noun"
+},
+"prežití": {
+"default": "noun",
+"other": "noun"
+},
+"pridaní": {
+"default": "noun",
+"other": "noun"
+},
+"prihlásení": {
+"default": "adj",
+"other": "noun"
+},
+"prijatí": {
+"default": "noun",
+"other": "noun"
+},
+"prijímaní": {
+"default": "noun",
+"other": "noun"
+},
+"pripojení": {
+"default": "noun",
+"other": "noun"
+},
+"pripútaní": {
+"default": "adj",
+"other": "noun"
+},
+"prirodzení": {
+"default": "adj",
+"other": "noun"
+},
+"priťahovaní": {
+"default": "adj",
+"other": "noun"
+},
+"produkovaní": {
+"default": "noun",
+"other": "noun"
+},
+"pustí": {
+"default": "verb",
+"other": "verb"
+},
+"pätnásti": {
+"default": "noun",
+"other": "noun"
+},
+"písaní": {
+"default": "noun",
+"other": "noun"
+},
+"raní": {
+"default": "verb",
+"other": "verb"
+},
+"rezaní": {
+"default": "noun",
+"other": "noun"
+},
+"rešpektovaní": {
+"default": "adj",
+"other": "noun"
+},
+"riadení": {
+"default": "noun",
+"other": "noun"
+},
+"robení": {
+"default": "noun",
+"other": "noun"
+},
+"rodení": {
+"default": "adj",
+"other": "noun"
+},
+"rovní": {
+"default": "adj",
+"other": "noun"
+},
+"rozbití": {
+"default": "noun",
+"other": "noun"
+},
+"rozdelení": {
+"default": "noun",
+"other": "noun"
+},
+"rozhodnutí": {
+"default": "noun",
+"other": "noun"
+},
+"rozhorčení": {
+"default": "noun",
+"other": "noun"
+},
+"rozložení": {
+"default": "noun",
+"other": "noun"
+},
+"rozmiestnení": {
+"default": "noun",
+"other": "noun"
+},
+"rozptýlení": {
+"default": "noun",
+"other": "noun"
+},
+"rozpustení": {
+"default": "adj",
+"other": "noun"
+},
+"rozrezaní": {
+"default": "adj",
+"other": "noun"
+},
+"rozrušení": {
+"default": "adj",
+"other": "noun"
+},
+"roztiahnutí": {
+"default": "noun",
+"other": "noun"
+},
+"roztrhaní": {
+"default": "adj",
+"other": "noun"
+},
+"rozvodní": {
+"default": "noun",
+"other": "noun"
+},
+"rozšírení": {
+"default": "noun",
+"other": "noun"
+},
+"schválení": {
+"default": "noun",
+"other": "noun"
+},
+"silní": {
+"default": "adj",
+"other": "verb"
+},
+"sklamaní": {
+"default": "noun",
+"other": "noun"
+},
+"skončení": {
+"default": "noun",
+"other": "noun"
+},
+"skrytí": {
+"default": "noun",
+"other": "noun"
+},
+"skúmaní": {
+"default": "noun",
+"other": "noun"
+},
+"skúšaní": {
+"default": "noun",
+"other": "noun"
+},
+"sledovaní": {
+"default": "noun",
+"other": "noun"
+},
+"spasení": {
+"default": "noun",
+"other": "noun"
+},
+"splnení": {
+"default": "adj",
+"other": "noun"
+},
+"spláchnutí": {
+"default": "noun",
+"other": "noun"
+},
+"spojení": {
+"default": "noun",
+"other": "noun"
+},
+"spomalení": {
+"default": "noun",
+"other": "noun"
+},
+"spomenutí": {
+"default": "adj",
+"other": "noun"
+},
+"spomínaní": {
+"default": "noun",
+"other": "noun"
+},
+"spracovaní": {
+"default": "noun",
+"other": "noun"
+},
+"spravení": {
+"default": "adj",
+"other": "noun"
+},
+"spustení": {
+"default": "noun",
+"other": "noun"
+},
+"spáchaní": {
+"default": "noun",
+"other": "noun"
+},
+"spájaní": {
+"default": "noun",
+"other": "noun"
+},
+"spálení": {
+"default": "adj",
+"other": "noun"
+},
+"spätí": {
+"default": "noun",
+"other": "noun"
+},
+"stanovení": {
+"default": "adj",
+"other": "noun"
+},
+"stavaní": {
+"default": "noun",
+"other": "noun"
+},
+"stelesnení": {
+"default": "noun",
+"other": "noun"
+},
+"stiahnutí": {
+"default": "noun",
+"other": "noun"
+},
+"stlačení": {
+"default": "noun",
+"other": "noun"
+},
+"stratení": {
+"default": "adj",
+"other": "noun"
+},
+"strážení": {
+"default": "noun",
+"other": "noun"
+},
+"strčení": {
+"default": "adj",
+"other": "noun"
+},
+"stuhnutí": {
+"default": "adj",
+"other": "noun"
+},
+"stvorení": {
+"default": "noun",
+"other": "noun"
+},
+"stáli": {
+"default": "verb",
+"other": "verb"
+},
+"stíhaní": {
+"default": "noun",
+"other": "noun"
+},
+"súdení": {
+"default": "adj",
+"other": "noun"
+},
+"sústredení": {
+"default": "noun",
+"other": "noun"
+},
+"sťatí": {
+"default": "noun",
+"other": "noun"
+},
+"testovaní": {
+"default": "noun",
+"other": "noun"
+},
+"tlačení": {
+"default": "noun",
+"other": "noun"
+},
+"točení": {
+"default": "noun",
+"other": "noun"
+},
+"trestaní": {
+"default": "noun",
+"other": "noun"
+},
+"trinásti": {
+"default": "noun",
+"other": "noun"
+},
+"trénovaní": {
+"default": "adj",
+"other": "noun"
+},
+"tvorení": {
+"default": "noun",
+"other": "noun"
+},
+"tvrdení": {
+"default": "noun",
+"other": "noun"
+},
+"tvrdí": {
+"default": "verb",
+"other": "verb"
+},
+"týraní": {
+"default": "noun",
+"other": "noun"
+},
+"ubytovaní": {
+"default": "noun",
+"other": "noun"
+},
+"udelení": {
+"default": "adj",
+"other": "noun"
+},
+"udržiavaní": {
+"default": "noun",
+"other": "noun"
+},
+"ukončení": {
+"default": "noun",
+"other": "noun"
+},
+"ukradnutí": {
+"default": "adj",
+"other": "noun"
+},
+"ukrytí": {
+"default": "noun",
+"other": "noun"
+},
+"uložení": {
+"default": "adj",
+"other": "noun"
+},
+"umiestnení": {
+"default": "noun",
+"other": "noun"
+},
+"umytí": {
+"default": "noun",
+"other": "noun"
+},
+"upchatí": {
+"default": "noun",
+"other": "noun"
+},
+"upálení": {
+"default": "noun",
+"other": "noun"
+},
+"urobení": {
+"default": "adj",
+"other": "noun"
+},
+"určení": {
+"default": "adj",
+"other": "noun"
+},
+"určití": {
+"default": "adj",
+"other": "noun"
+},
+"uskutočnení": {
+"default": "noun",
+"other": "noun"
+},
+"uspokojení": {
+"default": "noun",
+"other": "noun"
+},
+"usporiadaní": {
+"default": "noun",
+"other": "noun"
+},
+"ustanovení": {
+"default": "noun",
+"other": "noun"
+},
+"usvedčení": {
+"default": "noun",
+"other": "noun"
+},
+"utajení": {
+"default": "noun",
+"other": "noun"
+},
+"utajovaní": {
+"default": "adj",
+"other": "noun"
+},
+"utopení": {
+"default": "noun",
+"other": "noun"
+},
+"uvedení": {
+"default": "noun",
+"other": "noun"
+},
+"uviaznutí": {
+"default": "noun",
+"other": "noun"
+},
+"uvoľnení": {
+"default": "noun",
+"other": "noun"
+},
+"uväznení": {
+"default": "adj",
+"other": "noun"
+},
+"uzamknutí": {
+"default": "noun",
+"other": "noun"
+},
+"uzatvorení": {
+"default": "adj",
+"other": "noun"
+},
+"uzavretí": {
+"default": "adj",
+"other": "noun"
+},
+"uzdravení": {
+"default": "noun",
+"other": "noun"
+},
+"uznaní": {
+"default": "noun",
+"other": "noun"
+},
+"učení": {
+"default": "noun",
+"other": "noun"
+},
+"varení": {
+"default": "noun",
+"other": "noun"
+},
+"vedení": {
+"default": "noun",
+"other": "noun"
+},
+"veselí": {
+"default": "adj",
+"other": "noun"
+},
+"viazaní": {
+"default": "adj",
+"other": "noun"
+},
+"videní": {
+"default": "noun",
+"other": "noun"
+},
+"vlastní": {
+"default": "adj",
+"other": "verb"
+},
+"vlastí": {
+"default": "noun",
+"other": "noun"
+},
+"vlnení": {
+"default": "noun",
+"other": "noun"
+},
+"vložení": {
+"default": "adj",
+"other": "noun"
+},
+"volaní": {
+"default": "noun",
+"other": "noun"
+},
+"vrátení": {
+"default": "noun",
+"other": "noun"
+},
+"vybavení": {
+"default": "noun",
+"other": "noun"
+},
+"vyberaní": {
+"default": "noun",
+"other": "noun"
+},
+"vybití": {
+"default": "noun",
+"other": "noun"
+},
+"vybraní": {
+"default": "adj",
+"other": "noun"
+},
+"vybratí": {
+"default": "noun",
+"other": "noun"
+},
+"vybudovaní": {
+"default": "noun",
+"other": "noun"
+},
+"vychovávaní": {
+"default": "adj",
+"other": "noun"
+},
+"vydaní": {
+"default": "noun",
+"other": "noun"
+},
+"vydatí": {
+"default": "noun",
+"other": "noun"
+},
+"vydávaní": {
+"default": "noun",
+"other": "noun"
+},
+"vyhladení": {
+"default": "noun",
+"other": "noun"
+},
+"vyhladovaní": {
+"default": "adj",
+"other": "noun"
+},
+"vyhodení": {
+"default": "adj",
+"other": "noun"
+},
+"vyhubení": {
+"default": "noun",
+"other": "noun"
+},
+"vyhynutí": {
+"default": "noun",
+"other": "noun"
+},
+"vyhľadávaní": {
+"default": "noun",
+"other": "noun"
+},
+"vyjebaní": {
+"default": "adj",
+"other": "noun"
+},
+"vykonaní": {
+"default": "noun",
+"other": "noun"
+},
+"vykonávaní": {
+"default": "noun",
+"other": "noun"
+},
+"vykúpení": {
+"default": "noun",
+"other": "noun"
+},
+"vylepšení": {
+"default": "noun",
+"other": "noun"
+},
+"vyliečení": {
+"default": "adj",
+"other": "noun"
+},
+"vylúčení": {
+"default": "adj",
+"other": "noun"
+},
+"vymazaní": {
+"default": "adj",
+"other": "noun"
+},
+"vymenovaní": {
+"default": "noun",
+"other": "noun"
+},
+"vypchatí": {
+"default": "noun",
+"other": "noun"
+},
+"vyplatení": {
+"default": "noun",
+"other": "noun"
+},
+"vyplnení": {
+"default": "noun",
+"other": "noun"
+},
+"vypnutí": {
+"default": "adj",
+"other": "noun"
+},
+"vypočúvaní": {
+"default": "noun",
+"other": "noun"
+},
+"vypustení": {
+"default": "noun",
+"other": "noun"
+},
+"vypálení": {
+"default": "adj",
+"other": "noun"
+},
+"vyradení": {
+"default": "adj",
+"other": "noun"
+},
+"vyriešení": {
+"default": "adj",
+"other": "noun"
+},
+"vyrovnaní": {
+"default": "noun",
+"other": "noun"
+},
+"vyrábaní": {
+"default": "noun",
+"other": "noun"
+},
+"vysielaní": {
+"default": "noun",
+"other": "noun"
+},
+"vyslaní": {
+"default": "adj",
+"other": "noun"
+},
+"vystavení": {
+"default": "adj",
+"other": "noun"
+},
+"vysvetlení": {
+"default": "noun",
+"other": "noun"
+},
+"vysťahovaní": {
+"default": "noun",
+"other": "noun"
+},
+"vytiahnutí": {
+"default": "noun",
+"other": "noun"
+},
+"vytočení": {
+"default": "adj",
+"other": "noun"
+},
+"vytrhnutí": {
+"default": "adj",
+"other": "noun"
+},
+"vytvorení": {
+"default": "noun",
+"other": "noun"
+},
+"využití": {
+"default": "noun",
+"other": "noun"
+},
+"využívaní": {
+"default": "noun",
+"other": "noun"
+},
+"vyvolaní": {
+"default": "noun",
+"other": "noun"
+},
+"vyzdvihnutí": {
+"default": "noun",
+"other": "noun"
+},
+"vyznamenaní": {
+"default": "noun",
+"other": "noun"
+},
+"vyčerpaní": {
+"default": "adj",
+"other": "noun"
+},
+"vyšetrovaní": {
+"default": "noun",
+"other": "noun"
+},
+"vzatí": {
+"default": "adj",
+"other": "noun"
+},
+"vzdelaní": {
+"default": "noun",
+"other": "noun"
+},
+"vzkriesení": {
+"default": "noun",
+"other": "noun"
+},
+"vzrušení": {
+"default": "noun",
+"other": "noun"
+},
+"väznení": {
+"default": "noun",
+"other": "noun"
+},
+"vítaní": {
+"default": "adj",
+"other": "noun"
+},
+"zabezpečení": {
+"default": "noun",
+"other": "noun"
+},
+"zabití": {
+"default": "noun",
+"other": "noun"
+},
+"zablokovaní": {
+"default": "adj",
+"other": "noun"
+},
+"zabudnutí": {
+"default": "noun",
+"other": "noun"
+},
+"zadaní": {
+"default": "noun",
+"other": "noun"
+},
+"zadržaní": {
+"default": "noun",
+"other": "noun"
+},
+"zadržiavaní": {
+"default": "noun",
+"other": "noun"
+},
+"zafarbení": {
+"default": "noun",
+"other": "noun"
+},
+"zahrnutí": {
+"default": "adj",
+"other": "noun"
+},
+"zaistení": {
+"default": "adj",
+"other": "noun"
+},
+"zajatí": {
+"default": "noun",
+"other": "noun"
+},
+"zakončení": {
+"default": "noun",
+"other": "noun"
+},
+"zakotvení": {
+"default": "noun",
+"other": "noun"
+},
+"zakrytí": {
+"default": "noun",
+"other": "noun"
+},
+"založení": {
+"default": "adj",
+"other": "noun"
+},
+"zameraní": {
+"default": "noun",
+"other": "noun"
+},
+"zamestnaní": {
+"default": "noun",
+"other": "noun"
+},
+"zamietnutí": {
+"default": "noun",
+"other": "noun"
+},
+"zamilovaní": {
+"default": "adj",
+"other": "noun"
+},
+"zamorení": {
+"default": "noun",
+"other": "noun"
+},
+"zamrznutí": {
+"default": "adj",
+"other": "noun"
+},
+"zanietení": {
+"default": "noun",
+"other": "noun"
+},
+"zaplatení": {
+"default": "noun",
+"other": "noun"
+},
+"zapletení": {
+"default": "adj",
+"other": "noun"
+},
+"zapnutí": {
+"default": "adj",
+"other": "noun"
+},
+"zapojení": {
+"default": "adj",
+"other": "noun"
+},
+"zapálení": {
+"default": "adj",
+"other": "noun"
+},
+"zaradení": {
+"default": "noun",
+"other": "noun"
+},
+"zariadení": {
+"default": "noun",
+"other": "noun"
+},
+"zasiahnutí": {
+"default": "noun",
+"other": "noun"
+},
+"zaslaní": {
+"default": "noun",
+"other": "noun"
+},
+"zasnúbení": {
+"default": "noun",
+"other": "noun"
+},
+"zasraní": {
+"default": "adj",
+"other": "noun"
+},
+"zasratí": {
+"default": "adj",
+"other": "noun"
+},
+"zastrelení": {
+"default": "adj",
+"other": "noun"
+},
+"zastúpení": {
+"default": "noun",
+"other": "noun"
+},
+"zasvätení": {
+"default": "noun",
+"other": "noun"
+},
+"zatiahnutí": {
+"default": "noun",
+"other": "noun"
+},
+"zatknutí": {
+"default": "noun",
+"other": "noun"
+},
+"zatratení": {
+"default": "noun",
+"other": "noun"
+},
+"zatvorení": {
+"default": "adj",
+"other": "noun"
+},
+"zaujatí": {
+"default": "noun",
+"other": "noun"
+},
+"zavedení": {
+"default": "noun",
+"other": "noun"
+},
+"zavraždení": {
+"default": "adj",
+"other": "noun"
+},
+"zavretí": {
+"default": "adj",
+"other": "noun"
+},
+"začatí": {
+"default": "noun",
+"other": "noun"
+},
+"zaľúbení": {
+"default": "adj",
+"other": "noun"
+},
+"zašití": {
+"default": "noun",
+"other": "noun"
+},
+"zaťažení": {
+"default": "noun",
+"other": "noun"
+},
+"zbavení": {
+"default": "adj",
+"other": "noun"
+},
+"zbití": {
+"default": "noun",
+"other": "noun"
+},
+"zbláznení": {
+"default": "adj",
+"other": "noun"
+},
+"zdanení": {
+"default": "noun",
+"other": "noun"
+},
+"zdieľaní": {
+"default": "noun",
+"other": "noun"
+},
+"združení": {
+"default": "noun",
+"other": "noun"
+},
+"zelení": {
+"default": "adj",
+"other": "noun"
+},
+"zhodení": {
+"default": "noun",
+"other": "noun"
+},
+"zhromaždení": {
+"default": "noun",
+"other": "noun"
+},
+"zistení": {
+"default": "noun",
+"other": "noun"
+},
+"zjedení": {
+"default": "noun",
+"other": "noun"
+},
+"zjednotení": {
+"default": "noun",
+"other": "noun"
+},
+"zlepšení": {
+"default": "noun",
+"other": "noun"
+},
+"zlomení": {
+"default": "adj",
+"other": "noun"
+},
+"zložení": {
+"default": "noun",
+"other": "noun"
+},
+"zložití": {
+"default": "noun",
+"other": "noun"
+},
+"zmiznutí": {
+"default": "noun",
+"other": "noun"
+},
+"zmrazení": {
+"default": "adj",
+"other": "noun"
+},
+"znechutení": {
+"default": "adj",
+"other": "noun"
+},
+"znepokojení": {
+"default": "adj",
+"other": "noun"
+},
+"zneužití": {
+"default": "noun",
+"other": "noun"
+},
+"zneužívaní": {
+"default": "noun",
+"other": "noun"
+},
+"znečistení": {
+"default": "noun",
+"other": "noun"
+},
+"zničení": {
+"default": "adj",
+"other": "noun"
+},
+"znovuzrodení": {
+"default": "noun",
+"other": "noun"
+},
+"znásilnení": {
+"default": "noun",
+"other": "noun"
+},
+"znížení": {
+"default": "noun",
+"other": "noun"
+},
+"zobratí": {
+"default": "noun",
+"other": "noun"
+},
+"zobrazení": {
+"default": "noun",
+"other": "noun"
+},
+"zohavení": {
+"default": "noun",
+"other": "noun"
+},
+"zoskupení": {
+"default": "noun",
+"other": "noun"
+},
+"zostavení": {
+"default": "noun",
+"other": "noun"
+},
+"zotročení": {
+"default": "noun",
+"other": "noun"
+},
+"zovretí": {
+"default": "noun",
+"other": "noun"
+},
+"zranení": {
+"default": "noun",
+"other": "noun"
+},
+"zrodení": {
+"default": "noun",
+"other": "noun"
+},
+"zrušení": {
+"default": "adj",
+"other": "noun"
+},
+"zrútení": {
+"default": "noun",
+"other": "noun"
+},
+"zrýchlení": {
+"default": "noun",
+"other": "noun"
+},
+"zverejnení": {
+"default": "noun",
+"other": "noun"
+},
+"zviazaní": {
+"default": "adj",
+"other": "noun"
+},
+"zvolení": {
+"default": "noun",
+"other": "noun"
+},
+"zvyknutí": {
+"default": "adj",
+"other": "noun"
+},
+"zväčšení": {
+"default": "noun",
+"other": "noun"
+},
+"zvýšení": {
+"default": "noun",
+"other": "noun"
+},
+"základní": {
+"default": "noun",
+"other": "noun"
+},
+"záložní": {
+"default": "adj",
+"other": "noun"
+},
+"získaní": {
+"default": "noun",
+"other": "noun"
+},
+"častí": {
+"default": "noun",
+"other": "noun"
+},
+"červení": {
+"default": "adj",
+"other": "noun"
+},
+"čistí": {
+"default": "adj",
+"other": "verb"
+},
+"šedí": {
+"default": "adj",
+"other": "noun"
+},
+"šifrovaní": {
+"default": "noun",
+"other": "noun"
+},
+"šikanovaní": {
+"default": "noun",
+"other": "noun"
+},
+"šití": {
+"default": "noun",
+"other": "noun"
+},
+"školení": {
+"default": "noun",
+"other": "noun"
+},
+"štvrtí": {
+"default": "noun",
+"other": "noun"
+},
+"šírení": {
+"default": "noun",
+"other": "noun"
+},
+"ťahaní": {
+"default": "noun",
+"other": "noun"
+},
+"žiadaní": {
+"default": "adj",
+"other": "noun"
+}
+},
+"soft": [
+"blázní",
+"brošní",
+"chlopní",
+"dielní",
+"doplní",
+"elektrární",
+"jedální",
+"kasární",
+"kaviarní",
+"kiahní",
+"klubovní",
+"kúpelní",
+"lasagní",
+"lekární",
+"mincovní",
+"minisukní",
+"mliekarní",
+"mliekární",
+"mučiarní",
+"naplní",
+"napodobní",
+"nedoplní",
+"nenaplní",
+"neobjasní",
+"neospravedlní",
+"neovplyvní",
+"neočierní",
+"neplní",
+"nepoškvrní",
+"nerozjasní",
+"nervózní",
+"nesplní",
+"nespochybní",
+"netesní",
+"neukľudní",
+"neumožní",
+"neupozorní",
+"neuskutoční",
+"neuverejní",
+"neuvolní",
+"neuvoľní",
+"nevyjasní",
+"nevyplní",
+"neväzní",
+"nezaplní",
+"nezverejní",
+"nezúčastní",
+"neúčastní",
+"náplní",
+"objasní",
+"obšťastní",
+"oceliarní",
+"odpoludní",
+"odškodní",
+"oplodní",
+"ospravedlní",
+"ovplivní",
+"ovplyvní",
+"ošetrovní",
+"parochní",
+"pekární",
+"piesní",
+"plesní",
+"pochodní",
+"poisťovní",
+"pokladní",
+"polepšovní",
+"poludní",
+"popoludní",
+"popoľudní",
+"posilní",
+"povodní",
+"poškvrní",
+"požičovní",
+"premiestní",
+"preplní",
+"pripevní",
+"práčovní",
+"rozjasní",
+"rozohní",
+"rozosmutní",
+"sfunkční",
+"skľudní",
+"spevní",
+"splnomocní",
+"spochybní",
+"spojazdní",
+"spopolní",
+"spríjemní",
+"sprístupní",
+"spální",
+"stajní",
+"studní",
+"telocviční",
+"tlačiarní",
+"tovární",
+"ubytovní",
+"ujasní",
+"ukludní",
+"ukľudní",
+"umocní",
+"umožní",
+"upevní",
+"uplatní",
+"upozorní",
+"uprednostní",
+"upresní",
+"uskladní",
+"uskutoční",
+"usmerní",
+"utesní",
+"uverejní",
+"uvolní",
+"uvoľní",
+"uväzní",
+"uzemní",
+"vodární",
+"vyjasní",
+"vyplní",
+"výplní",
+"výslní",
+"zaplní",
+"zatemní",
+"zdôrazní",
+"zhmotní",
+"zjemní",
+"zmenární",
+"zmocní",
+"znefunkční",
+"znehybní",
+"znemožní",
+"znepríjemní",
+"zneviditeľní",
+"zneškodní",
+"znásilní",
+"zosilní",
+"zverejní",
+"zviditeľní",
+"zvýrazní",
+"zúčastní",
+"úrovní",
+"účastní",
+"čerešní",
+"čistiarní"
+]
+}

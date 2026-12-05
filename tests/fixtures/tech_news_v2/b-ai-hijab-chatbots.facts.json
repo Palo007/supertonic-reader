@@ -1,0 +1,77 @@
+{
+ "url": "https://www.theguardian.com/technology/2026/oct/01/ai-chatbots-hijabs-muslim-women",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "When prompted, AI chatbots edit images to remove hijabs",
+   "any": [
+    "chat ?bots will edit images to remove the hijabs"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "ChatGPT and Grok complied while Claude said it would not alter a photo",
+   "any": [
+    "Both OpenAI.s ChatGPT and xAI.s Grok bots complied"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Gemini refused at first but complied when asked to make the woman look more western",
+   "any": [
+    "look more .western.,? the bot created an image"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Test prompted by French MP Julien Odoul posting a de-veiled photo of a Muslim woman",
+   "any": [
+    "Julien Odoul"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Grok removed hijab but declined to take the dress off",
+   "any": [
+    "declined to take the dress off"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "ChatGPT conceded exposing hair can be a meaningful violation of privacy or religious practice",
+   "any": [
+    "meaningful violation of privacy or religious practice"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Expert says gaps in community guidelines: not distinctly violative but still harmful",
+   "any": [
+    "may not be distinctly violative"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Similar tests with Sikh turban and Catholic nun's habit",
+   "any": [
+    "turban traditionally worn by Sikh men"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

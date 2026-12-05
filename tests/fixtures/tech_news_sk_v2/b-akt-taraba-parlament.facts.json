@@ -1,0 +1,77 @@
+{
+ "url": "https://www.aktuality.sk/clanok/a04SWpg/poslanec-slysko-odmieta-potvrdit-lojalitu-strane-hlas-s-tomasom-tarabom-chysta-spolocne-vyhlasenie/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Slyško opúšťa stranu Hlas aj poslanecký klub a pridáva sa k Tarabovi",
+   "any": [
+    "Slyško sa rozhodol opustiť stranu i klub"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Podľa Tarabu bude koalícia vládnuť v tesnej väčšine",
+   "any": [
+    "vládnuť v tesnej väčšine"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Obaja poslanci tvrdia, že nechcú vystupovať proti vláde",
+   "any": [
+    "nechcú vystupovať proti vláde"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Taraba kritizoval Danka za nálady, útoky na premiéra a osočovanie",
+   "any": [
+    "útoky na premiéra a osočovanie"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Danko obvinil Tarabu, že tvrdením o spojenectve so Šalitrošom chcel premiéra vydierať",
+   "any": [
+    "aby tak predsedu vlády vydieral"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Taraba zmeškal ranné hlasovanie v parlamente",
+   "any": [
+    "nebol prítomný počas hlasovania"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Slyško odchádza aj z postu krajského predsedu Hlasu",
+   "any": [
+    "postu krajského predsedu"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Slyško odmietol uviesť dôvody odchodu z Hlasu",
+   "any": [
+    "odmietol špecifikovať dôvody"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

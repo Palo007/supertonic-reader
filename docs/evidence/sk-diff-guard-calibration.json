@@ -1,0 +1,518 @@
+{
+ "date": "2026-11-16",
+ "voices": {
+  "fit": [
+   "F1",
+   "M1"
+  ],
+  "heldout": [
+   "F3",
+   "M3"
+  ]
+ },
+ "takes": 2,
+ "intruder": {
+  "thr": -7.0196,
+  "bal_acc_fit": 0.9449,
+  "status": "trusted",
+  "rule": "held-out word agreement >= 0.9",
+  "fit_agree": 0.95,
+  "heldout_agree": 0.95,
+  "heldout_ci95": [
+   0.835,
+   0.986
+  ],
+  "n_words": {
+   "silent": 20,
+   "heard": 20
+  }
+ },
+ "fidelity": {
+  "d": 0.1324,
+  "n_words": 19,
+  "rule": "95th percentile of |median difference| of random raw halves"
+ },
+ "intruder_detail": {
+  "stats": {
+   "renders": 224,
+   "failed": 0,
+   "seconds": 421
+  },
+  "obs": 672,
+  "thr": -7.0196,
+  "bal_acc_fit": 0.9449,
+  "status": "trusted",
+  "rule": "held-out word agreement >= 0.9",
+  "fit": {
+   "n_words": {
+    "silent": 20,
+    "heard": 20
+   },
+   "agree": {
+    "silent": 1.0,
+    "heard": 0.9
+   },
+   "overall": 0.95,
+   "ci95": [
+    0.835,
+    0.986
+   ],
+   "n": 40,
+   "disagreements": [
+    {
+     "word": "vzhľadom",
+     "truth": "heard",
+     "agree": 0.25,
+     "n": 8
+    },
+    {
+     "word": "zhruba",
+     "truth": "heard",
+     "agree": 0.38,
+     "n": 8
+    }
+   ]
+  },
+  "heldout": {
+   "n_words": {
+    "silent": 20,
+    "heard": 20
+   },
+   "agree": {
+    "silent": 0.95,
+    "heard": 0.95
+   },
+   "overall": 0.95,
+   "ci95": [
+    0.835,
+    0.986
+   ],
+   "n": 40,
+   "disagreements": [
+    {
+     "word": "povedal",
+     "truth": "silent",
+     "agree": 0.5,
+     "n": 8
+    },
+    {
+     "word": "vzhľadom",
+     "truth": "heard",
+     "agree": 0.0,
+     "n": 8
+    }
+   ]
+  }
+ },
+ "controls": {
+  "rozhodnutie": {
+   "has_h": true,
+   "after": 3,
+   "hpos": 3,
+   "letter": "z",
+   "rank": 1263,
+   "src": "W",
+   "phones": "r o z h o d n u c j e"
+  },
+  "dlhý": {
+   "has_h": true,
+   "after": 2,
+   "hpos": 2,
+   "letter": "l",
+   "rank": 1638,
+   "src": "W",
+   "phones": "d l h iː"
+  },
+  "nádherný": {
+   "has_h": true,
+   "after": 3,
+   "hpos": 3,
+   "letter": "d",
+   "rank": 2552,
+   "src": "W",
+   "phones": "n aː d h e r n iː"
+  },
+  "dlhá": {
+   "has_h": true,
+   "after": 2,
+   "hpos": 2,
+   "letter": "l",
+   "rank": 2829,
+   "src": "W",
+   "phones": "d l h aː"
+  },
+  "trhu": {
+   "has_h": true,
+   "after": 2,
+   "hpos": 2,
+   "letter": "r",
+   "rank": 3465,
+   "src": "W",
+   "phones": "t r h u"
+  },
+  "návrhy": {
+   "has_h": true,
+   "after": 4,
+   "hpos": 4,
+   "letter": "r",
+   "rank": 8974,
+   "src": "W",
+   "phones": "n aː v r h i"
+  },
+  "zhromaždenie": {
+   "has_h": true,
+   "after": 1,
+   "hpos": 1,
+   "letter": "z",
+   "rank": 11992,
+   "src": "W",
+   "phones": "z h r o m a ʒ ɟ e ɲ j e"
+  },
+  "odhodlaný": {
+   "has_h": true,
+   "after": 2,
+   "hpos": 2,
+   "letter": "d",
+   "rank": 15702,
+   "src": "W",
+   "phones": "o d h o d l a n iː"
+  },
+  "zhorieť": {
+   "has_h": true,
+   "after": 1,
+   "hpos": 1,
+   "letter": "z",
+   "rank": 27350,
+   "src": "W",
+   "phones": "z h o r j e c"
+  },
+  "dlho": {
+   "has_h": true,
+   "after": 2,
+   "hpos": 2,
+   "letter": "l",
+   "rank": 260,
+   "src": "E",
+   "phones": "d l h o"
+  },
+  "dlhšie": {
+   "has_h": true,
+   "after": 2,
+   "hpos": 2,
+   "letter": "l",
+   "rank": 1396,
+   "src": "E",
+   "phones": "d l h ʃ i e"
+  },
+  "vzhľadom": {
+   "has_h": true,
+   "after": 2,
+   "hpos": 2,
+   "letter": "z",
+   "rank": 1757,
+   "src": "E",
+   "phones": "f s h ʎ a d o m"
+  },
+  "dlhé": {
+   "has_h": true,
+   "after": 2,
+   "hpos": 2,
+   "letter": "l",
+   "rank": 2560,
+   "src": "E",
+   "phones": "d l h eː"
+  },
+  "dlhú": {
+   "has_h": true,
+   "after": 2,
+   "hpos": 2,
+   "letter": "l",
+   "rank": 2629,
+   "src": "E",
+   "phones": "d l h uː"
+  },
+  "navrhujem": {
+   "has_h": true,
+   "after": 4,
+   "hpos": 4,
+   "letter": "r",
+   "rank": 3370,
+   "src": "E",
+   "phones": "n a v r h u j e m"
+  },
+  "vhodné": {
+   "has_h": true,
+   "after": 1,
+   "hpos": 1,
+   "letter": "v",
+   "rank": 3419,
+   "src": "E",
+   "phones": "f h o d n eː"
+  },
+  "odhaliť": {
+   "has_h": true,
+   "after": 2,
+   "hpos": 2,
+   "letter": "d",
+   "rank": 5152,
+   "src": "E",
+   "phones": "o t h a l i c"
+  },
+  "zhlboka": {
+   "has_h": true,
+   "after": 1,
+   "hpos": 1,
+   "letter": "z",
+   "rank": 5852,
+   "src": "E",
+   "phones": "s h l b o k a"
+  },
+  "odhoď": {
+   "has_h": true,
+   "after": 2,
+   "hpos": 2,
+   "letter": "d",
+   "rank": 6043,
+   "src": "E",
+   "phones": "o t h o c"
+  },
+  "zhruba": {
+   "has_h": true,
+   "after": 1,
+   "hpos": 1,
+   "letter": "z",
+   "rank": 6749,
+   "src": "E",
+   "phones": "s h r u b a"
+  },
+  "dobre": {
+   "has_h": false,
+   "after": 1,
+   "hpos": null,
+   "letter": "d",
+   "rank": 29,
+   "src": "W",
+   "phones": "d o b r e"
+  },
+  "prečo": {
+   "has_h": false,
+   "after": 2,
+   "hpos": null,
+   "letter": "r",
+   "rank": 41,
+   "src": "W",
+   "phones": "p r e tʃ o"
+  },
+  "teraz": {
+   "has_h": false,
+   "after": 3,
+   "hpos": null,
+   "letter": "r",
+   "rank": 45,
+   "src": "W",
+   "phones": "t e r a s"
+  },
+  "bolo": {
+   "has_h": false,
+   "after": 3,
+   "hpos": null,
+   "letter": "l",
+   "rank": 63,
+   "src": "W",
+   "phones": "b o l o"
+  },
+  "bola": {
+   "has_h": false,
+   "after": 3,
+   "hpos": null,
+   "letter": "l",
+   "rank": 64,
+   "src": "W",
+   "phones": "b o l a"
+  },
+  "alebo": {
+   "has_h": false,
+   "after": 2,
+   "hpos": null,
+   "letter": "l",
+   "rank": 68,
+   "src": "W",
+   "phones": "a ʎ e b o"
+  },
+  "myslím": {
+   "has_h": false,
+   "after": 4,
+   "hpos": null,
+   "letter": "l",
+   "rank": 73,
+   "src": "E",
+   "phones": "m i s l iː m"
+  },
+  "viem": {
+   "has_h": false,
+   "after": 1,
+   "hpos": null,
+   "letter": "v",
+   "rank": 75,
+   "src": "E",
+   "phones": "v i e m"
+  },
+  "poriadku": {
+   "has_h": false,
+   "after": 3,
+   "hpos": null,
+   "letter": "r",
+   "rank": 78,
+   "src": "E",
+   "phones": "p o r i a t k u"
+  },
+  "nikdy": {
+   "has_h": false,
+   "after": 4,
+   "hpos": null,
+   "letter": "d",
+   "rank": 84,
+   "src": "E",
+   "phones": "ɲ i k d i"
+  },
+  "povedal": {
+   "has_h": false,
+   "after": 5,
+   "hpos": null,
+   "letter": "d",
+   "rank": 90,
+   "src": "E",
+   "phones": "p o v e d a l"
+  },
+  "naozaj": {
+   "has_h": false,
+   "after": 4,
+   "hpos": null,
+   "letter": "z",
+   "rank": 97,
+   "src": "W",
+   "phones": "n a o z a j"
+  },
+  "stále": {
+   "has_h": false,
+   "after": 4,
+   "hpos": null,
+   "letter": "l",
+   "rank": 98,
+   "src": "W",
+   "phones": "s t aː ʎ e"
+  },
+  "boli": {
+   "has_h": false,
+   "after": 3,
+   "hpos": null,
+   "letter": "l",
+   "rank": 110,
+   "src": "W",
+   "phones": "b o ʎ i"
+  },
+  "vždy": {
+   "has_h": false,
+   "after": 3,
+   "hpos": null,
+   "letter": "d",
+   "rank": 137,
+   "src": "E",
+   "phones": "v ʒ d i"
+  },
+  "peniaze": {
+   "has_h": false,
+   "after": 6,
+   "hpos": null,
+   "letter": "z",
+   "rank": 254,
+   "src": "W",
+   "phones": "p e ɲ j a z e"
+  },
+  "vyzerá": {
+   "has_h": false,
+   "after": 3,
+   "hpos": null,
+   "letter": "z",
+   "rank": 257,
+   "src": "E",
+   "phones": "v i z e r aː"
+  },
+  "zajtra": {
+   "has_h": false,
+   "after": 1,
+   "hpos": null,
+   "letter": "z",
+   "rank": 328,
+   "src": "W",
+   "phones": "z a j t r a"
+  },
+  "pozor": {
+   "has_h": false,
+   "after": 3,
+   "hpos": null,
+   "letter": "z",
+   "rank": 377,
+   "src": "E",
+   "phones": "p o z o r"
+  },
+  "zabiť": {
+   "has_h": false,
+   "after": 1,
+   "hpos": null,
+   "letter": "z",
+   "rank": 392,
+   "src": "W",
+   "phones": "z a b i c"
+  }
+ },
+ "noise": {
+  "d": 0.1324,
+  "n_words": 19,
+  "words": [
+   "audienciu",
+   "beštie",
+   "diaľnicu",
+   "kredencov",
+   "nekropoly",
+   "odvtedy",
+   "panike",
+   "paniky",
+   "pneumatiku",
+   "podíde",
+   "techniky",
+   "teurg",
+   "tunel",
+   "tunela",
+   "tunika",
+   "tunike",
+   "vtedy",
+   "zneužívania",
+   "zvláštne"
+  ],
+  "n_splits_per_word": 200,
+  "median_abs_diff": 0.0384,
+  "seed": 0,
+  "raw_renders": {
+   "tunika": 30,
+   "tunike": 30,
+   "tunel": 30,
+   "tunela": 30,
+   "paniky": 30,
+   "panike": 30,
+   "nekropoly": 30,
+   "kredencov": 30,
+   "teurg": 30,
+   "vtedy": 30,
+   "odvtedy": 30,
+   "podíde": 30,
+   "audienciu": 30,
+   "beštie": 30,
+   "zvláštne": 30,
+   "diaľnicu": 30,
+   "techniky": 12,
+   "pneumatiku": 12,
+   "zneužívania": 12
+  }
+ }
+}

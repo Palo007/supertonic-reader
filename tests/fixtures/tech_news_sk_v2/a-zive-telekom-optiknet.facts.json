@@ -1,0 +1,78 @@
+{
+ "url": "https://zive.aktuality.sk/clanok/KmyDvit/telekom-zdrazi-opticky-internet-hoci-dvihne-rychlosti-pride-aj-extremne-rychly-variant/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Telekom nahradi stare programy OptikNet novymi S, M, L, XL",
+   "any": [
+    "nahrad\\w+ nov\\w+ variant\\w* OptikNet"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Telekom zaroven zvysi ceny programov",
+   "any": [
+    "zvýši\\w* mesačné ceny",
+    "zvýšia sa aj ceny programov"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Najrychlejsi program XL pouzije technologiu XGS-PON",
+   "any": [
+    "nasadí technológiu XGS-PON"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Telekom nebude prvym velkym operatorom s takouto rychlostou",
+   "any": [
+    "nebude prv\\w+ veľk\\w+ operátorom"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Plosnu migraciu existujucich klientov operator neoznamil",
+   "any": [
+    "plošn\\w+ migráci\\w+ existujúcich klientov"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Zakaznici Magenta 1 mozu dostat rychlejsi internet namiesto zlavy",
+   "any": [
+    "namiesto zľavy"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Program XL dostane novy router s podporou Wi-Fi",
+   "any": [
+    "nov\\w+ router s podporou Wi-Fi"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "OptikNet S ponukne 100/40 Mbit/s za 15 eur",
+   "any": [
+    "OptikNet S ponúkne 100/40 Mbit/s za 15"
+   ],
+   "core": false,
+   "pos": "early"
+  }
+ ]
+}

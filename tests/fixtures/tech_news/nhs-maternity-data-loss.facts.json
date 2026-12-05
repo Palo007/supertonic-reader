@@ -1,0 +1,85 @@
+{
+ "url": "https://arstechnica.com/information-technology/2026/09/it-mistake-erases-11-years-of-viewing-history-for-hospitals-maternity-records/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Nottingham University Hospitals lost maternity-record viewing history spanning 11 years",
+   "any": [
+    "nottingham",
+    "11.year|2011"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Cause was human error: a database copy script was run on the maternity database instead of the radiotherapy one",
+   "any": [
+    "radiotherapy",
+    "human error"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "It happened on August 18 and was announced in a blog post",
+   "any": [
+    "august 18",
+    "blog"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Trust cannot confirm who viewed records Sept 2011 to Nov 2022, but patient care data was restored",
+   "any": [
+    "unable to confirm|who viewed|complete history",
+    "restor|recover"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "No patient information was accessed inappropriately; current care not affected",
+   "any": [
+    "no patient information was accessed|not (been )?access|inappropriately",
+    "current patient care"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "A broader police investigation covers over 500 mothers and babies harmed or killed",
+   "any": [
+    "500 mothers|over 500|more than 500",
+    "police"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "In June 2025 a file of maternity records was judged likely erased intentionally or maliciously",
+   "any": [
+    "intentionally or maliciously",
+    "june 2025"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Police are checking whether the loss affects the larger case; no crime identified so far",
+   "any": [
+    "no crime has been identified|no crime",
+    "nottinghamshire police"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

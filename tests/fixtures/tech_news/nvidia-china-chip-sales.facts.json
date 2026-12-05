@@ -1,0 +1,85 @@
+{
+ "url": "https://arstechnica.com/tech-policy/2026/09/nvidia-may-sell-more-chips-in-china-as-jensen-huangs-influence-over-trump-grows/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "China is mulling letting Alibaba and ByteDance buy banned Nvidia chips",
+   "any": [
+    "bytedance",
+    "alibaba"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Jensen Huang has become Trump's most influential tech adviser",
+   "any": [
+    "influential advis[eo]r|most influential",
+    "huang.{0,80}influence|influence.{0,80}huang"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f3",
+   "desc": "Trump-Xi summit changed nothing on export controls; trade truce extended only two months",
+   "any": [
+    "two months",
+    "export controls"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Trump first asked 'What the hell is Nvidia?' and tightened controls, then after a Mar-a-Lago dinner lifted the H200 ban",
+   "any": [
+    "mar-a-lago",
+    "what the hell"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "ByteDance plans to order 1 million chips, securing two quarters of projected sales",
+   "any": [
+    "1 million chips",
+    "two quarters"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Nvidia's China share fell from about 95 percent to zero; H200 sales under 1 percent of data center revenue",
+   "any": [
+    "95 percent",
+    "less than 1 percent|under 1 percent"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Critics (Stephen Witt) say Huang convinced Trump what is good for Nvidia is good for America",
+   "any": [
+    "witt",
+    "good for nvidia is good for america"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Nvidia took a $400 million hit on unsold H200 chips in first half of 2026",
+   "any": [
+    "\\$400 million",
+    "unsold"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

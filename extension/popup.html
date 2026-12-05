@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Supertonic in-page highlight</title>
+<style>
+  body {
+    font: 13px system-ui, sans-serif;
+    width: 240px;
+    margin: 0;
+    padding: 12px;
+    color: #222;
+  }
+  #status {
+    font-weight: 600;
+  }
+  .line {
+    margin-top: 6px;
+  }
+  #note {
+    margin-top: 8px;
+    color: #666;
+  }
+  button {
+    margin-top: 10px;
+    margin-right: 6px;
+    font: inherit;
+  }
+  #read {
+    display: block;
+    width: 100%;
+    margin: 0 0 4px;
+    padding: 8px;
+    font-weight: 600;
+  }
+  #readNote {
+    margin-bottom: 10px;
+    color: #666;
+  }
+  #speed {
+    display: block;
+    width: 100%;
+    margin: 4px 0 0;
+  }
+  #speedNote {
+    margin: 2px 0 10px;
+    color: #666;
+  }
+  #lenRow {
+    display: flex;
+    gap: 6px;
+    margin-top: 4px;
+  }
+  #lenMode {
+    flex: 1;
+  }
+  #lenValue {
+    width: 52px;
+  }
+  #lenNote {
+    margin: 2px 0 10px;
+    color: #666;
+  }
+  #selftestNote {
+    margin-top: 6px;
+    color: #666;
+  }
+</style>
+</head>
+<body>
+  <button id="read" type="button">Read this page</button>
+  <div id="readNote"></div>
+  <label for="speed" class="line">Reading speed: <span id="speedValue">-</span></label>
+  <input id="speed" type="range" min="0.7" max="3" step="0.1" value="1" disabled />
+  <div id="speedNote">Applies from the next sentence.</div>
+  <label for="lenMode" class="line">Summary length</label>
+  <div id="lenRow">
+    <select id="lenMode" disabled>
+      <option value="fixed">Sentences</option>
+      <option value="percent">Percent of text</option>
+    </select>
+    <input id="lenValue" type="number" disabled />
+    <span id="lenUnit"></span>
+  </div>
+  <div id="lenNote">Saved in the app. Applies on every site.</div>
+  <div id="status">Checking...</div>
+  <div id="lastEventAge" class="line"></div>
+  <div id="lastEventType" class="line"></div>
+  <div id="lastMatch" class="line"></div>
+  <div id="note"></div>
+  <button id="reconnect" type="button">Reconnect</button>
+  <button id="selftest" type="button">Test paint</button>
+  <div id="selftestNote">If Test paint shows nothing, this page blocks highlighting.</div>
+  <script src="popup.js"></script>
+</body>
+</html>

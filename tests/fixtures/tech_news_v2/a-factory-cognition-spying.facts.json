@@ -1,0 +1,78 @@
+{
+ "url": "https://techcrunch.com/2026/09/30/factory-ceo-just-accused-his-vc-board-advisor-of-spying-for-cognition/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Factory CEO alleges adviser shared confidential information with rival Cognition",
+   "any": [
+    "shared confidential information with Factory.s biggest competitor"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Degnan joined Cognition as CRO and says he resigned",
+   "any": [
+    "joined Cognition as its chief revenue officer",
+    "wasn.t fired but resigned"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Degnan denies sharing confidential information",
+   "any": [
+    "hasn.t shared confidential information"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Factory raised $200M at $5B valuation",
+   "any": [
+    "\\$200 million at a \\$5 billion valuation"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Vinod Khosla accused Grinberg of lying about firing",
+   "any": [
+    "accused Grinberg of lying about firing Degnan"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Rabois: unethical to interview at competitor while attending board meetings",
+   "any": [
+    "unethical per se to even interview at a competitor"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Reported DOJ probe of a16z partners on competitors' boards",
+   "any": [
+    "Justice Department probe into its partners serving on competitors. boards"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Grinberg: trust in board membership is a sacred bond",
+   "any": [
+    "sacred bonds"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

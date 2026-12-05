@@ -1,0 +1,78 @@
+{
+ "url": "https://www.theregister.com/ai-and-ml/2026/10/01/the-tech-industry-is-hot-for-shopping-bots-but-theyre-years-away/5300325",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Walker: agentic commerce is not a reality yet",
+   "any": [
+    "agentic commerce is not a reality yet"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Need deterministic gates not bypassable by probabilistic model",
+   "any": [
+    "deterministic gates that can.t be bypassed by a probabilistic model"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f3",
+   "desc": "Amazon blocked Meta's Muse bot citing terms of use",
+   "any": [
+    "Amazon recently blocked Meta.s Muse bot"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Projection of $1 trillion agentic retail revenue by 2030",
+   "any": [
+    "\\$1 trillion in revenue by 2030"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Card-present liability problem: cards are never present with an agent",
+   "any": [
+    "cards are not present, ever"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Industry needs mechanism tethering a person's identity to an agent",
+   "any": [
+    "tethering a person.s identity to an agent"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Test checkout failed: agent could not log in or enter card number",
+   "any": [
+    "AI agent couldn.t make the purchase",
+    "couldn.t access the DOM element"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Author doubts AI models can be trusted with purchases",
+   "any": [
+    "AI companies have shown that their models cannot be trusted"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}

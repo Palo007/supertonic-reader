@@ -1,0 +1,119 @@
+{
+ "schema": 1,
+ "date": "2026-11-16",
+ "voices": {
+  "fit": [
+   "F1",
+   "M1"
+  ],
+  "heldout": [
+   "F3",
+   "M3"
+  ]
+ },
+ "takes": 2,
+ "n_words": {
+  "HIATUS": {
+   "diph": 40,
+   "hiatus": 40
+  },
+  "LENGTH": {
+   "long": 40,
+   "short": 40
+  },
+  "VOICE": {
+   "assim": 40,
+   "plain": 40
+  },
+  "SOFT": {
+   "soft": 20,
+   "hard": 20
+  }
+ },
+ "thresholds": {
+  "HIATUS": {
+   "status": "cannot-hear",
+   "kinds": {
+    "iV": {
+     "thr": 3.299,
+     "dir": 1,
+     "margin": "syl",
+     "bal_acc_fit": 0.7111
+    }
+   },
+   "weak_pole": "diph,hiatus"
+  },
+  "LENGTH": {
+   "status": "cannot-hear",
+   "kinds": {},
+   "line": {
+    "thr": -3.9322,
+    "dir": 1,
+    "margin": "m",
+    "bal_acc_fit": 0.6644
+   },
+   "weak_pole": "short"
+  },
+  "VOICE": {
+   "status": "trusted",
+   "kinds": {},
+   "line": {
+    "thr": 1.0607,
+    "dir": 1,
+    "margin": "m",
+    "bal_acc_fit": 0.9092
+   },
+   "weak_pole": "assim"
+  },
+  "SOFT": {
+   "status": "trusted",
+   "kinds": {},
+   "line": {
+    "thr": -5.5007,
+    "dir": 1,
+    "margin": "m",
+    "bal_acc_fit": 0.9656
+   },
+   "basis": "this run 0.95 held-out (n=40 words) + prior calibration data/sk_judge_thresholds.json agreement 533/576"
+  }
+ },
+ "sha256_first_fit": "e9e1e2d547111bfb8e7fd6e9e97c9be0c651e3ad0c284a6c0241576c7aa49572",
+ "thresholds_sha256_numeric": "bc563fccef100e0ab2f9760332aeb7198ad774a7c5e9464c3ca7241822dfe385",
+ "status_rule_version": 2,
+ "status_rule_note": "2026-11-16: status rule corrected after the first gold scoring (overall >= 0.90 and Wilson lower >= 0.80; was per-pole >= 0.90, n >= 40).",
+ "guard": {
+  "date": "2026-11-16",
+  "voices": {
+   "fit": [
+    "F1",
+    "M1"
+   ],
+   "heldout": [
+    "F3",
+    "M3"
+   ]
+  },
+  "takes": 2,
+  "intruder": {
+   "thr": -7.0196,
+   "bal_acc_fit": 0.9449,
+   "status": "trusted",
+   "rule": "held-out word agreement >= 0.9",
+   "fit_agree": 0.95,
+   "heldout_agree": 0.95,
+   "heldout_ci95": [
+    0.835,
+    0.986
+   ],
+   "n_words": {
+    "silent": 20,
+    "heard": 20
+   }
+  },
+  "fidelity": {
+   "d": 0.1324,
+   "n_words": 19,
+   "rule": "95th percentile of |median difference| of random raw halves"
+  }
+ }
+}

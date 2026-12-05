@@ -1,0 +1,4768 @@
+{
+ "date": "2026-11-17",
+ "method": "anchored letters decision, SOFT; margins hard-minus-soft; anchors rendered in the same carriers/voices, takes offset by 100",
+ "block": {
+  "status": "cannot-hear",
+  "contrast": "A",
+  "delta": 0.5,
+  "band": 0.4,
+  "gate": {
+   "accuracy": 0.9,
+   "ci_low": 0.8,
+   "coverage": 0.7
+  },
+  "heldout": {
+   "n": 40,
+   "answered": 25,
+   "accuracy": 1.0,
+   "ci95": [
+    0.867,
+    1.0
+   ],
+   "coverage": 0.625,
+   "poles": {
+    "hard": {
+     "n": 20,
+     "answered": 19,
+     "correct": 19,
+     "accuracy": 1.0,
+     "coverage": 0.95
+    },
+    "soft": {
+     "n": 20,
+     "answered": 6,
+     "correct": 6,
+     "accuracy": 1.0,
+     "coverage": 0.3
+    }
+   }
+  },
+  "fit": {
+   "n": 40,
+   "answered": 22,
+   "correct": 22,
+   "accuracy": 1.0,
+   "ci95": [
+    0.851,
+    1.0
+   ],
+   "coverage": 0.55,
+   "poles": {
+    "hard": {
+     "n": 20,
+     "answered": 16,
+     "correct": 16,
+     "accuracy": 1.0,
+     "coverage": 0.8
+    },
+    "soft": {
+     "n": 20,
+     "answered": 6,
+     "correct": 6,
+     "accuracy": 1.0,
+     "coverage": 0.3
+    }
+   }
+  },
+  "reached_fit_objective": true,
+  "anchor_take_offset": 100,
+  "model_sha256_prefix": "8e21f0fd9790",
+  "date": "2026-11-17"
+ },
+ "fit_pick": {
+  "contrast": "A",
+  "delta": 0.5,
+  "band": 0.4,
+  "fit": {
+   "n": 40,
+   "answered": 22,
+   "correct": 22,
+   "accuracy": 1.0,
+   "ci95": [
+    0.851,
+    1.0
+   ],
+   "coverage": 0.55,
+   "poles": {
+    "hard": {
+     "n": 20,
+     "answered": 16,
+     "correct": 16,
+     "accuracy": 1.0,
+     "coverage": 0.8
+    },
+    "soft": {
+     "n": 20,
+     "answered": 6,
+     "correct": 6,
+     "accuracy": 1.0,
+     "coverage": 0.3
+    }
+   }
+  },
+  "reached_fit_objective": true
+ },
+ "heldout_by_sub": {
+  "a": {
+   "n": 17,
+   "answered": 16,
+   "correct": 16,
+   "accuracy": 1.0,
+   "ci95": [
+    0.806,
+    1.0
+   ],
+   "coverage": 0.941,
+   "poles": {
+    "hard": {
+     "n": 17,
+     "answered": 16,
+     "correct": 16,
+     "accuracy": 1.0,
+     "coverage": 0.941
+    }
+   }
+  },
+  "e": {
+   "n": 4,
+   "answered": 1,
+   "correct": 1,
+   "accuracy": 1.0,
+   "ci95": [
+    0.207,
+    1.0
+   ],
+   "coverage": 0.25,
+   "poles": {
+    "soft": {
+     "n": 4,
+     "answered": 1,
+     "correct": 1,
+     "accuracy": 1.0,
+     "coverage": 0.25
+    }
+   }
+  },
+  "i": {
+   "n": 16,
+   "answered": 5,
+   "correct": 5,
+   "accuracy": 1.0,
+   "ci95": [
+    0.566,
+    1.0
+   ],
+   "coverage": 0.312,
+   "poles": {
+    "soft": {
+     "n": 16,
+     "answered": 5,
+     "correct": 5,
+     "accuracy": 1.0,
+     "coverage": 0.312
+    }
+   }
+  },
+  "y": {
+   "n": 3,
+   "answered": 3,
+   "correct": 3,
+   "accuracy": 1.0,
+   "ci95": [
+    0.438,
+    1.0
+   ],
+   "coverage": 1.0,
+   "poles": {
+    "hard": {
+     "n": 3,
+     "answered": 3,
+     "correct": 3,
+     "accuracy": 1.0,
+     "coverage": 1.0
+    }
+   }
+  }
+ },
+ "heldout_reasons": {
+  "answered": 25,
+  "no-separation": 12,
+  "dead-band": 3
+ },
+ "items": {
+  "A": {
+   "fit": [
+    {
+     "word": "bezpečnosť",
+     "letters": "no",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 16.339796905327177,
+     "m_soft": 9.537038679896165,
+     "m_hard": 17.245278030155163,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "bezpečňosť",
+      "hard": {
+       "raw": "bezpečnosť",
+       "cap": "bezpečNosť"
+      }
+     }
+    },
+    {
+     "word": "bude",
+     "letters": "de",
+     "kind": "d",
+     "sub": "e",
+     "truth": "soft",
+     "m_test": 7.374795608088393,
+     "m_soft": 7.079342102823244,
+     "m_hard": 7.165311161287558,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "buďe",
+      "hard": {
+       "è": "budè",
+       "cap": "buDe"
+      }
+     }
+    },
+    {
+     "word": "budeš",
+     "letters": "de",
+     "kind": "d",
+     "sub": "e",
+     "truth": "soft",
+     "m_test": 5.51128238085639,
+     "m_soft": 5.262169470033325,
+     "m_hard": 5.5286003272494435,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "buďeš",
+      "hard": {
+       "è": "budèš",
+       "cap": "buDeš"
+      }
+     }
+    },
+    {
+     "word": "budú",
+     "letters": "dú",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 10.565126898132831,
+     "m_soft": 1.2340520000482313,
+     "m_hard": 11.13417535772928,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "buďú",
+      "hard": {
+       "raw": "budú",
+       "cap": "buDú"
+      }
+     }
+    },
+    {
+     "word": "dievčatá",
+     "letters": "tá",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 13.580045412485678,
+     "m_soft": -1.0423942522373624,
+     "m_hard": 15.350995567287193,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "dievčaťá",
+      "hard": {
+       "raw": "dievčatá",
+       "cap": "dievčaTá"
+      }
+     }
+    },
+    {
+     "word": "dieťa",
+     "letters": "die",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -14.779596980272984,
+     "m_soft": -14.801759227272917,
+     "m_hard": -14.640906493910297,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďieťa",
+      "hard": {
+       "y": "dyeťa",
+       "cap": "Dieťa"
+      }
+     }
+    },
+    {
+     "word": "dobré",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 11.731551466936128,
+     "m_soft": -0.2939464106402323,
+     "m_hard": 12.625219406191462,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďobré",
+      "hard": {
+       "raw": "dobré",
+       "cap": "Dobré"
+      }
+     }
+    },
+    {
+     "word": "dobrú",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.046277494628919,
+     "m_soft": -3.0358136980780115,
+     "m_hard": 11.87321268595619,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďobrú",
+      "hard": {
+       "raw": "dobrú",
+       "cap": "Dobrú"
+      }
+     }
+    },
+    {
+     "word": "dobrý",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.701107916685759,
+     "m_soft": -3.7902979257009113,
+     "m_hard": 11.127098363736355,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďobrý",
+      "hard": {
+       "raw": "dobrý",
+       "cap": "Dobrý"
+      }
+     }
+    },
+    {
+     "word": "dofrasa",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.099542092183718,
+     "m_soft": -1.2977745647992398,
+     "m_hard": 11.627360313039926,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďofrasa",
+      "hard": {
+       "raw": "dofrasa",
+       "cap": "Dofrasa"
+      }
+     }
+    },
+    {
+     "word": "doteraz",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.317414227651096,
+     "m_soft": 2.5129986624369627,
+     "m_hard": 12.331784106459,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďoteraz",
+      "hard": {
+       "raw": "doteraz",
+       "cap": "Doteraz"
+      }
+     }
+    },
+    {
+     "word": "každý",
+     "letters": "dý",
+     "kind": "d",
+     "sub": "y",
+     "truth": "hard",
+     "m_test": 5.695401208422659,
+     "m_soft": 3.37466977714365,
+     "m_hard": 5.372949964098959,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "kažďí",
+      "hard": {
+       "raw": "každý",
+       "cap": "kažDý"
+      }
+     }
+    },
+    {
+     "word": "kníh",
+     "letters": "ní",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -1.9648557891371317,
+     "m_soft": -1.6879902065952503,
+     "m_hard": 1.2653816008725833,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "kňíh",
+      "hard": {
+       "y": "knýh",
+       "cap": "kNíh"
+      }
+     }
+    },
+    {
+     "word": "koniec",
+     "letters": "nie",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -17.192733637391537,
+     "m_soft": -16.70762415160769,
+     "m_hard": -16.527000214567206,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "koňiec",
+      "hard": {
+       "y": "konyec",
+       "cap": "koNiec"
+      }
+     }
+    },
+    {
+     "word": "ktorý",
+     "letters": "to",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 14.898318899962943,
+     "m_soft": 2.7757360856726043,
+     "m_hard": 16.16796905842194,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "kťorý",
+      "hard": {
+       "raw": "ktorý",
+       "cap": "kTorý"
+      }
+     }
+    },
+    {
+     "word": "miesto",
+     "letters": "to",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 11.139099657047367,
+     "m_soft": -2.563153893876005,
+     "m_hard": 12.94901655662056,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "miesťo",
+      "hard": {
+       "raw": "miesto",
+       "cap": "miesTo"
+      }
+     }
+    },
+    {
+     "word": "najviac",
+     "letters": "na",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 11.344503570944532,
+     "m_soft": 3.386085267223862,
+     "m_hard": 10.88358865643936,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňajviac",
+      "hard": {
+       "raw": "najviac",
+       "cap": "Najviac"
+      }
+     }
+    },
+    {
+     "word": "napriek",
+     "letters": "na",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 14.372212815081479,
+     "m_soft": -0.9154092038490189,
+     "m_hard": 14.804526341153531,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňapriek",
+      "hard": {
+       "raw": "napriek",
+       "cap": "Napriek"
+      }
+     }
+    },
+    {
+     "word": "nerozumiem",
+     "letters": "ne",
+     "kind": "n",
+     "sub": "e",
+     "truth": "soft",
+     "m_test": 18.05839290486614,
+     "m_soft": 17.136009017060637,
+     "m_hard": 14.532493321636451,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňerozumiem",
+      "hard": {
+       "è": "nèrozumiem",
+       "cap": "Nerozumiem"
+      }
+     }
+    },
+    {
+     "word": "nervózny",
+     "letters": "ny",
+     "kind": "n",
+     "sub": "y",
+     "truth": "hard",
+     "m_test": 4.737263637334825,
+     "m_soft": -4.34760338779742,
+     "m_hard": 4.654133388147308,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "nervózňi",
+      "hard": {
+       "raw": "nervózny",
+       "cap": "nervózNy"
+      }
+     }
+    },
+    {
+     "word": "niekoľko",
+     "letters": "nie",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -19.76211310579573,
+     "m_soft": -19.742898248094672,
+     "m_hard": -19.48974764508685,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňiekoľko",
+      "hard": {
+       "y": "nyekoľko",
+       "cap": "Niekoľko"
+      }
+     }
+    },
+    {
+     "word": "niekto",
+     "letters": "nie",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -19.303976872287805,
+     "m_soft": -19.5657915478229,
+     "m_hard": -19.639632297306463,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňiekto",
+      "hard": {
+       "y": "nyekto",
+       "cap": "Niekto"
+      }
+     }
+    },
+    {
+     "word": "niečo",
+     "letters": "nie",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -16.42871082774232,
+     "m_soft": -17.54965920821754,
+     "m_hard": -17.479702943016,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňiečo",
+      "hard": {
+       "y": "nyečo",
+       "cap": "Niečo"
+      }
+     }
+    },
+    {
+     "word": "návrh",
+     "letters": "ná",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 13.53829478456153,
+     "m_soft": 10.414934494294394,
+     "m_hard": 13.593641428243409,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňávrh",
+      "hard": {
+       "raw": "návrh",
+       "cap": "Návrh"
+      }
+     }
+    },
+    {
+     "word": "peniaze",
+     "letters": "nia",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -20.137440465729014,
+     "m_soft": -17.899126185845816,
+     "m_hard": -15.243303318248824,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "peňiaze",
+      "hard": {
+       "y": "penyaze",
+       "cap": "peNiaze"
+      }
+     }
+    },
+    {
+     "word": "priateľ",
+     "letters": "te",
+     "kind": "t",
+     "sub": "e",
+     "truth": "soft",
+     "m_test": 10.38941269482459,
+     "m_soft": 10.981869790171473,
+     "m_hard": 13.571974213934748,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "priaťeľ",
+      "hard": {
+       "è": "priatèľ",
+       "cap": "priaTeľ"
+      }
+     }
+    },
+    {
+     "word": "stretnutie",
+     "letters": "tie",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -14.988100261967752,
+     "m_soft": -12.911428420927567,
+     "m_hard": -10.691187693595305,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "stretnuťie",
+      "hard": {
+       "y": "stretnutye",
+       "cap": "stretnuTie"
+      }
+     }
+    },
+    {
+     "word": "stále",
+     "letters": "tá",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 13.614645351234902,
+     "m_soft": 0.35538471440289854,
+     "m_hard": 15.560111349480447,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "sťále",
+      "hard": {
+       "raw": "stále",
+       "cap": "sTále"
+      }
+     }
+    },
+    {
+     "word": "takže",
+     "letters": "ta",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.459428446685502,
+     "m_soft": -3.212972696953269,
+     "m_hard": 13.670631954445904,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ťakže",
+      "hard": {
+       "raw": "takže",
+       "cap": "Takže"
+      }
+     }
+    },
+    {
+     "word": "tiež",
+     "letters": "tie",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -14.199462897818044,
+     "m_soft": -15.115539112560342,
+     "m_hard": -13.184470751219235,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ťiež",
+      "hard": {
+       "y": "tyež",
+       "cap": "Tiež"
+      }
+     }
+    },
+    {
+     "word": "toho",
+     "letters": "to",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.943726007255414,
+     "m_soft": -8.018024496260214,
+     "m_hard": 12.962972223637955,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ťoho",
+      "hard": {
+       "raw": "toho",
+       "cap": "Toho"
+      }
+     }
+    },
+    {
+     "word": "vedieť",
+     "letters": "die",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -15.063350923775197,
+     "m_soft": -14.400274857348817,
+     "m_hard": -14.582535114317125,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "veďieť",
+      "hard": {
+       "y": "vedyeť",
+       "cap": "veDieť"
+      }
+     }
+    },
+    {
+     "word": "vianoce",
+     "letters": "no",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 9.094916341644897,
+     "m_soft": -5.7803368811760585,
+     "m_hard": 9.592468475917427,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "viaňoce",
+      "hard": {
+       "raw": "vianoce",
+       "cap": "viaNoce"
+      }
+     }
+    },
+    {
+     "word": "vidieť",
+     "letters": "die",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -16.901263794306075,
+     "m_soft": -16.72194227086127,
+     "m_hard": -14.79675239956443,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "viďieť",
+      "hard": {
+       "y": "vidyeť",
+       "cap": "viDieť"
+      }
+     }
+    },
+    {
+     "word": "zatiaľ",
+     "letters": "tia",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -16.096365625659864,
+     "m_soft": -17.743436534305186,
+     "m_hard": -11.10971511030425,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "zaťiaľ",
+      "hard": {
+       "y": "zatyaľ",
+       "cap": "zaTiaľ"
+      }
+     }
+    },
+    {
+     "word": "ľudia",
+     "letters": "dia",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -12.144630306962306,
+     "m_soft": -13.111470394390654,
+     "m_hard": -14.927654766026762,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ľuďia",
+      "hard": {
+       "y": "ľudya",
+       "cap": "ľuDia"
+      }
+     }
+    },
+    {
+     "word": "ľudí",
+     "letters": "dí",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -10.857684792509998,
+     "m_soft": -11.325516124507455,
+     "m_hard": -10.405764559902309,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ľuďí",
+      "hard": {
+       "y": "ľudý",
+       "cap": "ľuDí"
+      }
+     }
+    },
+    {
+     "word": "šťastia",
+     "letters": "tia",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -12.275727243759812,
+     "m_soft": -11.918603256292048,
+     "m_hard": -11.348285476790007,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "šťasťia",
+      "hard": {
+       "y": "šťastya",
+       "cap": "šťasTia"
+      }
+     }
+    },
+    {
+     "word": "šťastie",
+     "letters": "tie",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -12.435068487978565,
+     "m_soft": -15.212633298688363,
+     "m_hard": -11.868062882849447,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "šťasťie",
+      "hard": {
+       "y": "šťastye",
+       "cap": "šťasTie"
+      }
+     }
+    },
+    {
+     "word": "žiadny",
+     "letters": "ny",
+     "kind": "n",
+     "sub": "y",
+     "truth": "hard",
+     "m_test": 4.375621583697092,
+     "m_soft": -6.0422453488783905,
+     "m_hard": 4.086846783803404,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "žiadňi",
+      "hard": {
+       "raw": "žiadny",
+       "cap": "žiadNy"
+      }
+     }
+    }
+   ],
+   "heldout": [
+    {
+     "word": "bezpečnosť",
+     "letters": "no",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 16.66799346122783,
+     "m_soft": 7.5025690417086,
+     "m_hard": 16.728646817619772,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "bezpečňosť",
+      "hard": {
+       "raw": "bezpečnosť",
+       "cap": "bezpečNosť"
+      }
+     }
+    },
+    {
+     "word": "bude",
+     "letters": "de",
+     "kind": "d",
+     "sub": "e",
+     "truth": "soft",
+     "m_test": 8.023961695904632,
+     "m_soft": 8.070940974650302,
+     "m_hard": 6.96161262861918,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "buďe",
+      "hard": {
+       "è": "budè",
+       "cap": "buDe"
+      }
+     }
+    },
+    {
+     "word": "budeš",
+     "letters": "de",
+     "kind": "d",
+     "sub": "e",
+     "truth": "soft",
+     "m_test": 6.622942822957976,
+     "m_soft": 6.142803091765154,
+     "m_hard": 4.812660693354854,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "buďeš",
+      "hard": {
+       "è": "budèš",
+       "cap": "buDeš"
+      }
+     }
+    },
+    {
+     "word": "budú",
+     "letters": "dú",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 11.423780504195982,
+     "m_soft": 1.6598297486588596,
+     "m_hard": 11.155046143809095,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "buďú",
+      "hard": {
+       "raw": "budú",
+       "cap": "buDú"
+      }
+     }
+    },
+    {
+     "word": "dievčatá",
+     "letters": "tá",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.172633624607524,
+     "m_soft": 0.2690020374984261,
+     "m_hard": 12.524927512371882,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "dievčaťá",
+      "hard": {
+       "raw": "dievčatá",
+       "cap": "dievčaTá"
+      }
+     }
+    },
+    {
+     "word": "dieťa",
+     "letters": "die",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -16.119948529049857,
+     "m_soft": -13.968019326538066,
+     "m_hard": -15.404173600279595,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďieťa",
+      "hard": {
+       "y": "dyeťa",
+       "cap": "Dieťa"
+      }
+     }
+    },
+    {
+     "word": "dobré",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 11.166500162406262,
+     "m_soft": -0.09962072452240606,
+     "m_hard": 10.377047406801053,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďobré",
+      "hard": {
+       "raw": "dobré",
+       "cap": "Dobré"
+      }
+     }
+    },
+    {
+     "word": "dobrú",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 11.001169126785282,
+     "m_soft": -3.433715881945206,
+     "m_hard": 10.573417073668981,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďobrú",
+      "hard": {
+       "raw": "dobrú",
+       "cap": "Dobrú"
+      }
+     }
+    },
+    {
+     "word": "dobrý",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 10.066271336234411,
+     "m_soft": -4.237446335431462,
+     "m_hard": 10.60287420685847,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďobrý",
+      "hard": {
+       "raw": "dobrý",
+       "cap": "Dobrý"
+      }
+     }
+    },
+    {
+     "word": "dofrasa",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 11.137711025279767,
+     "m_soft": -2.947138591892881,
+     "m_hard": 11.092067433514128,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďofrasa",
+      "hard": {
+       "raw": "dofrasa",
+       "cap": "Dofrasa"
+      }
+     }
+    },
+    {
+     "word": "doteraz",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.683904988875438,
+     "m_soft": 1.1565031278890814,
+     "m_hard": 12.529799116176175,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďoteraz",
+      "hard": {
+       "raw": "doteraz",
+       "cap": "Doteraz"
+      }
+     }
+    },
+    {
+     "word": "každý",
+     "letters": "dý",
+     "kind": "d",
+     "sub": "y",
+     "truth": "hard",
+     "m_test": 5.556522737567004,
+     "m_soft": 3.499457014824028,
+     "m_hard": 5.116702545289961,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "kažďí",
+      "hard": {
+       "raw": "každý",
+       "cap": "kažDý"
+      }
+     }
+    },
+    {
+     "word": "kníh",
+     "letters": "ní",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -1.3569379743024008,
+     "m_soft": -1.5947477556142955,
+     "m_hard": 2.4781876307288035,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "kňíh",
+      "hard": {
+       "y": "knýh",
+       "cap": "kNíh"
+      }
+     }
+    },
+    {
+     "word": "koniec",
+     "letters": "nie",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -16.551983337267917,
+     "m_soft": -17.495013631545557,
+     "m_hard": -17.09245277980513,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "koňiec",
+      "hard": {
+       "y": "konyec",
+       "cap": "koNiec"
+      }
+     }
+    },
+    {
+     "word": "ktorý",
+     "letters": "to",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 15.291828723835247,
+     "m_soft": 4.653996349738337,
+     "m_hard": 14.010466429336688,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "kťorý",
+      "hard": {
+       "raw": "ktorý",
+       "cap": "kTorý"
+      }
+     }
+    },
+    {
+     "word": "miesto",
+     "letters": "to",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 10.23202140788889,
+     "m_soft": -2.970305460212829,
+     "m_hard": 10.81063889982181,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "miesťo",
+      "hard": {
+       "raw": "miesto",
+       "cap": "miesTo"
+      }
+     }
+    },
+    {
+     "word": "najviac",
+     "letters": "na",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 10.430342109268414,
+     "m_soft": 2.3113703198427764,
+     "m_hard": 10.683301390995558,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňajviac",
+      "hard": {
+       "raw": "najviac",
+       "cap": "Najviac"
+      }
+     }
+    },
+    {
+     "word": "napriek",
+     "letters": "na",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.902434439038636,
+     "m_soft": 1.7421349182391301,
+     "m_hard": 16.21992042422301,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňapriek",
+      "hard": {
+       "raw": "napriek",
+       "cap": "Napriek"
+      }
+     }
+    },
+    {
+     "word": "nerozumiem",
+     "letters": "ne",
+     "kind": "n",
+     "sub": "e",
+     "truth": "soft",
+     "m_test": 12.919287624644017,
+     "m_soft": 14.026258440000323,
+     "m_hard": 14.289370834461515,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňerozumiem",
+      "hard": {
+       "è": "nèrozumiem",
+       "cap": "Nerozumiem"
+      }
+     }
+    },
+    {
+     "word": "nervózny",
+     "letters": "ny",
+     "kind": "n",
+     "sub": "y",
+     "truth": "hard",
+     "m_test": 4.385869490570684,
+     "m_soft": -4.535059367902504,
+     "m_hard": 3.8059457854507843,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "nervózňi",
+      "hard": {
+       "raw": "nervózny",
+       "cap": "nervózNy"
+      }
+     }
+    },
+    {
+     "word": "niekoľko",
+     "letters": "nie",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -19.401131996327234,
+     "m_soft": -18.85001610502739,
+     "m_hard": -19.158027564422405,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňiekoľko",
+      "hard": {
+       "y": "nyekoľko",
+       "cap": "Niekoľko"
+      }
+     }
+    },
+    {
+     "word": "niekto",
+     "letters": "nie",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -20.39992531457904,
+     "m_soft": -18.822160875228327,
+     "m_hard": -19.675853423160348,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňiekto",
+      "hard": {
+       "y": "nyekto",
+       "cap": "Niekto"
+      }
+     }
+    },
+    {
+     "word": "niečo",
+     "letters": "nie",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -16.163261738792105,
+     "m_soft": -16.00836108861532,
+     "m_hard": -16.475575878408165,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňiečo",
+      "hard": {
+       "y": "nyečo",
+       "cap": "Niečo"
+      }
+     }
+    },
+    {
+     "word": "návrh",
+     "letters": "ná",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 14.157666303865373,
+     "m_soft": 8.113776404291722,
+     "m_hard": 13.753260032897304,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňávrh",
+      "hard": {
+       "raw": "návrh",
+       "cap": "Návrh"
+      }
+     }
+    },
+    {
+     "word": "peniaze",
+     "letters": "nia",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -15.833605090257798,
+     "m_soft": -16.336600269018835,
+     "m_hard": -14.68700674981691,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "peňiaze",
+      "hard": {
+       "y": "penyaze",
+       "cap": "peNiaze"
+      }
+     }
+    },
+    {
+     "word": "priateľ",
+     "letters": "te",
+     "kind": "t",
+     "sub": "e",
+     "truth": "soft",
+     "m_test": 8.980684765718316,
+     "m_soft": 10.242944413639052,
+     "m_hard": 12.767290174211638,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "priaťeľ",
+      "hard": {
+       "è": "priatèľ",
+       "cap": "priaTeľ"
+      }
+     }
+    },
+    {
+     "word": "stretnutie",
+     "letters": "tie",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -12.873385457827421,
+     "m_soft": -12.542175762856466,
+     "m_hard": -10.448149722136428,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "stretnuťie",
+      "hard": {
+       "y": "stretnutye",
+       "cap": "stretnuTie"
+      }
+     }
+    },
+    {
+     "word": "stále",
+     "letters": "tá",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 14.629111161481623,
+     "m_soft": 0.8238957210405448,
+     "m_hard": 14.00207149608358,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "sťále",
+      "hard": {
+       "raw": "stále",
+       "cap": "sTále"
+      }
+     }
+    },
+    {
+     "word": "takže",
+     "letters": "ta",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 14.058619589535425,
+     "m_soft": -1.4767231960285074,
+     "m_hard": 13.221527091190262,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ťakže",
+      "hard": {
+       "raw": "takže",
+       "cap": "Takže"
+      }
+     }
+    },
+    {
+     "word": "tiež",
+     "letters": "tie",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -14.589756628779163,
+     "m_soft": -15.109040384323116,
+     "m_hard": -12.996103741696237,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ťiež",
+      "hard": {
+       "y": "tyež",
+       "cap": "Tiež"
+      }
+     }
+    },
+    {
+     "word": "toho",
+     "letters": "to",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 11.56179333322332,
+     "m_soft": -6.842358381763777,
+     "m_hard": 12.152263055696531,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ťoho",
+      "hard": {
+       "raw": "toho",
+       "cap": "Toho"
+      }
+     }
+    },
+    {
+     "word": "vedieť",
+     "letters": "die",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -13.427382844263729,
+     "m_soft": -13.152759994994934,
+     "m_hard": -13.170076936515294,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "veďieť",
+      "hard": {
+       "y": "vedyeť",
+       "cap": "veDieť"
+      }
+     }
+    },
+    {
+     "word": "vianoce",
+     "letters": "no",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 9.213955059419,
+     "m_soft": -4.953318893033242,
+     "m_hard": 9.22106427620281,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "viaňoce",
+      "hard": {
+       "raw": "vianoce",
+       "cap": "viaNoce"
+      }
+     }
+    },
+    {
+     "word": "vidieť",
+     "letters": "die",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -14.553076409991448,
+     "m_soft": -13.374480473934323,
+     "m_hard": -13.803651715879692,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "viďieť",
+      "hard": {
+       "y": "vidyeť",
+       "cap": "viDieť"
+      }
+     }
+    },
+    {
+     "word": "zatiaľ",
+     "letters": "tia",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -15.869432745101012,
+     "m_soft": -15.083001410329848,
+     "m_hard": -8.792227788733175,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "zaťiaľ",
+      "hard": {
+       "y": "zatyaľ",
+       "cap": "zaTiaľ"
+      }
+     }
+    },
+    {
+     "word": "ľudia",
+     "letters": "dia",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -12.670643124677532,
+     "m_soft": -12.299473721527306,
+     "m_hard": -11.54842866360057,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ľuďia",
+      "hard": {
+       "y": "ľudya",
+       "cap": "ľuDia"
+      }
+     }
+    },
+    {
+     "word": "ľudí",
+     "letters": "dí",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -11.19897631186934,
+     "m_soft": -10.552397209757377,
+     "m_hard": -9.492880984073327,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ľuďí",
+      "hard": {
+       "y": "ľudý",
+       "cap": "ľuDí"
+      }
+     }
+    },
+    {
+     "word": "šťastia",
+     "letters": "tia",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -9.309837442837903,
+     "m_soft": -9.68387824365352,
+     "m_hard": -9.57617534038365,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "šťasťia",
+      "hard": {
+       "y": "šťastya",
+       "cap": "šťasTia"
+      }
+     }
+    },
+    {
+     "word": "šťastie",
+     "letters": "tie",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -11.430498868006245,
+     "m_soft": -11.043404152556835,
+     "m_hard": -11.15225039441326,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "šťasťie",
+      "hard": {
+       "y": "šťastye",
+       "cap": "šťasTie"
+      }
+     }
+    },
+    {
+     "word": "žiadny",
+     "letters": "ny",
+     "kind": "n",
+     "sub": "y",
+     "truth": "hard",
+     "m_test": 3.724325120574826,
+     "m_soft": -5.86825877631394,
+     "m_hard": 3.6242785048837955,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "žiadňi",
+      "hard": {
+       "raw": "žiadny",
+       "cap": "žiadNy"
+      }
+     }
+    }
+   ]
+  },
+  "B": {
+   "fit": [
+    {
+     "word": "bezpečnosť",
+     "letters": "no",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 16.339796905327177,
+     "m_soft": 9.537038679896165,
+     "m_hard": 17.245278030155163,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "bezpečňosť",
+      "hard": {
+       "raw": "bezpečnosť",
+       "cap": "bezpečNosť"
+      }
+     }
+    },
+    {
+     "word": "bude",
+     "letters": "de",
+     "kind": "d",
+     "sub": "e",
+     "truth": "soft",
+     "m_test": -15.595803847533732,
+     "m_soft": -15.702882676581815,
+     "m_hard": -15.29555484793827,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "buďe",
+      "hard": {
+       "è": "budè",
+       "cap": "buDe"
+      }
+     }
+    },
+    {
+     "word": "budeš",
+     "letters": "de",
+     "kind": "d",
+     "sub": "e",
+     "truth": "soft",
+     "m_test": -15.993491055723805,
+     "m_soft": -16.157107559214175,
+     "m_hard": -14.805916034813027,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "buďeš",
+      "hard": {
+       "è": "budèš",
+       "cap": "buDeš"
+      }
+     }
+    },
+    {
+     "word": "budú",
+     "letters": "dú",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 10.565126898132831,
+     "m_soft": 1.2340520000482313,
+     "m_hard": 11.13417535772928,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "buďú",
+      "hard": {
+       "raw": "budú",
+       "cap": "buDú"
+      }
+     }
+    },
+    {
+     "word": "dievčatá",
+     "letters": "tá",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 13.580045412485678,
+     "m_soft": -1.0423942522373624,
+     "m_hard": 15.350995567287193,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "dievčaťá",
+      "hard": {
+       "raw": "dievčatá",
+       "cap": "dievčaTá"
+      }
+     }
+    },
+    {
+     "word": "dieťa",
+     "letters": "die",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -14.779596980272984,
+     "m_soft": -14.801759227272917,
+     "m_hard": -14.640906493910297,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďieťa",
+      "hard": {
+       "y": "dyeťa",
+       "cap": "Dieťa"
+      }
+     }
+    },
+    {
+     "word": "dobré",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 11.731551466936128,
+     "m_soft": -0.2939464106402323,
+     "m_hard": 12.625219406191462,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďobré",
+      "hard": {
+       "raw": "dobré",
+       "cap": "Dobré"
+      }
+     }
+    },
+    {
+     "word": "dobrú",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.046277494628919,
+     "m_soft": -3.0358136980780115,
+     "m_hard": 11.87321268595619,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďobrú",
+      "hard": {
+       "raw": "dobrú",
+       "cap": "Dobrú"
+      }
+     }
+    },
+    {
+     "word": "dobrý",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.701107916685759,
+     "m_soft": -3.7902979257009113,
+     "m_hard": 11.127098363736355,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďobrý",
+      "hard": {
+       "raw": "dobrý",
+       "cap": "Dobrý"
+      }
+     }
+    },
+    {
+     "word": "dofrasa",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.099542092183718,
+     "m_soft": -1.2977745647992398,
+     "m_hard": 11.627360313039926,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďofrasa",
+      "hard": {
+       "raw": "dofrasa",
+       "cap": "Dofrasa"
+      }
+     }
+    },
+    {
+     "word": "doteraz",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.317414227651096,
+     "m_soft": 2.5129986624369627,
+     "m_hard": 12.331784106459,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďoteraz",
+      "hard": {
+       "raw": "doteraz",
+       "cap": "Doteraz"
+      }
+     }
+    },
+    {
+     "word": "každý",
+     "letters": "dý",
+     "kind": "d",
+     "sub": "y",
+     "truth": "hard",
+     "m_test": 5.695401208422659,
+     "m_soft": 3.37466977714365,
+     "m_hard": 5.372949964098959,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "kažďí",
+      "hard": {
+       "raw": "každý",
+       "cap": "kažDý"
+      }
+     }
+    },
+    {
+     "word": "kníh",
+     "letters": "ní",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -1.9648557891371317,
+     "m_soft": -1.6879902065952503,
+     "m_hard": 1.2653816008725833,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "kňíh",
+      "hard": {
+       "y": "knýh",
+       "cap": "kNíh"
+      }
+     }
+    },
+    {
+     "word": "koniec",
+     "letters": "nie",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -17.192733637391537,
+     "m_soft": -16.70762415160769,
+     "m_hard": -16.527000214567206,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "koňiec",
+      "hard": {
+       "y": "konyec",
+       "cap": "koNiec"
+      }
+     }
+    },
+    {
+     "word": "ktorý",
+     "letters": "to",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 14.898318899962943,
+     "m_soft": 2.7757360856726043,
+     "m_hard": 16.16796905842194,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "kťorý",
+      "hard": {
+       "raw": "ktorý",
+       "cap": "kTorý"
+      }
+     }
+    },
+    {
+     "word": "miesto",
+     "letters": "to",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 11.139099657047367,
+     "m_soft": -2.563153893876005,
+     "m_hard": 12.94901655662056,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "miesťo",
+      "hard": {
+       "raw": "miesto",
+       "cap": "miesTo"
+      }
+     }
+    },
+    {
+     "word": "najviac",
+     "letters": "na",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 11.344503570944532,
+     "m_soft": 3.386085267223862,
+     "m_hard": 10.88358865643936,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňajviac",
+      "hard": {
+       "raw": "najviac",
+       "cap": "Najviac"
+      }
+     }
+    },
+    {
+     "word": "napriek",
+     "letters": "na",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 14.372212815081479,
+     "m_soft": -0.9154092038490189,
+     "m_hard": 14.804526341153531,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňapriek",
+      "hard": {
+       "raw": "napriek",
+       "cap": "Napriek"
+      }
+     }
+    },
+    {
+     "word": "nerozumiem",
+     "letters": "ne",
+     "kind": "n",
+     "sub": "e",
+     "truth": "soft",
+     "m_test": -15.65825472353494,
+     "m_soft": -16.87937984185144,
+     "m_hard": -15.596522212042661,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňerozumiem",
+      "hard": {
+       "è": "nèrozumiem",
+       "cap": "Nerozumiem"
+      }
+     }
+    },
+    {
+     "word": "nervózny",
+     "letters": "ny",
+     "kind": "n",
+     "sub": "y",
+     "truth": "hard",
+     "m_test": 4.737263637334825,
+     "m_soft": -4.34760338779742,
+     "m_hard": 4.654133388147308,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "nervózňi",
+      "hard": {
+       "raw": "nervózny",
+       "cap": "nervózNy"
+      }
+     }
+    },
+    {
+     "word": "niekoľko",
+     "letters": "nie",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -19.76211310579573,
+     "m_soft": -19.742898248094672,
+     "m_hard": -19.48974764508685,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňiekoľko",
+      "hard": {
+       "y": "nyekoľko",
+       "cap": "Niekoľko"
+      }
+     }
+    },
+    {
+     "word": "niekto",
+     "letters": "nie",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -19.303976872287805,
+     "m_soft": -19.5657915478229,
+     "m_hard": -19.639632297306463,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňiekto",
+      "hard": {
+       "y": "nyekto",
+       "cap": "Niekto"
+      }
+     }
+    },
+    {
+     "word": "niečo",
+     "letters": "nie",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -16.42871082774232,
+     "m_soft": -17.54965920821754,
+     "m_hard": -17.479702943016,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňiečo",
+      "hard": {
+       "y": "nyečo",
+       "cap": "Niečo"
+      }
+     }
+    },
+    {
+     "word": "návrh",
+     "letters": "ná",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 13.53829478456153,
+     "m_soft": 10.414934494294394,
+     "m_hard": 13.593641428243409,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňávrh",
+      "hard": {
+       "raw": "návrh",
+       "cap": "Návrh"
+      }
+     }
+    },
+    {
+     "word": "peniaze",
+     "letters": "nia",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -20.137440465729014,
+     "m_soft": -17.899126185845816,
+     "m_hard": -15.243303318248824,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "peňiaze",
+      "hard": {
+       "y": "penyaze",
+       "cap": "peNiaze"
+      }
+     }
+    },
+    {
+     "word": "priateľ",
+     "letters": "te",
+     "kind": "t",
+     "sub": "e",
+     "truth": "soft",
+     "m_test": -16.776706411326728,
+     "m_soft": -15.968697599088754,
+     "m_hard": -16.15606799369189,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "priaťeľ",
+      "hard": {
+       "è": "priatèľ",
+       "cap": "priaTeľ"
+      }
+     }
+    },
+    {
+     "word": "stretnutie",
+     "letters": "tie",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -14.988100261967752,
+     "m_soft": -12.911428420927567,
+     "m_hard": -10.691187693595305,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "stretnuťie",
+      "hard": {
+       "y": "stretnutye",
+       "cap": "stretnuTie"
+      }
+     }
+    },
+    {
+     "word": "stále",
+     "letters": "tá",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 13.614645351234902,
+     "m_soft": 0.35538471440289854,
+     "m_hard": 15.560111349480447,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "sťále",
+      "hard": {
+       "raw": "stále",
+       "cap": "sTále"
+      }
+     }
+    },
+    {
+     "word": "takže",
+     "letters": "ta",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.459428446685502,
+     "m_soft": -3.212972696953269,
+     "m_hard": 13.670631954445904,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ťakže",
+      "hard": {
+       "raw": "takže",
+       "cap": "Takže"
+      }
+     }
+    },
+    {
+     "word": "tiež",
+     "letters": "tie",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -14.199462897818044,
+     "m_soft": -15.115539112560342,
+     "m_hard": -13.184470751219235,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ťiež",
+      "hard": {
+       "y": "tyež",
+       "cap": "Tiež"
+      }
+     }
+    },
+    {
+     "word": "toho",
+     "letters": "to",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.943726007255414,
+     "m_soft": -8.018024496260214,
+     "m_hard": 12.962972223637955,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ťoho",
+      "hard": {
+       "raw": "toho",
+       "cap": "Toho"
+      }
+     }
+    },
+    {
+     "word": "vedieť",
+     "letters": "die",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -15.063350923775197,
+     "m_soft": -14.400274857348817,
+     "m_hard": -14.582535114317125,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "veďieť",
+      "hard": {
+       "y": "vedyeť",
+       "cap": "veDieť"
+      }
+     }
+    },
+    {
+     "word": "vianoce",
+     "letters": "no",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 9.094916341644897,
+     "m_soft": -5.7803368811760585,
+     "m_hard": 9.592468475917427,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "viaňoce",
+      "hard": {
+       "raw": "vianoce",
+       "cap": "viaNoce"
+      }
+     }
+    },
+    {
+     "word": "vidieť",
+     "letters": "die",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -16.901263794306075,
+     "m_soft": -16.72194227086127,
+     "m_hard": -14.79675239956443,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "viďieť",
+      "hard": {
+       "y": "vidyeť",
+       "cap": "viDieť"
+      }
+     }
+    },
+    {
+     "word": "zatiaľ",
+     "letters": "tia",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -16.096365625659864,
+     "m_soft": -17.743436534305186,
+     "m_hard": -11.10971511030425,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "zaťiaľ",
+      "hard": {
+       "y": "zatyaľ",
+       "cap": "zaTiaľ"
+      }
+     }
+    },
+    {
+     "word": "ľudia",
+     "letters": "dia",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -12.144630306962306,
+     "m_soft": -13.111470394390654,
+     "m_hard": -14.927654766026762,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ľuďia",
+      "hard": {
+       "y": "ľudya",
+       "cap": "ľuDia"
+      }
+     }
+    },
+    {
+     "word": "ľudí",
+     "letters": "dí",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -10.857684792509998,
+     "m_soft": -11.325516124507455,
+     "m_hard": -10.405764559902309,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ľuďí",
+      "hard": {
+       "y": "ľudý",
+       "cap": "ľuDí"
+      }
+     }
+    },
+    {
+     "word": "šťastia",
+     "letters": "tia",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -12.275727243759812,
+     "m_soft": -11.918603256292048,
+     "m_hard": -11.348285476790007,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "šťasťia",
+      "hard": {
+       "y": "šťastya",
+       "cap": "šťasTia"
+      }
+     }
+    },
+    {
+     "word": "šťastie",
+     "letters": "tie",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -12.435068487978565,
+     "m_soft": -15.212633298688363,
+     "m_hard": -11.868062882849447,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "šťasťie",
+      "hard": {
+       "y": "šťastye",
+       "cap": "šťasTie"
+      }
+     }
+    },
+    {
+     "word": "žiadny",
+     "letters": "ny",
+     "kind": "n",
+     "sub": "y",
+     "truth": "hard",
+     "m_test": 4.375621583697092,
+     "m_soft": -6.0422453488783905,
+     "m_hard": 4.086846783803404,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "žiadňi",
+      "hard": {
+       "raw": "žiadny",
+       "cap": "žiadNy"
+      }
+     }
+    }
+   ],
+   "heldout": [
+    {
+     "word": "bezpečnosť",
+     "letters": "no",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 16.66799346122783,
+     "m_soft": 7.5025690417086,
+     "m_hard": 16.728646817619772,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "bezpečňosť",
+      "hard": {
+       "raw": "bezpečnosť",
+       "cap": "bezpečNosť"
+      }
+     }
+    },
+    {
+     "word": "bude",
+     "letters": "de",
+     "kind": "d",
+     "sub": "e",
+     "truth": "soft",
+     "m_test": -14.995237423241095,
+     "m_soft": -15.332906105053134,
+     "m_hard": -15.072237175582178,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "buďe",
+      "hard": {
+       "è": "budè",
+       "cap": "buDe"
+      }
+     }
+    },
+    {
+     "word": "budeš",
+     "letters": "de",
+     "kind": "d",
+     "sub": "e",
+     "truth": "soft",
+     "m_test": -15.471881633911114,
+     "m_soft": -15.575472314503038,
+     "m_hard": -15.501197287309012,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "buďeš",
+      "hard": {
+       "è": "budèš",
+       "cap": "buDeš"
+      }
+     }
+    },
+    {
+     "word": "budú",
+     "letters": "dú",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 11.423780504195982,
+     "m_soft": 1.6598297486588596,
+     "m_hard": 11.155046143809095,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "buďú",
+      "hard": {
+       "raw": "budú",
+       "cap": "buDú"
+      }
+     }
+    },
+    {
+     "word": "dievčatá",
+     "letters": "tá",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.172633624607524,
+     "m_soft": 0.2690020374984261,
+     "m_hard": 12.524927512371882,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "dievčaťá",
+      "hard": {
+       "raw": "dievčatá",
+       "cap": "dievčaTá"
+      }
+     }
+    },
+    {
+     "word": "dieťa",
+     "letters": "die",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -16.119948529049857,
+     "m_soft": -13.968019326538066,
+     "m_hard": -15.404173600279595,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďieťa",
+      "hard": {
+       "y": "dyeťa",
+       "cap": "Dieťa"
+      }
+     }
+    },
+    {
+     "word": "dobré",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 11.166500162406262,
+     "m_soft": -0.09962072452240606,
+     "m_hard": 10.377047406801053,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďobré",
+      "hard": {
+       "raw": "dobré",
+       "cap": "Dobré"
+      }
+     }
+    },
+    {
+     "word": "dobrú",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 11.001169126785282,
+     "m_soft": -3.433715881945206,
+     "m_hard": 10.573417073668981,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďobrú",
+      "hard": {
+       "raw": "dobrú",
+       "cap": "Dobrú"
+      }
+     }
+    },
+    {
+     "word": "dobrý",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 10.066271336234411,
+     "m_soft": -4.237446335431462,
+     "m_hard": 10.60287420685847,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďobrý",
+      "hard": {
+       "raw": "dobrý",
+       "cap": "Dobrý"
+      }
+     }
+    },
+    {
+     "word": "dofrasa",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 11.137711025279767,
+     "m_soft": -2.947138591892881,
+     "m_hard": 11.092067433514128,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďofrasa",
+      "hard": {
+       "raw": "dofrasa",
+       "cap": "Dofrasa"
+      }
+     }
+    },
+    {
+     "word": "doteraz",
+     "letters": "do",
+     "kind": "d",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.683904988875438,
+     "m_soft": 1.1565031278890814,
+     "m_hard": 12.529799116176175,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ďoteraz",
+      "hard": {
+       "raw": "doteraz",
+       "cap": "Doteraz"
+      }
+     }
+    },
+    {
+     "word": "každý",
+     "letters": "dý",
+     "kind": "d",
+     "sub": "y",
+     "truth": "hard",
+     "m_test": 5.556522737567004,
+     "m_soft": 3.499457014824028,
+     "m_hard": 5.116702545289961,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "kažďí",
+      "hard": {
+       "raw": "každý",
+       "cap": "kažDý"
+      }
+     }
+    },
+    {
+     "word": "kníh",
+     "letters": "ní",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -1.3569379743024008,
+     "m_soft": -1.5947477556142955,
+     "m_hard": 2.4781876307288035,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "kňíh",
+      "hard": {
+       "y": "knýh",
+       "cap": "kNíh"
+      }
+     }
+    },
+    {
+     "word": "koniec",
+     "letters": "nie",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -16.551983337267917,
+     "m_soft": -17.495013631545557,
+     "m_hard": -17.09245277980513,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "koňiec",
+      "hard": {
+       "y": "konyec",
+       "cap": "koNiec"
+      }
+     }
+    },
+    {
+     "word": "ktorý",
+     "letters": "to",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 15.291828723835247,
+     "m_soft": 4.653996349738337,
+     "m_hard": 14.010466429336688,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "kťorý",
+      "hard": {
+       "raw": "ktorý",
+       "cap": "kTorý"
+      }
+     }
+    },
+    {
+     "word": "miesto",
+     "letters": "to",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 10.23202140788889,
+     "m_soft": -2.970305460212829,
+     "m_hard": 10.81063889982181,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "miesťo",
+      "hard": {
+       "raw": "miesto",
+       "cap": "miesTo"
+      }
+     }
+    },
+    {
+     "word": "najviac",
+     "letters": "na",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 10.430342109268414,
+     "m_soft": 2.3113703198427764,
+     "m_hard": 10.683301390995558,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňajviac",
+      "hard": {
+       "raw": "najviac",
+       "cap": "Najviac"
+      }
+     }
+    },
+    {
+     "word": "napriek",
+     "letters": "na",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 12.902434439038636,
+     "m_soft": 1.7421349182391301,
+     "m_hard": 16.21992042422301,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňapriek",
+      "hard": {
+       "raw": "napriek",
+       "cap": "Napriek"
+      }
+     }
+    },
+    {
+     "word": "nerozumiem",
+     "letters": "ne",
+     "kind": "n",
+     "sub": "e",
+     "truth": "soft",
+     "m_test": -16.023457701440357,
+     "m_soft": -16.284112473494126,
+     "m_hard": -16.579096411736156,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňerozumiem",
+      "hard": {
+       "è": "nèrozumiem",
+       "cap": "Nerozumiem"
+      }
+     }
+    },
+    {
+     "word": "nervózny",
+     "letters": "ny",
+     "kind": "n",
+     "sub": "y",
+     "truth": "hard",
+     "m_test": 4.385869490570684,
+     "m_soft": -4.535059367902504,
+     "m_hard": 3.8059457854507843,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "nervózňi",
+      "hard": {
+       "raw": "nervózny",
+       "cap": "nervózNy"
+      }
+     }
+    },
+    {
+     "word": "niekoľko",
+     "letters": "nie",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -19.401131996327234,
+     "m_soft": -18.85001610502739,
+     "m_hard": -19.158027564422405,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňiekoľko",
+      "hard": {
+       "y": "nyekoľko",
+       "cap": "Niekoľko"
+      }
+     }
+    },
+    {
+     "word": "niekto",
+     "letters": "nie",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -20.39992531457904,
+     "m_soft": -18.822160875228327,
+     "m_hard": -19.675853423160348,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňiekto",
+      "hard": {
+       "y": "nyekto",
+       "cap": "Niekto"
+      }
+     }
+    },
+    {
+     "word": "niečo",
+     "letters": "nie",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -16.163261738792105,
+     "m_soft": -16.00836108861532,
+     "m_hard": -16.475575878408165,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňiečo",
+      "hard": {
+       "y": "nyečo",
+       "cap": "Niečo"
+      }
+     }
+    },
+    {
+     "word": "návrh",
+     "letters": "ná",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 14.157666303865373,
+     "m_soft": 8.113776404291722,
+     "m_hard": 13.753260032897304,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ňávrh",
+      "hard": {
+       "raw": "návrh",
+       "cap": "Návrh"
+      }
+     }
+    },
+    {
+     "word": "peniaze",
+     "letters": "nia",
+     "kind": "n",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -15.833605090257798,
+     "m_soft": -16.336600269018835,
+     "m_hard": -14.68700674981691,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "peňiaze",
+      "hard": {
+       "y": "penyaze",
+       "cap": "peNiaze"
+      }
+     }
+    },
+    {
+     "word": "priateľ",
+     "letters": "te",
+     "kind": "t",
+     "sub": "e",
+     "truth": "soft",
+     "m_test": -15.587413573311814,
+     "m_soft": -15.508958776296508,
+     "m_hard": -15.763818719224037,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "priaťeľ",
+      "hard": {
+       "è": "priatèľ",
+       "cap": "priaTeľ"
+      }
+     }
+    },
+    {
+     "word": "stretnutie",
+     "letters": "tie",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -12.873385457827421,
+     "m_soft": -12.542175762856466,
+     "m_hard": -10.448149722136428,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "stretnuťie",
+      "hard": {
+       "y": "stretnutye",
+       "cap": "stretnuTie"
+      }
+     }
+    },
+    {
+     "word": "stále",
+     "letters": "tá",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 14.629111161481623,
+     "m_soft": 0.8238957210405448,
+     "m_hard": 14.00207149608358,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "sťále",
+      "hard": {
+       "raw": "stále",
+       "cap": "sTále"
+      }
+     }
+    },
+    {
+     "word": "takže",
+     "letters": "ta",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 14.058619589535425,
+     "m_soft": -1.4767231960285074,
+     "m_hard": 13.221527091190262,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ťakže",
+      "hard": {
+       "raw": "takže",
+       "cap": "Takže"
+      }
+     }
+    },
+    {
+     "word": "tiež",
+     "letters": "tie",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -14.589756628779163,
+     "m_soft": -15.109040384323116,
+     "m_hard": -12.996103741696237,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ťiež",
+      "hard": {
+       "y": "tyež",
+       "cap": "Tiež"
+      }
+     }
+    },
+    {
+     "word": "toho",
+     "letters": "to",
+     "kind": "t",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 11.56179333322332,
+     "m_soft": -6.842358381763777,
+     "m_hard": 12.152263055696531,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ťoho",
+      "hard": {
+       "raw": "toho",
+       "cap": "Toho"
+      }
+     }
+    },
+    {
+     "word": "vedieť",
+     "letters": "die",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -13.427382844263729,
+     "m_soft": -13.152759994994934,
+     "m_hard": -13.170076936515294,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "veďieť",
+      "hard": {
+       "y": "vedyeť",
+       "cap": "veDieť"
+      }
+     }
+    },
+    {
+     "word": "vianoce",
+     "letters": "no",
+     "kind": "n",
+     "sub": "a",
+     "truth": "hard",
+     "m_test": 9.213955059419,
+     "m_soft": -4.953318893033242,
+     "m_hard": 9.22106427620281,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "viaňoce",
+      "hard": {
+       "raw": "vianoce",
+       "cap": "viaNoce"
+      }
+     }
+    },
+    {
+     "word": "vidieť",
+     "letters": "die",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -14.553076409991448,
+     "m_soft": -13.374480473934323,
+     "m_hard": -13.803651715879692,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "viďieť",
+      "hard": {
+       "y": "vidyeť",
+       "cap": "viDieť"
+      }
+     }
+    },
+    {
+     "word": "zatiaľ",
+     "letters": "tia",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -15.869432745101012,
+     "m_soft": -15.083001410329848,
+     "m_hard": -8.792227788733175,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "zaťiaľ",
+      "hard": {
+       "y": "zatyaľ",
+       "cap": "zaTiaľ"
+      }
+     }
+    },
+    {
+     "word": "ľudia",
+     "letters": "dia",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -12.670643124677532,
+     "m_soft": -12.299473721527306,
+     "m_hard": -11.54842866360057,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ľuďia",
+      "hard": {
+       "y": "ľudya",
+       "cap": "ľuDia"
+      }
+     }
+    },
+    {
+     "word": "ľudí",
+     "letters": "dí",
+     "kind": "d",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -11.19897631186934,
+     "m_soft": -10.552397209757377,
+     "m_hard": -9.492880984073327,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "ľuďí",
+      "hard": {
+       "y": "ľudý",
+       "cap": "ľuDí"
+      }
+     }
+    },
+    {
+     "word": "šťastia",
+     "letters": "tia",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -9.309837442837903,
+     "m_soft": -9.68387824365352,
+     "m_hard": -9.57617534038365,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "šťasťia",
+      "hard": {
+       "y": "šťastya",
+       "cap": "šťasTia"
+      }
+     }
+    },
+    {
+     "word": "šťastie",
+     "letters": "tie",
+     "kind": "t",
+     "sub": "i",
+     "truth": "soft",
+     "m_test": -11.430498868006245,
+     "m_soft": -11.043404152556835,
+     "m_hard": -11.15225039441326,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "šťasťie",
+      "hard": {
+       "y": "šťastye",
+       "cap": "šťasTie"
+      }
+     }
+    },
+    {
+     "word": "žiadny",
+     "letters": "ny",
+     "kind": "n",
+     "sub": "y",
+     "truth": "hard",
+     "m_test": 3.724325120574826,
+     "m_soft": -5.86825877631394,
+     "m_hard": 3.6242785048837955,
+     "n": {
+      "test": 8,
+      "soft": 8,
+      "hard": 16
+     },
+     "anchors": {
+      "soft": "žiadňi",
+      "hard": {
+       "raw": "žiadny",
+       "cap": "žiadNy"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "heldout_decisions": [
+  {
+   "word": "bezpečnosť",
+   "letters": "no",
+   "kind": "n",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 16.66799346122783,
+   "m_soft": 7.5025690417086,
+   "m_hard": 16.728646817619772,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "bezpečňosť",
+    "hard": {
+     "raw": "bezpečnosť",
+     "cap": "bezpečNosť"
+    }
+   },
+   "decision": "hard",
+   "p": 0.993,
+   "sep": 9.226,
+   "reason": null
+  },
+  {
+   "word": "bude",
+   "letters": "de",
+   "kind": "d",
+   "sub": "e",
+   "truth": "soft",
+   "m_test": 8.023961695904632,
+   "m_soft": 8.070940974650302,
+   "m_hard": 6.96161262861918,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "buďe",
+    "hard": {
+     "è": "budè",
+     "cap": "buDe"
+    }
+   },
+   "decision": null,
+   "p": null,
+   "sep": -1.109,
+   "reason": "no-separation"
+  },
+  {
+   "word": "budeš",
+   "letters": "de",
+   "kind": "d",
+   "sub": "e",
+   "truth": "soft",
+   "m_test": 6.622942822957976,
+   "m_soft": 6.142803091765154,
+   "m_hard": 4.812660693354854,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "buďeš",
+    "hard": {
+     "è": "budèš",
+     "cap": "buDeš"
+    }
+   },
+   "decision": null,
+   "p": null,
+   "sep": -1.33,
+   "reason": "no-separation"
+  },
+  {
+   "word": "budú",
+   "letters": "dú",
+   "kind": "d",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 11.423780504195982,
+   "m_soft": 1.6598297486588596,
+   "m_hard": 11.155046143809095,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "buďú",
+    "hard": {
+     "raw": "budú",
+     "cap": "buDú"
+    }
+   },
+   "decision": "hard",
+   "p": 1.028,
+   "sep": 9.495,
+   "reason": null
+  },
+  {
+   "word": "dievčatá",
+   "letters": "tá",
+   "kind": "t",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 12.172633624607524,
+   "m_soft": 0.2690020374984261,
+   "m_hard": 12.524927512371882,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "dievčaťá",
+    "hard": {
+     "raw": "dievčatá",
+     "cap": "dievčaTá"
+    }
+   },
+   "decision": "hard",
+   "p": 0.971,
+   "sep": 12.256,
+   "reason": null
+  },
+  {
+   "word": "dieťa",
+   "letters": "die",
+   "kind": "d",
+   "sub": "i",
+   "truth": "soft",
+   "m_test": -16.119948529049857,
+   "m_soft": -13.968019326538066,
+   "m_hard": -15.404173600279595,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ďieťa",
+    "hard": {
+     "y": "dyeťa",
+     "cap": "Dieťa"
+    }
+   },
+   "decision": null,
+   "p": null,
+   "sep": -1.436,
+   "reason": "no-separation"
+  },
+  {
+   "word": "dobré",
+   "letters": "do",
+   "kind": "d",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 11.166500162406262,
+   "m_soft": -0.09962072452240606,
+   "m_hard": 10.377047406801053,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ďobré",
+    "hard": {
+     "raw": "dobré",
+     "cap": "Dobré"
+    }
+   },
+   "decision": "hard",
+   "p": 1.075,
+   "sep": 10.477,
+   "reason": null
+  },
+  {
+   "word": "dobrú",
+   "letters": "do",
+   "kind": "d",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 11.001169126785282,
+   "m_soft": -3.433715881945206,
+   "m_hard": 10.573417073668981,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ďobrú",
+    "hard": {
+     "raw": "dobrú",
+     "cap": "Dobrú"
+    }
+   },
+   "decision": "hard",
+   "p": 1.031,
+   "sep": 14.007,
+   "reason": null
+  },
+  {
+   "word": "dobrý",
+   "letters": "do",
+   "kind": "d",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 10.066271336234411,
+   "m_soft": -4.237446335431462,
+   "m_hard": 10.60287420685847,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ďobrý",
+    "hard": {
+     "raw": "dobrý",
+     "cap": "Dobrý"
+    }
+   },
+   "decision": "hard",
+   "p": 0.964,
+   "sep": 14.84,
+   "reason": null
+  },
+  {
+   "word": "dofrasa",
+   "letters": "do",
+   "kind": "d",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 11.137711025279767,
+   "m_soft": -2.947138591892881,
+   "m_hard": 11.092067433514128,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ďofrasa",
+    "hard": {
+     "raw": "dofrasa",
+     "cap": "Dofrasa"
+    }
+   },
+   "decision": "hard",
+   "p": 1.003,
+   "sep": 14.039,
+   "reason": null
+  },
+  {
+   "word": "doteraz",
+   "letters": "do",
+   "kind": "d",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 12.683904988875438,
+   "m_soft": 1.1565031278890814,
+   "m_hard": 12.529799116176175,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ďoteraz",
+    "hard": {
+     "raw": "doteraz",
+     "cap": "Doteraz"
+    }
+   },
+   "decision": "hard",
+   "p": 1.014,
+   "sep": 11.373,
+   "reason": null
+  },
+  {
+   "word": "každý",
+   "letters": "dý",
+   "kind": "d",
+   "sub": "y",
+   "truth": "hard",
+   "m_test": 5.556522737567004,
+   "m_soft": 3.499457014824028,
+   "m_hard": 5.116702545289961,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "kažďí",
+    "hard": {
+     "raw": "každý",
+     "cap": "kažDý"
+    }
+   },
+   "decision": "hard",
+   "p": 1.272,
+   "sep": 1.617,
+   "reason": null
+  },
+  {
+   "word": "kníh",
+   "letters": "ní",
+   "kind": "n",
+   "sub": "i",
+   "truth": "soft",
+   "m_test": -1.3569379743024008,
+   "m_soft": -1.5947477556142955,
+   "m_hard": 2.4781876307288035,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "kňíh",
+    "hard": {
+     "y": "knýh",
+     "cap": "kNíh"
+    }
+   },
+   "decision": "soft",
+   "p": 0.058,
+   "sep": 4.073,
+   "reason": null
+  },
+  {
+   "word": "koniec",
+   "letters": "nie",
+   "kind": "n",
+   "sub": "i",
+   "truth": "soft",
+   "m_test": -16.551983337267917,
+   "m_soft": -17.495013631545557,
+   "m_hard": -17.09245277980513,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "koňiec",
+    "hard": {
+     "y": "konyec",
+     "cap": "koNiec"
+    }
+   },
+   "decision": null,
+   "p": null,
+   "sep": 0.403,
+   "reason": "no-separation"
+  },
+  {
+   "word": "ktorý",
+   "letters": "to",
+   "kind": "t",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 15.291828723835247,
+   "m_soft": 4.653996349738337,
+   "m_hard": 14.010466429336688,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "kťorý",
+    "hard": {
+     "raw": "ktorý",
+     "cap": "kTorý"
+    }
+   },
+   "decision": "hard",
+   "p": 1.137,
+   "sep": 9.356,
+   "reason": null
+  },
+  {
+   "word": "miesto",
+   "letters": "to",
+   "kind": "t",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 10.23202140788889,
+   "m_soft": -2.970305460212829,
+   "m_hard": 10.81063889982181,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "miesťo",
+    "hard": {
+     "raw": "miesto",
+     "cap": "miesTo"
+    }
+   },
+   "decision": "hard",
+   "p": 0.958,
+   "sep": 13.781,
+   "reason": null
+  },
+  {
+   "word": "najviac",
+   "letters": "na",
+   "kind": "n",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 10.430342109268414,
+   "m_soft": 2.3113703198427764,
+   "m_hard": 10.683301390995558,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ňajviac",
+    "hard": {
+     "raw": "najviac",
+     "cap": "Najviac"
+    }
+   },
+   "decision": "hard",
+   "p": 0.97,
+   "sep": 8.372,
+   "reason": null
+  },
+  {
+   "word": "napriek",
+   "letters": "na",
+   "kind": "n",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 12.902434439038636,
+   "m_soft": 1.7421349182391301,
+   "m_hard": 16.21992042422301,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ňapriek",
+    "hard": {
+     "raw": "napriek",
+     "cap": "Napriek"
+    }
+   },
+   "decision": null,
+   "p": 0.771,
+   "sep": 14.478,
+   "reason": "dead-band"
+  },
+  {
+   "word": "nerozumiem",
+   "letters": "ne",
+   "kind": "n",
+   "sub": "e",
+   "truth": "soft",
+   "m_test": 12.919287624644017,
+   "m_soft": 14.026258440000323,
+   "m_hard": 14.289370834461515,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ňerozumiem",
+    "hard": {
+     "è": "nèrozumiem",
+     "cap": "Nerozumiem"
+    }
+   },
+   "decision": null,
+   "p": null,
+   "sep": 0.263,
+   "reason": "no-separation"
+  },
+  {
+   "word": "nervózny",
+   "letters": "ny",
+   "kind": "n",
+   "sub": "y",
+   "truth": "hard",
+   "m_test": 4.385869490570684,
+   "m_soft": -4.535059367902504,
+   "m_hard": 3.8059457854507843,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "nervózňi",
+    "hard": {
+     "raw": "nervózny",
+     "cap": "nervózNy"
+    }
+   },
+   "decision": "hard",
+   "p": 1.07,
+   "sep": 8.341,
+   "reason": null
+  },
+  {
+   "word": "niekoľko",
+   "letters": "nie",
+   "kind": "n",
+   "sub": "i",
+   "truth": "soft",
+   "m_test": -19.401131996327234,
+   "m_soft": -18.85001610502739,
+   "m_hard": -19.158027564422405,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ňiekoľko",
+    "hard": {
+     "y": "nyekoľko",
+     "cap": "Niekoľko"
+    }
+   },
+   "decision": null,
+   "p": null,
+   "sep": -0.308,
+   "reason": "no-separation"
+  },
+  {
+   "word": "niekto",
+   "letters": "nie",
+   "kind": "n",
+   "sub": "i",
+   "truth": "soft",
+   "m_test": -20.39992531457904,
+   "m_soft": -18.822160875228327,
+   "m_hard": -19.675853423160348,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ňiekto",
+    "hard": {
+     "y": "nyekto",
+     "cap": "Niekto"
+    }
+   },
+   "decision": null,
+   "p": null,
+   "sep": -0.854,
+   "reason": "no-separation"
+  },
+  {
+   "word": "niečo",
+   "letters": "nie",
+   "kind": "n",
+   "sub": "i",
+   "truth": "soft",
+   "m_test": -16.163261738792105,
+   "m_soft": -16.00836108861532,
+   "m_hard": -16.475575878408165,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ňiečo",
+    "hard": {
+     "y": "nyečo",
+     "cap": "Niečo"
+    }
+   },
+   "decision": null,
+   "p": null,
+   "sep": -0.467,
+   "reason": "no-separation"
+  },
+  {
+   "word": "návrh",
+   "letters": "ná",
+   "kind": "n",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 14.157666303865373,
+   "m_soft": 8.113776404291722,
+   "m_hard": 13.753260032897304,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ňávrh",
+    "hard": {
+     "raw": "návrh",
+     "cap": "Návrh"
+    }
+   },
+   "decision": "hard",
+   "p": 1.072,
+   "sep": 5.639,
+   "reason": null
+  },
+  {
+   "word": "peniaze",
+   "letters": "nia",
+   "kind": "n",
+   "sub": "i",
+   "truth": "soft",
+   "m_test": -15.833605090257798,
+   "m_soft": -16.336600269018835,
+   "m_hard": -14.68700674981691,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "peňiaze",
+    "hard": {
+     "y": "penyaze",
+     "cap": "peNiaze"
+    }
+   },
+   "decision": null,
+   "p": 0.305,
+   "sep": 1.65,
+   "reason": "dead-band"
+  },
+  {
+   "word": "priateľ",
+   "letters": "te",
+   "kind": "t",
+   "sub": "e",
+   "truth": "soft",
+   "m_test": 8.980684765718316,
+   "m_soft": 10.242944413639052,
+   "m_hard": 12.767290174211638,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "priaťeľ",
+    "hard": {
+     "è": "priatèľ",
+     "cap": "priaTeľ"
+    }
+   },
+   "decision": "soft",
+   "p": -0.5,
+   "sep": 2.524,
+   "reason": null
+  },
+  {
+   "word": "stretnutie",
+   "letters": "tie",
+   "kind": "t",
+   "sub": "i",
+   "truth": "soft",
+   "m_test": -12.873385457827421,
+   "m_soft": -12.542175762856466,
+   "m_hard": -10.448149722136428,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "stretnuťie",
+    "hard": {
+     "y": "stretnutye",
+     "cap": "stretnuTie"
+    }
+   },
+   "decision": "soft",
+   "p": -0.158,
+   "sep": 2.094,
+   "reason": null
+  },
+  {
+   "word": "stále",
+   "letters": "tá",
+   "kind": "t",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 14.629111161481623,
+   "m_soft": 0.8238957210405448,
+   "m_hard": 14.00207149608358,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "sťále",
+    "hard": {
+     "raw": "stále",
+     "cap": "sTále"
+    }
+   },
+   "decision": "hard",
+   "p": 1.048,
+   "sep": 13.178,
+   "reason": null
+  },
+  {
+   "word": "takže",
+   "letters": "ta",
+   "kind": "t",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 14.058619589535425,
+   "m_soft": -1.4767231960285074,
+   "m_hard": 13.221527091190262,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ťakže",
+    "hard": {
+     "raw": "takže",
+     "cap": "Takže"
+    }
+   },
+   "decision": "hard",
+   "p": 1.057,
+   "sep": 14.698,
+   "reason": null
+  },
+  {
+   "word": "tiež",
+   "letters": "tie",
+   "kind": "t",
+   "sub": "i",
+   "truth": "soft",
+   "m_test": -14.589756628779163,
+   "m_soft": -15.109040384323116,
+   "m_hard": -12.996103741696237,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ťiež",
+    "hard": {
+     "y": "tyež",
+     "cap": "Tiež"
+    }
+   },
+   "decision": null,
+   "p": 0.246,
+   "sep": 2.113,
+   "reason": "dead-band"
+  },
+  {
+   "word": "toho",
+   "letters": "to",
+   "kind": "t",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 11.56179333322332,
+   "m_soft": -6.842358381763777,
+   "m_hard": 12.152263055696531,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ťoho",
+    "hard": {
+     "raw": "toho",
+     "cap": "Toho"
+    }
+   },
+   "decision": "hard",
+   "p": 0.969,
+   "sep": 18.995,
+   "reason": null
+  },
+  {
+   "word": "vedieť",
+   "letters": "die",
+   "kind": "d",
+   "sub": "i",
+   "truth": "soft",
+   "m_test": -13.427382844263729,
+   "m_soft": -13.152759994994934,
+   "m_hard": -13.170076936515294,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "veďieť",
+    "hard": {
+     "y": "vedyeť",
+     "cap": "veDieť"
+    }
+   },
+   "decision": null,
+   "p": null,
+   "sep": -0.017,
+   "reason": "no-separation"
+  },
+  {
+   "word": "vianoce",
+   "letters": "no",
+   "kind": "n",
+   "sub": "a",
+   "truth": "hard",
+   "m_test": 9.213955059419,
+   "m_soft": -4.953318893033242,
+   "m_hard": 9.22106427620281,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "viaňoce",
+    "hard": {
+     "raw": "vianoce",
+     "cap": "viaNoce"
+    }
+   },
+   "decision": "hard",
+   "p": 0.999,
+   "sep": 14.174,
+   "reason": null
+  },
+  {
+   "word": "vidieť",
+   "letters": "die",
+   "kind": "d",
+   "sub": "i",
+   "truth": "soft",
+   "m_test": -14.553076409991448,
+   "m_soft": -13.374480473934323,
+   "m_hard": -13.803651715879692,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "viďieť",
+    "hard": {
+     "y": "vidyeť",
+     "cap": "viDieť"
+    }
+   },
+   "decision": null,
+   "p": null,
+   "sep": -0.429,
+   "reason": "no-separation"
+  },
+  {
+   "word": "zatiaľ",
+   "letters": "tia",
+   "kind": "t",
+   "sub": "i",
+   "truth": "soft",
+   "m_test": -15.869432745101012,
+   "m_soft": -15.083001410329848,
+   "m_hard": -8.792227788733175,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "zaťiaľ",
+    "hard": {
+     "y": "zatyaľ",
+     "cap": "zaTiaľ"
+    }
+   },
+   "decision": "soft",
+   "p": -0.125,
+   "sep": 6.291,
+   "reason": null
+  },
+  {
+   "word": "ľudia",
+   "letters": "dia",
+   "kind": "d",
+   "sub": "i",
+   "truth": "soft",
+   "m_test": -12.670643124677532,
+   "m_soft": -12.299473721527306,
+   "m_hard": -11.54842866360057,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ľuďia",
+    "hard": {
+     "y": "ľudya",
+     "cap": "ľuDia"
+    }
+   },
+   "decision": "soft",
+   "p": -0.494,
+   "sep": 0.751,
+   "reason": null
+  },
+  {
+   "word": "ľudí",
+   "letters": "dí",
+   "kind": "d",
+   "sub": "i",
+   "truth": "soft",
+   "m_test": -11.19897631186934,
+   "m_soft": -10.552397209757377,
+   "m_hard": -9.492880984073327,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "ľuďí",
+    "hard": {
+     "y": "ľudý",
+     "cap": "ľuDí"
+    }
+   },
+   "decision": "soft",
+   "p": -0.61,
+   "sep": 1.06,
+   "reason": null
+  },
+  {
+   "word": "šťastia",
+   "letters": "tia",
+   "kind": "t",
+   "sub": "i",
+   "truth": "soft",
+   "m_test": -9.309837442837903,
+   "m_soft": -9.68387824365352,
+   "m_hard": -9.57617534038365,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "šťasťia",
+    "hard": {
+     "y": "šťastya",
+     "cap": "šťasTia"
+    }
+   },
+   "decision": null,
+   "p": null,
+   "sep": 0.108,
+   "reason": "no-separation"
+  },
+  {
+   "word": "šťastie",
+   "letters": "tie",
+   "kind": "t",
+   "sub": "i",
+   "truth": "soft",
+   "m_test": -11.430498868006245,
+   "m_soft": -11.043404152556835,
+   "m_hard": -11.15225039441326,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "šťasťie",
+    "hard": {
+     "y": "šťastye",
+     "cap": "šťasTie"
+    }
+   },
+   "decision": null,
+   "p": null,
+   "sep": -0.109,
+   "reason": "no-separation"
+  },
+  {
+   "word": "žiadny",
+   "letters": "ny",
+   "kind": "n",
+   "sub": "y",
+   "truth": "hard",
+   "m_test": 3.724325120574826,
+   "m_soft": -5.86825877631394,
+   "m_hard": 3.6242785048837955,
+   "n": {
+    "test": 8,
+    "soft": 8,
+    "hard": 16
+   },
+   "anchors": {
+    "soft": "žiadňi",
+    "hard": {
+     "raw": "žiadny",
+     "cap": "žiadNy"
+    }
+   },
+   "decision": "hard",
+   "p": 1.011,
+   "sep": 9.493,
+   "reason": null
+  }
+ ]
+}

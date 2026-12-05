@@ -1,0 +1,77 @@
+{
+ "url": "https://www.pravda.sk/spravy/ekonomika/clanok/2050481-europa-je-hlavnou-obetou-palivovej-krizy-azia-je-na-tom-lepsie-trump-moze-situaciu-este-zhorsit",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Európa doplácia na globálnu palivovú krízu viac než iné regióny",
+   "any": [
+    "doplácajú na globálnu palivovú krízu ďaleko viac"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Bloomberg: za dovoz nafty platíme oveľa viac ako Ázia",
+   "any": [
+    "za dovoz nafty platíme ďaleko viac ako Ázia"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Trh s naftou napína vojna na Blízkom východe a ruský zákaz exportu nafty",
+   "any": [
+    "dlhodobý zákaz exportu nafty z Ruska"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Ázijské rafinérie si zabezpečili ropu na nasledujúce mesiace",
+   "any": [
+    "zabezpečiť veľkú časť ropy"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Trump zvažoval zákaz vývozu palív z USA",
+   "any": [
+    "zvažoval zákaz vývozu palív"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Zákaz by výrazne zvýšil ceny na zahraničných trhoch, najmä v Európe",
+   "any": [
+    "výrazne zvýšiť ceny na zahraničných trhoch"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Slovensko je v relatívnom bezpečí, Slovnaft vyrába dosť nafty",
+   "any": [
+    "Slovnaft vyrába dostatočné množstvo nafty"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "V porovnaní so susedmi je nafta u nás najlacnejšia",
+   "any": [
+    "Nafta je u nás najlacnejšia"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

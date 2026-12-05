@@ -1,0 +1,82 @@
+{
+ "url": "https://arstechnica.com/gadgets/2026/09/owners-mourn-spoiled-food-after-firmware-update-bricks-samsung-smart-fridges/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "A firmware update bricked Samsung Bespoke AI smart fridges via SmartThings",
+   "any": [
+    "firmware",
+    "smartthings"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Problem limited to Korea; caused by an error in Samsung's internal testing on September 22",
+   "any": [
+    "limited to korea|korea",
+    "internal testing|september 22"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Fridges lost power and stopped cooling, so owners had to throw out food",
+   "any": [
+    "lost power|stopped functioning",
+    "food"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Customers filed hundreds of cases",
+   "any": [
+    "hundreds of cases|hundreds"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Timing worsened by the Chuseok harvest holiday",
+   "any": [
+    "chuseok"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Support said repairs might not be available until October",
+   "any": [
+    "until october|october"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Samsung aims to fix some fridges by September 24 and activated an emergency response protocol",
+   "any": [
+    "september 24|9/24",
+    "emergency (response|measures)"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Affected units mostly four-door fridges from 2024 or later",
+   "any": [
+    "four.door",
+    "2024"
+   ],
+   "core": false,
+   "pos": "early"
+  }
+ ]
+}

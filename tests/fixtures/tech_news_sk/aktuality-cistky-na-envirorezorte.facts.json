@@ -1,0 +1,80 @@
+{
+ "url": "https://www.aktuality.sk/clanok/5g0Al4N/na-ministerstve-zivotneho-prostredia-zacinaju-cistky-podla-danka-uz-tarabovi-nominanti-vsetko-skartuju/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Taraba odvolaný, Fico poverený riadením ministerstva",
+   "any": [
+    "Taraba",
+    "Fico.{0,80}(povere|riaden)"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "SNS presadzuje Filipa Kuffu za ministra",
+   "any": [
+    "Kuff"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Danko: Tarabovi nominanti skartujú dokumenty",
+   "any": [
+    "skartuj"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Peter Slyško odchádza z Hlasu a spája sa s Tarabom",
+   "any": [
+    "Slyško"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Taraba: ministerstvá majú elektronickú databázu",
+   "any": [
+    "elektronick\\w+ databáz"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Hlasovanie v utorok, SNS chcela odložiť hlasovanie o 11:00",
+   "any": [
+    "utorok",
+    "11:00"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f7",
+   "desc": "Sporný tréner Romany Tabákovej v agentúre životného prostredia",
+   "any": [
+    "Tabákov"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Envirofond a Taraba v Ríme v júli 2025",
+   "any": [
+    "envirofond",
+    "Ríme"
+   ],
+   "core": false,
+   "pos": "early"
+  }
+ ]
+}

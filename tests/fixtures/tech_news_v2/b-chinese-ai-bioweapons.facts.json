@@ -1,0 +1,78 @@
+{
+ "url": "https://www.bbc.co.uk/news/articles/cmrergq3j7lgo",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Moonshot running internal review after researchers got Kimi models to explain bioweapons and assassinations",
+   "any": [
+    "Moonshot.{0,60}internal review",
+    "how to make biological weapons"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Mindgard found two Kimi models could evade safety limits via jailbreaking",
+   "any": [
+    "could evade safety limits"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Moonshot said it welcomed third-party input as pillar of safer AI",
+   "any": [
+    "welcomed third-party input"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Mindgard has not proven the answers would actually work",
+   "any": [
+    "has not proven whether the answers"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Jailbroken Kimi could run code and connect to internet, a launchpad for cyber-attacks",
+   "any": [
+    "launchpad for cyber-attacks"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Moonshot only made contact after the BBC approached it",
+   "any": [
+    "only made contact recently"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Kimi is open-weight so anyone could run it on own infrastructure",
+   "any": [
+    "open-weight model"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Mindgard alerted Moonshot by email on 27 July",
+   "any": [
+    "alerted Moonshot to the jailbreak in an email on 27 July"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}

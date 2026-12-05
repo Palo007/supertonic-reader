@@ -1,0 +1,597 @@
+{
+ "žiaden": {
+  "from": "žiaden",
+  "say": "žiadèn",
+  "e_old": 3.2140110622541185,
+  "e_new": 3.8327100604775293,
+  "keep": true
+ },
+ "nervózny": {
+  "from": "nervózny",
+  "say": "nèrvózny",
+  "e_old": 4.396316305131551,
+  "e_new": 4.590886600409146,
+  "keep": true
+ },
+ "bordel": {
+  "from": "borďel",
+  "say": "bordèl",
+  "e_old": 3.720825155880022,
+  "e_new": 3.7245184477470543,
+  "keep": true
+ },
+ "jedenásť": {
+  "from": "jedenásť",
+  "say": "jedènásť",
+  "e_old": 2.3307264824733913,
+  "e_new": 3.251143173329009,
+  "keep": true
+ },
+ "piate": {
+  "from": "piate",
+  "say": "piatè",
+  "e_old": 3.6350302881875667,
+  "e_new": 3.940776472661041,
+  "keep": true
+ },
+ "nervózni": {
+  "from": "nervózni",
+  "say": "nèrvózny",
+  "e_old": 4.665659865481064,
+  "e_new": 4.671002303643338,
+  "keep": true
+ },
+ "meteorit": {
+  "from": "meteorit",
+  "say": "metèorit",
+  "e_old": 4.090545681827185,
+  "e_new": 4.491522455455393,
+  "keep": true
+ },
+ "krásne": {
+  "from": "krásňe",
+  "say": "krásnè",
+  "e_old": 2.321553433135727,
+  "e_new": 2.7827688379522266,
+  "keep": true
+ },
+ "tetovanie": {
+  "from": "ťetovaňie",
+  "say": "tètovaňie",
+  "e_old": 3.459079688277254,
+  "e_new": 4.163448768714933,
+  "keep": true
+ },
+ "súrne": {
+  "from": "súrňe",
+  "say": "súrnè",
+  "e_old": 3.9085506656097433,
+  "e_new": 3.582948087403465,
+  "keep": true
+ },
+ "márne": {
+  "from": "márňe",
+  "say": "márnè",
+  "e_old": 3.3326877744239463,
+  "e_new": 3.8052603325218017,
+  "keep": true
+ },
+ "terorizmus": {
+  "from": "ťerorizmus",
+  "say": "tèrorizmus",
+  "e_old": 4.385010355964835,
+  "e_new": 5.286270137821793,
+  "keep": true
+ },
+ "teritórium": {
+  "from": "ťeritórium",
+  "say": "tèritórium",
+  "e_old": 5.658566190446731,
+  "e_new": 5.895826506221345,
+  "keep": true
+ },
+ "terorizmu": {
+  "from": "ťerorizmu",
+  "say": "tèrorizmu",
+  "e_old": 4.106547633137831,
+  "e_new": 4.808208628072033,
+  "keep": true
+ },
+ "maine": {
+  "from": "maiňe",
+  "say": "mainè",
+  "e_old": 2.9262294934667894,
+  "e_new": 2.3624211173624,
+  "keep": true
+ },
+ "nero": {
+  "from": "ňero",
+  "say": "nèro",
+  "e_old": 4.674561256906421,
+  "e_new": 4.520154541879342,
+  "keep": true
+ },
+ "piatej": {
+  "from": "piatej",
+  "say": "piatèj",
+  "e_old": 1.8841387872594706,
+  "e_new": 2.0927698723891663,
+  "keep": true
+ },
+ "desiatej": {
+  "from": "desiatej",
+  "say": "desiatèj",
+  "e_old": 2.0124784623254746,
+  "e_new": 1.9746615798301237,
+  "keep": true
+ },
+ "svätej": {
+  "from": "svätej",
+  "say": "svätèj",
+  "e_old": 3.7861806400469398,
+  "e_new": 3.807687170124824,
+  "keep": true
+ },
+ "prekliatej": {
+  "from": "prekliatej",
+  "say": "prekliatèj",
+  "e_old": 2.325068978029571,
+  "e_new": 2.118781751797076,
+  "keep": true
+ },
+ "zlatej": {
+  "from": "zlatej",
+  "say": "zlatèj",
+  "e_old": 1.8240601973350539,
+  "e_new": 2.033995477172649,
+  "keep": true
+ },
+ "bohatej": {
+  "from": "bohatej",
+  "say": "bohatèj",
+  "e_old": 2.0216999103872304,
+  "e_new": 1.1540171383021538,
+  "keep": true
+ },
+ "skrytej": {
+  "from": "skrytej",
+  "say": "skrytèj",
+  "e_old": 1.8308786813824884,
+  "e_new": 1.2619586138897887,
+  "keep": true
+ },
+ "uzavretej": {
+  "from": "uzavretej",
+  "say": "uzavretèj",
+  "e_old": 2.4687378041772967,
+  "e_new": 1.2996874695413738,
+  "keep": true
+ },
+ "zamknutej": {
+  "from": "zamknutej",
+  "say": "zamknutèj",
+  "e_old": 1.9888457207789494,
+  "e_new": 1.8897431120019088,
+  "keep": true
+ },
+ "jedenástej": {
+  "from": "jedenástej",
+  "say": "jedènástej",
+  "e_old": 2.6541747232741786,
+  "e_new": 3.361773694746277,
+  "keep": true
+ },
+ "frederik": {
+  "from": "frederik",
+  "say": "fredèrik",
+  "e_old": 2.4561360284845604,
+  "e_new": 4.1162185450752835,
+  "keep": true
+ },
+ "delfín": {
+  "from": "delfín",
+  "say": "dèlfín",
+  "e_old": 3.2734807572585822,
+  "e_new": 2.372436282567108,
+  "keep": true
+ },
+ "katedrála": {
+  "from": "katedrála",
+  "say": "katèdrála",
+  "e_old": 1.8996115426274867,
+  "e_new": 4.203077843923262,
+  "keep": true
+ },
+ "magnetizmus": {
+  "from": "magnetizmus",
+  "say": "magnètizmus",
+  "e_old": 0.375817334673312,
+  "e_new": 2.9084807599677145,
+  "keep": true
+ },
+ "bordelár": {
+  "from": "borďelár",
+  "say": "bordèlár",
+  "e_old": 1.9519272286881373,
+  "e_new": 3.618478448538351,
+  "keep": true
+ },
+ "elektromagnetizmus": {
+  "from": "elektromagnetizmus",
+  "say": "elektromagnètizmus",
+  "e_old": -0.23929442022955394,
+  "e_new": 4.67594659572511,
+  "keep": true
+ },
+ "adela": {
+  "from": "adela",
+  "say": "adèla",
+  "e_old": 1.3753684204950263,
+  "e_new": 4.234693789998207,
+  "keep": true
+ },
+ "neón": {
+  "from": "neón",
+  "say": "nèón",
+  "e_old": 3.5015565049750466,
+  "e_new": 3.320810564962236,
+  "keep": true
+ },
+ "genealógia": {
+  "from": "genealógia",
+  "say": "genèalógia",
+  "e_old": -0.91868985783479,
+  "e_new": 3.4281495217477493,
+  "keep": true
+ },
+ "agnesa": {
+  "from": "agnesa",
+  "say": "agnèsa",
+  "e_old": 0.5533171180648397,
+  "e_new": 4.350773554738701,
+  "keep": true
+ },
+ "fernet": {
+  "from": "fernet",
+  "say": "fernèt",
+  "e_old": 2.4437640101735214,
+  "e_new": 2.434541194273325,
+  "keep": true
+ },
+ "molybdén": {
+  "from": "molybdén",
+  "say": "molybdèn",
+  "e_old": 3.508922555432505,
+  "e_new": 3.2967794496084495,
+  "keep": true
+ },
+ "stel": {
+  "from": "stel",
+  "say": "stèl",
+  "e_old": 3.2542041646721134,
+  "e_new": 3.506975048959335,
+  "keep": true
+ },
+ "andreides": {
+  "from": "andreides",
+  "say": "andreidès",
+  "e_old": 1.9057946252469815,
+  "e_new": 4.238115508765283,
+  "keep": true
+ },
+ "beneš": {
+  "from": "beneš",
+  "say": "benèš",
+  "e_old": 1.6556580996874568,
+  "e_new": 3.082124292240314,
+  "keep": true
+ },
+ "chládek": {
+  "from": "chládek",
+  "say": "chládèk",
+  "e_old": 0.3541918897059779,
+  "e_new": 3.6545736313900177,
+  "keep": true
+ },
+ "detvai": {
+  "from": "detvai",
+  "say": "dètvai",
+  "e_old": 0.7137500397877838,
+  "e_new": 3.772064480874019,
+  "keep": true
+ },
+ "fašánek": {
+  "from": "fašánek",
+  "say": "fašánèk",
+  "e_old": 0.804580746189318,
+  "e_new": 3.271714429082052,
+  "keep": true
+ },
+ "kajánek": {
+  "from": "kajánek",
+  "say": "kajánèk",
+  "e_old": 0.3181864770688363,
+  "e_new": 4.041647366266781,
+  "keep": true
+ },
+ "kluvánek": {
+  "from": "kluvánek",
+  "say": "kluvánèk",
+  "e_old": 1.0896999993733445,
+  "e_new": 3.949307745844936,
+  "keep": true
+ },
+ "kundek": {
+  "from": "kundek",
+  "say": "kundèk",
+  "e_old": 4.230233751103528,
+  "e_new": 2.892848022280482,
+  "keep": true
+ },
+ "michalides": {
+  "from": "michalydes",
+  "say": "michalydès",
+  "e_old": 3.7833679494202874,
+  "e_new": 4.37561659537599,
+  "keep": true
+ },
+ "senegalčanka": {
+  "from": "seňegalčanka",
+  "say": "senègalčanka",
+  "e_old": 0.4848758114726994,
+  "e_new": 3.4526082336187924,
+  "keep": true
+ },
+ "sládek": {
+  "from": "sládek",
+  "say": "sládèk",
+  "e_old": 0.12760034995473024,
+  "e_new": 3.493456958774237,
+  "keep": true
+ },
+ "anarchosyndikalizmus": {
+  "from": "anarchosynďikalizmus",
+  "say": "anarchosyndykalizmus",
+  "e_old": null,
+  "e_new": null,
+  "keep": false
+ },
+ "chasidizmus": {
+  "from": "chasidizmus",
+  "say": "chasidyzmus",
+  "e_old": null,
+  "e_new": null,
+  "keep": false
+ },
+ "demilitarizovať": {
+  "from": "demilytarizovať",
+  "say": "dèmilytarizovať",
+  "e_old": 4.54007534734094,
+  "e_new": 4.274474462172367,
+  "keep": true
+ },
+ "luteránstvo": {
+  "from": "luteránstvo",
+  "say": "lutèránstvo",
+  "e_old": 3.5194978161409685,
+  "e_new": 3.8330639655570744,
+  "keep": true
+ },
+ "magnetizácia": {
+  "from": "magnetizácia",
+  "say": "magnètizácia",
+  "e_old": -1.3412977855716157,
+  "e_new": 2.574417831696305,
+  "keep": true
+ },
+ "neofašizmus": {
+  "from": "neofašizmus",
+  "say": "nèofašizmus",
+  "e_old": 3.852385793106475,
+  "e_new": 5.336149414148254,
+  "keep": true
+ },
+ "neonacizmus": {
+  "from": "neonacizmus",
+  "say": "nèonacizmus",
+  "e_old": 4.726994373054584,
+  "e_new": 4.886716265672346,
+  "keep": true
+ },
+ "neurolingvistika": {
+  "from": "neurolyngvistyka",
+  "say": "nèurolyngvistyka",
+  "e_old": 2.614778968197297,
+  "e_new": 2.0723208466873695,
+  "keep": true
+ },
+ "tenés": {
+  "from": "tenés",
+  "say": "tènés",
+  "e_old": 3.351283003031195,
+  "e_new": 4.373289441225312,
+  "keep": true
+ },
+ "ľúteho": {
+  "from": "ľúteho",
+  "say": "ľútèho",
+  "e_old": 3.7177006905308785,
+  "e_new": 3.0598747112589404,
+  "keep": true
+ },
+ "šnek": {
+  "from": "šnek",
+  "say": "šnèk",
+  "e_old": 3.1925066946226526,
+  "e_new": 1.579468439383839,
+  "keep": true
+ },
+ "elektromagnetický": {
+  "from": "elektromagnetický",
+  "say": "elektromagnètický",
+  "e_old": 0.8100421390150823,
+  "e_new": 4.2975420691690385,
+  "keep": true
+ },
+ "magnetický": {
+  "from": "magnetický",
+  "say": "magnètický",
+  "e_old": 0.6201249935981761,
+  "e_new": 3.0552942733268376,
+  "keep": true
+ },
+ "sokrates": {
+  "from": "sokrates",
+  "say": "sokratès",
+  "e_old": 3.921314405654564,
+  "e_new": 5.54067592157001,
+  "keep": true
+ },
+ "aden": {
+  "from": "aden",
+  "say": "adèn",
+  "e_old": 3.5024060002847595,
+  "e_new": 3.005021413697906,
+  "keep": true
+ },
+ "decht": {
+  "from": "decht",
+  "say": "dècht",
+  "e_old": 3.9238294323812473,
+  "e_new": 2.9709438416334644,
+  "keep": true
+ },
+ "anekdota": {
+  "from": "aňekdota",
+  "say": "anèkdota",
+  "e_old": 3.3417906414709013,
+  "e_new": 3.8711031683693315,
+  "keep": true
+ },
+ "neoprén": {
+  "from": "neoprén",
+  "say": "nèoprén",
+  "e_old": 3.2378638614254127,
+  "e_new": 3.8189467831571076,
+  "keep": true
+ },
+ "mantinel": {
+  "from": "mantynel",
+  "say": "mantynèl",
+  "e_old": 2.341837287575164,
+  "e_new": 2.3009000848418317,
+  "keep": true
+ },
+ "neuróza": {
+  "from": "neuróza",
+  "say": "nèuróza",
+  "e_old": 3.378117049423606,
+  "e_new": 3.9004916053464216,
+  "keep": true
+ },
+ "adelka": {
+  "from": "adelka",
+  "say": "adèlka",
+  "e_old": 3.120918295388673,
+  "e_new": 4.21055081928685,
+  "keep": true
+ },
+ "devastácia": {
+  "from": "devastácia",
+  "say": "dèvastácia",
+  "e_old": 4.753805231383601,
+  "e_new": 4.676953773932947,
+  "keep": true
+ },
+ "dardanely": {
+  "from": "dardanely",
+  "say": "dardanèly",
+  "e_old": 2.8412998121307176,
+  "e_new": 4.402468917944505,
+  "keep": true
+ },
+ "dešpekt": {
+  "from": "dešpekt",
+  "say": "dèšpekt",
+  "e_old": 3.104405511966296,
+  "e_new": 3.5037134328361192,
+  "keep": true
+ },
+ "beránek": {
+  "from": "beránek",
+  "say": "beránèk",
+  "e_old": 0.167766318111922,
+  "e_new": 3.357668320922624,
+  "keep": true
+ },
+ "demikát": {
+  "from": "demikát",
+  "say": "dèmikát",
+  "e_old": 4.64607470926973,
+  "e_new": 4.2357565133235715,
+  "keep": true
+ },
+ "dezider": {
+  "from": "dezider",
+  "say": "dèzider",
+  "e_old": 4.406150600048429,
+  "e_new": 4.480441996648622,
+  "keep": true
+ },
+ "fekete": {
+  "from": "fekete",
+  "say": "feketè",
+  "e_old": 2.20324706022501,
+  "e_new": 1.8247922809676007,
+  "keep": true
+ },
+ "acetaldehyd": {
+  "from": "acetaldehyd",
+  "say": "acetaldèhyd",
+  "e_old": 0.9973898707441151,
+  "e_new": 2.609093149607773,
+  "keep": true
+ },
+ "anestéziológia": {
+  "from": "anestéziológia",
+  "say": "anèsteziológia",
+  "e_old": 0.16461011731667785,
+  "e_new": 4.244886736212433,
+  "keep": true
+ },
+ "deista": {
+  "from": "ďeista",
+  "say": "dèista",
+  "e_old": 2.3353927182025775,
+  "e_new": 2.319773895115236,
+  "keep": true
+ },
+ "endemit": {
+  "from": "endemit",
+  "say": "endèmit",
+  "e_old": 1.1483222412417318,
+  "e_new": 1.3845531896729586,
+  "keep": true
+ },
+ "neogotika": {
+  "from": "neogotyka",
+  "say": "nèogotyka",
+  "e_old": 2.7623824016944045,
+  "e_new": 4.547182367536462,
+  "keep": true
+ },
+ "neptúnium": {
+  "from": "neptúnyum",
+  "say": "nèptúnyum",
+  "e_old": 3.550903568792655,
+  "e_new": 3.224476829764529,
+  "keep": true
+ },
+ "rutherfordium": {
+  "from": "rutherfordium",
+  "say": "rutherfordyum",
+  "e_old": null,
+  "e_new": null,
+  "keep": false
+ }
+}

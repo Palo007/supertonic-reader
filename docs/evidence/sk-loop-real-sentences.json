@@ -1,0 +1,1066 @@
+{
+ "odísť": {
+  "say": "odýsť",
+  "sentences": 3,
+  "old": 0.3333333333333333,
+  "new": 1.0,
+  "keep": true
+ },
+ "žiaden": {
+  "say": "žiadèn",
+  "sentences": 3,
+  "old": 1.0,
+  "new": 1.0,
+  "keep": true
+ },
+ "martin": {
+  "say": "martyn",
+  "sentences": 2,
+  "old": 1.0,
+  "new": 1.0,
+  "keep": true
+ },
+ "nervózny": {
+  "say": "nèrvózny",
+  "sentences": 3,
+  "old": 0.0,
+  "new": 1.0,
+  "keep": true
+ },
+ "bordel": {
+  "say": "bordèl",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "rádiu": {
+  "say": "rádyu",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "diana": {
+  "say": "dyana",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "diamant": {
+  "say": "dyamant",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "terorista": {
+  "say": "terorista",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "jedenásť": {
+  "say": "jedènásť",
+  "sentences": 3,
+  "old": 0.0,
+  "new": 1.0,
+  "keep": true
+ },
+ "india": {
+  "say": "indya",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "baterka": {
+  "say": "baterka",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "piate": {
+  "say": "piatè",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "nervózni": {
+  "say": "nèrvózny",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "kontajner": {
+  "say": "kontajner",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "predísť": {
+  "say": "predýsť",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "meteorit": {
+  "say": "metèorit",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "diéta": {
+  "say": "dyéta",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "líder": {
+  "say": "líder",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "monika": {
+  "say": "monyka",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "pekní": {
+  "say": "pekný",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "krásne": {
+  "say": "krásnè",
+  "sentences": 3,
+  "old": 0.0,
+  "new": 1.0,
+  "keep": true
+ },
+ "diabol": {
+  "say": "ďiabol",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "vlastní": {
+  "say": "vlastný",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "tetovanie": {
+  "say": "tètovaňie",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "súrne": {
+  "say": "súrnè",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "rádia": {
+  "say": "rádya",
+  "sentences": 1,
+  "old": 0.0,
+  "new": 0.5,
+  "keep": true
+ },
+ "martina": {
+  "say": "martyna",
+  "sentences": 2,
+  "old": 0.0,
+  "new": 1.0,
+  "keep": true
+ },
+ "valentína": {
+  "say": "valentýna",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "kalifornia": {
+  "say": "kalifornya",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "márne": {
+  "say": "márnè",
+  "sentences": 3,
+  "old": 0.0,
+  "new": 1.0,
+  "keep": true
+ },
+ "terorizmus": {
+  "say": "tèrorizmus",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "teritórium": {
+  "say": "tèritórium",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "terorizmu": {
+  "say": "tèrorizmu",
+  "sentences": 1,
+  "old": 0.0,
+  "new": 1.0,
+  "keep": true
+ },
+ "maine": {
+  "say": "mainè",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "nero": {
+  "say": "nèro",
+  "sentences": 1,
+  "old": 0.0,
+  "new": 1.0,
+  "keep": true
+ },
+ "piatej": {
+  "say": "piatèj",
+  "sentences": 1,
+  "old": 0.5,
+  "new": 0.0,
+  "keep": false
+ },
+ "desiatej": {
+  "say": "desiatèj",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "svätej": {
+  "say": "svätèj",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "prekliatej": {
+  "say": "prekliatèj",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "zlatej": {
+  "say": "zlatèj",
+  "sentences": 1,
+  "old": 0.0,
+  "new": 0.0,
+  "keep": false
+ },
+ "bohatej": {
+  "say": "bohatèj",
+  "sentences": 1,
+  "old": 0.0,
+  "new": 0.0,
+  "keep": false
+ },
+ "skrytej": {
+  "say": "skrytèj",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "uzavretej": {
+  "say": "uzavretèj",
+  "sentences": 1,
+  "old": 0.0,
+  "new": 0.0,
+  "keep": false
+ },
+ "zamknutej": {
+  "say": "zamknutèj",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "jedenástej": {
+  "say": "jedènástej",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "frederik": {
+  "say": "fredèrik",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "dominika": {
+  "say": "dominyka",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "delfín": {
+  "say": "dèlfín",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "katedrála": {
+  "say": "katèdrála",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "vestibul": {
+  "say": "vestybul",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "radiátor": {
+  "say": "radyátor",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "magnetizmus": {
+  "say": "magnètizmus",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "akordeón": {
+  "say": "akordeón",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "gladiátor": {
+  "say": "gladyátor",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "botanika": {
+  "say": "botanyka",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "bordelár": {
+  "say": "bordèlár",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "diktát": {
+  "say": "dyktát",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "elektromagnetizmus": {
+  "say": "elektromagnètizmus",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "platina": {
+  "say": "platyna",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "adela": {
+  "say": "adèla",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "podísť": {
+  "say": "podýsť",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "radiátora": {
+  "say": "radyátora",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "neón": {
+  "say": "nèón",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "mililiter": {
+  "say": "mililiter",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "genealógia": {
+  "say": "genèalógia",
+  "sentences": 1,
+  "old": 0.0,
+  "new": 1.0,
+  "keep": true
+ },
+ "agnesa": {
+  "say": "agnèsa",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "diabetický": {
+  "say": "dyabetycký",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "editovanie": {
+  "say": "edytovaňie",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "nadísť": {
+  "say": "nadýsť",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "edita": {
+  "say": "edyta",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "fernet": {
+  "say": "fernèt",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "molybdén": {
+  "say": "molybdèn",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "presbyterián": {
+  "say": "presbyterián",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "dita": {
+  "say": "dyta",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "dominikánka": {
+  "say": "dominykánka",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "stel": {
+  "say": "stèl",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "leninizmus": {
+  "say": "leninyzmus",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "vokatív": {
+  "say": "vokatýv",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "andreides": {
+  "say": "andreidès",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "beneš": {
+  "say": "benèš",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "chládek": {
+  "say": "chládèk",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "detvai": {
+  "say": "dètvai",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "fašánek": {
+  "say": "fašánèk",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "kajánek": {
+  "say": "kajánèk",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "kluvánek": {
+  "say": "kluvánèk",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "kundek": {
+  "say": "kundèk",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "michalides": {
+  "say": "michalydès",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "senegalčanka": {
+  "say": "senègalčanka",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "sládek": {
+  "say": "sládèk",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "alpinizmus": {
+  "say": "alpinyzmus",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "demilitarizovať": {
+  "say": "dèmilytarizovať",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "diskár": {
+  "say": "dyskár",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "libretista": {
+  "say": "libretysta",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "luteránstvo": {
+  "say": "lutèránstvo",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "magnetizácia": {
+  "say": "magnètizácia",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "neofašizmus": {
+  "say": "nèofašizmus",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "neonacizmus": {
+  "say": "nèonacizmus",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "neurolingvistika": {
+  "say": "nèurolyngvistyka",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "pederastia": {
+  "say": "pederastya",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "tenés": {
+  "say": "tènés",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "ľúteho": {
+  "say": "ľútèho",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "šnek": {
+  "say": "šnèk",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "elektromagnetický": {
+  "say": "elektromagnètický",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "dezertér": {
+  "say": "dezerter",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "magnetický": {
+  "say": "magnètický",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "dynastia": {
+  "say": "dynastya",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "ironický": {
+  "say": "ironycký",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "sokrates": {
+  "say": "sokratès",
+  "sentences": 3,
+  "old": 1.0,
+  "new": 1.0,
+  "keep": true
+ },
+ "aden": {
+  "say": "adèn",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "jedenástimi": {
+  "say": "jedenásťymi",
+  "sentences": 1,
+  "old": 0.0,
+  "new": 0.5,
+  "keep": true
+ },
+ "klaudia": {
+  "say": "klaudya",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "etiópia": {
+  "say": "etyópia",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "decht": {
+  "say": "dècht",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "anekdota": {
+  "say": "anèkdota",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "derviš": {
+  "say": "derviš",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "neoprén": {
+  "say": "nèoprén",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "mantinel": {
+  "say": "mantynèl",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "neuróza": {
+  "say": "nèuróza",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "adelka": {
+  "say": "adèlka",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "devastácia": {
+  "say": "dèvastácia",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "gvardián": {
+  "say": "gvardyán",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "franek": {
+  "say": "franek",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "gradient": {
+  "say": "gradyent",
+  "sentences": 1,
+  "old": 0.0,
+  "new": 1.0,
+  "keep": true
+ },
+ "dielektrický": {
+  "say": "dyelektrický",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "dardanely": {
+  "say": "dardanèly",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "justína": {
+  "say": "justýna",
+  "sentences": 1,
+  "old": 1.0,
+  "new": 1.0,
+  "keep": true
+ },
+ "aragonit": {
+  "say": "aragonyt",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "darvinizmus": {
+  "say": "darvinyzmus",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "dešpekt": {
+  "say": "dèšpekt",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "indium": {
+  "say": "indyum",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "kontajnerový": {
+  "say": "kontajnerový",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "argentínčanka": {
+  "say": "argentýnčanka",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "beránek": {
+  "say": "beránèk",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "beňadik": {
+  "say": "beňadyk",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "demikát": {
+  "say": "dèmikát",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "dezider": {
+  "say": "dèzider",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "fekete": {
+  "say": "feketè",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "acetaldehyd": {
+  "say": "acetaldèhyd",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "anestéziológia": {
+  "say": "anèsteziológia",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "cadik": {
+  "say": "cadyk",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "deista": {
+  "say": "dèista",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "džinizmus": {
+  "say": "džinyzmus",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "endemit": {
+  "say": "endèmit",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "lokatív": {
+  "say": "lokatýv",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "medián": {
+  "say": "medyán",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "neogotika": {
+  "say": "nèogotyka",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "neptúnium": {
+  "say": "nèptúnyum",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "onomastika": {
+  "say": "onomastyka",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "sorabistika": {
+  "say": "sorabistyka",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "stalaktit": {
+  "say": "stalaktyt",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ },
+ "stípliar": {
+  "say": "stýpliar",
+  "sentences": 0,
+  "old": null,
+  "new": null,
+  "keep": true
+ }
+}

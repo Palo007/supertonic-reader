@@ -1,0 +1,77 @@
+{
+ "url": "https://www.zdnet.com/innovation/microsoft-new-copilot-unified-ai-app/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "New unified Copilot app is engineered for enterprise, not consumers",
+   "any": [
+    "engineered for Microsoft.s enterprise customers, not for consumers"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "App has three tabs: Home, Code, Autopilot",
+   "any": [
+    "three tabs: Home, Code, and Autopilot"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Office in Copilot creates real editable documents",
+   "any": [
+    "Office in Copilot"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Code runs sandboxed in cloud, unlike Claude Code running locally",
+   "any": [
+    "runs locally, inside isolated environments"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Autopilot agent as a digital teammate with own accounts and audit trail",
+   "any": [
+    "digital teammate"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Agent features require usage-based billing",
+   "any": [
+    "Anything involving agents, on the other hand, requires usage-based billing"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Usage-based billing off by default with spending limits",
+   "any": [
+    "Usage-based billing services are off by default"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Costs and payoff remain unknown",
+   "any": [
+    "how much will this all cost"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

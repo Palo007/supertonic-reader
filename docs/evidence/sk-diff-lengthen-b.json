@@ -1,0 +1,3351 @@
+{
+ "made": "2026-11-17 12:48",
+ "words": [
+  {
+   "word": "podíde",
+   "rows": [
+    {
+     "label": "live",
+     "spell": null,
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": null,
+     "gate_ok": null,
+     "gate_reasons": [
+      "live spelling (no candidate)"
+     ],
+     "i_ratio": 1.166666666666668,
+     "i_ratio_env": 0.9471276805036392,
+     "clean": 0.75
+    },
+    {
+     "label": "raw",
+     "spell": "podíde",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 1.166666666666668,
+     "i_ratio_env": 0.9471276805036392,
+     "clean": 0.75
+    },
+    {
+     "label": "capD",
+     "spell": "poDíde",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.667
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.667
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.166666666666668,
+     "i_ratio_env": 1.0408496732026136,
+     "clean": 0.3333333333333333
+    },
+    {
+     "label": "ý",
+     "spell": "podýde",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.056,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.056,
+        "probe": 1.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.183333333333335,
+     "i_ratio_env": 1.0405354449472077,
+     "clean": 0.6666666666666666
+    },
+    {
+     "label": "ýý",
+     "spell": "podýýde",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.167,
+        "probe": 0.833
+       },
+       "right_fraction": {
+        "phones": 0.167,
+        "probe": 0.833
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.6666666666666692,
+     "i_ratio_env": 1.4180594629156,
+     "clean": 0.3333333333333333
+    },
+    {
+     "label": "ýý-mixed(yý)",
+     "spell": "podyýde",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.056,
+        "probe": 0.944
+       },
+       "right_fraction": {
+        "phones": 0.056,
+        "probe": 0.944
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.6515151515151536,
+     "i_ratio_env": 1.3734917043740564,
+     "clean": 0.4166666666666667
+    },
+    {
+     "label": "yí",
+     "spell": "podyíde",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.056,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.056,
+        "probe": 1.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.5000000000000044,
+     "i_ratio_env": 1.30632525083612,
+     "clean": 0.25
+    },
+    {
+     "label": "hyphen",
+     "spell": "pod-íde",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.111,
+        "probe": 0.833
+       },
+       "right_fraction": {
+        "phones": 0.111,
+        "probe": 0.833
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.2261904761904783,
+     "i_ratio_env": 1.0003460207612447,
+     "clean": 0.6666666666666666
+    },
+    {
+     "label": "apostrophe",
+     "spell": "pod'íde",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.444
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.444
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.250000000000002,
+     "i_ratio_env": 1.038068181818181,
+     "clean": 0.3333333333333333
+    },
+    {
+     "label": "dd",
+     "spell": "poddíde",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.154761904761907,
+     "i_ratio_env": 1.0888797905525838,
+     "clean": 0.5
+    },
+    {
+     "label": "ì",
+     "spell": "podìde",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.111
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.111
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 1.0000000000000004,
+     "i_ratio_env": 0.9119813166494658,
+     "clean": 0.6666666666666666
+    },
+    {
+     "label": "î",
+     "spell": "podîde",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 1.038461538461539,
+     "i_ratio_env": 0.9968137254901961,
+     "clean": 0.6666666666666666
+    },
+    {
+     "label": "ī",
+     "spell": "podīde",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 1.166666666666669,
+     "i_ratio_env": 1.0047268907563014,
+     "clean": 0.5
+    },
+    {
+     "label": "ǐ",
+     "spell": "podǐde",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 1.03846153846154,
+     "i_ratio_env": 0.7919521654815773,
+     "clean": 1.0
+    },
+    {
+     "label": "h(control)",
+     "spell": "podhíde",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.444,
+        "probe": 0.333
+       },
+       "right_fraction": {
+        "phones": 0.444,
+        "probe": 0.333
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "fail",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT",
+      "(d) guard fail"
+     ],
+     "i_ratio": 1.6025641025641049,
+     "i_ratio_env": 1.2910539215686276,
+     "clean": 0.08333333333333333
+    }
+   ]
+  },
+  {
+   "word": "odísť",
+   "rows": [
+    {
+     "label": "live",
+     "spell": null,
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.556,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.556,
+        "probe": 1.0
+       }
+      }
+     ],
+     "guard": null,
+     "gate_ok": null,
+     "gate_reasons": [
+      "live spelling (no candidate)"
+     ],
+     "i_ratio": 1.0654761904761874,
+     "i_ratio_env": 1.0712225320691582,
+     "clean": 0.25
+    },
+    {
+     "label": "raw",
+     "spell": "odísť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.056,
+        "probe": 0.278
+       },
+       "right_fraction": {
+        "phones": 0.056,
+        "probe": 0.278
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, unstable)",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.0654761904761874,
+     "i_ratio_env": 1.0712225320691582,
+     "clean": 0.25
+    },
+    {
+     "label": "capD",
+     "spell": "oDísť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.667,
+        "probe": 0.944
+       },
+       "right_fraction": {
+        "phones": 0.667,
+        "probe": 0.944
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, unstable)",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.0858134920634903,
+     "i_ratio_env": 1.2013388109845167,
+     "clean": 0.6666666666666666
+    },
+    {
+     "label": "ý",
+     "spell": "odýsť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.556,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.556,
+        "probe": 1.0
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, unstable)",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.177480158730159,
+     "i_ratio_env": 0.9983973957681236,
+     "clean": 0.5
+    },
+    {
+     "label": "ýý",
+     "spell": "odýýsť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.889,
+        "probe": 0.667
+       },
+       "right_fraction": {
+        "phones": 0.889,
+        "probe": 0.667
+       }
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, unstable)",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.483134920634919,
+     "i_ratio_env": 1.5044565439672801,
+     "clean": 0.5833333333333334
+    },
+    {
+     "label": "ýý-mixed(yý)",
+     "spell": "odyýsť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.667,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.667,
+        "probe": 1.0
+       }
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, unstable)",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.418650793650792,
+     "i_ratio_env": 1.635949944227551,
+     "clean": 0.5833333333333334
+    },
+    {
+     "label": "yí",
+     "spell": "odyísť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.667,
+        "probe": 0.667
+       },
+       "right_fraction": {
+        "phones": 0.667,
+        "probe": 0.667
+       }
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, unstable)",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.5605158730158706,
+     "i_ratio_env": 1.7828902948193592,
+     "clean": 0.5833333333333334
+    },
+    {
+     "label": "hyphen",
+     "spell": "od-ísť",
+     "word_verdict": "RIGHT",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "RIGHT",
+       "hard_fraction": {
+        "phones": 0.889,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.889,
+        "probe": 1.0
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, unstable)"
+     ],
+     "i_ratio": 1.2767857142857129,
+     "i_ratio_env": 1.3009382894261996,
+     "clean": 0.5
+    },
+    {
+     "label": "apostrophe",
+     "spell": "od'ísť",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.056
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.056
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, unstable)",
+      "(b) site SOFT:dí was CANNOT_TELL, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 1.0654761904761887,
+     "i_ratio_env": 1.1799149470161738,
+     "clean": 0.3333333333333333
+    },
+    {
+     "label": "dd",
+     "spell": "oddísť",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, unstable)",
+      "(b) site SOFT:dí was CANNOT_TELL, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.0912698412698412,
+     "i_ratio_env": 1.1006035543051575,
+     "clean": 0.16666666666666666
+    },
+    {
+     "label": "ì",
+     "spell": "odìsť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.167,
+        "probe": 0.5
+       },
+       "right_fraction": {
+        "phones": 0.167,
+        "probe": 0.5
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, unstable)",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT"
+     ],
+     "i_ratio": 0.9221230158730146,
+     "i_ratio_env": 0.9722584355828201,
+     "clean": 0.5
+    },
+    {
+     "label": "î",
+     "spell": "odîsť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.333,
+        "probe": 0.611
+       },
+       "right_fraction": {
+        "phones": 0.333,
+        "probe": 0.611
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, unstable)",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT"
+     ],
+     "i_ratio": 0.8511904761904742,
+     "i_ratio_env": 0.9642857142857136,
+     "clean": 0.3333333333333333
+    },
+    {
+     "label": "ī",
+     "spell": "odīsť",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, unstable)",
+      "(b) site SOFT:dí was CANNOT_TELL, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 1.1865079365079356,
+     "i_ratio_env": 1.2984164371269968,
+     "clean": 0.5
+    },
+    {
+     "label": "ǐ",
+     "spell": "odǐsť",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, unstable)",
+      "(b) site SOFT:dí was CANNOT_TELL, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 0.8839285714285702,
+     "i_ratio_env": 0.9189028629856856,
+     "clean": 0.3333333333333333
+    },
+    {
+     "label": "h(control)",
+     "spell": "odhísť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.944,
+        "probe": 0.056
+       },
+       "right_fraction": {
+        "phones": 0.944,
+        "probe": 0.056
+       }
+      }
+     ],
+     "guard": "fail",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, unstable)",
+      "(c) candidate word verdict CANNOT_TELL (listeners-disagree), fix_requires RIGHT",
+      "(d) guard fail"
+     ],
+     "i_ratio": 1.3640873015872992,
+     "i_ratio_env": 1.5584969325153375,
+     "clean": 0.0
+    }
+   ]
+  },
+  {
+   "word": "predísť",
+   "rows": [
+    {
+     "label": "live",
+     "spell": null,
+     "word_verdict": "RIGHT",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "RIGHT",
+       "hard_fraction": {
+        "phones": 0.833,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.833,
+        "probe": 1.0
+       }
+      }
+     ],
+     "guard": null,
+     "gate_ok": null,
+     "gate_reasons": [
+      "live spelling (no candidate)"
+     ],
+     "i_ratio": 1.097142857142857,
+     "i_ratio_env": 1.1676188860975958,
+     "clean": 0.6666666666666666
+    },
+    {
+     "label": "raw",
+     "spell": "predísť",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.056
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.056
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 1.097142857142857,
+     "i_ratio_env": 1.1676188860975958,
+     "clean": 0.6666666666666666
+    },
+    {
+     "label": "capD",
+     "spell": "preDísť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.611,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.611,
+        "probe": 1.0
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.165714285714286,
+     "i_ratio_env": 1.3314745264293604,
+     "clean": 0.6666666666666666
+    },
+    {
+     "label": "ý",
+     "spell": "predýsť",
+     "word_verdict": "RIGHT",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "RIGHT",
+       "hard_fraction": {
+        "phones": 0.833,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.833,
+        "probe": 1.0
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)"
+     ],
+     "i_ratio": 1.0400000000000007,
+     "i_ratio_env": 1.1107104219257116,
+     "clean": 0.6666666666666666
+    },
+    {
+     "label": "ýý",
+     "spell": "predýýsť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.611,
+        "probe": 0.833
+       },
+       "right_fraction": {
+        "phones": 0.611,
+        "probe": 0.833
+       }
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.5183673469387768,
+     "i_ratio_env": 1.7185709770455513,
+     "clean": 0.75
+    },
+    {
+     "label": "ýý-mixed(yý)",
+     "spell": "predyýsť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.556,
+        "probe": 0.944
+       },
+       "right_fraction": {
+        "phones": 0.556,
+        "probe": 0.944
+       }
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.3542857142857143,
+     "i_ratio_env": 1.4872439695713757,
+     "clean": 0.8333333333333334
+    },
+    {
+     "label": "yí",
+     "spell": "predyísť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.611,
+        "probe": 0.889
+       },
+       "right_fraction": {
+        "phones": 0.611,
+        "probe": 0.889
+       }
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.5812244897959198,
+     "i_ratio_env": 1.7210150176251846,
+     "clean": 0.9166666666666666
+    },
+    {
+     "label": "hyphen",
+     "spell": "pred-ísť",
+     "word_verdict": "RIGHT",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "RIGHT",
+       "hard_fraction": {
+        "phones": 1.0,
+        "probe": 0.889
+       },
+       "right_fraction": {
+        "phones": 1.0,
+        "probe": 0.889
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)"
+     ],
+     "i_ratio": 1.3053061224489786,
+     "i_ratio_env": 1.178650223741363,
+     "clean": 0.4166666666666667
+    },
+    {
+     "label": "apostrophe",
+     "spell": "pred'ísť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.167,
+        "probe": 0.389
+       },
+       "right_fraction": {
+        "phones": 0.167,
+        "probe": 0.389
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.2416326530612247,
+     "i_ratio_env": 1.3778267386541936,
+     "clean": 0.3333333333333333
+    },
+    {
+     "label": "dd",
+     "spell": "preddísť",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.056
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.056
+       }
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.0579591836734692,
+     "i_ratio_env": 1.1523944403472917,
+     "clean": 0.6666666666666666
+    },
+    {
+     "label": "ì",
+     "spell": "predìsť",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.056,
+        "probe": 0.056
+       },
+       "right_fraction": {
+        "phones": 0.056,
+        "probe": 0.056
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 0.8914285714285733,
+     "i_ratio_env": 0.9370526096094063,
+     "clean": 0.3333333333333333
+    },
+    {
+     "label": "î",
+     "spell": "predîsť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.389,
+        "probe": 0.944
+       },
+       "right_fraction": {
+        "phones": 0.389,
+        "probe": 0.944
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.0399999999999998,
+     "i_ratio_env": 1.1347121444488906,
+     "clean": 0.5
+    },
+    {
+     "label": "ī",
+     "spell": "predīsť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.667,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.667,
+        "probe": 1.0
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.16734693877551,
+     "i_ratio_env": 1.2243227582210627,
+     "clean": 0.5833333333333334
+    },
+    {
+     "label": "ǐ",
+     "spell": "predǐsť",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 0.9657142857142854,
+     "i_ratio_env": 0.9271318456932334,
+     "clean": 0.6666666666666666
+    },
+    {
+     "label": "h(control)",
+     "spell": "predhísť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.944,
+        "probe": 0.278
+       },
+       "right_fraction": {
+        "phones": 0.944,
+        "probe": 0.278
+       }
+      }
+     ],
+     "guard": "fail",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT",
+      "(d) guard fail"
+     ],
+     "i_ratio": 1.253877551020408,
+     "i_ratio_env": 1.4354007574346546,
+     "clean": 0.25
+    }
+   ]
+  },
+  {
+   "word": "nadísť",
+   "rows": [
+    {
+     "label": "live",
+     "spell": null,
+     "word_verdict": "RIGHT",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "RIGHT",
+       "hard_fraction": {
+        "phones": 0.833,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.833,
+        "probe": 1.0
+       }
+      }
+     ],
+     "guard": null,
+     "gate_ok": null,
+     "gate_reasons": [
+      "live spelling (no candidate)"
+     ],
+     "i_ratio": 1.1428571428571446,
+     "i_ratio_env": 1.1211886562836186,
+     "clean": 0.75
+    },
+    {
+     "label": "raw",
+     "spell": "nadísť",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.056
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.056
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 1.1428571428571446,
+     "i_ratio_env": 1.1211886562836186,
+     "clean": 0.75
+    },
+    {
+     "label": "capD",
+     "spell": "naDísť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.167,
+        "probe": 0.389
+       },
+       "right_fraction": {
+        "phones": 0.167,
+        "probe": 0.389
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.1885714285714317,
+     "i_ratio_env": 1.2817548540091885,
+     "clean": 0.6666666666666666
+    },
+    {
+     "label": "ý",
+     "spell": "nadýsť",
+     "word_verdict": "RIGHT",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "RIGHT",
+       "hard_fraction": {
+        "phones": 0.833,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.833,
+        "probe": 1.0
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)"
+     ],
+     "i_ratio": 1.0400000000000018,
+     "i_ratio_env": 1.1208937406294956,
+     "clean": 0.5833333333333334
+    },
+    {
+     "label": "ýý",
+     "spell": "nadýýsť",
+     "word_verdict": "RIGHT",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "RIGHT",
+       "hard_fraction": {
+        "phones": 0.889,
+        "probe": 0.778
+       },
+       "right_fraction": {
+        "phones": 0.889,
+        "probe": 0.778
+       }
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.4008163265306137,
+     "i_ratio_env": 1.6717669726850253,
+     "clean": 0.8333333333333334
+    },
+    {
+     "label": "ýý-mixed(yý)",
+     "spell": "nadyýsť",
+     "word_verdict": "RIGHT",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "RIGHT",
+       "hard_fraction": {
+        "phones": 0.889,
+        "probe": 0.889
+       },
+       "right_fraction": {
+        "phones": 0.889,
+        "probe": 0.889
+       }
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.3542857142857176,
+     "i_ratio_env": 1.5352898448333145,
+     "clean": 0.8333333333333334
+    },
+    {
+     "label": "yí",
+     "spell": "nadyísť",
+     "word_verdict": "RIGHT",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "RIGHT",
+       "hard_fraction": {
+        "phones": 0.778,
+        "probe": 0.778
+       },
+       "right_fraction": {
+        "phones": 0.778,
+        "probe": 0.778
+       }
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.4857142857142873,
+     "i_ratio_env": 1.6546685609141547,
+     "clean": 0.75
+    },
+    {
+     "label": "hyphen",
+     "spell": "nad-ísť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.667,
+        "probe": 0.889
+       },
+       "right_fraction": {
+        "phones": 0.667,
+        "probe": 0.889
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.1036734693877572,
+     "i_ratio_env": 1.1646643243039019,
+     "clean": 0.5833333333333334
+    },
+    {
+     "label": "apostrophe",
+     "spell": "nad'ísť",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.056
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.056
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 1.0872727272727303,
+     "i_ratio_env": 1.2850470973703043,
+     "clean": 0.5833333333333334
+    },
+    {
+     "label": "dd",
+     "spell": "naddísť",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.056
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.056
+       }
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.1461224489795938,
+     "i_ratio_env": 1.2320288423654608,
+     "clean": 0.6666666666666666
+    },
+    {
+     "label": "ì",
+     "spell": "nadìsť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.5,
+        "probe": 0.833
+       },
+       "right_fraction": {
+        "phones": 0.5,
+        "probe": 0.833
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.0400000000000036,
+     "i_ratio_env": 1.0011157642247632,
+     "clean": 0.5833333333333334
+    },
+    {
+     "label": "î",
+     "spell": "nadîsť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.167,
+        "probe": 0.333
+       },
+       "right_fraction": {
+        "phones": 0.167,
+        "probe": 0.333
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT"
+     ],
+     "i_ratio": 0.891428571428574,
+     "i_ratio_env": 0.9773177093573455,
+     "clean": 0.6666666666666666
+    },
+    {
+     "label": "ī",
+     "spell": "nadīsť",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.056
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.056
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 1.2114285714285726,
+     "i_ratio_env": 1.4935400868513995,
+     "clean": 0.5
+    },
+    {
+     "label": "ǐ",
+     "spell": "nadǐsť",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 0.9257142857142875,
+     "i_ratio_env": 0.9627907187775065,
+     "clean": 0.5833333333333334
+    },
+    {
+     "label": "h(control)",
+     "spell": "nadhísť",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.5,
+        "probe": 0.333
+       },
+       "right_fraction": {
+        "phones": 0.5,
+        "probe": 0.333
+       }
+      }
+     ],
+     "guard": "fail",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (RIGHT)",
+      "(b) site SOFT:dí was RIGHT, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (unstable), fix_requires RIGHT",
+      "(d) guard fail"
+     ],
+     "i_ratio": 1.3053061224489821,
+     "i_ratio_env": 1.4285714285714275,
+     "clean": 0.5833333333333334
+    }
+   ]
+  },
+  {
+   "word": "podídem",
+   "rows": [
+    {
+     "label": "live",
+     "spell": null,
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": null,
+     "gate_ok": null,
+     "gate_reasons": [
+      "live spelling (no candidate)"
+     ],
+     "i_ratio": 1.0476190476190501,
+     "i_ratio_env": 1.0033453766894151,
+     "clean": 0.9166666666666666
+    },
+    {
+     "label": "raw",
+     "spell": "podídem",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 1.0476190476190501,
+     "i_ratio_env": 1.0033453766894151,
+     "clean": 0.9166666666666666
+    },
+    {
+     "label": "capD",
+     "spell": "poDídem",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.611
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.611
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.1282051282051317,
+     "i_ratio_env": 1.084898061003151,
+     "clean": 0.75
+    },
+    {
+     "label": "ý",
+     "spell": "podýdem",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.167,
+        "probe": 0.944
+       },
+       "right_fraction": {
+        "phones": 0.167,
+        "probe": 0.944
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.1627420198848788,
+     "i_ratio_env": 0.8422261045112198,
+     "clean": 0.75
+    },
+    {
+     "label": "ýý",
+     "spell": "podýýdem",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.278,
+        "probe": 0.944
+       },
+       "right_fraction": {
+        "phones": 0.278,
+        "probe": 0.944
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.6088435374149703,
+     "i_ratio_env": 1.4026522692533674,
+     "clean": 0.5833333333333334
+    },
+    {
+     "label": "ýý-mixed(yý)",
+     "spell": "podyýdem",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 1.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.446712018140592,
+     "i_ratio_env": 1.1934810178942388,
+     "clean": 0.75
+    },
+    {
+     "label": "yí",
+     "spell": "podyídem",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.056,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.056,
+        "probe": 1.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.5109890109890123,
+     "i_ratio_env": 1.2892969332727622,
+     "clean": 0.5833333333333334
+    },
+    {
+     "label": "hyphen",
+     "spell": "pod-ídem",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.333,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.333,
+        "probe": 1.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.2396825396825424,
+     "i_ratio_env": 0.9597471335766228,
+     "clean": 0.6666666666666666
+    },
+    {
+     "label": "apostrophe",
+     "spell": "pod'ídem",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 1.2097505668934256,
+     "i_ratio_env": 1.077663844480257,
+     "clean": 0.75
+    },
+    {
+     "label": "dd",
+     "spell": "poddídem",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.1224489795918386,
+     "i_ratio_env": 0.9174099862855807,
+     "clean": 0.8333333333333334
+    },
+    {
+     "label": "ì",
+     "spell": "podìdem",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 0.9251700680272118,
+     "i_ratio_env": 0.9034906393396963,
+     "clean": 0.9166666666666666
+    },
+    {
+     "label": "î",
+     "spell": "podîdem",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 1.047619047619048,
+     "i_ratio_env": 0.9123396209350091,
+     "clean": 0.75
+    },
+    {
+     "label": "ī",
+     "spell": "podīdem",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 1.134920634920637,
+     "i_ratio_env": 1.041543631146201,
+     "clean": 0.5833333333333334
+    },
+    {
+     "label": "ǐ",
+     "spell": "podǐdem",
+     "word_verdict": "WRONG",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "WRONG",
+       "hard_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       },
+       "right_fraction": {
+        "phones": 0.0,
+        "probe": 0.0
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate WRONG",
+      "(c) candidate site SOFT:dí is WRONG",
+      "(c) candidate word verdict WRONG, fix_requires RIGHT"
+     ],
+     "i_ratio": 0.9727891156462595,
+     "i_ratio_env": 0.8971392048897214,
+     "clean": 1.0
+    },
+    {
+     "label": "h(control)",
+     "spell": "podhídem",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.667,
+        "probe": 0.167
+       },
+       "right_fraction": {
+        "phones": 0.667,
+        "probe": 0.167
+       }
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "fail",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(b) site SOFT:dí was WRONG, candidate CANNOT_TELL",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT",
+      "(d) guard fail"
+     ],
+     "i_ratio": 1.3968253968253985,
+     "i_ratio_env": 1.1242870101689955,
+     "clean": 0.08333333333333333
+    }
+   ]
+  },
+  {
+   "word": "odídeš",
+   "rows": [
+    {
+     "label": "live",
+     "spell": null,
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": null,
+     "gate_ok": null,
+     "gate_reasons": [
+      "live spelling (no candidate)"
+     ],
+     "i_ratio": 1.1142857142857143,
+     "i_ratio_env": 0.9600134565204935,
+     "clean": 0.3333333333333333
+    },
+    {
+     "label": "raw",
+     "spell": "odídeš",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, no-truth)",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.1142857142857143,
+     "i_ratio_env": 0.9600134565204935,
+     "clean": 0.3333333333333333
+    },
+    {
+     "label": "capD",
+     "spell": "oDídeš",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, no-truth)",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.1199999999999997,
+     "i_ratio_env": 1.0009938942762926,
+     "clean": 0.4166666666666667
+    },
+    {
+     "label": "ý",
+     "spell": "odýdeš",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, no-truth)",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.1200000000000014,
+     "i_ratio_env": 1.0832039268183846,
+     "clean": 0.75
+    },
+    {
+     "label": "ýý",
+     "spell": "odýýdeš",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, no-truth)",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.4400000000000013,
+     "i_ratio_env": 1.403384184390563,
+     "clean": 0.6666666666666666
+    },
+    {
+     "label": "ýý-mixed(yý)",
+     "spell": "odyýdeš",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, no-truth)",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.5127272727272731,
+     "i_ratio_env": 1.3375952790754857,
+     "clean": 0.4166666666666667
+    },
+    {
+     "label": "yí",
+     "spell": "odyídeš",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, no-truth)",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.4133333333333342,
+     "i_ratio_env": 1.3160884187155133,
+     "clean": 0.4166666666666667
+    },
+    {
+     "label": "hyphen",
+     "spell": "od-ídeš",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, no-truth)",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.2799999999999996,
+     "i_ratio_env": 1.2399226535772718,
+     "clean": 0.5833333333333334
+    },
+    {
+     "label": "apostrophe",
+     "spell": "od'ídeš",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, no-truth)",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.2133333333333354,
+     "i_ratio_env": 1.078287988712294,
+     "clean": 0.16666666666666666
+    },
+    {
+     "label": "dd",
+     "spell": "oddídeš",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "cannot-judge",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, no-truth)",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT",
+      "(d) guard cannot-judge"
+     ],
+     "i_ratio": 1.2133333333333323,
+     "i_ratio_env": 1.0399643016510491,
+     "clean": 0.0
+    },
+    {
+     "label": "ì",
+     "spell": "odìdeš",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, no-truth)",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.0000000000000002,
+     "i_ratio_env": 0.956231764665499,
+     "clean": 0.4166666666666667
+    },
+    {
+     "label": "î",
+     "spell": "odîdeš",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, no-truth)",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.1345454545454579,
+     "i_ratio_env": 1.0397858099062915,
+     "clean": 0.3333333333333333
+    },
+    {
+     "label": "ī",
+     "spell": "odīdeš",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, no-truth)",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ],
+     "i_ratio": 1.2466666666666677,
+     "i_ratio_env": 1.117520842133579,
+     "clean": 0.0
+    },
+    {
+     "label": "ǐ",
+     "spell": "odǐdeš",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, no-truth)",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ],
+     "i_ratio": 0.8914285714285717,
+     "i_ratio_env": 0.9278120886908986,
+     "clean": 0.5
+    },
+    {
+     "label": "h(control)",
+     "spell": "odhídeš",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "dí",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "de",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      }
+     ],
+     "guard": "fail",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, no-truth)",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT",
+      "(d) guard fail"
+     ],
+     "i_ratio": 1.4763636363636383,
+     "i_ratio_env": 1.2116542048954628,
+     "clean": 0.0
+    }
+   ]
+  },
+  {
+   "word": "panikou",
+   "rows": [
+    {
+     "label": "live",
+     "spell": null,
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "ni",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": null,
+        "probe": null
+       },
+       "right_fraction": {
+        "phones": null,
+        "probe": null
+       }
+      }
+     ],
+     "guard": null,
+     "gate_ok": null,
+     "gate_reasons": [
+      "live spelling (no candidate)"
+     ]
+    },
+    {
+     "label": "raw",
+     "spell": "panikou",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "ni",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": null,
+        "probe": null
+       },
+       "right_fraction": {
+        "phones": null,
+        "probe": null
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, listeners-disagree)",
+      "(c) candidate word verdict CANNOT_TELL (listeners-disagree), fix_requires RIGHT"
+     ]
+    },
+    {
+     "label": "paNikou",
+     "spell": "paNikou",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "ni",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": null,
+        "probe": null
+       },
+       "right_fraction": {
+        "phones": null,
+        "probe": null
+       }
+      }
+     ],
+     "guard": "fail",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, listeners-disagree)",
+      "(c) candidate word verdict CANNOT_TELL (listeners-disagree), fix_requires RIGHT",
+      "(d) guard fail"
+     ]
+    },
+    {
+     "label": "panykou",
+     "spell": "panykou",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "ni",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": null,
+        "probe": null
+       },
+       "right_fraction": {
+        "phones": null,
+        "probe": null
+       }
+      }
+     ],
+     "guard": "fail",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, listeners-disagree)",
+      "(c) candidate word verdict CANNOT_TELL (listeners-disagree), fix_requires RIGHT",
+      "(d) guard fail"
+     ]
+    },
+    {
+     "label": "panìkou",
+     "spell": "panìkou",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "ni",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": null,
+        "probe": null
+       },
+       "right_fraction": {
+        "phones": null,
+        "probe": null
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, listeners-disagree)",
+      "(c) candidate word verdict CANNOT_TELL (listeners-disagree), fix_requires RIGHT"
+     ]
+    },
+    {
+     "label": "paňikou",
+     "spell": "paňikou",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "ni",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": null,
+        "probe": null
+       },
+       "right_fraction": {
+        "phones": null,
+        "probe": null
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, listeners-disagree)",
+      "(c) candidate word verdict CANNOT_TELL (listeners-disagree), fix_requires RIGHT"
+     ]
+    }
+   ]
+  },
+  {
+   "word": "techniky",
+   "rows": [
+    {
+     "label": "live",
+     "spell": null,
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "te",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "ni",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.167,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.167,
+        "probe": 1.0
+       }
+      }
+     ],
+     "guard": null,
+     "gate_ok": null,
+     "gate_reasons": [
+      "live spelling (no candidate)"
+     ]
+    },
+    {
+     "label": "raw",
+     "spell": "techniky",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "te",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "ni",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {
+        "phones": 0.167,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.167,
+        "probe": 1.0
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, no-truth)",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ]
+    },
+    {
+     "label": "technyky",
+     "spell": "technyky",
+     "word_verdict": "CANNOT_TELL",
+     "sites": [
+      {
+       "letters": "te",
+       "occ": 0,
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "hard_fraction": {},
+       "right_fraction": {}
+      },
+      {
+       "letters": "ni",
+       "occ": 0,
+       "expected": "hard",
+       "verdict": "RIGHT",
+       "hard_fraction": {
+        "phones": 0.889,
+        "probe": 1.0
+       },
+       "right_fraction": {
+        "phones": 0.889,
+        "probe": 1.0
+       }
+      }
+     ],
+     "guard": "pass",
+     "gate_ok": false,
+     "gate_reasons": [
+      "(a) live spelling not measured WRONG (CANNOT_TELL, no-truth)",
+      "(c) candidate word verdict CANNOT_TELL (no-truth), fix_requires RIGHT"
+     ]
+    }
+   ]
+  }
+ ]
+}

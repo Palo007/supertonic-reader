@@ -1,0 +1,84 @@
+{
+ "url": "https://arstechnica.com/security/2026/09/cloudflare-plans-to-issue-quantum-safe-tls-certificates/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Cloudflare plans to issue quantum-safe TLS certificates",
+   "any": [
+    "quantum.(proof|safe|resistant)",
+    "post.quantum"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Uses Merkle Tree Certificates in hybrid form with classic certificates, free to all users",
+   "any": [
+    "merkle tree certificates",
+    "free to"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Cloudflare will acquire a trusted certificate root from GlobalSign",
+   "any": [
+    "globalsign"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Issuance expected to start in the first quarter of 2027; not issuing yet",
+   "any": [
+    "first quarter of 2027|q1 2027",
+    "not issuing certificates yet|committing to the work"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Naive quantum-proof X.509 certificates would add about 40 times the handshake data",
+   "any": [
+    "40 times",
+    "x\\.509"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Google's Merkle Tree approach (announced in February) cuts handshake data to about 40 kilobytes",
+   "any": [
+    "40 kilobytes",
+    "merkle trees"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Transparency logs came from the 2011 DigiNotar hack that minted 500 fake certificates",
+   "any": [
+    "diginotar",
+    "500 counterfeit"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Coupling issuance and logging makes transparency a requirement rather than an add-on",
+   "any": [
+    "coupling issuance and logging",
+    "requirement for operation|rather than an add-on"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

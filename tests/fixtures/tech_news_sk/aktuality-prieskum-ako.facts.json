@@ -1,0 +1,81 @@
+{
+ "url": "https://www.aktuality.sk/clanok/68dCaVz/novy-prieskum-ako-ps-kleslo-pod-20-percent-pohorsili-si-aj-dalsi/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "PS vedie s 18,9 %",
+   "any": [
+    "18,9"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Smer-SD 17,1 %",
+   "any": [
+    "17,1"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f3",
+   "desc": "Prieskum AKO pre JOJ 24 na 2 000 respondentoch",
+   "any": [
+    "JOJ 24",
+    "2\\s?000 respondent"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Náskok PS sa zmenšil na 1,8 bodu",
+   "any": [
+    "1,8"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "SNS 4,8 % a Demokrati 4,4 % pod hranicou",
+   "any": [
+    "4,8",
+    "4,4"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Republika 9,7 %, Hlas 8,6 %",
+   "any": [
+    "9,7",
+    "8,6"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Koalícia by mala 68 mandátov, na väčšinu treba 76",
+   "any": [
+    "68 poslaneck",
+    "76 mandátov"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Kľúčový hráč Hnutie Slovensko so 16 mandátmi",
+   "any": [
+    "kľúčov\\w* hráč"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

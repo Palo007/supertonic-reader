@@ -1,0 +1,1484 @@
+[
+ {
+  "word": "tunika",
+  "phones": [
+   "t",
+   "u",
+   "n",
+   "i",
+   "k",
+   "a"
+  ],
+  "e_phones": [
+   "t",
+   "u",
+   "ɲ",
+   "i",
+   "k",
+   "a"
+  ],
+  "aligned": true,
+  "loan_score": 0.8,
+  "loan": true,
+  "l": {
+   "entry": false,
+   "vote": false,
+   "reason": null,
+   "loan": null
+  },
+  "user_reported": true,
+  "sites": [
+   {
+    "index": 0,
+    "class": "SOFT",
+    "span": [
+     2,
+     4
+    ],
+    "letters": "ni",
+    "values": {
+     "C": "hard",
+     "R": "hard",
+     "U": "hard"
+    },
+    "agreed": "hard",
+    "families": [
+     "C",
+     "R",
+     "U"
+    ],
+    "status": "auto",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [
+     "loan",
+     "user-reported"
+    ],
+    "alt": [],
+    "e_value": "soft",
+    "dissent": [],
+    "abstained": {
+     "E": "soft",
+     "abstained": "loan"
+    }
+   }
+  ]
+ },
+ {
+  "word": "tunike",
+  "phones": [
+   "t",
+   "u",
+   "n",
+   "i",
+   "k",
+   "e"
+  ],
+  "e_phones": [
+   "t",
+   "u",
+   "ɲ",
+   "i",
+   "k",
+   "e"
+  ],
+  "aligned": true,
+  "loan_score": 0.8,
+  "loan": true,
+  "l": {
+   "entry": false,
+   "vote": false,
+   "reason": null,
+   "loan": null
+  },
+  "user_reported": true,
+  "sites": [
+   {
+    "index": 0,
+    "class": "SOFT",
+    "span": [
+     2,
+     4
+    ],
+    "letters": "ni",
+    "values": {
+     "C": "hard",
+     "R": "hard",
+     "U": "hard"
+    },
+    "agreed": "hard",
+    "families": [
+     "C",
+     "R",
+     "U"
+    ],
+    "status": "auto",
+    "derived": [
+     "C"
+    ],
+    "derived_kind": {
+     "C": "derived"
+    },
+    "reasons": [
+     "loan",
+     "user-reported"
+    ],
+    "alt": [],
+    "e_value": "soft",
+    "dissent": [],
+    "abstained": {
+     "E": "soft",
+     "abstained": "loan"
+    }
+   }
+  ]
+ },
+ {
+  "word": "vtedy",
+  "phones": [
+   "f",
+   "t",
+   "e",
+   "d",
+   "i"
+  ],
+  "e_phones": [
+   "f",
+   "t",
+   "e",
+   "d",
+   "i"
+  ],
+  "aligned": true,
+  "loan_score": 0.0,
+  "loan": false,
+  "l": {
+   "entry": true,
+   "vote": true,
+   "reason": null,
+   "loan": false
+  },
+  "user_reported": true,
+  "sites": [
+   {
+    "index": 0,
+    "class": "VOICE",
+    "span": [
+     0,
+     1
+    ],
+    "letters": "v",
+    "values": {
+     "E": "f",
+     "W": "f",
+     "L": "f"
+    },
+    "agreed": "f",
+    "families": [
+     "E",
+     "L",
+     "W"
+    ],
+    "status": "auto",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [],
+    "alt": [],
+    "e_value": "f",
+    "dissent": []
+   },
+   {
+    "index": 1,
+    "class": "SOFT",
+    "span": [
+     1,
+     3
+    ],
+    "letters": "te",
+    "values": {
+     "E": "hard",
+     "W": "hard",
+     "L": "hard"
+    },
+    "agreed": "hard",
+    "families": [
+     "E",
+     "L",
+     "W"
+    ],
+    "status": "auto",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [],
+    "alt": [],
+    "e_value": "hard",
+    "dissent": []
+   }
+  ]
+ },
+ {
+  "word": "beštie",
+  "phones": [
+   "b",
+   "e",
+   "ʃ",
+   "t",
+   "i",
+   "j",
+   "e"
+  ],
+  "e_phones": [
+   "b",
+   "e",
+   "ʃ",
+   "c",
+   "i",
+   "e"
+  ],
+  "aligned": true,
+  "loan_score": 0.0,
+  "loan": true,
+  "l": {
+   "entry": true,
+   "vote": true,
+   "reason": null,
+   "loan": true
+  },
+  "user_reported": true,
+  "sites": [
+   {
+    "index": 0,
+    "class": "SOFT",
+    "span": [
+     3,
+     6
+    ],
+    "letters": "tie",
+    "values": {
+     "R": "hard",
+     "L": "hard",
+     "U": "hard"
+    },
+    "agreed": "hard",
+    "families": [
+     "L",
+     "R",
+     "U"
+    ],
+    "status": "auto",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [
+     "loan",
+     "user-reported"
+    ],
+    "alt": [],
+    "e_value": "soft",
+    "dissent": [],
+    "abstained": {
+     "E": "soft",
+     "abstained": "loan"
+    }
+   },
+   {
+    "index": 1,
+    "class": "HIATUS",
+    "span": [
+     4,
+     6
+    ],
+    "letters": "ie",
+    "values": {
+     "E": "plain",
+     "L": "glide",
+     "R": "glide"
+    },
+    "agreed": "glide",
+    "families": [
+     "E",
+     "L",
+     "R"
+    ],
+    "status": "auto",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [
+     "hiatus-glide"
+    ],
+    "alt": [],
+    "e_value": "plain",
+    "dissent": [
+     "E"
+    ]
+   }
+  ]
+ },
+ {
+  "word": "teurg",
+  "phones": [
+   "t",
+   "e",
+   "u",
+   "r",
+   "k"
+  ],
+  "e_phones": [
+   "c",
+   "e",
+   "u",
+   "r",
+   "k"
+  ],
+  "aligned": true,
+  "loan_score": 0.8,
+  "loan": true,
+  "l": {
+   "entry": true,
+   "vote": true,
+   "reason": null,
+   "loan": true
+  },
+  "user_reported": true,
+  "sites": [
+   {
+    "index": 0,
+    "class": "SOFT",
+    "span": [
+     0,
+     3
+    ],
+    "letters": "teu",
+    "values": {
+     "R": "hard",
+     "L": "hard",
+     "U": "hard"
+    },
+    "agreed": "hard",
+    "families": [
+     "L",
+     "R",
+     "U"
+    ],
+    "status": "auto",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [
+     "loan",
+     "user-reported"
+    ],
+    "alt": [],
+    "e_value": "soft",
+    "dissent": [],
+    "abstained": {
+     "E": "soft",
+     "abstained": "loan"
+    }
+   },
+   {
+    "index": 1,
+    "class": "HIATUS",
+    "span": [
+     1,
+     3
+    ],
+    "letters": "eu",
+    "values": {
+     "E": "two",
+     "L": "two"
+    },
+    "agreed": "two",
+    "families": [
+     "E",
+     "L"
+    ],
+    "status": "hold-ear",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [],
+    "alt": [],
+    "e_value": "two",
+    "dissent": []
+   },
+   {
+    "index": 2,
+    "class": "VOICE",
+    "span": [
+     4,
+     5
+    ],
+    "letters": "g",
+    "values": {
+     "E": "voiceless",
+     "L": "voiceless"
+    },
+    "agreed": "voiceless",
+    "families": [
+     "E",
+     "L"
+    ],
+    "status": "hold-ear",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [],
+    "alt": [],
+    "e_value": "voiceless",
+    "dissent": []
+   }
+  ]
+ },
+ {
+  "word": "podíde",
+  "phones": [
+   "p",
+   "o",
+   "d",
+   "iː",
+   "ɟ",
+   "e"
+  ],
+  "e_phones": [
+   "p",
+   "o",
+   "d",
+   "iː",
+   "ɟ",
+   "e"
+  ],
+  "aligned": true,
+  "loan_score": 0.0,
+  "loan": false,
+  "l": {
+   "entry": true,
+   "vote": true,
+   "reason": null,
+   "loan": false
+  },
+  "user_reported": true,
+  "sites": [
+   {
+    "index": 0,
+    "class": "SOFT",
+    "span": [
+     2,
+     4
+    ],
+    "letters": "dí",
+    "values": {
+     "E": "hard",
+     "W": "hard",
+     "R": "hard",
+     "L": "hard"
+    },
+    "agreed": "hard",
+    "families": [
+     "E",
+     "L",
+     "R",
+     "W"
+    ],
+    "status": "auto",
+    "derived": [
+     "W"
+    ],
+    "derived_kind": {
+     "W": "derived-prefix"
+    },
+    "reasons": [
+     "prefix-pod"
+    ],
+    "alt": [],
+    "e_value": "hard",
+    "dissent": []
+   },
+   {
+    "index": 1,
+    "class": "LENGTH",
+    "span": [
+     3,
+     4
+    ],
+    "letters": "í",
+    "values": {
+     "E": "long",
+     "W": "long",
+     "L": "long"
+    },
+    "agreed": "long",
+    "families": [
+     "E",
+     "L",
+     "W"
+    ],
+    "status": "auto",
+    "derived": [
+     "W"
+    ],
+    "derived_kind": {
+     "W": "derived-prefix"
+    },
+    "reasons": [],
+    "alt": [],
+    "e_value": "long",
+    "dissent": []
+   },
+   {
+    "index": 2,
+    "class": "SOFT",
+    "span": [
+     4,
+     6
+    ],
+    "letters": "de",
+    "values": {
+     "E": "soft",
+     "L": "soft"
+    },
+    "agreed": "soft",
+    "families": [
+     "E",
+     "L"
+    ],
+    "status": "hold-ear",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [],
+    "alt": [],
+    "e_value": "soft",
+    "dissent": []
+   }
+  ]
+ },
+ {
+  "word": "odvtedy",
+  "phones": [
+   "o",
+   "t",
+   "f",
+   "c",
+   "e",
+   "d",
+   "i"
+  ],
+  "e_phones": [
+   "o",
+   "d",
+   "f",
+   "c",
+   "e",
+   "d",
+   "i"
+  ],
+  "aligned": true,
+  "loan_score": 0.0,
+  "loan": false,
+  "l": {
+   "entry": true,
+   "vote": true,
+   "reason": null,
+   "loan": false
+  },
+  "user_reported": true,
+  "sites": [
+   {
+    "index": 0,
+    "class": "VOICE",
+    "span": [
+     1,
+     2
+    ],
+    "letters": "d",
+    "values": {
+     "E": "voiced",
+     "L": "voiceless",
+     "R": "voiceless"
+    },
+    "agreed": "voiceless",
+    "families": [
+     "E",
+     "L",
+     "R"
+    ],
+    "status": "auto",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [
+     "voice-assim"
+    ],
+    "alt": [],
+    "e_value": "voiced",
+    "dissent": [
+     "E"
+    ]
+   },
+   {
+    "index": 1,
+    "class": "VOICE",
+    "span": [
+     2,
+     3
+    ],
+    "letters": "v",
+    "values": {
+     "E": "f",
+     "L": "f"
+    },
+    "agreed": "f",
+    "families": [
+     "E",
+     "L"
+    ],
+    "status": "hold-ear",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [],
+    "alt": [],
+    "e_value": "f",
+    "dissent": []
+   },
+   {
+    "index": 2,
+    "class": "SOFT",
+    "span": [
+     3,
+     5
+    ],
+    "letters": "te",
+    "values": {
+     "E": "soft",
+     "L": "hard"
+    },
+    "agreed": null,
+    "families": [
+     "E",
+     "L"
+    ],
+    "status": "conflict",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [],
+    "alt": [
+     "hard"
+    ],
+    "e_value": "soft",
+    "dissent": []
+   }
+  ]
+ },
+ {
+  "word": "tunela",
+  "phones": [
+   "t",
+   "u",
+   "n",
+   "e",
+   "l",
+   "a"
+  ],
+  "e_phones": [
+   "t",
+   "u",
+   "ɲ",
+   "e",
+   "l",
+   "a"
+  ],
+  "aligned": true,
+  "loan_score": 0.6,
+  "loan": true,
+  "l": {
+   "entry": false,
+   "vote": false,
+   "reason": null,
+   "loan": null
+  },
+  "user_reported": true,
+  "sites": [
+   {
+    "index": 0,
+    "class": "SOFT",
+    "span": [
+     2,
+     4
+    ],
+    "letters": "ne",
+    "values": {
+     "R": "hard",
+     "U": "hard"
+    },
+    "agreed": "hard",
+    "families": [
+     "R",
+     "U"
+    ],
+    "status": "auto",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [
+     "loan",
+     "user-reported"
+    ],
+    "alt": [],
+    "e_value": "soft",
+    "dissent": [],
+    "abstained": {
+     "E": "soft",
+     "abstained": "loan",
+     "C": "hard"
+    }
+   }
+  ]
+ },
+ {
+  "word": "paniky",
+  "phones": [
+   "p",
+   "a",
+   "n",
+   "i",
+   "k",
+   "i"
+  ],
+  "e_phones": [
+   "p",
+   "a",
+   "ɲ",
+   "i",
+   "k",
+   "i"
+  ],
+  "aligned": true,
+  "loan_score": 0.8,
+  "loan": true,
+  "l": {
+   "entry": false,
+   "vote": false,
+   "reason": null,
+   "loan": null
+  },
+  "user_reported": true,
+  "sites": [
+   {
+    "index": 0,
+    "class": "SOFT",
+    "span": [
+     2,
+     4
+    ],
+    "letters": "ni",
+    "values": {
+     "C": "hard",
+     "R": "hard",
+     "U": "hard"
+    },
+    "agreed": "hard",
+    "families": [
+     "C",
+     "R",
+     "U"
+    ],
+    "status": "auto",
+    "derived": [
+     "C"
+    ],
+    "derived_kind": {
+     "C": "derived"
+    },
+    "reasons": [
+     "loan",
+     "user-reported"
+    ],
+    "alt": [],
+    "e_value": "soft",
+    "dissent": [],
+    "abstained": {
+     "E": "soft",
+     "abstained": "loan"
+    }
+   }
+  ]
+ },
+ {
+  "word": "tunel",
+  "phones": [
+   "t",
+   "u",
+   "n",
+   "e",
+   "l"
+  ],
+  "e_phones": [
+   "t",
+   "u",
+   "ɲ",
+   "e",
+   "l"
+  ],
+  "aligned": true,
+  "loan_score": 0.6,
+  "loan": true,
+  "l": {
+   "entry": false,
+   "vote": false,
+   "reason": null,
+   "loan": null
+  },
+  "user_reported": true,
+  "sites": [
+   {
+    "index": 0,
+    "class": "SOFT",
+    "span": [
+     2,
+     4
+    ],
+    "letters": "ne",
+    "values": {
+     "R": "hard",
+     "U": "hard"
+    },
+    "agreed": "hard",
+    "families": [
+     "R",
+     "U"
+    ],
+    "status": "auto",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [
+     "loan",
+     "user-reported"
+    ],
+    "alt": [],
+    "e_value": "soft",
+    "dissent": [],
+    "abstained": {
+     "E": "soft",
+     "abstained": "loan",
+     "C": "hard"
+    }
+   }
+  ]
+ },
+ {
+  "word": "panike",
+  "phones": [
+   "p",
+   "a",
+   "n",
+   "i",
+   "k",
+   "e"
+  ],
+  "e_phones": [
+   "p",
+   "a",
+   "ɲ",
+   "i",
+   "k",
+   "e"
+  ],
+  "aligned": true,
+  "loan_score": 0.8,
+  "loan": true,
+  "l": {
+   "entry": false,
+   "vote": false,
+   "reason": null,
+   "loan": null
+  },
+  "user_reported": true,
+  "sites": [
+   {
+    "index": 0,
+    "class": "SOFT",
+    "span": [
+     2,
+     4
+    ],
+    "letters": "ni",
+    "values": {
+     "C": "hard",
+     "R": "hard",
+     "U": "hard"
+    },
+    "agreed": "hard",
+    "families": [
+     "C",
+     "R",
+     "U"
+    ],
+    "status": "auto",
+    "derived": [
+     "C"
+    ],
+    "derived_kind": {
+     "C": "derived"
+    },
+    "reasons": [
+     "loan",
+     "user-reported"
+    ],
+    "alt": [],
+    "e_value": "soft",
+    "dissent": [],
+    "abstained": {
+     "E": "soft",
+     "abstained": "loan"
+    }
+   }
+  ]
+ },
+ {
+  "word": "kredencov",
+  "phones": [
+   "k",
+   "r",
+   "e",
+   "d",
+   "e",
+   "n",
+   "ts",
+   "o",
+   "w"
+  ],
+  "e_phones": [
+   "k",
+   "r",
+   "e",
+   "ɟ",
+   "e",
+   "n",
+   "ts",
+   "o",
+   "w"
+  ],
+  "aligned": true,
+  "loan_score": 0.6,
+  "loan": true,
+  "l": {
+   "entry": true,
+   "vote": true,
+   "reason": null,
+   "loan": true
+  },
+  "user_reported": true,
+  "sites": [
+   {
+    "index": 0,
+    "class": "SOFT",
+    "span": [
+     3,
+     5
+    ],
+    "letters": "de",
+    "values": {
+     "R": "hard",
+     "L": "hard",
+     "U": "hard"
+    },
+    "agreed": "hard",
+    "families": [
+     "L",
+     "R",
+     "U"
+    ],
+    "status": "auto",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [
+     "loan",
+     "user-reported"
+    ],
+    "alt": [],
+    "e_value": "soft",
+    "dissent": [],
+    "abstained": {
+     "E": "soft",
+     "abstained": "loan",
+     "C": "hard"
+    }
+   },
+   {
+    "index": 1,
+    "class": "VOICE",
+    "span": [
+     8,
+     9
+    ],
+    "letters": "v",
+    "values": {
+     "E": "w",
+     "L": "w"
+    },
+    "agreed": "w",
+    "families": [
+     "E",
+     "L"
+    ],
+    "status": "hold-ear",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [],
+    "alt": [],
+    "e_value": "w",
+    "dissent": []
+   }
+  ]
+ },
+ {
+  "word": "diaľnicu",
+  "phones": [
+   "ɟ",
+   "i",
+   "j",
+   "a",
+   "ʎ",
+   "ɲ",
+   "i",
+   "ts",
+   "u"
+  ],
+  "e_phones": [
+   "d",
+   "i",
+   "a",
+   "ʎ",
+   "ɲ",
+   "i",
+   "ts",
+   "u"
+  ],
+  "aligned": true,
+  "loan_score": 0.0,
+  "loan": false,
+  "l": {
+   "entry": true,
+   "vote": true,
+   "reason": null,
+   "loan": false
+  },
+  "user_reported": true,
+  "sites": [
+   {
+    "index": 0,
+    "class": "SOFT",
+    "span": [
+     0,
+     3
+    ],
+    "letters": "dia",
+    "values": {
+     "E": "hard",
+     "W": "soft",
+     "L": "soft"
+    },
+    "agreed": "soft",
+    "families": [
+     "E",
+     "L",
+     "W"
+    ],
+    "status": "auto",
+    "derived": [
+     "W"
+    ],
+    "derived_kind": {
+     "W": "derived-prefix"
+    },
+    "reasons": [],
+    "alt": [],
+    "e_value": "hard",
+    "dissent": [
+     "E"
+    ]
+   },
+   {
+    "index": 1,
+    "class": "HIATUS",
+    "span": [
+     1,
+     3
+    ],
+    "letters": "ia",
+    "values": {
+     "E": "plain",
+     "W": "glide",
+     "L": "glide"
+    },
+    "agreed": "glide",
+    "families": [
+     "E",
+     "L",
+     "W"
+    ],
+    "status": "auto",
+    "derived": [
+     "W"
+    ],
+    "derived_kind": {
+     "W": "derived-prefix"
+    },
+    "reasons": [],
+    "alt": [],
+    "e_value": "plain",
+    "dissent": [
+     "E"
+    ]
+   },
+   {
+    "index": 2,
+    "class": "SOFT",
+    "span": [
+     4,
+     6
+    ],
+    "letters": "ni",
+    "values": {
+     "E": "soft",
+     "W": "soft",
+     "L": "soft"
+    },
+    "agreed": "soft",
+    "families": [
+     "E",
+     "L",
+     "W"
+    ],
+    "status": "auto",
+    "derived": [
+     "W"
+    ],
+    "derived_kind": {
+     "W": "derived-prefix"
+    },
+    "reasons": [],
+    "alt": [],
+    "e_value": "soft",
+    "dissent": []
+   }
+  ]
+ },
+ {
+  "word": "nekropoly",
+  "phones": [
+   "n",
+   "e",
+   "k",
+   "r",
+   "o",
+   "p",
+   "o",
+   "l",
+   "i"
+  ],
+  "e_phones": [
+   "ɲ",
+   "e",
+   "k",
+   "r",
+   "o",
+   "p",
+   "o",
+   "l",
+   "i"
+  ],
+  "aligned": true,
+  "loan_score": 0.85,
+  "loan": true,
+  "l": {
+   "entry": false,
+   "vote": false,
+   "reason": null,
+   "loan": null
+  },
+  "user_reported": true,
+  "sites": [
+   {
+    "index": 0,
+    "class": "SOFT",
+    "span": [
+     0,
+     2
+    ],
+    "letters": "ne",
+    "values": {
+     "R": "hard",
+     "U": "hard"
+    },
+    "agreed": "hard",
+    "families": [
+     "R",
+     "U"
+    ],
+    "status": "auto",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [
+     "loan",
+     "user-reported"
+    ],
+    "alt": [],
+    "e_value": "soft",
+    "dissent": [],
+    "abstained": {
+     "E": "soft",
+     "abstained": "loan",
+     "C": "hard"
+    }
+   }
+  ]
+ },
+ {
+  "word": "zvláštne",
+  "phones": [
+   "z",
+   "v",
+   "l",
+   "aː",
+   "ʃ",
+   "t",
+   "ɲ",
+   "e"
+  ],
+  "e_phones": [
+   "z",
+   "v",
+   "l",
+   "aː",
+   "ʃ",
+   "t",
+   "ɲ",
+   "e"
+  ],
+  "aligned": true,
+  "loan_score": 0.0,
+  "loan": false,
+  "l": {
+   "entry": false,
+   "vote": false,
+   "reason": null,
+   "loan": null
+  },
+  "user_reported": true,
+  "sites": [
+   {
+    "index": 0,
+    "class": "LENGTH",
+    "span": [
+     3,
+     4
+    ],
+    "letters": "á",
+    "values": {
+     "E": "long"
+    },
+    "agreed": "long",
+    "families": [
+     "E"
+    ],
+    "status": "hold-ear",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [],
+    "alt": [],
+    "e_value": "long",
+    "dissent": []
+   },
+   {
+    "index": 1,
+    "class": "SOFT",
+    "span": [
+     6,
+     8
+    ],
+    "letters": "ne",
+    "values": {
+     "E": "soft"
+    },
+    "agreed": "soft",
+    "families": [
+     "E"
+    ],
+    "status": "hold-ear",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [],
+    "alt": [],
+    "e_value": "soft",
+    "dissent": []
+   }
+  ]
+ },
+ {
+  "word": "audienciu",
+  "phones": [
+   "a",
+   "u",
+   "d",
+   "i",
+   "j",
+   "e",
+   "n",
+   "ts",
+   "i",
+   "j",
+   "u"
+  ],
+  "e_phones": [
+   "a",
+   "u",
+   "d",
+   "i",
+   "e",
+   "n",
+   "ts",
+   "i",
+   "u"
+  ],
+  "aligned": true,
+  "loan_score": 1.0,
+  "loan": true,
+  "l": {
+   "entry": true,
+   "vote": true,
+   "reason": null,
+   "loan": true
+  },
+  "user_reported": true,
+  "sites": [
+   {
+    "index": 0,
+    "class": "HIATUS",
+    "span": [
+     0,
+     2
+    ],
+    "letters": "au",
+    "values": {
+     "E": "two",
+     "W": "two",
+     "L": "two"
+    },
+    "agreed": "two",
+    "families": [
+     "E",
+     "L",
+     "W"
+    ],
+    "status": "auto",
+    "derived": [
+     "W"
+    ],
+    "derived_kind": {
+     "W": "derived-prefix"
+    },
+    "reasons": [],
+    "alt": [],
+    "e_value": "two",
+    "dissent": []
+   },
+   {
+    "index": 1,
+    "class": "SOFT",
+    "span": [
+     2,
+     5
+    ],
+    "letters": "die",
+    "values": {
+     "R": "hard",
+     "L": "hard",
+     "U": "hard"
+    },
+    "agreed": "hard",
+    "families": [
+     "L",
+     "R",
+     "U"
+    ],
+    "status": "auto",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [
+     "loan",
+     "user-reported"
+    ],
+    "alt": [],
+    "e_value": "hard",
+    "dissent": [],
+    "abstained": {
+     "E": "hard",
+     "abstained": "loan"
+    }
+   },
+   {
+    "index": 2,
+    "class": "HIATUS",
+    "span": [
+     3,
+     5
+    ],
+    "letters": "ie",
+    "values": {
+     "E": "plain",
+     "W": "plain",
+     "L": "glide",
+     "R": "glide"
+    },
+    "agreed": null,
+    "families": [
+     "E",
+     "L",
+     "R",
+     "W"
+    ],
+    "status": "conflict",
+    "derived": [
+     "W"
+    ],
+    "derived_kind": {
+     "W": "derived-prefix"
+    },
+    "reasons": [
+     "hiatus-glide"
+    ],
+    "alt": [
+     "glide"
+    ],
+    "e_value": "plain",
+    "dissent": []
+   },
+   {
+    "index": 3,
+    "class": "HIATUS",
+    "span": [
+     7,
+     9
+    ],
+    "letters": "iu",
+    "values": {
+     "E": "plain",
+     "L": "glide",
+     "R": "glide"
+    },
+    "agreed": "glide",
+    "families": [
+     "E",
+     "L",
+     "R"
+    ],
+    "status": "auto",
+    "derived": [],
+    "derived_kind": {},
+    "reasons": [
+     "hiatus-glide"
+    ],
+    "alt": [],
+    "e_value": "plain",
+    "dissent": [
+     "E"
+    ]
+   }
+  ]
+ }
+]

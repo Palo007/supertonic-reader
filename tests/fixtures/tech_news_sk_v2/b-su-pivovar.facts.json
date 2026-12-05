@@ -1,0 +1,77 @@
+{
+ "url": "https://www.startitup.sk/tradicny-slovensky-pivovar-konci-dalsi-hlasi-stratu-12-miliona-eur-pivo-cakaju-tazke-casy/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Banskobystrická Perla po piatich rokoch od obnovenia výroby končí",
+   "any": [
+    "Perla po piatich rokoch od obnovenia výroby končí"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Dôvodom je slabší predaj piva",
+   "any": [
+    "slabší predaj piva"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Vedenie je pripravené pivovarnícku technológiu prenajať, alternatívou je predaj",
+   "any": [
+    "ponúknuť pivovarnícku technológiu na prenájom"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Pivovar Steiger vo Vyhniach vykázal pokles tržieb a stratu",
+   "any": [
+    "vykázal výrazný pokles tržieb"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Perla bola po zatvorení v roku 2016 znovu otvorená 3. augusta 2021",
+   "any": [
+    "znovu otvorila 3\\. augusta 2021"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Steiger spája pokles predaja s novou daňou z cukru, slabšou kúpnou silou a počasím",
+   "any": [
+    "novú daň z cukru"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Materská spoločnosť Gravity Group poskytla Steigeru bezúročnú pôžičku",
+   "any": [
+    "bezúročnú pôžičku"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Steiger napriek strate očakáva rast tržieb",
+   "any": [
+    "napriek tomu očakáva .{0,20}rast tržieb"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ais-chipmaking-frontier-may-face-patent-infringement-hurdles-as-autonomous-tools-take-over-ai-can-spread-a-copied-design-or-infringed-patent-across-thousands-of-chips-before-anyone-notices-says-expert",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "AI can spread an infringed patent across thousands of chips unnoticed",
+   "any": [
+    "spread a copied design or infringed patent across thousands of chips"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f2",
+   "desc": "Synopsys announces AgentEngineer tools",
+   "any": [
+    "Synopsys announced a suite of AgentEngineer tools"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "OpenAI and Broadcom built Jalapeno custom inference chip with AI help",
+   "any": [
+    "Jalape.o ?, its first custom inference chip"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "AI builds lookalike designs from papers and patents",
+   "any": [
+    "constructing lookalike designs"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "AI creates a provenance problem for chips",
+   "any": [
+    "provenance problem for chips"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Forte proposes shared encrypted IP repository for overlap checks",
+   "any": [
+    "deposit encrypted versions of their designs into a shared repository"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Industry cautious because silicon cannot be patched like software",
+   "any": [
+    "software can be patched, whereas fabricated silicon can.t"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Verification now over half of chip effort",
+   "any": [
+    "verification now accounts for more than half"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

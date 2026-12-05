@@ -1,0 +1,9479 @@
+{
+ "date": "2026-11-17",
+ "voices": [
+  "F3",
+  "M3"
+ ],
+ "takes": 2,
+ "text": "raw",
+ "pairs": [
+  [
+   "sud",
+   "súd"
+  ],
+  [
+   "pas",
+   "pás"
+  ],
+  [
+   "vila",
+   "víla"
+  ],
+  [
+   "latka",
+   "látka"
+  ],
+  [
+   "babka",
+   "bábka"
+  ],
+  [
+   "sad",
+   "sád"
+  ],
+  [
+   "rad",
+   "rád"
+  ],
+  [
+   "zastavka",
+   "zástavka"
+  ],
+  [
+   "muka",
+   "múka"
+  ],
+  [
+   "pila",
+   "píla"
+  ],
+  [
+   "krik",
+   "krík"
+  ],
+  [
+   "pol",
+   "pól"
+  ],
+  [
+   "raz",
+   "ráz"
+  ],
+  [
+   "vina",
+   "vína"
+  ],
+  [
+   "bar",
+   "bár"
+  ],
+  [
+   "mur",
+   "múr"
+  ],
+  [
+   "pili",
+   "píli"
+  ],
+  [
+   "mala",
+   "mála"
+  ],
+  [
+   "žil",
+   "žíl"
+  ],
+  [
+   "pani",
+   "páni"
+  ],
+  [
+   "tuto",
+   "túto"
+  ],
+  [
+   "mile",
+   "míle"
+  ],
+  [
+   "kola",
+   "kóla"
+  ],
+  [
+   "pasa",
+   "pása"
+  ]
+ ],
+ "freq_rank": {
+  "sud": 14133,
+  "súd": 1546,
+  "pas": 4255,
+  "pás": 5312,
+  "vila": 31080,
+  "víla": 9881,
+  "latka": 62493,
+  "látka": 14030,
+  "babka": 3694,
+  "bábka": 14836,
+  "sad": 24234,
+  "sád": 121931,
+  "rad": 2367,
+  "rád": 154,
+  "zastavka": 209852,
+  "zástavka": 51813,
+  "muka": 166485,
+  "múka": 47642,
+  "pila": 10204,
+  "píla": 30132,
+  "krik": 5412,
+  "krík": 36536,
+  "pol": 829,
+  "pól": 14971,
+  "raz": 228,
+  "ráz": 30811,
+  "vina": 1209,
+  "vína": 3172,
+  "bar": 2508,
+  "bár": 745790,
+  "mur": 108845,
+  "múr": 8183,
+  "pili": 9479,
+  "píli": 158765,
+  "mala": 141,
+  "mála": 13445,
+  "žil": 1835,
+  "žíl": 39065,
+  "pani": 322,
+  "páni": 511,
+  "tuto": 3125,
+  "túto": 333,
+  "mile": 17048,
+  "míle": 4691,
+  "kola": 11377,
+  "kóla": 276491,
+  "pasa": 35438,
+  "pása": 27180
+ },
+ "duration_rule": {
+  "thr": 1.4773,
+  "dir": 1,
+  "margin": "dur",
+  "bal_acc_fit": 0.6809
+ },
+ "letters_rule": {
+  "thr": -1.6529,
+  "dir": 1,
+  "margin": "m",
+  "bal_acc_fit": 0.9816
+ },
+ "errors": 0,
+ "clips": 576,
+ "note": "lower bound: the engine itself may mispronounce; nothing tuned on this set",
+ "results": {
+  "letters (argmax long vs short spelling)": {
+   "all": {
+    "right": 420,
+    "n": 576,
+    "acc": 0.729,
+    "ci95": [
+     0.691,
+     0.764
+    ]
+   },
+   "long": {
+    "right": 186,
+    "n": 288,
+    "acc": 0.646,
+    "ci95": [
+     0.589,
+     0.699
+    ]
+   },
+   "short": {
+    "right": 234,
+    "n": 288,
+    "acc": 0.812,
+    "ci95": [
+     0.763,
+     0.853
+    ]
+   }
+  },
+  "letters (calibrated LENGTH threshold)": {
+   "all": {
+    "right": 425,
+    "n": 576,
+    "acc": 0.738,
+    "ci95": [
+     0.7,
+     0.772
+    ]
+   },
+   "long": {
+    "right": 221,
+    "n": 288,
+    "acc": 0.767,
+    "ci95": [
+     0.715,
+     0.812
+    ]
+   },
+   "short": {
+    "right": 204,
+    "n": 288,
+    "acc": 0.708,
+    "ci95": [
+     0.653,
+     0.758
+    ]
+   }
+  },
+  "duration (calibrated)": {
+   "all": {
+    "right": 409,
+    "n": 576,
+    "acc": 0.71,
+    "ci95": [
+     0.672,
+     0.746
+    ]
+   },
+   "long": {
+    "right": 228,
+    "n": 288,
+    "acc": 0.792,
+    "ci95": [
+     0.741,
+     0.835
+    ]
+   },
+   "short": {
+    "right": 181,
+    "n": 288,
+    "acc": 0.628,
+    "ci95": [
+     0.571,
+     0.682
+    ]
+   }
+  }
+ },
+ "rows": [
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 1.389284815069796,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.3888888888888889,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 5.1459434567493965,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.0,
+   "rel": 0.42857142857142855,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 3.7759146910060974,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.25,
+   "rel": 0.35714285714285715,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 2.736335814030779,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.3333333333333333,
+   "rel": 0.42857142857142855,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 2.9543787064579456,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.0,
+   "rel": 0.375,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 4.219475174007222,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.4117647058823529,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 2.0291022112369745,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.25,
+   "rel": 0.4166666666666667,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 1.6943415191353006,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.2,
+   "rel": 0.4,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 6.427493814855029,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.2,
+   "rel": 0.44,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 1.9682430555612855,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8181818181818181,
+   "rel": 0.43478260869565216,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 3.08801496355774,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.7777777777777777,
+   "rel": 0.42105263157894735,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 3.8577141432895936,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8,
+   "rel": 0.4090909090909091,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 6.655697366880719,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.45454545454545453,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 5.264018340873986,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8333333333333333,
+   "rel": 0.4583333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 6.987464338214607,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.4375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 6.862408668771,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 4.04685312229948,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.1666666666666667,
+   "rel": 0.4117647058823529,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 4.049589539924587,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.4117647058823529,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 0.7793064875690514,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.25,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 4.756496162606336,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.4117647058823529,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 7.221669746214445,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.3636363636363638,
+   "rel": 0.4482758620689655,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 8.203552570270794,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.909090909090909,
+   "rel": 0.45714285714285713,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 8.679203584655685,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.4,
+   "rel": 0.42857142857142855,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sud",
+    "súd"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 7.862664342960833,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.75,
+   "rel": 0.44,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -3.5949135290110235,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4545454545454546,
+   "rel": 0.42105263157894735,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -1.1086513184378326,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.4545454545454546,
+   "rel": 0.4,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -0.5826277768993666,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.4,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -3.572900994383719,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.3333333333333333,
+   "rel": 0.42857142857142855,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 0.5939877264806119,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.2,
+   "rel": 0.375,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 2.861845896377984,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.2,
+   "rel": 0.35294117647058826,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 4.741052294920994,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.0,
+   "rel": 0.36363636363636365,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 3.6563338911002408,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.25,
+   "rel": 0.38461538461538464,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 2.6004619812666068,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.6,
+   "rel": 0.4482758620689655,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -1.5577589958103406,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.43478260869565216,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 0.5715240151086336,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.25,
+   "rel": 0.45,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -3.7802009759093935,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.0,
+   "rel": 0.42105263157894735,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 2.2106251248079603,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8181818181818181,
+   "rel": 0.43478260869565216,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 2.440096020920729,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8181818181818181,
+   "rel": 0.43478260869565216,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 0.495328946418816,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.4375,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 2.3311843265578047,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.42857142857142855,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 4.659481657212342,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.391304347826087,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 8.008924507159495,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.9,
+   "rel": 0.4318181818181818,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 5.01024474741435,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.4375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 5.936543805382595,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6,
+   "rel": 0.38095238095238093,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 0.8739047101064372,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 3.2,
+   "rel": 0.4444444444444444,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 1.3196429637125275,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.6666666666666665,
+   "rel": 0.4444444444444444,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 2.6434405697331638,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.75,
+   "rel": 0.44,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pas",
+    "pás"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 3.9973215498941155,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 3.4285714285714284,
+   "rel": 0.41379310344827586,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -1.41606192794606,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.2,
+   "rel": 0.3157894736842105,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -2.4385903947168637,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1666666666666667,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -2.1271146676665094,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.29411764705882354,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -2.6000977530249187,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.29411764705882354,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -2.501218682109844,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 0.8571428571428571,
+   "rel": 0.2608695652173913,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -3.495647997141682,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 0.8333333333333334,
+   "rel": 0.23809523809523808,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -4.303786514969377,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.3125,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -3.616836872937901,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.3,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -6.224850145542917,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2727272727272727,
+   "rel": 0.35,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -6.053907177018948,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2727272727272727,
+   "rel": 0.3181818181818182,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -6.995474320915619,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.3125,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -4.178431420747125,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.2777777777777778,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 2.6662900027135703,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5384615384615385,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 1.7558033136926734,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.4545454545454546,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -0.5334274461654491,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.3181818181818182,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -0.5141363007721962,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.2727272727272727,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 2.8188282604699104,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6666666666666667,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 2.4466467783003356,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.3333333333333333,
+   "rel": 0.32,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -0.0902042980849771,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.3,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -1.0314971603287981,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 0.06481709360370935,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8181818181818181,
+   "rel": 0.38461538461538464,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -1.1152005160819094,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.32142857142857145,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -0.3742287041538672,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.4,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vila",
+    "víla"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 1.1391014188783375,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.7777777777777777,
+   "rel": 0.36363636363636365,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -2.444636488287538,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1666666666666667,
+   "rel": 0.22580645161290322,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -5.091470885079143,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.25806451612903225,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -3.6374118306397794,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.25,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -4.933873529481308,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.23076923076923078,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 0.4179690813635082,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.1666666666666667,
+   "rel": 0.22580645161290322,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.7153335160426524,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6,
+   "rel": 0.24242424242424243,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 3.290591505659192,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.25925925925925924,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 2.915285568174596,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.2,
+   "rel": 0.24,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -6.1735389462693,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.21212121212121213,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -8.572149802675469,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.24242424242424243,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -0.9811985688505036,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.7777777777777777,
+   "rel": 0.2857142857142857,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -2.8846458059238156,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.75,
+   "rel": 0.2692307692307692,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 2.444031560565709,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8,
+   "rel": 0.2647058823529412,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 5.829039712025185,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8,
+   "rel": 0.2647058823529412,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 5.067865282090446,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6,
+   "rel": 0.27586206896551724,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 5.019028731826839,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.2413793103448276,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 7.04413954628249,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.2702702702702703,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 7.182761504537843,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8,
+   "rel": 0.2647058823529412,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 9.009691504874375,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.27586206896551724,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 7.535751890142019,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.22580645161290322,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 6.369291911267014,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8181818181818181,
+   "rel": 0.2777777777777778,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 4.985398919403973,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6363636363636365,
+   "rel": 0.23684210526315788,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 6.900589142802122,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.2413793103448276,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "latka",
+    "látka"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 7.010736017990047,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.7777777777777777,
+   "rel": 0.25,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -6.306558124001167,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0909090909090908,
+   "rel": 0.2222222222222222,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -7.464419898194505,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.25,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -5.715173926832006,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.75,
+   "rel": 0.25925925925925924,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -4.709400041263533,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.2222222222222222,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -2.805899021707077,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4166666666666665,
+   "rel": 0.25,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -1.7979274149053195,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.23529411764705882,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -1.0719429010036494,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.2,
+   "rel": 0.23076923076923078,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 1.805241706269305,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6666666666666667,
+   "rel": 0.2,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -2.2783010103731955,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.24242424242424243,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -4.756228674530341,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.2222222222222222,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -6.635172569845681,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.75,
+   "rel": 0.25,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -4.748269400042189,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.75,
+   "rel": 0.25,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 7.261108762111775,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.2777777777777778,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 6.068123639030331,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8181818181818181,
+   "rel": 0.2631578947368421,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 1.7184831021659797,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.28,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 4.535997066514416,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.27586206896551724,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 5.229945718619014,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.2702702702702703,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 5.042468214631418,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.2,
+   "rel": 0.28205128205128205,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 2.40917215818863,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.25806451612903225,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 3.1016683981538002,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.25,
+   "rel": 0.2727272727272727,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 3.540431786331764,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.2631578947368421,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 3.7427734399396,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.2777777777777778,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 4.976943522935172,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.27586206896551724,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "babka",
+    "bábka"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 6.647605016529747,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.2692307692307692,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -4.534743708496613,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2307692307692308,
+   "rel": 0.38095238095238093,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -5.911805405290164,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.38095238095238093,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -4.058124879244757,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.38461538461538464,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -6.151871188540449,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.4166666666666667,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -9.200919259638406,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.3333333333333333,
+   "rel": 0.42105263157894735,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -9.575203513336364,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.4375,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -7.30608644701162,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 0.8,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -4.809504989230527,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.38461538461538464,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -3.079295299365035,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.3333333333333335,
+   "rel": 0.45161290322580644,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 2.570617919250146,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.3636363636363638,
+   "rel": 0.43333333333333335,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -2.323978745750506,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.2222222222222223,
+   "rel": 0.43478260869565216,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 3.4590318712634236,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.5,
+   "rel": 0.4166666666666667,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 0.37351753361577433,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6666666666666667,
+   "rel": 0.45454545454545453,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -0.945318163806734,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 2.2,
+   "rel": 0.4230769230769231,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -1.42364753544699,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.5555555555555556,
+   "rel": 0.4375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 0.34863576720852896,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.4117647058823529,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -5.867967322576584,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.8,
+   "rel": 0.42857142857142855,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -6.2475493253564185,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.0,
+   "rel": 0.45454545454545453,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -3.408256527711787,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.4375,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -5.472804631718208,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.0,
+   "rel": 0.4444444444444444,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 4.939148382469799,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 3.090909090909091,
+   "rel": 0.4473684210526316,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 5.336511929548431,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 3.416666666666667,
+   "rel": 0.45555555555555555,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 6.799518801783124,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 3.25,
+   "rel": 0.4482758620689655,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "sad",
+    "sád"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 4.953798565553644,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.5,
+   "rel": 0.4166666666666667,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -6.333821130281918,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2727272727272727,
+   "rel": 0.4117647058823529,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -7.999472917262302,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2727272727272727,
+   "rel": 0.4117647058823529,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -6.368559599744658,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.38461538461538464,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -5.449608958428438,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.42857142857142855,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -4.5224110606199535,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.375,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -4.404197646116014,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.35294117647058826,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -0.47981869207678285,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.4117647058823529,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 0.6277027466524934,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.25,
+   "rel": 0.38461538461538464,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 3.3782817770242985,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.1666666666666665,
+   "rel": 0.4482758620689655,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 3.8856867037285725,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.2,
+   "rel": 0.4583333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -2.124208895849134,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.0,
+   "rel": 0.4444444444444444,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -2.741213001606194,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.0,
+   "rel": 0.4444444444444444,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -0.7719682411494535,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.4545454545454546,
+   "rel": 0.4,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 1.3299468155890235,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.3333333333333333,
+   "rel": 0.42105263157894735,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 0.501216240117039,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.3333333333333333,
+   "rel": 0.4,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 1.4622769230158847,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.4375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -0.12182582597734104,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.6,
+   "rel": 0.42105263157894735,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -2.964385700967699,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.4411764705882353,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -0.6046947289997462,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.625,
+   "rel": 0.40625,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 2.1437144618982957,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.4,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 4.728958188916645,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.8,
+   "rel": 0.4375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 5.574170789894639,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.6,
+   "rel": 0.4642857142857143,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 7.121693411315774,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.5,
+   "rel": 0.4807692307692308,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "rad",
+    "rád"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 7.937434956487265,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 3.2222222222222223,
+   "rel": 0.48333333333333334,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -4.641588877484457,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.3333333333333333,
+   "rel": 0.14814814814814814,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -6.4183640326088645,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1666666666666667,
+   "rel": 0.1346153846153846,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -5.013344107633469,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.14634146341463414,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -5.078221921878166,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.75,
+   "rel": 0.1794871794871795,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -4.402921670076452,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.14035087719298245,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -5.55643106789268,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.1568627450980392,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -3.2113181912305926,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.75,
+   "rel": 0.15217391304347827,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -3.832704683282241,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.16,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -6.689371633543759,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2307692307692308,
+   "rel": 0.13333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -6.712928580841524,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4545454545454546,
+   "rel": 0.13333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -6.168455228602253,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.13636363636363635,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -5.814977489373412,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5555555555555556,
+   "rel": 0.1590909090909091,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 1.906129230332641,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5384615384615385,
+   "rel": 0.18181818181818182,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.14208855840868106,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6666666666666667,
+   "rel": 0.1724137931034483,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -1.622562376857399,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.6,
+   "rel": 0.1951219512195122,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -2.8668988014962267,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.16666666666666666,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 3.9928522189856883,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8333333333333333,
+   "rel": 0.1864406779661017,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 1.1350090676320859,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.4,
+   "rel": 0.19672131147540983,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 2.3403970110647148,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8,
+   "rel": 0.1836734693877551,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 0.8677504395517488,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.17391304347826086,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 2.289483919332069,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8,
+   "rel": 0.16071428571428573,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 1.6417275461216345,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6923076923076923,
+   "rel": 0.171875,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 4.6971782993300035,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.6666666666666665,
+   "rel": 0.18181818181818182,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "zastavka",
+    "zástavka"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 4.112384381686277,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.25,
+   "rel": 0.1875,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -2.4547642002758816,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -3.3487380417659764,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.3333333333333333,
+   "rel": 0.32,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -4.981898620166171,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.29411764705882354,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -4.889966940354975,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.3157894736842105,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -3.055070582877068,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1666666666666667,
+   "rel": 0.28,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -0.4232467076569826,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.3181818181818182,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -2.745254399527477,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.2631578947368421,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -1.02998096926029,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.3181818181818182,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -4.309828954437687,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.8,
+   "rel": 0.34615384615384615,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -4.873782996496771,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6363636363636365,
+   "rel": 0.3,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -4.759017293093962,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.2777777777777778,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -5.170761599434876,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.75,
+   "rel": 0.35,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -0.4361057817035854,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 2.090909090909091,
+   "rel": 0.3833333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.2685165868677477,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6666666666666667,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -1.1093312384787224,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.3,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 0.06677669382178575,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.3,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 1.9720672329570137,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.35714285714285715,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 2.381907295658367,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.3448275862068966,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -0.12905693450988398,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.3181818181818182,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 0.950821541078863,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 0.9467139541598746,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.35714285714285715,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.37063852610115333,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.35714285714285715,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 3.9434764906441364,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.5,
+   "rel": 0.35714285714285715,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "muka",
+    "múka"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 2.820257718300269,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.5,
+   "rel": 0.35714285714285715,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -1.9450413445423826,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2727272727272727,
+   "rel": 0.30434782608695654,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.35581064587113076,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.1666666666666667,
+   "rel": 0.30434782608695654,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -1.0022010989919838,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.25,
+   "rel": 0.35714285714285715,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -0.8623755659010897,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.25,
+   "rel": 0.3125,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -3.3605909497697652,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1666666666666667,
+   "rel": 0.30434782608695654,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -1.8408690074186662,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.2916666666666667,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -0.2397795509289562,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.0,
+   "rel": 0.3125,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -1.84681054387231,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.2777777777777778,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -5.756878848242108,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.3181818181818182,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -7.29462044751131,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1666666666666667,
+   "rel": 0.3181818181818182,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -5.59714360126452,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.35294117647058826,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -5.872657696260017,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.3157894736842105,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 2.578504789289585,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6363636363636365,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 2.520523572893368,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 2.7991800998594343,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.3684210526315789,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 2.088717854889394,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.3157894736842105,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 4.003204875233566,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8,
+   "rel": 0.3,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 4.418394770153804,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6,
+   "rel": 0.2962962962962963,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 1.4022847105689884,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.2727272727272727,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 2.6853547796352233,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.2727272727272727,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 4.206391120890075,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8181818181818181,
+   "rel": 0.38461538461538464,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 3.098519402643702,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8181818181818181,
+   "rel": 0.35714285714285715,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 2.2797514850073597,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.38095238095238093,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pila",
+    "píla"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -0.9550674626400166,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 0.9364821529437459,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.28,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.5652751706918415,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.4545454545454546,
+   "rel": 0.3076923076923077,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -1.381434479841201,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.25,
+   "rel": 0.2777777777777778,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 0.17447931625995938,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.2,
+   "rel": 0.3,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 1.6347073913199592,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6,
+   "rel": 0.27586206896551724,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.7499993212301606,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.3157894736842105,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 0.9002872201808207,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.25,
+   "rel": 0.2631578947368421,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -0.4773232398098557,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.25,
+   "rel": 0.2631578947368421,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 2.624007232971425,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.3103448275862069,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 3.059787407070368,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.1818181818181817,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 2.009553974552702,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.30434782608695654,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 3.8572845216705773,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.3076923076923077,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 3.193701533932871,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.2727272727272727,
+   "rel": 0.2692307692307692,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 1.5969170212870591,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.2727272727272727,
+   "rel": 0.28,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -0.4394712187625842,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.3,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 0.14006091722655611,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.25,
+   "rel": 0.2777777777777778,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 2.99961922761156,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.28,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 1.1806211521092926,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.28,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -0.09678145373576008,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.2727272727272727,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -2.0004442116918524,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.23529411764705882,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 2.2955947749564785,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8333333333333333,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 4.065259407651541,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.2,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 5.064564030713804,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.25,
+   "rel": 0.3103448275862069,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "krik",
+    "krík"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 4.746498012947182,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.4444444444444446,
+   "rel": 0.36666666666666664,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -11.687843051594493,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.46875,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -6.837988664671402,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.38461538461538464,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -9.812853433044216,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.36363636363636365,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -8.667752331919154,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1111111111111112,
+   "rel": 0.38461538461538464,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -9.223511357151217,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.375,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -9.452693343658328,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.35294117647058826,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -8.442216985650305,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -8.672548091924064,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 0.8,
+   "rel": 0.3076923076923077,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -9.022942617513245,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4545454545454546,
+   "rel": 0.36363636363636365,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -8.470180187022844,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.8,
+   "rel": 0.391304347826087,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -11.684125829384234,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.75,
+   "rel": 0.4117647058823529,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -8.877428037222229,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.4,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -7.683829916367602,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.375,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -9.626763856099071,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.42857142857142855,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -9.863421385443218,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1111111111111112,
+   "rel": 0.35714285714285715,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -10.411765649429231,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.38461538461538464,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -12.606833998509444,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5833333333333335,
+   "rel": 0.39583333333333337,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -8.993295590755164,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.3684210526315789,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -8.171556416487398,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -8.119604558457514,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 0.5,
+   "rel": 0.2,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -7.346693131236966,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.8,
+   "rel": 0.375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -6.389521007201537,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.3636363636363638,
+   "rel": 0.43333333333333335,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -8.262139863001387,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.35294117647058826,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pol",
+    "pól"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -8.973174726743432,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.75,
+   "rel": 0.4117647058823529,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -4.338297928295142,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2727272727272727,
+   "rel": 0.4117647058823529,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -1.737494121543939,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6363636363636365,
+   "rel": 0.42857142857142855,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -1.1245144999940702,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.4375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -4.5617316439895745,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.3333333333333333,
+   "rel": 0.4,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -3.0226636098669823,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.35294117647058826,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -4.528597838355419,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.375,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 2.387442196670327,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.0,
+   "rel": 0.36363636363636365,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 0.390583398237637,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.25,
+   "rel": 0.38461538461538464,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -3.2861942026404787,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.0,
+   "rel": 0.45454545454545453,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -1.6092544778713584,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.8181818181818181,
+   "rel": 0.4,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -5.535951891448308,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.7777777777777777,
+   "rel": 0.42105263157894735,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -4.79665622564982,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.25,
+   "rel": 0.45,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 0.61694295496509,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8333333333333333,
+   "rel": 0.44,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 2.394473156927253,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8333333333333333,
+   "rel": 0.44,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -0.041999518704137095,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.4,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 1.6633252682297088,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.4444444444444444,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -0.04199584155853042,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.6666666666666667,
+   "rel": 0.4,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.7102024513278922,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.3888888888888889,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 3.985554584335528,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 4.377957705535853,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.42105263157894735,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 4.658018525482282,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.8,
+   "rel": 0.45161290322580644,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 3.2998618354521954,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 3.0,
+   "rel": 0.45454545454545453,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 5.4416107610170625,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 3.125,
+   "rel": 0.4629629629629629,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "raz",
+    "ráz"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 6.074376464666107,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 3.125,
+   "rel": 0.4629629629629629,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -2.819543926588595,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.2857142857142857,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -3.4083534815596472,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1666666666666667,
+   "rel": 0.30434782608695654,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -2.7871212811324284,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -1.2968868363857458,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.1111111111111112,
+   "rel": 0.2631578947368421,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 0.7385217977610461,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.30434782608695654,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -0.6303337870110486,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.2916666666666667,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -1.550961669189796,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.2,
+   "rel": 0.3157894736842105,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -1.893344089663123,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.2631578947368421,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -8.23542186926774,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4545454545454546,
+   "rel": 0.36363636363636365,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -7.53234455578014,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.3333333333333333,
+   "rel": 0.36363636363636365,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -7.374061023375626,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1111111111111112,
+   "rel": 0.3125,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -4.590904121633697,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 5.381678518717421,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 4.90072354390353,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.3333333333333333,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 0.7284635881320409,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.3181818181818182,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 1.2557397904507175,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.35,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 3.503519102663051,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6,
+   "rel": 0.32,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 4.948038408369515,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 3.811780977206445,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.30434782608695654,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 2.1770239950790318,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.2857142857142857,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -4.161707316392961,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.8,
+   "rel": 0.375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.9378314281229896,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8181818181818181,
+   "rel": 0.35714285714285715,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -3.3374380133644546,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "vina",
+    "vína"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -4.889157260739267,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.3333333333333333,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -11.282176486948405,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.3888888888888889,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -5.87714652995216,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.4117647058823529,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -9.515161778779017,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4285714285714286,
+   "rel": 0.4166666666666667,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -6.777786937857735,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.4166666666666667,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -0.7060597703527307,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.2,
+   "rel": 0.375,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.28316967848250485,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.1666666666666667,
+   "rel": 0.3684210526315789,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 2.696605378834446,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 0.8,
+   "rel": 0.26666666666666666,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 1.8791700856114066,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.25,
+   "rel": 0.38461538461538464,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 1.4462296819911744,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.43478260869565216,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 2.4229664501664567,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8181818181818181,
+   "rel": 0.43478260869565216,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 2.2898058967865484,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.25,
+   "rel": 0.45,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 0.1957897111965643,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.4117647058823529,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -2.479433765923175,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.4117647058823529,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 1.070061451800623,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6,
+   "rel": 0.42105263157894735,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -2.0857922222582426,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1111111111111112,
+   "rel": 0.4166666666666667,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -2.3092626413254855,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4285714285714286,
+   "rel": 0.4166666666666667,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 2.602772218735482,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.3888888888888889,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 1.9991058752339237,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.2,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 3.5381785539169996,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.2,
+   "rel": 0.375,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 3.282783143329799,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.4,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 0.8427312346266431,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.6,
+   "rel": 0.4642857142857143,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.5133315556380058,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 3.0,
+   "rel": 0.45454545454545453,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 4.11840393115256,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.5,
+   "rel": 0.4,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "bar",
+    "bár"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 4.731676468358838,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.2222222222222223,
+   "rel": 0.43478260869565216,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -2.7407390160355996,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 0.9090909090909091,
+   "rel": 0.38461538461538464,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -0.7617518341348135,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.0909090909090908,
+   "rel": 0.35294117647058826,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -1.5242299941981425,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.25,
+   "rel": 0.38461538461538464,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -3.8967578526524687,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.4166666666666667,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -2.6956521801701347,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 0.8571428571428571,
+   "rel": 0.4,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -4.592196049284886,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.38461538461538464,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -4.145309365868619,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 0.8,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -4.14709384928594,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.125,
+   "rel": 0.34615384615384615,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -1.8911479659254837,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.42857142857142855,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -1.747534795529698,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.4090909090909091,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -1.9328536591459367,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -0.5330627705378488,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.3333333333333333,
+   "rel": 0.375,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -0.005047639869148135,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.3333333333333333,
+   "rel": 0.4444444444444444,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 1.3881133457724286,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.0769230769230769,
+   "rel": 0.35,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -4.408924884111943,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 2.010495587696747,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.4117647058823529,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -0.5910567690160367,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.2,
+   "rel": 0.35294117647058826,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -1.1764272340152981,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.3333333333333333,
+   "rel": 0.42105263157894735,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -0.2758672188734739,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.6,
+   "rel": 0.4,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -3.676123334666017,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.36363636363636365,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 0.5719522524306226,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8333333333333333,
+   "rel": 0.44,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.6907287232342672,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8181818181818181,
+   "rel": 0.43478260869565216,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 1.6671066312848168,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.4,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mur",
+    "múr"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 2.4759317052922825,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.45,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -3.1431276186437405,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0769230769230769,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -2.33240484311272,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.34782608695652173,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -4.022604702621035,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.35714285714285715,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -2.8693400973673855,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -1.6498359345286167,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.1666666666666667,
+   "rel": 0.30434782608695654,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -4.347117110048972,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.2857142857142857,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -2.7692916061826294,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.2727272727272727,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -2.9274341044447283,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.3157894736842105,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -5.848189269614919,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1666666666666667,
+   "rel": 0.2916666666666667,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -6.240856185468017,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2727272727272727,
+   "rel": 0.3181818181818182,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -5.371726519905233,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.3157894736842105,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -4.889884480810114,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.75,
+   "rel": 0.35,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -0.6583060306375443,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.34615384615384615,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 2.215553760820856,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8181818181818181,
+   "rel": 0.38461538461538464,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -1.9514794970413938,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0909090909090908,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -0.9668890223504949,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.7777777777777777,
+   "rel": 0.4,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 1.4970561202480974,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6,
+   "rel": 0.2962962962962963,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.025191227798840643,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 2.6389902652298467,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.2857142857142857,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 0.373726467569897,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.34782608695652173,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 2.795316247813215,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.39285714285714285,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.8916021664585987,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.38461538461538464,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 1.6716656523120523,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.34782608695652173,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pili",
+    "píli"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 4.0839343528024,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.25,
+   "rel": 0.391304347826087,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -6.616537852423891,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.3,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -7.964226120208208,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2727272727272727,
+   "rel": 0.3181818181818182,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -6.264739074815149,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.25,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -4.165391042290275,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.3125,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -4.836628449528808,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.2727272727272727,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -3.0984574851904965,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 0.8333333333333334,
+   "rel": 0.25,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -4.133421844284211,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.29411764705882354,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -2.3953313219769585,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.2777777777777778,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -5.321623600386906,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.35,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -6.004847382116013,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6363636363636365,
+   "rel": 0.36,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -5.005394456581046,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -3.6717058201517965,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.75,
+   "rel": 0.35,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 0.9462639165307072,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.2,
+   "rel": 0.36666666666666664,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.6857829333512928,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6666666666666667,
+   "rel": 0.3225806451612903,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -8.85708475855363,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.625,
+   "rel": 0.3611111111111111,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 0.41509293996573504,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.35,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 5.452360961155837,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.35294117647058826,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 2.292090158214914,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.3333333333333333,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 1.2569434514827336,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6,
+   "rel": 0.34782608695652173,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 0.7067461634954082,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.35,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 1.1564121924308566,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8333333333333333,
+   "rel": 0.39285714285714285,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 2.1438983439078703,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8181818181818181,
+   "rel": 0.38461538461538464,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 2.874337921652195,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.25,
+   "rel": 0.391304347826087,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mala",
+    "mála"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 0.2508619895818409,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.25,
+   "rel": 0.375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -7.3081491487823484,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.3333333333333333,
+   "rel": 0.42105263157894735,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -14.709749026170114,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.375,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -5.791131444416465,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.35714285714285715,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -9.617191524803738,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.3333333333333333,
+   "rel": 0.42857142857142855,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -5.781478435792897,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.3,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -7.796272126029945,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1428571428571428,
+   "rel": 0.38095238095238093,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -6.3003023659847415,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -3.3048373454101974,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 0.8,
+   "rel": 0.3076923076923077,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -7.470835180806848,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6666666666666667,
+   "rel": 0.4166666666666667,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -8.007395320746046,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6363636363636365,
+   "rel": 0.4090909090909091,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -7.157545996755907,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.4117647058823529,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -7.778911243304935,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.75,
+   "rel": 0.4117647058823529,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -6.326611122375932,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -6.082957479978756,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.8181818181818181,
+   "rel": 0.4,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -7.670648737748206,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.0,
+   "rel": 0.42857142857142855,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -5.777950250370141,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.4444444444444444,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -6.204531711487727,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.3333333333333333,
+   "rel": 0.38095238095238093,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -4.776019018791682,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6666666666666667,
+   "rel": 0.4,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -4.984066664545378,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.875,
+   "rel": 0.375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -3.6362371733751706,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.75,
+   "rel": 0.35,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -6.790250157654226,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.4,
+   "rel": 0.42857142857142855,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -3.0502081190326527,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.9166666666666665,
+   "rel": 0.4423076923076923,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -3.7060307729380098,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.8,
+   "rel": 0.375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "žil",
+    "žíl"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -0.7487479585964243,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 2.25,
+   "rel": 0.4090909090909091,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -4.7243656036650865,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.3333333333333333,
+   "rel": 0.38095238095238093,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -5.018136011437743,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.2857142857142857,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -3.6649730963736356,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.3125,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -5.116819290648344,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.35714285714285715,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -8.827672619489784,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.30434782608695654,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -8.382041364707055,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.3,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -8.023079691203748,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.29411764705882354,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -6.344201364212605,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.3125,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -7.909537276728276,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.32,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -8.984267474203046,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2727272727272727,
+   "rel": 0.30434782608695654,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -8.210615072098335,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.3157894736842105,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -7.276344430619879,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.35294117647058826,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -3.2329038845932816,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.0,
+   "rel": 0.32142857142857145,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -4.4849928647333615,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.7272727272727273,
+   "rel": 0.3653846153846154,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -3.0942381684306066,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.0,
+   "rel": 0.4,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 0.25266011384681164,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.3888888888888889,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -5.729434223581903,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1666666666666667,
+   "rel": 0.28,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -6.130093465779017,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1666666666666667,
+   "rel": 0.2916666666666667,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -2.915446646260298,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.3,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -2.4445692338382736,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.2857142857142857,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -0.7518187341028302,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 2.1818181818181817,
+   "rel": 0.375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -1.0339397344299872,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.8181818181818181,
+   "rel": 0.37037037037037035,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 2.4813913730821504,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pani",
+    "páni"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -4.242342271403551,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.375,
+   "rel": 0.39583333333333337,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -4.535178766180189,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1666666666666667,
+   "rel": 0.3181818181818182,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -4.060140370669181,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -3.8154474792720157,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.3125,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -4.013138050694741,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -1.2295400602480786,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.0,
+   "rel": 0.3,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -1.7387919881220038,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.2857142857142857,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -2.0464853472621023,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.3125,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -1.2642253453492232,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.2,
+   "rel": 0.35294117647058826,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -2.9181761501464054,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6363636363636365,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -4.062734715271166,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.32,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -0.11621292200895006,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 1.5796216197762365,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.3157894736842105,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -0.855724711943091,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.3333333333333333,
+   "rel": 0.3076923076923077,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.32224027416071765,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.2307692307692308,
+   "rel": 0.32,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -2.6865099193608164,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.35294117647058826,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -2.5789634303769846,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.35294117647058826,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -1.9976470398988795,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.3181818181818182,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 2.0833038414308174,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.2916666666666667,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -0.7442295850141738,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.2,
+   "rel": 0.3,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 1.3440980377513387,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.3157894736842105,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 0.4237649386926092,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6363636363636365,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 2.7717309695803527,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6666666666666667,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 3.2812551852357577,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.34782608695652173,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "tuto",
+    "túto"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 4.219196270002222,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.36363636363636365,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -3.8709320082417937,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1666666666666667,
+   "rel": 0.3181818181818182,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -2.8289547659137013,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.3181818181818182,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -2.7929952020218582,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.29411764705882354,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -3.0517738826694445,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -3.3450093323412347,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1666666666666667,
+   "rel": 0.30434782608695654,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -2.7150059256947294,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.2608695652173913,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -3.1300586680410873,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.3125,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -3.887205455070748,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.375,
+   "rel": 0.34375,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -12.33367841409116,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.1666666666666667,
+   "rel": 0.35,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -9.503881638733198,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.35,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -10.279110060019061,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 0.8,
+   "rel": 0.2857142857142857,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -9.336032951009566,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -2.5996455359791604,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.28,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -2.3695214930426656,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -3.9600006486594728,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.3125,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -5.384385017501974,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.3333333333333333,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 0.5165916717838996,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.2892079064374009,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -1.8095438920263476,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.29411764705882354,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -0.5719491603763274,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.35,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -5.817583927268881,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6363636363636365,
+   "rel": 0.36,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -4.147247500623085,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4545454545454546,
+   "rel": 0.34782608695652173,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -0.8436833155250163,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.6,
+   "rel": 0.36363636363636365,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "mile",
+    "míle"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -4.868261220796341,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5555555555555556,
+   "rel": 0.35,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -8.537410687443685,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.2777777777777778,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -7.705571796465065,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.3,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -8.518113037219962,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.2857142857142857,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -8.355177176062224,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.3125,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -7.750552366687014,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2999999999999998,
+   "rel": 0.2954545454545454,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -7.020929132281644,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.2,
+   "rel": 0.2727272727272727,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -7.131152518712059,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.25,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -6.951055371898914,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.0,
+   "rel": 0.2222222222222222,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -6.14952252264409,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.34782608695652173,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -2.8740918909942614,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6,
+   "rel": 0.34782608695652173,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -5.925173328681627,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.3157894736842105,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -3.462267110460112,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5555555555555556,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -0.9222110742149949,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.6666666666666667,
+   "rel": 0.35714285714285715,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -0.08841022580034075,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.37037037037037035,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -7.473056168079552,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -5.549484246463718,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.2857142857142857,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -3.7232728100821717,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.8,
+   "rel": 0.32142857142857145,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -3.743277248301828,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.2903225806451613,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -6.11544061507914,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.625,
+   "rel": 0.2954545454545454,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -5.266219110226791,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.25,
+   "rel": 0.2631578947368421,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 1.3809438203120052,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.3793103448275862,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 0.8244987641207295,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8181818181818181,
+   "rel": 0.35714285714285715,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -7.215875239051938,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.9,
+   "rel": 0.35185185185185186,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "kola",
+    "kóla"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -5.60578167037035,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.857142857142857,
+   "rel": 0.37037037037037035,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -2.579728469408743,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.4545454545454546,
+   "rel": 0.3076923076923077,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -0.5730207035199815,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.6,
+   "rel": 0.32,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -3.0466847374212627,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.5,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "short",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -0.5899580992231064,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.3157894736842105,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 0.18527158043082181,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.4,
+   "rel": 0.28,
+   "duration": "short"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 1.6961553714488815,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8,
+   "rel": 0.2903225806451613,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 2.3571346007664165,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.2727272727272727,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "short",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 2.500639861927761,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.5,
+   "rel": 0.2727272727272727,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": -2.996574950797016,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 2.0,
+   "rel": 0.29411764705882354,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": -1.548485905960293,
+   "letters_argmax": "short",
+   "letters_thr": "long",
+   "dur": 2.0,
+   "rel": 0.3125,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": -5.204383191733975,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.6666666666666665,
+   "rel": 0.32608695652173914,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "short",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": -1.8989641219943878,
+   "letters_argmax": "short",
+   "letters_thr": "short",
+   "dur": 1.75,
+   "rel": 0.30434782608695654,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 1.8425642255893369,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.2,
+   "rel": 0.3548387096774194,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 1.8234207676828103,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.6666666666666667,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 6.780170741319836,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.3333333333333335,
+   "rel": 0.3620689655172414,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "long",
+   "carrier": 0,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 2.658183238933888,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.75,
+   "rel": 0.3181818181818182,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 4.361063567527102,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8333333333333333,
+   "rel": 0.3142857142857143,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 4.8747300915724665,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.2,
+   "rel": 0.3055555555555556,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 5.143544051208111,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 1.8,
+   "rel": 0.32142857142857145,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "long",
+   "carrier": 1,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 2.289112374937109,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.25,
+   "rel": 0.375,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 0,
+   "letters_margin": 1.9996458150601653,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.6666666666666665,
+   "rel": 0.32432432432432434,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "F3",
+   "take": 1,
+   "letters_margin": 2.6104863354090835,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.4,
+   "rel": 0.2926829268292683,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 0,
+   "letters_margin": 5.954537342187777,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.25,
+   "rel": 0.3103448275862069,
+   "duration": "long"
+  },
+  {
+   "pair": [
+    "pasa",
+    "pása"
+   ],
+   "pole": "long",
+   "carrier": 2,
+   "voice": "M3",
+   "take": 1,
+   "letters_margin": 5.256177053425679,
+   "letters_argmax": "long",
+   "letters_thr": "long",
+   "dur": 2.2222222222222223,
+   "rel": 0.3333333333333333,
+   "duration": "long"
+  }
+ ]
+}

@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slovak Dubbing Playbook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f4ef;
+    --surface: #ffffff;
+    --surface-2: #efece4;
+    --text: #1b1f27;
+    --muted: #5d6370;
+    --line: #dcd7cb;
+    --accent: #9a7425;
+    --accent-soft: #f3e8cf;
+    --ok: #2f7a4f;
+    --ok-soft: #e1f1e7;
+    --bad: #a63d3d;
+    --bad-soft: #f6e2e2;
+    --code-bg: #f1eee7;
+    --shadow: 0 1px 2px rgba(20,20,30,.06), 0 8px 24px rgba(20,20,30,.06);
+  }
+  :root[data-theme="dark"] {
+    --bg: #0e1117;
+    --surface: #161a22;
+    --surface-2: #1d222c;
+    --text: #e8e6e1;
+    --muted: #9aa1ad;
+    --line: #2a303c;
+    --accent: #d4a94f;
+    --accent-soft: #2b2416;
+    --ok: #6cc391;
+    --ok-soft: #14271c;
+    --bad: #e08484;
+    --bad-soft: #2c1818;
+    --code-bg: #10141b;
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 Inter, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 16px 80px; }
+  header.top {
+    position: sticky; top: 0; z-index: 5;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; padding-top: 12px; padding-bottom: 12px; }
+  .brand { font: 600 13px/1 Inter, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .brand b { color: var(--accent); }
+  .toggle {
+    font: 500 13px Inter, sans-serif; color: var(--text);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+    padding: 6px 14px; cursor: pointer;
+  }
+  .toggle:hover { border-color: var(--accent); }
+  .hero { padding: 56px 0 28px; border-bottom: 1px solid var(--line); margin-bottom: 36px; }
+  .eyebrow { color: var(--accent); font-weight: 600; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; }
+  h1, h2, h3 { font-family: Fraunces, Georgia, serif; font-weight: 650; letter-spacing: -.01em; }
+  h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.1; margin: 10px 0 14px; }
+  h2 { font-size: 28px; margin: 56px 0 6px; }
+  h2 .num { color: var(--accent); margin-right: 10px; }
+  h3 { font-size: 19px; margin: 28px 0 8px; }
+  .lede { font-size: 18px; color: var(--muted); max-width: 720px; margin: 0; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  nav.toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+  nav.toc a {
+    font-size: 13px; color: var(--text); text-decoration: none;
+    border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; background: var(--surface);
+  }
+  nav.toc a:hover { border-color: var(--accent); color: var(--accent); }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    padding: 20px; box-shadow: var(--shadow);
+  }
+  .kpi .big { font: 650 30px/1.1 Fraunces, Georgia, serif; color: var(--accent); }
+  .kpi .lbl { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .steps { counter-reset: s; list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .steps li {
+    counter-increment: s; position: relative; padding: 16px 18px 16px 62px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+  }
+  .steps li::before {
+    content: counter(s); position: absolute; left: 18px; top: 15px;
+    width: 30px; height: 30px; border-radius: 50%;
+    background: var(--accent-soft); color: var(--accent);
+    font: 650 15px/30px Fraunces, serif; text-align: center;
+  }
+  .steps b { display: block; }
+  .steps span { color: var(--muted); font-size: 15px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .tablebox { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow-x: auto; box-shadow: var(--shadow); }
+  .tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 9px; border-radius: 999px; white-space: nowrap; }
+  .yes { background: var(--ok-soft); color: var(--ok); }
+  .no { background: var(--bad-soft); color: var(--bad); }
+  .maybe { background: var(--accent-soft); color: var(--accent); }
+  code, pre { font-family: "JetBrains Mono", Consolas, monospace; }
+  code { font-size: .88em; background: var(--code-bg); border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; }
+  .prompt { position: relative; margin-top: 12px; }
+  .prompt pre {
+    margin: 0; background: var(--code-bg); border: 1px solid var(--line); border-radius: 14px;
+    padding: 20px; padding-top: 52px; font-size: 13.5px; line-height: 1.55;
+    white-space: pre-wrap; word-break: break-word; max-height: 560px; overflow: auto;
+  }
+  .prompt .bar {
+    position: absolute; top: 0; left: 0; right: 0; height: 42px;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 12px 0 20px; border-bottom: 1px solid var(--line);
+    font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+  }
+  .copy {
+    font: 600 12px Inter, sans-serif; color: var(--bg); background: var(--accent);
+    border: 0; border-radius: 8px; padding: 6px 12px; cursor: pointer;
+  }
+  .callout {
+    border-left: 3px solid var(--accent); background: var(--accent-soft);
+    padding: 14px 18px; border-radius: 0 10px 10px 0; margin: 18px 0;
+  }
+  .callout.warn { border-color: var(--bad); background: var(--bad-soft); }
+  ul.tips { padding-left: 20px; margin: 8px 0; }
+  ul.tips li { margin: 6px 0; }
+  .example pre {
+    margin: 0; background: var(--code-bg); border: 1px solid var(--line); border-radius: 12px;
+    padding: 16px; font-size: 13px; white-space: pre-wrap; word-break: break-word;
+  }
+  footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><b>Playbook</b> &middot; Emotion-aware Slovak dubbing</div>
+    <button class="toggle" id="themeBtn" type="button">Light mode</button>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <div class="eyebrow">Reference guide &middot; October 2026</div>
+    <h1>From an English recording to an expressive Slovak voice, for free</h1>
+    <p class="lede">Gemini Pro listens to the recording and writes an SSML script with timing, pauses and tone. Gemini then translates it into Slovak. Google Chirp 3 HD reads it within the free monthly allowance.</p>
+    <nav class="toc">
+      <a href="#summary">Summary</a>
+      <a href="#workflow">Workflow</a>
+      <a href="#capabilities">What Chirp 3 HD can do</a>
+      <a href="#prompt1">Prompt 1: Transcribe</a>
+      <a href="#prompt2">Prompt 2: Translate</a>
+      <a href="#mapping">Emotion map</a>
+      <a href="#slovak">Slovak tips</a>
+      <a href="#troubleshoot">Troubleshooting</a>
+      <a href="#alternatives">Alternatives</a>
+    </nav>
+  </section>
+
+  <section id="summary">
+    <h2><span class="num">01</span>Executive summary</h2>
+    <p class="sub">What you get, what you lose, and what it costs.</p>
+    <div class="grid">
+      <div class="card kpi"><div class="big">$0</div><div class="lbl">AI Studio is free. Chirp 3 HD is free up to 1 million characters a month.</div></div>
+      <div class="card kpi"><div class="big">Pitch, rate, volume</div><div class="lbl">The only real tone controls. They work through SSML <code>&lt;prosody&gt;</code>.</div></div>
+      <div class="card kpi"><div class="big">No emotion tags</div><div class="lbl">Chirp 3 HD has no [sad] or [laughing] tags. We copy each mood with prosody.</div></div>
+      <div class="card kpi"><div class="big">&lt; 3,500 bytes</div><div class="lbl">Chunk size for the English script. Slovak letters with diacritics take 2 bytes each, so the translated chunk grows. Google's limit is 5,000.</div></div>
+    </div>
+  </section>
+
+  <section id="workflow">
+    <h2><span class="num">02</span>Workflow</h2>
+    <p class="sub">Five steps. Do steps 1 to 3 in one AI Studio chat.</p>
+    <ol class="steps">
+      <li><b>Open Google AI Studio and pick a Pro model</b><span>Go to <code>aistudio.google.com</code> and upload the English recording. Split recordings longer than about 20 minutes into 10-minute parts.</span></li>
+      <li><b>Run Prompt 1 (Transcribe)</b><span>You get a speaker table, SSML chunks with time stamps and mood comments, and notes for the translator.</span></li>
+      <li><b>Run Prompt 2 (Translate) in the same chat</b><span>You get Slovak SSML chunks with every tag kept and the stress moved to the right place.</span></li>
+      <li><b>Test one chunk first</b><span>Send it to Chirp 3 HD in the <code>ssml</code> input field, not <code>text</code>. Listen, and tune the values if needed.</span></li>
+      <li><b>Synthesize all the chunks and join them</b><span>Use the same voice for each speaker in every chunk, and join the audio files in order.</span></li>
+    </ol>
+  </section>
+
+  <section id="capabilities">
+    <h2><span class="num">03</span>What Chirp 3 HD can do in Slovak (sk-SK)</h2>
+    <p class="sub">From the Google docs, October 2026. "Untested" means the docs do not exclude Slovak, but nobody has checked it yet.</p>
+    <div class="tablebox">
+      <table>
+        <thead><tr><th>Control</th><th>How</th><th>sk-SK</th><th>Use for</th></tr></thead>
+        <tbody>
+          <tr><td>Prosody</td><td><code>&lt;prosody pitch rate volume&gt;</code></td><td><span class="tag maybe">Untested</span></td><td>Mood, energy, stress</td></tr>
+          <tr><td>SSML break</td><td><code>&lt;break time="400ms"/&gt;</code></td><td><span class="tag maybe">Untested</span></td><td>Exact pauses</td></tr>
+          <tr><td>Paragraph / sentence</td><td><code>&lt;p&gt;</code> <code>&lt;s&gt;</code></td><td><span class="tag yes">Yes</span></td><td>Phrasing</td></tr>
+          <tr><td>say-as, sub</td><td><code>&lt;say-as&gt;</code> <code>&lt;sub alias&gt;</code></td><td><span class="tag yes">Yes</span></td><td>Numbers, dates, acronyms, names</td></tr>
+          <tr><td>Voice switch</td><td><code>&lt;voice name&gt;</code></td><td><span class="tag yes">Yes</span></td><td>More than one speaker</td></tr>
+          <tr><td>Speaking rate (global)</td><td><code>speaking_rate</code> 0.25 to 2.0</td><td><span class="tag yes">Yes</span></td><td>Speed of the whole clip</td></tr>
+          <tr><td>Pause markup</td><td><code>[pause short]</code> in <code>markup</code></td><td><span class="tag no">No</span></td><td>Use <code>&lt;break&gt;</code> instead</td></tr>
+          <tr><td>Custom pronunciation</td><td><code>custom_pronunciations</code></td><td><span class="tag no">No</span></td><td>Use <code>&lt;sub alias&gt;</code> with a respelling</td></tr>
+          <tr><td>Emotion / sound tags</td><td><code>[sad]</code>, <code>[laughing]</code></td><td><span class="tag no">No</span></td><td>Not available. Copy the mood with prosody.</td></tr>
+          <tr><td>Emphasis</td><td><code>&lt;emphasis&gt;</code></td><td><span class="tag no">No</span></td><td>Use prosody on the word</td></tr>
+          <tr><td>Streaming + SSML</td><td>streaming API</td><td><span class="tag no">No</span></td><td>Use normal synchronous calls</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="prompt1">
+    <h2><span class="num">04</span>Prompt 1 &mdash; Transcribe</h2>
+    <p class="sub">Paste this into AI Studio with the recording attached.</p>
+    <div class="prompt">
+      <div class="bar">English recording &rarr; SSML <button class="copy" type="button">Copy</button></div>
+<pre><code>You are an expert dialogue transcriber and voice director. You prepare scripts
+for Google Cloud Text-to-Speech "Chirp 3: HD" voices.
+
+GOAL
+Listen to the attached English recording. Write a script that a Chirp 3 HD
+voice can read so it sounds as close as possible to the original delivery.
+The script will later be translated into Slovak, so every tag must survive
+translation.
+
+WHAT CHIRP 3 HD CAN DO (use ONLY these)
+SSML tags, synchronous requests only:
+- &lt;speak&gt;  root element, one per chunk
+- &lt;p&gt;, &lt;s&gt;  paragraph and sentence
+- &lt;break time="Nms"/&gt;  pauses, 100ms to 3000ms
+- &lt;prosody pitch="..." rate="..." volume="..."&gt;  the ONLY intonation control
+    pitch:  semitones, e.g. "+2st", "-3st"  (range -6st to +6st)
+    rate:   percent, e.g. "85%", "115%"     (range 70% to 140%)
+    volume: "x-soft" "soft" "medium" "loud" "x-loud", or "+3dB" / "-4dB"
+- &lt;say-as interpret-as="characters|cardinal|ordinal|date|telephone"&gt;
+- &lt;sub alias="spoken form"&gt;written form&lt;/sub&gt;
+- &lt;voice name="..."&gt; switch speaker voice
+Punctuation also shapes delivery: "..." trails off, "—" breaks off sharply,
+"?" lifts the end, "!" adds energy.
+
+WHAT CHIRP 3 HD CANNOT DO (never use)
+No emotion tags, no [laughing], no [pause] markup, no &lt;emphasis&gt;,
+no &lt;phoneme&gt;, no &lt;mstts:...&gt;, no audio effects.
+Unknown tags are ignored or read aloud.
+
+HOW TO MAP WHAT YOU HEAR
+- Emotion -&gt; prosody. Suggested starting points:
+    excited / happy:     pitch +2st..+4st, rate 105-115%, volume loud
+    sad / tired:         pitch -2st..-4st, rate 80-90%, volume soft
+    angry:               pitch +1st..+2st, rate 105-110%, volume x-loud
+    calm / reassuring:   pitch -1st, rate 90-95%, volume medium
+    whispering / secret: pitch -1st, rate 90%, volume x-soft
+    hesitant:            rate 85-90%, plus short breaks and "..."
+    sarcastic:           rate 90%, pitch +1st, a break before the key word
+    surprised:           pitch +3st..+5st on the short phrase only
+- Stressed word -&gt; wrap ONLY that word in &lt;prosody pitch="+2st" volume="loud"&gt;.
+  Optionally add &lt;break time="150ms"/&gt; before it.
+- Pauses -&gt; measure them. Under 150ms: ignore. 150-400ms: comma or
+  &lt;break time="250ms"/&gt;. Longer: &lt;break time="Nms"/&gt; with the real length.
+- Rising question vs. flat statement -&gt; use "?" or "." to match what you hear.
+- Fillers (uh, um, hmm), false starts, repeats -&gt; keep them as words if they
+  carry meaning or character. Drop pure noise.
+- Laughs, sighs, breaths -&gt; Chirp cannot make them. Write the spoken form
+  if it is a word ("haha", "phew"), else leave an XML comment like
+  &lt;!-- laughs --&gt; so the translator keeps the intent.
+- Prefer SUBTLE values. Big jumps sound robotic. Change prosody per phrase,
+  not per word, except for stressed words.
+
+OUTPUT FORMAT (exactly these three sections)
+
+SECTION 1 - SPEAKERS
+A table: Speaker ID | gender | age range | voice quality | overall mood |
+suggested Chirp 3 HD voice (choose from: Achernar, Aoede, Autonoe, Callirrhoe,
+Despina, Erinome, Gacrux, Kore, Laomedeia, Leda, Pulcherrima, Sulafat,
+Vindemiatrix, Zephyr [female]; Achird, Algenib, Algieba, Alnilam, Charon,
+Enceladus, Fenrir, Iapetus, Orus, Puck, Rasalgethi, Sadachbia, Sadaltager,
+Schedar, Umbriel, Zubenelgenubi [male]).
+Write voice names as: sk-SK-Chirp3-HD-&lt;Name&gt;
+
+SECTION 2 - SSML CHUNKS
+- Split the script into chunks. Each chunk is ONE complete &lt;speak&gt;...&lt;/speak&gt;.
+- Each chunk must stay under 3500 bytes (Slovak text will be longer).
+  Cut only at sentence or speaker breaks.
+- Before each chunk write a line:  ### Chunk N  [start mm:ss - end mm:ss]
+- Inside each chunk, one &lt;s&gt; per sentence.
+- At the start of every sentence put an XML comment with the original data:
+  &lt;!-- 00:12 | SPK1 | mood: hesitant -&gt; relieved | note: voice cracks --&gt;
+- For more than one speaker, wrap each turn in &lt;voice name="..."&gt;.
+
+SECTION 3 - NOTES FOR THE TRANSLATOR
+A short list: jokes, wordplay, names, numbers, cultural references, and any
+place where the delivery depends on English word order.
+
+RULES
+- Transcribe word for word. Do not fix grammar. Do not summarize.
+- Never invent emotion you cannot hear. When unsure, use neutral prosody.
+- Output valid XML. Escape &amp; &lt; &gt; in spoken text.</code></pre>
+    </div>
+  </section>
+
+  <section id="prompt2">
+    <h2><span class="num">05</span>Prompt 2 &mdash; Translate into Slovak</h2>
+    <p class="sub">Run this in the same chat, right after Prompt 1.</p>
+    <div class="prompt">
+      <div class="bar">English SSML &rarr; Slovak SSML <button class="copy" type="button">Copy</button></div>
+<pre><code>Translate SECTION 2 into natural, spoken Slovak (sk-SK).
+
+KEEP
+- Every tag, attribute and XML comment. Translate only the spoken text.
+- Every &lt;break&gt; at the matching thought boundary, even if word order changes.
+- Voice names as sk-SK-Chirp3-HD-&lt;Name&gt;.
+
+ADAPT FOR SLOVAK
+- Stress: Slovak stress is always on the first syllable, so do not try to move
+  stress inside a word. Wrap the WHOLE Slovak word that carries the meaning
+  in the stressed-word &lt;prosody&gt;.
+- Focus: Slovak puts new or important information at the END of the sentence.
+  Where English stresses a word in the middle, you may reorder so that word
+  comes last. Then keep its &lt;prosody&gt; on it.
+- Register: keep tykanie / vykanie (ty / vy) consistent per speaker pair.
+  Decide once from the context and note it.
+- Fillers: um -&gt; ehm, uh -&gt; eee, well -&gt; no / tak, you know -&gt; vieš / viete,
+  like -&gt; akože (only for casual speakers).
+- Numbers, dates, ordinals: write them out in words in the correct Slovak case
+  (e.g. "tretieho mája", not "3. mája"). Do not rely on &lt;say-as&gt; for Slovak
+  case endings.
+- Foreign names and acronyms: use &lt;sub alias="Slovak respelling"&gt;, e.g.
+  &lt;sub alias="majkrosoft"&gt;Microsoft&lt;/sub&gt;, &lt;sub alias="ef bé í"&gt;FBI&lt;/sub&gt;.
+- Length: Slovak is often 10-20% longer. If a line must fit the original
+  timing (lip sync or video), shorten the wording, not the pauses.
+
+LIMITS
+- Each chunk must stay under 4500 bytes. Slovak letters with diacritics take
+  2 bytes each in UTF-8. Split a chunk at a sentence break if needed.
+- Valid XML only. Escape &amp; &lt; &gt; in spoken text.
+
+OUTPUT
+1. The Slovak SSML chunks, same headings as before.
+2. A short list of the choices you made (ty/vy, reordered sentences,
+   respelled names).</code></pre>
+    </div>
+  </section>
+
+  <section id="mapping">
+    <h2><span class="num">06</span>Emotion map (starting values)</h2>
+    <p class="sub">Tune them by ear. If the voice sounds robotic, cut every value in half.</p>
+    <div class="tablebox">
+      <table>
+        <thead><tr><th>Mood heard</th><th>pitch</th><th>rate</th><th>volume</th><th>Extra</th></tr></thead>
+        <tbody>
+          <tr><td>Excited / happy</td><td>+2 to +4st</td><td>105&ndash;115%</td><td>loud</td><td>"!" at the end</td></tr>
+          <tr><td>Sad / tired</td><td>&minus;2 to &minus;4st</td><td>80&ndash;90%</td><td>soft</td><td>"..." and longer breaks</td></tr>
+          <tr><td>Angry</td><td>+1 to +2st</td><td>105&ndash;110%</td><td>x-loud</td><td>Short sentences</td></tr>
+          <tr><td>Calm / reassuring</td><td>&minus;1st</td><td>90&ndash;95%</td><td>medium</td><td>Commas, no exclamation marks</td></tr>
+          <tr><td>Whisper / secret</td><td>&minus;1st</td><td>90%</td><td>x-soft</td><td>The voice cannot really whisper</td></tr>
+          <tr><td>Hesitant</td><td>0</td><td>85&ndash;90%</td><td>medium</td><td>"ehm", "...", 200&ndash;400 ms breaks</td></tr>
+          <tr><td>Sarcastic</td><td>+1st</td><td>90%</td><td>medium</td><td>Break before the key word</td></tr>
+          <tr><td>Surprised</td><td>+3 to +5st</td><td>100%</td><td>loud</td><td>Short phrase only</td></tr>
+          <tr><td>Stressed word</td><td>+2st</td><td>&mdash;</td><td>loud</td><td>Optional 150 ms break before it</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Example: one Slovak sentence</h3>
+    <div class="example">
+<pre><code>&lt;speak&gt;
+  &lt;voice name="sk-SK-Chirp3-HD-Charon"&gt;
+    &lt;s&gt;&lt;!-- 00:12 | SPK1 | mood: hesitant -&gt; relieved --&gt;
+      &lt;prosody rate="88%"&gt;No... ehm,&lt;/prosody&gt;
+      &lt;break time="350ms"/&gt;
+      &lt;prosody pitch="+2st"&gt;tak predsa to
+        &lt;prosody volume="loud"&gt;funguje&lt;/prosody&gt;!&lt;/prosody&gt;
+    &lt;/s&gt;
+  &lt;/voice&gt;
+&lt;/speak&gt;</code></pre>
+    </div>
+  </section>
+
+  <section id="slovak">
+    <h2><span class="num">07</span>Slovak-specific tips</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Stress and focus</h3>
+        <ul class="tips">
+          <li>Slovak stress is fixed on the first syllable. Emphasis is a whole-word pitch and volume lift.</li>
+          <li>The important word goes last in the sentence. Reordering often works better than prosody.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Numbers and names</h3>
+        <ul class="tips">
+          <li>Write numbers out in words, in the correct case. <code>&lt;say-as&gt;</code> does not know Slovak case endings.</li>
+          <li>Respell foreign names with <code>&lt;sub alias&gt;</code>. Custom pronunciation is not available in sk-SK.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Byte budget</h3>
+        <ul class="tips">
+          <li>Letters like á, č, ž, ô take 2 bytes. Tags and comments count too.</li>
+          <li>Keep English chunks under 3,500 bytes so the Slovak chunk stays under 5,000.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Voice consistency</h3>
+        <ul class="tips">
+          <li>Give each speaker one voice for the whole project.</li>
+          <li>Chirp 3 HD is not fully repeatable. Generate a bad line again rather than changing the whole chunk.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="troubleshoot">
+    <h2><span class="num">08</span>Troubleshooting</h2>
+    <div class="tablebox">
+      <table>
+        <thead><tr><th>Problem</th><th>Fix</th></tr></thead>
+        <tbody>
+          <tr><td>The voice reads the tags out loud</td><td>The script went into the <code>text</code> field. Send it in the <code>ssml</code> field.</td></tr>
+          <tr><td>Error "invalid SSML"</td><td>Check for an unescaped <code>&amp;</code>, a missing closing tag, or an unsupported tag. Delete the XML comments and try again.</td></tr>
+          <tr><td>Error about input length</td><td>The chunk is over 5,000 bytes. Split it at a sentence break.</td></tr>
+          <tr><td>Sounds robotic or sing-song</td><td>Halve the pitch values. Use prosody per phrase, not per word.</td></tr>
+          <tr><td>Prosody seems ignored</td><td>Check the result with an extreme test value, for example <code>pitch="+6st"</code>. If nothing changes, sk-SK does not support it. Rely on punctuation, word order and breaks.</td></tr>
+          <tr><td>Gemini skips parts of a long recording</td><td>Split the audio into parts of 10 minutes or less.</td></tr>
+          <tr><td>Gemini invents emotions</td><td>Add this line to Prompt 1: "If you hear no clear emotion, write mood: neutral."</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn">
+      <b>Check before scale:</b> Prosody and break in sk-SK are not confirmed. The docs say they work for Chirp 3 HD and do not exclude Slovak. Test one chunk with an extreme value first.
+    </div>
+  </section>
+
+  <section id="alternatives">
+    <h2><span class="num">09</span>Alternatives considered</h2>
+    <div class="tablebox">
+      <table>
+        <thead><tr><th>Option</th><th>Emotion in Slovak</th><th>Cost</th><th>Verdict</th></tr></thead>
+        <tbody>
+          <tr><td>Google Chirp 3 HD + SSML</td><td>Prosody only</td><td>Free to 1M chars/month</td><td><span class="tag yes">Chosen</span></td></tr>
+          <tr><td>Google Gemini-TTS (Cloud)</td><td>Full tags and style prompts</td><td>No free tier in Cloud</td><td><span class="tag no">Paid</span></td></tr>
+          <tr><td>Azure Dragon HD</td><td>Laugh, sigh, cough only. The mood styles work on English text only.</td><td>F0: 0.5M chars/month. HD on F0 not confirmed.</td><td><span class="tag maybe">Partial</span></td></tr>
+          <tr><td>Gemini API TTS (AI Studio key)</td><td>Tags and style prompts</td><td>Free tier with a low daily cap (unverified)</td><td><span class="tag maybe">Short clips</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    Sources:
+    <a href="https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd">Google Chirp 3 HD docs</a> &middot;
+    <a href="https://cloud.google.com/text-to-speech/pricing">Google TTS pricing</a> &middot;
+    <a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices">Azure HD voices</a> &middot;
+    <a href="https://azure.microsoft.com/en-us/pricing/details/speech/">Azure Speech pricing</a>.
+    Checked 23 October 2026.
+  </footer>
+</main>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById('themeBtn');
+    var saved = null;
+    try { saved = localStorage.getItem('playbook-theme'); } catch (e) {}
+    if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+    function label() { btn.textContent = root.getAttribute('data-theme') === 'dark' ? 'Light mode' : 'Dark mode'; }
+    label();
+    btn.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('playbook-theme', next); } catch (e) {}
+      label();
+    });
+    document.querySelectorAll('.copy').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var text = b.closest('.prompt').querySelector('code').textContent;
+        var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500); };
+        if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () {});
+        else { var t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); done(); }
+      });
+    });
+  })();
+</script>
+</body>
+</html>

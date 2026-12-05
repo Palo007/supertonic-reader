@@ -1,0 +1,77 @@
+{
+ "url": "https://fontech.startitup.sk/stare-planety-nemusia-mat-civilizacie-uviazli-v-ere-slizu-kvoli-energii/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Doterajsia logika: starsia hviezda znamena viac casu na zivot",
+   "any": [
+    "staršia ako naše Slnko"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Evoluciu podla timu ovplyvnuje mnozstvo uhlika, ktory biosfera spracuje",
+   "any": [
+    "množstvo uhlíka, ktoré dokáže biosféra planéty spracovať"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Bez fotosyntezy zostane povrch planety v mikrobialnom stadiu",
+   "any": [
+    "uväznený v primitívnom mikrobiálnom štádiu"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Tropy chrlia nove druhy rychlejsie nez polarne oblasti",
+   "any": [
+    "hypotézu evolučnej rýchlosti"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Vedci pouzili koncept cistej primarnej produkcie",
+   "any": [
+    "čistej primárnej produkcie"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "TRAPPIST-1e ma viazanu rotaciu, ktora brzdi evoluciu",
+   "any": [
+    "viazanú rotáciu"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Nove favority su exoplanety K2-3d a GJ 1061c",
+   "any": [
+    "noví favoriti"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Vysoke skore automaticky neznamena existenciu cudzich civilizacii",
+   "any": [
+    "vysoké skóre automaticky neznamená existenciu cudzích civilizácií"
+   ],
+   "core": true,
+   "pos": "late"
+  }
+ ]
+}

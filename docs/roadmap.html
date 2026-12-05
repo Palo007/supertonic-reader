@@ -1,0 +1,1471 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supertonic TTS Roadmap</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+  :root {
+    /* neutrals carry a slight violet bias, taken from the accent ramp */
+    --paper:      #EFEDF3;
+    --surface:    #FAF9FC;
+    --surface-2:  #E6E3EE;
+    --ink:        #191527;
+    --ink-2:      #4A4360;
+    --ink-3:      #736C89;
+    --rule:       #D5D0E0;
+    --rule-soft:  #E3DFEC;
+
+    /* magma ramp: the phases are a real sequence, so the colour is too */
+    --p0: #D9542B;
+    --p1: #C43C63;
+    --p2: #98358A;
+    --p3: #6B3391;
+    --p4: #46306E;
+    --dot-ink: #FAF9FC;
+
+    --accent:     var(--p0);
+    --good:       #2C7A5E;
+    --good-bg:    #DEEDE7;
+
+    --shadow: 0 1px 2px rgba(25,21,39,.06), 0 8px 24px -12px rgba(25,21,39,.18);
+
+    --measure: 66ch;
+    --gutter: 4.25rem;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper:      #100E1A;
+      --surface:    #191627;
+      --surface-2:  #221E33;
+      --ink:        #E9E6F2;
+      --ink-2:      #B0A9C4;
+      --ink-3:      #837B99;
+      --rule:       #2E2843;
+      --rule-soft:  #241F36;
+
+      --p0: #F0783F;
+      --p1: #EA5D80;
+      --p2: #C95FB6;
+      --p3: #A177DA;
+      --p4: #8073CC;
+      --dot-ink: #100E1A;
+
+      --good:       #4FBE93;
+      --good-bg:    #17311F;
+
+      --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 28px -14px rgba(0,0,0,.6);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --paper:      #100E1A;
+    --surface:    #191627;
+    --surface-2:  #221E33;
+    --ink:        #E9E6F2;
+    --ink-2:      #B0A9C4;
+    --ink-3:      #837B99;
+    --rule:       #2E2843;
+    --rule-soft:  #241F36;
+
+    --p0: #F0783F;
+    --p1: #EA5D80;
+    --p2: #C95FB6;
+    --p3: #A177DA;
+    --p4: #8073CC;
+    --dot-ink: #100E1A;
+
+    --good:       #4FBE93;
+    --good-bg:    #17311F;
+
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 28px -14px rgba(0,0,0,.6);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "IBM Plex Serif", Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    line-height: 1.62;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 5rem;
+  }
+
+  h1, h2, h3, .eyebrow, .chip, .tag, .num, .kv b {
+    font-family: "IBM Plex Sans Condensed", "Helvetica Neue", Arial, sans-serif;
+  }
+
+  code, .mono, .tag, .num, .stat-n {
+    font-family: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  }
+
+  /* ---------- masthead ---------- */
+
+  .eyebrow {
+    font-size: .72rem;
+    font-weight: 600;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 1rem;
+  }
+
+  h1 {
+    font-size: clamp(2.4rem, 6vw, 3.9rem);
+    font-weight: 700;
+    line-height: 1.02;
+    letter-spacing: -.02em;
+    text-wrap: balance;
+    margin: 0 0 1.1rem;
+  }
+
+  .deck {
+    max-width: var(--measure);
+    font-size: 1.14rem;
+    color: var(--ink-2);
+    margin: 0 0 2rem;
+  }
+
+  .deck strong { color: var(--ink); font-weight: 600; }
+
+  .masthead-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 2rem;
+    padding: .9rem 0;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    font-family: "IBM Plex Mono", monospace;
+    font-size: .74rem;
+    color: var(--ink-3);
+  }
+  .masthead-meta b { color: var(--ink-2); font-weight: 500; }
+
+  /* ---------- section frame ---------- */
+
+  section { margin-top: 3.5rem; }
+
+  h2 {
+    font-size: 1.02rem;
+    font-weight: 600;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin: 0 0 .35rem;
+  }
+
+  .sub {
+    max-width: var(--measure);
+    color: var(--ink-2);
+    font-size: .97rem;
+    margin: 0 0 1.5rem;
+  }
+
+  /* ---------- already shipped ---------- */
+
+  .shipped {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .shipped li {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: .76rem;
+    line-height: 1.35;
+    padding: .34rem .6rem .34rem .55rem;
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--good);
+    background: var(--surface);
+    color: var(--ink-2);
+    border-radius: 2px;
+  }
+
+  /* ---------- reference tables ---------- */
+
+  .t-scroll {
+    overflow-x: auto;
+    border-top: 1px solid var(--rule);
+  }
+
+  .ref-table {
+    width: 100%;
+    min-width: 44rem;
+    border-collapse: collapse;
+    font-size: .93rem;
+  }
+
+  .ref-table th {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: .66rem;
+    font-weight: 500;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    text-align: left;
+    padding: .7rem .9rem .7rem 0;
+    border-bottom: 1px solid var(--rule);
+    white-space: nowrap;
+  }
+
+  .ref-table td {
+    padding: .85rem .9rem .85rem 0;
+    border-bottom: 1px solid var(--rule-soft);
+    vertical-align: top;
+    color: var(--ink-2);
+    line-height: 1.5;
+  }
+
+  .ref-table td.feat {
+    font-family: "IBM Plex Sans Condensed", sans-serif;
+    font-weight: 600;
+    color: var(--ink);
+    width: 24%;
+  }
+  .ref-table td.feat code { font-weight: 400; font-size: .8em; }
+  .ref-table td.who { width: 21%; }
+  .ref-table td.map { width: 18%; font-size: .88rem; }
+
+  a.proj {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: .82rem;
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--accent);
+    word-break: break-word;
+  }
+  a.proj:hover { background: var(--surface-2); }
+  a.proj:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .badge-up {
+    display: inline-block;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: .6rem;
+    font-weight: 600;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 2px;
+    padding: .04rem .3rem;
+    margin-left: .3rem;
+    white-space: nowrap;
+    vertical-align: 1px;
+  }
+  .badge-up.blocked { color: var(--ink-3); border-color: var(--rule); }
+  .badge-up.done {
+    color: var(--dot-ink);
+    background: var(--good);
+    border-color: var(--good);
+  }
+
+  .item.shipped-item .num {
+    background: var(--good);
+  }
+
+  .none { color: var(--ink-3); font-style: italic; }
+
+  .kv.refs { font-size: .93rem; }
+  .kv.refs b { color: var(--ink-3); }
+  .kv.refs a.proj { margin-right: .1rem; }
+
+  /* ---------- chart ---------- */
+
+  .chart-frame {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    padding: 1.25rem 1rem .75rem;
+    overflow-x: auto;
+  }
+  .chart-frame svg { display: block; min-width: 640px; width: 100%; height: auto; }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem 1.25rem;
+    margin: .85rem .35rem .25rem;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: .73rem;
+    color: var(--ink-2);
+  }
+  .legend span { display: inline-flex; align-items: center; gap: .45rem; }
+  .legend i {
+    width: .62rem; height: .62rem; border-radius: 50%;
+    display: inline-block; flex: none;
+  }
+
+  /* ---------- controls ---------- */
+
+  .controls {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .4rem;
+    margin: 3.25rem 0 0;
+    padding: .7rem 0;
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .ctrl-label {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: .68rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin-right: .3rem;
+  }
+
+  .chip {
+    font-size: .78rem;
+    font-weight: 600;
+    letter-spacing: .01em;
+    padding: .32rem .68rem;
+    border: 1px solid var(--rule);
+    background: var(--surface);
+    color: var(--ink-2);
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background .12s, color .12s, border-color .12s;
+  }
+  .chip:hover { border-color: var(--ink-3); color: var(--ink); }
+  .chip[aria-pressed="true"] {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--paper);
+  }
+  .chip:focus-visible,
+  .theme-btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .spacer { flex: 1 1 1rem; }
+
+  .theme-btn {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: .7rem;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    padding: .34rem .6rem;
+    border: 1px solid var(--rule);
+    background: var(--surface);
+    color: var(--ink-2);
+    border-radius: 2px;
+    cursor: pointer;
+  }
+  .theme-btn:hover { color: var(--ink); border-color: var(--ink-3); }
+
+  .count {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: .72rem;
+    color: var(--ink-3);
+    padding: .5rem 0 0;
+  }
+
+  /* ---------- phases ---------- */
+
+  .phase { margin-top: 2.75rem; }
+  .phase[hidden] { display: none; }
+
+  .phase-head {
+    display: grid;
+    grid-template-columns: var(--gutter) 1fr;
+    align-items: baseline;
+    gap: 0 1rem;
+  }
+
+  .phase-tick {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: .7rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    color: var(--phase);
+    text-align: right;
+    padding-top: .3rem;
+  }
+
+  .phase-title {
+    font-family: "IBM Plex Sans Condensed", sans-serif;
+    font-size: 1.55rem;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    margin: 0;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+
+  .phase-when {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: .73rem;
+    color: var(--ink-3);
+    margin: .25rem 0 0;
+  }
+
+  .phase-why {
+    max-width: var(--measure);
+    font-size: .97rem;
+    color: var(--ink-2);
+    margin: .7rem 0 0;
+    padding-left: 0;
+  }
+
+  .items {
+    margin: 1.4rem 0 0;
+    border-top: 1px solid var(--rule-soft);
+  }
+
+  .item {
+    display: grid;
+    grid-template-columns: var(--gutter) 1fr;
+    gap: 0 1rem;
+    padding: 1.35rem 0;
+    border-bottom: 1px solid var(--rule-soft);
+  }
+  .item[hidden] { display: none; }
+
+  .num {
+    font-size: 1.05rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--dot-ink);
+    background: var(--phase);
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    justify-self: end;
+    line-height: 1;
+  }
+
+  .item h3 {
+    font-size: 1.16rem;
+    font-weight: 600;
+    letter-spacing: -.005em;
+    margin: .15rem 0 .5rem;
+    text-wrap: balance;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .3rem .4rem;
+    margin: 0 0 .7rem;
+  }
+  .tag {
+    font-size: .69rem;
+    letter-spacing: .03em;
+    padding: .18rem .44rem;
+    border-radius: 2px;
+    background: var(--surface-2);
+    color: var(--ink-2);
+    white-space: nowrap;
+  }
+  .tag-effort {
+    background: transparent;
+    border: 1px solid var(--phase);
+    color: var(--phase);
+    font-weight: 500;
+  }
+
+  .kv {
+    max-width: var(--measure);
+    margin: 0 0 .55rem;
+    font-size: .99rem;
+    color: var(--ink-2);
+  }
+  .kv:last-child { margin-bottom: 0; }
+  .kv b {
+    font-size: .68rem;
+    font-weight: 600;
+    letter-spacing: .11em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin-right: .5rem;
+  }
+  .kv.pos { color: var(--ink); }
+  .kv.pos b { color: var(--phase); }
+
+  code {
+    font-size: .87em;
+    background: var(--surface-2);
+    padding: .08em .32em;
+    border-radius: 2px;
+    color: var(--ink);
+  }
+
+  /* ---------- avoid ---------- */
+
+  .avoid {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-top: 3px solid var(--accent);
+    border-radius: 3px;
+    padding: 1.5rem 1.6rem;
+    margin-top: 3.5rem;
+  }
+  .avoid h2 { margin-bottom: 1rem; }
+  .avoid ul { margin: 0; padding-left: 1.1rem; max-width: var(--measure); }
+  .avoid li { margin-bottom: .65rem; color: var(--ink-2); font-size: .97rem; }
+  .avoid li:last-child { margin-bottom: 0; }
+  .avoid li strong { color: var(--ink); font-weight: 600; }
+
+  footer {
+    margin-top: 3.5rem;
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--rule);
+    font-family: "IBM Plex Mono", monospace;
+    font-size: .72rem;
+    color: var(--ink-3);
+    max-width: var(--measure);
+    line-height: 1.7;
+  }
+
+  .empty {
+    padding: 2.5rem 0;
+    color: var(--ink-3);
+    font-style: italic;
+  }
+
+  @media (max-width: 620px) {
+    :root { --gutter: 2.5rem; }
+    .num { width: 1.9rem; height: 1.9rem; font-size: .88rem; }
+    .phase-head, .item { gap: 0 .7rem; }
+    .wrap { padding-top: 2rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+  }
+</style>
+<style>
+  /* Standalone skeleton: what the Artifact host would otherwise supply. */
+  :root { color-scheme: light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { color-scheme: dark; }
+  }
+  :root[data-theme="dark"]  { color-scheme: dark; }
+  :root[data-theme="light"] { color-scheme: light; }
+  body { margin: 0; }
+  img { max-width: 100%; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">Optimisation review · 4 September 2026</p>
+    <h1>Supertonic TTS Roadmap</h1>
+    <p class="deck">
+      Fifteen changes to your local TTS app, ordered so each one stands on the
+      one before it. The order is the argument: the cheap wins go first, the
+      engine abstraction waits until the API contract is frozen, and the heavy
+      licence-encumbered work goes last. Every item names the project to read
+      before you start it. <strong>Thirteen of the analysis document's
+      high-priority features are already shipped</strong> — those come first,
+      each with the one project that would improve it.
+    </p>
+    <div class="masthead-meta">
+      <span><b>Reviewed</b> app.py · jobs.py · preprocess.py · caps.py · respelling.py · detect_lang.py · summarize.py</span>
+      <span><b>Code size</b> 3,707 lines</span>
+      <span><b>Projects linked</b> 16 named · 3 rejected</span>
+      <span><b>Source</b> Local TTS Web UI Technology Analysis</span>
+    </div>
+  </header>
+
+  <section>
+    <h2>Already in place — and which project would improve it</h2>
+    <p class="sub">
+      The analysis document's high-priority list, checked against your code.
+      Nothing below duplicates these. But four of them have a named project
+      that solves the same problem better — marked
+      <span class="badge-up">upgrade</span> — and a fifth becomes possible only
+      once Piper lands. Four other rows have nothing to take: your version is
+      either ahead of the reference or has no equivalent anywhere.
+    </p>
+    <div class="t-scroll">
+      <table class="ref-table">
+        <thead>
+          <tr>
+            <th scope="col">What you have</th>
+            <th scope="col">Project to read</th>
+            <th scope="col">What it would add</th>
+            <th scope="col">Where it lands</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="feat">Sentence-aware chunking<br><code>split_for_playback()</code></td>
+            <td class="who"><a class="proj" href="https://github.com/DevGitPit/supertonic-android">DevGitPit/<wbr>supertonic-android</a></td>
+            <td>Its chunk boundaries are language-aware. Yours were driven by character count, so <code>napr.</code> or <code>3.14</code> read as the end of a sentence. <code>split_sentences</code> now asks <code>normalize.ends_sentence</code> instead.<span class="badge-up done">shipped</span></td>
+            <td class="map">Shipped with item 2</td>
+          </tr>
+          <tr>
+            <td class="feat">Progressive playback<br><code>/api/segments</code></td>
+            <td class="who"><a class="proj" href="https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md">OHF-Voice/<wbr>piper1-gpl</a></td>
+            <td>Its HTTP server streams from the server side. Yours stitches segments in the browser, so only your own page benefits.</td>
+            <td class="map">Item 5</td>
+          </tr>
+          <tr>
+            <td class="feat">Job queue that survives a crash<br><code>jobs.py</code> · <code>job.json</code></td>
+            <td class="who"><a class="proj" href="https://github.com/DrewThomasson/ebook2audiobook">DrewThomasson/<wbr>ebook2audiobook</a></td>
+            <td>Already strong — <code>Job.load()</code> restores a killed job as <em>paused</em>. Theirs adds chapter-level scoping and per-part recovery.</td>
+            <td class="map">Items 6, 11</td>
+          </tr>
+          <tr>
+            <td class="feat">Language detect + manual override<br><code>detect_lang.py</code></td>
+            <td class="who"><a class="proj" href="https://github.com/DevGitPit/supertonic-android">DevGitPit/<wbr>supertonic-android</a></td>
+            <td>It routes language per chunk, not per document. One mixed Slovak-English paragraph could then use the right voice for each part. <code>/api/segments</code> now returns a <code>langs</code> array per sentence, and the Ctrl+Alt+S reader moves its pinned language between sentences when nothing more specific is pinned.<span class="badge-up done">shipped</span></td>
+            <td class="map">Shipped — hotkey lane, mixed-language playback</td>
+          </tr>
+          <tr>
+            <td class="feat">Pronunciation dictionary<br>import · export · preview</td>
+            <td class="who"><a class="proj" href="https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md">OHF-Voice/<wbr>piper1-gpl</a></td>
+            <td>Its web UI shows the phonemes and the audio alignment for what you typed, so you can see <em>why</em> a respelling worked. Impossible today: Supertonic takes no phoneme input.<span class="badge-up blocked">blocked until item 8</span></td>
+            <td class="map">After item 8</td>
+          </tr>
+          <tr>
+            <td class="feat">All-caps normalisation<br><code>caps.py</code></td>
+            <td class="who"><a class="proj" href="https://github.com/DevGitPit/supertonic-android">DevGitPit/<wbr>supertonic-android</a></td>
+            <td>The same normalisation layer also covers numbers, currency, dates and punctuation — the gap item 2 filled, in <code>normalize.py</code>, which runs just before <code>caps.py</code>.</td>
+            <td class="map">Shipped with item 2</td>
+          </tr>
+          <tr>
+            <td class="feat">Markdown &amp; terminal-noise filter<br><code>preprocess.py</code></td>
+            <td class="who"><span class="none">no equivalent</span></td>
+            <td>No project reviewed does this. Reading a terminal scrollback aloud is your own problem, and your own solution.</td>
+            <td class="map">—</td>
+          </tr>
+          <tr>
+            <td class="feat">Speed to 3.0× without eaten words<br>ffmpeg <code>atempo</code></td>
+            <td class="who"><a class="proj" href="https://github.com/ouor/supertonic-android">ouor/<wbr>supertonic-android</a></td>
+            <td>Its speed control is model-side only — exactly the bug you measured and fixed. Nothing to take: you are ahead of the reference here.</td>
+            <td class="map">—</td>
+          </tr>
+          <tr>
+            <td class="feat">GPU/CPU choice + automatic fallback</td>
+            <td class="who"><a class="proj" href="https://github.com/erew123/alltalk_tts">erew123/<wbr>alltalk_tts</a></td>
+            <td>Model-readiness checks and explicit low-VRAM modes, so a device problem is reported <em>before</em> synthesis instead of as a mid-clip retry.<span class="badge-up">upgrade</span></td>
+            <td class="map">Fold into item 3</td>
+          </tr>
+          <tr>
+            <td class="feat">WAV + MP3 output<br>libsndfile probe</td>
+            <td class="who"><a class="proj" href="https://github.com/ouor/supertonic-android">ouor/<wbr>supertonic-android</a></td>
+            <td>It exports WAV, MP3, Opus/OGG and AAC/M4A. Encoding through ffmpeg — already required for <code>atempo</code> — would also delete your fragile libsndfile MP3 probe.<span class="badge-up">upgrade</span></td>
+            <td class="map">Item 14</td>
+          </tr>
+          <tr>
+            <td class="feat">Per-job timing and RTF</td>
+            <td class="who"><a class="proj" href="https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md">OHF-Voice/<wbr>piper1-gpl</a></td>
+            <td>Its browser UI puts synthesis time and voice details next to the audio player. Yours logs them. A small presentation win, no new logic.</td>
+            <td class="map">Item 12</td>
+          </tr>
+          <tr>
+            <td class="feat">Extractive summarisation with modes</td>
+            <td class="who"><span class="none">no equivalent</span></td>
+            <td>Not in any project reviewed. Summarise-then-speak is original to your app.</td>
+            <td class="map">—</td>
+          </tr>
+          <tr>
+            <td class="feat">Global clipboard hotkey reader</td>
+            <td class="who"><a class="proj" href="https://github.com/DevGitPit/supertonic-android">DevGitPit/<wbr>supertonic-android</a></td>
+            <td>The nearest comparable thing — a system-wide TTS service — but on Android. Concept only; nothing reusable on Windows.</td>
+            <td class="map">—</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Impact against effort</h2>
+    <p class="sub">
+      Where each of the fifteen items sits. Impact is how much the app improves
+      for you today; effort is a working-day estimate against your current code.
+      Colour is the phase — items low and to the right are last for a reason.
+    </p>
+    <div class="chart-frame">
+      <svg viewBox="0 0 720 400" role="img" aria-label="Scatter chart of the fifteen roadmap items plotted by effort in days against impact.">
+        <!-- grid -->
+        <g stroke="var(--rule)" stroke-width="1">
+          <line x1="60" y1="340" x2="690" y2="340"></line>
+          <line x1="60" y1="30"  x2="60"  y2="340"></line>
+        </g>
+        <g stroke="var(--rule-soft)" stroke-width="1">
+          <line x1="60" y1="278" x2="690" y2="278"></line>
+          <line x1="60" y1="216" x2="690" y2="216"></line>
+          <line x1="60" y1="154" x2="690" y2="154"></line>
+          <line x1="60" y1="92"  x2="690" y2="92"></line>
+          <line x1="60" y1="30"  x2="690" y2="30"></line>
+        </g>
+
+        <!-- y ticks: impact 0,2,4,6,8,10 -->
+        <g fill="var(--ink-3)" font-family="IBM Plex Mono, monospace" font-size="11" text-anchor="end">
+          <text x="50" y="344">0</text>
+          <text x="50" y="282">2</text>
+          <text x="50" y="220">4</text>
+          <text x="50" y="158">6</text>
+          <text x="50" y="96">8</text>
+          <text x="50" y="34">10</text>
+        </g>
+        <text x="18" y="190" fill="var(--ink-2)" font-family="IBM Plex Mono, monospace"
+              font-size="11" letter-spacing="1.5" text-anchor="middle"
+              transform="rotate(-90 18 190)">IMPACT</text>
+
+        <!-- x ticks: days 0..10 -->
+        <g fill="var(--ink-3)" font-family="IBM Plex Mono, monospace" font-size="11" text-anchor="middle">
+          <text x="60"  y="360">0</text>
+          <text x="175" y="360">2</text>
+          <text x="289" y="360">4</text>
+          <text x="404" y="360">6</text>
+          <text x="518" y="360">8</text>
+          <text x="633" y="360">10</text>
+        </g>
+        <text x="375" y="384" fill="var(--ink-2)" font-family="IBM Plex Mono, monospace"
+              font-size="11" letter-spacing="1.5" text-anchor="middle">EFFORT — WORKING DAYS</text>
+
+        <!-- points -->
+        <g font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="600"
+           text-anchor="middle" fill="var(--dot-ink)">
+          <g><circle cx="117" cy="92"  r="13" fill="var(--p0)"></circle><text x="117" y="96">1</text></g>
+          <g><circle cx="289" cy="61"  r="13" fill="var(--p0)"></circle><text x="289" y="65">2</text></g>
+          <g><circle cx="146" cy="154" r="13" fill="var(--p0)"></circle><text x="146" y="158">3</text></g>
+          <g><circle cx="175" cy="92"  r="13" fill="var(--p1)"></circle><text x="175" y="96">4</text></g>
+          <g><circle cx="232" cy="154" r="13" fill="var(--p1)"></circle><text x="232" y="158">5</text></g>
+          <g><circle cx="203" cy="123" r="13" fill="var(--p1)"></circle><text x="203" y="127">6</text></g>
+          <g><circle cx="404" cy="61"  r="13" fill="var(--p2)"></circle><text x="404" y="65">7</text></g>
+          <g><circle cx="260" cy="123" r="13" fill="var(--p2)"></circle><text x="260" y="127">8</text></g>
+          <g><circle cx="346" cy="123" r="13" fill="var(--p2)"></circle><text x="346" y="127">9</text></g>
+          <g><circle cx="518" cy="185" r="13" fill="var(--p2)"></circle><text x="518" y="189">10</text></g>
+          <g><circle cx="575" cy="92"  r="13" fill="var(--p3)"></circle><text x="575" y="96">11</text></g>
+          <g><circle cx="289" cy="185" r="13" fill="var(--p3)"></circle><text x="289" y="189">12</text></g>
+          <g><circle cx="346" cy="185" r="13" fill="var(--p3)"></circle><text x="346" y="189">13</text></g>
+          <g><circle cx="146" cy="247" r="13" fill="var(--p3)"></circle><text x="146" y="251">14</text></g>
+          <g><circle cx="633" cy="216" r="13" fill="var(--p4)"></circle><text x="633" y="220">15</text></g>
+        </g>
+      </svg>
+    </div>
+    <div class="legend">
+      <span><i style="background:var(--p0)"></i>Phase 0 — quick wins</span>
+      <span><i style="background:var(--p1)"></i>Phase 1 — API surface</span>
+      <span><i style="background:var(--p2)"></i>Phase 2 — engine layer</span>
+      <span><i style="background:var(--p3)"></i>Phase 3 — long-form</span>
+      <span><i style="background:var(--p4)"></i>Phase 4 — gated</span>
+    </div>
+  </section>
+
+  <div class="controls" role="group" aria-label="Filter the roadmap">
+    <span class="ctrl-label">Phase</span>
+    <button class="chip" data-filter="phase" data-value="all" aria-pressed="true">All</button>
+    <button class="chip" data-filter="phase" data-value="0" aria-pressed="false">0</button>
+    <button class="chip" data-filter="phase" data-value="1" aria-pressed="false">1</button>
+    <button class="chip" data-filter="phase" data-value="2" aria-pressed="false">2</button>
+    <button class="chip" data-filter="phase" data-value="3" aria-pressed="false">3</button>
+    <button class="chip" data-filter="phase" data-value="4" aria-pressed="false">4</button>
+    <span class="ctrl-label" style="margin-left:1rem">Effort</span>
+    <button class="chip" data-filter="effort" data-value="all" aria-pressed="true">Any</button>
+    <button class="chip" data-filter="effort" data-value="S" aria-pressed="false">S</button>
+    <button class="chip" data-filter="effort" data-value="M" aria-pressed="false">M</button>
+    <button class="chip" data-filter="effort" data-value="L" aria-pressed="false">L</button>
+    <span class="spacer"></span>
+    <button class="theme-btn" id="theme-btn" aria-live="polite">Theme: system</button>
+  </div>
+  <p class="count" id="count">Showing all 15 items.</p>
+
+  <!-- ============ PHASE 0 ============ -->
+  <div class="phase" data-phase="0" style="--phase: var(--p0)">
+    <div class="phase-head">
+      <div class="phase-tick">PHASE 0</div>
+      <div>
+        <h2 class="phase-title">Quick wins inside the code you have</h2>
+        <p class="phase-when">items 1, 2 and 3 shipped · Phase 0 complete · one small dependency (num2words) · no architecture change</p>
+      </div>
+    </div>
+    <p class="phase-why">
+      Everything here fits the pipeline you already built. It goes first because
+      none of it constrains a later decision, and all three are felt on the very
+      next Speak click.
+    </p>
+    <div class="items">
+
+      <article class="item shipped-item" data-phase="0" data-effort="S">
+        <div class="num">1</div>
+        <div>
+          <h3>Cache the audio you have already made<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag tag-effort">Measured 174× on a repeat</span>
+            <span class="tag">audio_cache.py</span>
+            <span class="tag">23 tests</span>
+          </div>
+          <p class="kv"><b>Why</b> Every Speak click ran the model again, even for text you just read. The clipboard hotkey made that worse — the same paragraph often gets re-read two or three times. A hash of <code>(text, voice, lang, steps, speed)</code> mapped to a WAV on disk turns those repeats into an instant file read.</p>
+          <p class="kv pos"><b>Result</b> 6.3 s of Slovak took 1.666 s the first time (RTF 0.266) and 0.010 s the second (RTF 0.002). The clip is cached <em>after</em> the ffmpeg speed-up, so a repeat above 1.5× skips that pass too. Capped at 512 MB in <code>~/.cache/supertonic3/audio</code>, oldest-used deleted first.</p>
+          <p class="kv refs"><b>Note</b> The first end-to-end run caught a real trap: the model returns <code>wav</code> as <code>(1, N)</code>, and <code>sf.write</code> reads that second axis as N channels and rejects the file — so an un-squeezed cache stores nothing and every clip stays a miss, silently. Unit tests alone would not have found it.</p>
+        </div>
+      </article>
+
+      <article class="item shipped-item" data-phase="0" data-effort="M">
+        <div class="num">2</div>
+        <div>
+          <h3>Normalise numbers, dates, currency and abbreviations<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag tag-effort">Slovak and English, spelled out</span>
+            <span class="tag">normalize.py</span>
+            <span class="tag">97 tests</span>
+            <span class="tag">num2words</span>
+          </div>
+          <p class="kv"><b>Why</b> <code>preprocess.py</code> cleans markdown, <code>caps.py</code> fixes shouting, <code>respelling.py</code> fixes words — but <code>2026-09-04</code>, <code>12,5 €</code>, <code>3.osoba</code> and <code>napr.</code> still reached the model raw. Slovak makes this worse than English, because numbers decline with their noun.</p>
+          <p class="kv pos"><b>Result</b> A pure <code>normalize.py</code> sits between preprocess and caps on all three entry points — <code>/api/segments</code>, <code>/api/speak</code> and the jobs path. Numbers become words through <a class="proj" href="https://github.com/savoirfairelinux/num2words">num2words</a>, which ships a proper Slovak: <code>1234</code> → <em>tisícdvestotridsaťštyri</em>, <code>995566</code> → <em>deväťstodeväťdesiatpäťtisícpäťstošesťdesiatšesť</em>. Dates, times, thousands separators, currency, percent and <code>mil.</code>/<code>mld.</code> all resolve to speakable text. Behind a <code>normalize_enabled</code> switch, default on.</p>
+          <p class="kv pos"><b>The declension problem, solved where it can be</b> Slovak agreement is applied only where the digits alone decide it. A unit noun agrees with its numeral (1 euro, 2 eurá, 5 eur) and every unit word here is fixed, so its gender is known too: <em>jedno euro</em>, <em>jedna koruna</em>, <em>jeden dolár</em>. A decimal counts <em>desatiny</em>, feminine, so the joiner follows the same rule: <em>jedna celá</em>, <em>tri celé</em>, <em>dvanásť celých</em>. What the digits cannot decide keeps its digits: ordinals, including the day and month of a date, which the Dictionary tab can still map by hand.</p>
+          <p class="kv"><b>Bundled fix</b> <code>split_sentences</code> ended a sentence at every <code>.</code> before a space, so <code>atď. takto</code>, <code>3. osoba</code> and <code>4. 9. 2026</code> were cut in half. It now asks <code>normalize.ends_sentence</code>, which fixes the job splitter and the playback splitter together.</p>
+          <p class="kv refs"><b>Note</b> The first pass expanded <code>napr.</code>, <code>atd.</code>, <code>tj.</code> and <code>tzn.</code> itself — and silently beat the pronunciation dictionary, which already ships them, because respelling runs afterwards and could no longer see the word. Those went back to the Dictionary tab. Same lesson as item 1: only running it found the clash. Study came from <a class="proj" href="https://github.com/DevGitPit/supertonic-android">DevGitPit/supertonic-android</a> — its rule catalogue, not its Rust/JNI packaging.</p>
+        </div>
+      </article>
+
+      <article class="item shipped-item" data-phase="0" data-effort="S">
+        <div class="num">3</div>
+        <div>
+          <h3>Give previews their own inference session<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag tag-effort">One lock per engine</span>
+            <span class="tag">app.py · Engine.lock</span>
+            <span class="tag">jobs.py · two lanes</span>
+            <span class="tag">25 tests</span>
+            <span class="tag">no GPU needed to test</span>
+          </div>
+          <p class="kv"><b>Why</b> One <code>_infer_lock</code> guarded all synthesis, because the ONNX session is not thread-safe. Correct, but it meant a running long-text job blocked the Quick tab completely. A job takes and releases the lock once per segment, and a segment is up to <code>MAX_SEGMENT_CHARS = 1500</code> characters — about <b>32 seconds</b> of GPU work. So a preview waited up to half a minute for its turn.</p>
+          <p class="kv pos"><b>Result</b> The lock moved onto the <code>Engine</code> object, so each backend guards its own session. <code>synthesize()</code> now takes a <code>role</code>: a job blocks on the GPU lock exactly as before, while a preview tries it with <code>acquire(blocking=False)</code> and runs on <code>cpu_engine()</code> if a job holds it. Nothing is pinned to a backend — with the GPU free a preview still gets the GPU, so the common case is not slowed down at all. When a job starts running, the CPU engine is built on a throwaway thread so the first diverted preview does not also pay the model load.</p>
+          <p class="kv pos"><b>Measured, and it decided the design</b> GPU 1.26&thinsp;s vs CPU 2.46&thinsp;s for the same warm sentence — the CPU is only <b>2×</b> slower, and its model loads in 1.7&thinsp;s. So the roadmap's original plan, routing <em>every</em> short preview to the CPU, was dropped: it would have made the quiet case twice as slow for no gain. Diverting only when the GPU is busy trades 2× against a 32-second wait.</p>
+          <p class="kv"><b>Decision worth keeping</b> The audio cache key still does not include the backend, so a CPU preview and a GPU job share cache entries. Same model, same weights, inaudible float difference — splitting the key would roughly halve the hit rate that item 1 exists for.</p>
+          <p class="kv pos"><b>Then the other direction: both engines at once</b> If the CPU engine is good enough for a preview, it is good enough for a segment. A job now runs <b>two lanes</b> — lane one on the GPU, lane two on the CPU — claiming segments from one shared list, so no segment is ever done twice and the split needs no planning. Parts are written per index and joined in index order afterwards, so finishing out of order is safe. Throughput goes from 1/32&thinsp;s to 1/32&thinsp;s + 1/62&thinsp;s, about <b>1.5×</b> on long text. <code>JobManager</code> takes the second lane as an optional callback, so a manager built the old way still runs exactly one.</p>
+          <p class="kv"><b>The catch, and the gate</b> Lane two eats the engine previews were diverting to. An ONNX call cannot be handed back once it starts, so a preview arriving mid-segment would wait ~62&thinsp;s — worse than the 32&thinsp;s this item set out to fix. The only real lever is to stop lane two <em>starting</em> a segment: it asks <code>cpu_lane_open()</code> before each one, and <code>/api/speak</code> shuts that gate for <code>PREVIEW_QUIET = 60</code>&thinsp;s. So while you audition sentences the job is GPU-only and previews own the CPU engine; a minute after you stop, the job takes it back and runs 1.5× faster. <b>Known worst case:</b> the first preview after a quiet spell can still wait for one CPU segment.</p>
+          <p class="kv refs"><b>Note</b> Once <code>GPU_FAILURE_LIMIT</code> is reached, previews and jobs share the CPU engine's single lock again. That is honest degradation — there is no GPU left to schedule against — and a test proves both lanes still finish rather than deadlock.</p>
+          <p class="kv pos"><b>Why here</b> The contention only gets worse once there are several engines to schedule. Fixing it while there is exactly one model was a one-attribute change; fixing it after Phase 2 would have been a scheduler.</p>
+          <p class="kv refs"><b>Study</b> <a class="proj" href="https://github.com/erew123/alltalk_tts">erew123/alltalk_tts</a> for model-readiness checks and low-VRAM modes — the upgrade flagged against your GPU fallback belongs in this same change. <a class="proj" href="https://github.com/nedmah/supertonic-kmp">nedmah/supertonic-kmp</a> for why the engine and the playback path should not share a lifetime.</p>
+        </div>
+      </article>
+
+      <article class="item shipped-item" data-phase="0" data-effort="M">
+        <div class="num">R</div>
+        <div>
+          <h3>Rewrite research: Rust, C#, C++, Go against Python<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag tag-effort">Research only</span>
+            <span class="tag">docs/rewrite-feasibility.html</span>
+            <span class="tag">docs/parity-inventory.html</span>
+          </div>
+          <p class="kv"><b>Why</b> To find out if another language makes the app faster, lighter and more stable. It was scored on speed, memory and stability only.</p>
+          <p class="kv pos"><b>Result</b> Speech speed does not change: ONNX Runtime does 99.8 % of the work in every language. Rust + Tauri 2 is the best target (about −100 MB RAM, −0.9 s cold start, no data races, one process). Three Python fixes give back more: <code>OPENBLAS_NUM_THREADS=1</code> (−482 MB reserved) and unloading the idle CPU copy (−~400 MB).</p>
+          <p class="kv pos"><b>Applied</b> Both fixes shipped the same day. Measured with the real model: reserved memory at start 543 → 58 MB; RAM after the idle CPU copy is freed 782 → 421 MB.</p>
+          <p class="kv pos"><b>Then</b> The clipboard hotkeys moved into the server as a thread (<code>speak_clipboard.start_in_server</code>). One process fewer, about 42 MB less, and no more start-up race over Ctrl+Alt+S. <code>SUPERTONIC_HOTKEYS_EXTERNAL=1</code> brings the separate process back.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- ============ PHASE 1 ============ -->
+  <div class="phase" data-phase="1" style="--phase: var(--p1)">
+    <div class="phase-head">
+      <div class="phase-tick">PHASE 1</div>
+      <div>
+        <h2 class="phase-title">Freeze the outside surface</h2>
+        <p class="phase-when">Phase 1 complete · items 4, 5 and 6 shipped · the contract other tools will hold</p>
+      </div>
+    </div>
+    <p class="phase-why">
+      Decide what the app looks like from outside <em>before</em> you change what
+      is inside. If the engine layer lands first, you will refactor the API a
+      second time to match it — and anything already calling the app breaks twice.
+    </p>
+    <div class="items">
+
+      <article class="item shipped-item" data-phase="1" data-effort="S">
+        <div class="num">4</div>
+        <div>
+          <h3>Add an OpenAI-compatible <code>/v1/audio/speech</code><span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag tag-effort">wav · mp3 · pcm</span>
+            <span class="tag">voice names carry their engine</span>
+            <span class="tag">app.py · /v1/audio/speech</span>
+            <span class="tag">41 tests</span>
+          </div>
+          <p class="kv"><b>Why</b> Your <code>/api/speak</code> is fine but private — every caller needs custom code. The OpenAI speech endpoint is the one shape that existing scripts, agent frameworks and desktop tools already speak. It is a thin adapter over the function you have: map <code>voice</code>, <code>speed</code> and <code>response_format</code> onto <code>SpeakRequest</code>.</p>
+          <p class="kv pos"><b>Why here</b> Cheapest integration in the list, and it must precede the engine work so the stable public surface is the <em>contract</em>, not the engine. Get it wrong later and every client rewrites.</p>
+          <p class="kv refs"><b>Study</b> <a class="proj" href="https://github.com/matatonic/openedai-speech">matatonic/openedai-speech</a> — copy the endpoint shape, not the code. The repository calls itself mostly obsolete, so treat it as a spec you read once, never a dependency. <a class="proj" href="https://github.com/chenyuqing/chatterbox-tts">chenyuqing/chatterbox-tts</a> is a second, newer worked example of the same contract.</p>
+        </div>
+      </article>
+
+      <article class="item shipped-item" data-phase="1" data-effort="M">
+        <div class="num">5</div>
+        <div>
+          <h3>Stream audio over HTTP as it is made<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag tag-effort">Opt-in · wav and mp3</span>
+            <span class="tag">StreamingResponse</span>
+            <span class="tag">app.py · /api/speak</span>
+            <span class="tag">7 tests</span>
+          </div>
+          <p class="kv"><b>Why</b> Your page already starts talking early, but it does that itself by fetching <code>/api/segments</code> and stitching the pieces. A non-browser caller gets nothing until the whole clip is done. A chunked <code>StreamingResponse</code> that yields each segment as it finishes moves that behaviour behind the endpoint, where every client benefits.</p>
+          <p class="kv pos"><b>Why here</b> Same code path as item 4, so do them together — and the OpenAI endpoint is far less useful without it. The segmentation work this needs is already written.</p>
+          <p class="kv refs"><b>Study</b> <a class="proj" href="https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md">OHF-Voice/piper1-gpl</a> — its <code>API_HTTP.md</code> is the clearest small example of server-side streaming with voice and speaker selection. Also the closest match to your own server's scale.</p>
+        </div>
+      </article>
+
+      <article class="item shipped-item" data-phase="1" data-effort="S">
+        <div class="num">6</div>
+        <div>
+          <h3>Finish the job manifest, and re-render one segment<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag tag-effort">source.txt · force_segments</span>
+            <span class="tag">jobs.py · Job.save()</span>
+            <span class="tag">app.py · /rerender</span>
+            <span class="tag">10 tests</span>
+          </div>
+          <p class="kv"><b>Why</b> Smaller than it looks — <code>job.json</code> and <code>segments.json</code> already store the voice, language, step count, speed, respelling flag and every segment, and <code>Job.load()</code> even resurrects a server-killed job as <em>paused</em>. Three things are missing: the <em>raw</em> input text before normalisation, the model version, and an endpoint to re-render one segment instead of the whole job.</p>
+          <p class="kv pos"><b>Why here</b> It is the foundation for document ingestion in Phase 3: chapter-level resume and per-part failure recovery are that manifest plus a re-render call. Two days now saves rebuilding item 11 twice.</p>
+          <p class="kv refs"><b>Study</b> <a class="proj" href="https://github.com/DrewThomasson/ebook2audiobook">DrewThomasson/ebook2audiobook</a> for how a manifest supports resume and recovery across hundreds of parts. <a class="proj" href="https://github.com/erew123/alltalk_tts">erew123/alltalk_tts</a> for paragraph-level regeneration as a user-facing action.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- ============ PHASE 2 ============ -->
+  <div class="phase" data-phase="2" style="--phase: var(--p2)">
+    <div class="phase-head">
+      <div class="phase-tick">PHASE 2</div>
+      <div>
+        <h2 class="phase-title">One engine becomes many</h2>
+        <p class="phase-when">items 7, 8, 9 and 13 shipped &middot; three engines, three sample rates &middot; 176 Piper voices in the library</p>
+      </div>
+    </div>
+    <p class="phase-why">
+      Supertonic is hard-wired into <code>app.py</code> — the <code>Engine</code>
+      class, the provider list, the DirectML session options, the step count.
+      This phase pulls it behind an interface and then proves the interface with
+      two more models. Order inside the phase is deliberate: interface, simplest
+      engine, best engine, shared runtime last.
+    </p>
+    <div class="items">
+
+      <article class="item shipped-item" data-phase="2" data-effort="L">
+        <div class="num">7</div>
+        <div>
+          <h3>Define an engine adapter interface<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag tag-effort">engines/ · base, registry, supertonic</span>
+            <span class="tag">app.synthesize is now the router</span>
+            <span class="tag">cache key names the engine</span>
+            <span class="tag">41 tests</span>
+          </div>
+          <p class="kv"><b>Why</b> One small interface — <code>list_voices()</code>, <code>synthesize()</code>, <code>sample_rate</code>, <code>capabilities</code> — with Supertonic as the first adapter behind it. Tokeniser, phonemiser, model files, speaker metadata and step counts stay inside each adapter, because they are genuinely not interchangeable.</p>
+          <p class="kv pos"><b>Why here</b> This is the single change that unblocks items 8 through 13, so it opens the phase. It waits until after Phase 1 so you refactor the inside once, against a contract that is already fixed.</p>
+          <p class="kv refs"><b>Study</b> <a class="proj" href="https://github.com/rsxdalv/TTS-WebUI">rsxdalv/TTS-WebUI</a> for the extension boundary — the best worked example of one app hosting many engines. Read the boundary, not the dependency list. <a class="proj" href="https://github.com/k2-fsa/sherpa-onnx">k2-fsa/sherpa-onnx</a> for what a shared TTS interface actually needs to expose, and <a class="proj" href="https://github.com/supertone-inc/supertonic">supertone-inc/supertonic</a> as the authority on Supertonic's own asset layout, so your first adapter matches upstream.</p>
+        </div>
+      </article>
+
+      <article class="item shipped-item" data-phase="2" data-effort="M">
+        <div class="num">8</div>
+        <div>
+          <h3>Add Piper as the instant CPU engine<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag">engines/piper.py</span>
+            <span class="tag">RTF 0.05 &middot; 22050 Hz</span>
+            <span class="tag">IPA phonemes</span>
+            <span class="tag">GPL &middot; per-voice licences</span>
+            <span class="tag">30 tests</span>
+          </div>
+          <p class="kv"><b>Why</b> Small ONNX voices, very low latency, no GPU. Perfect for auditioning a sentence, for the clipboard hotkey, and as a real answer when DirectML misbehaves — better than falling back to a slow CPU Supertonic run.</p>
+          <p class="kv pos"><b>Why here</b> First adapter after the interface, because it is the simplest one that could work. If Piper does not drop in cleanly, your interface is wrong — find that out on a cheap engine, not an expensive one.</p>
+          <p class="kv refs"><b>Study</b> <a class="proj" href="https://github.com/OHF-Voice/piper1-gpl">OHF-Voice/piper1-gpl</a> — the maintained fork; <a class="proj" href="https://github.com/rhasspy/piper">rhasspy/piper</a> is archived and points here. It also unlocks the phoneme view for your Dictionary tab, since Piper phonemises through espeak-ng. Check each voice pack's licence separately from the GPL code licence.</p>
+        </div>
+      </article>
+
+      <article class="item shipped-item" data-phase="2" data-effort="M">
+        <div class="num">9</div>
+        <div>
+          <h3>Add Kokoro as the English narration engine<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag">engines/kokoro.py</span>
+            <span class="tag">54 voices &middot; 24000 Hz</span>
+            <span class="tag">Apache-2.0 throughout</span>
+            <span class="tag">CPU only &mdash; DirectML crashes it</span>
+            <span class="tag">28 tests</span>
+          </div>
+          <p class="kv"><b>Why</b> 82 million parameters, Apache-2.0 weights, and stronger English prosody than Supertonic at a similar cost. Supertonic stays the Slovak engine and the multilingual workhorse; Kokoro takes long English narration, where prosody is what you actually notice.</p>
+          <p class="kv pos"><b>Why here</b> Second adapter, once Piper has proven the interface. It also forces the engine-picker UI into existence with two genuinely different engines to choose between — which is the point at which the design decisions are real.</p>
+          <p class="kv refs"><b>Study</b> <a class="proj" href="https://github.com/hexgrad/kokoro">hexgrad/kokoro</a> for the model and its Apache-2.0 terms, then <a class="proj" href="https://github.com/PierrunoYT/Kokoro-TTS-Local">PierrunoYT/Kokoro-TTS-Local</a> for a working local wrapper — dynamic model loading, automatic downloads, multi-voice selection. That second one is the closer match to what you are building.</p>
+        </div>
+      </article>
+
+      <article class="item shipped-item" data-phase="2" data-effort="M">
+        <div class="num">9b</div>
+        <div>
+          <h3>Add Google Cloud TTS, with a hard free-tier stop<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag">engines/google_tts.py</span>
+            <span class="tag">cloud_quota.py</span>
+            <span class="tag">24000 Hz</span>
+            <span class="tag">15 tests</span>
+          </div>
+          <p class="kv"><b>Why</b> Chirp 3 HD is the best Slovak voice available, and 1 M characters a month (about two books) are free. Google bills past that with no hard cap of its own.</p>
+          <p class="kv pos"><b>How it stays free</b> The app books every request's characters before sending and refuses at 90 % of each tier's free pool; a damaged counter blocks instead of restarting at 0. Only tiers with a free pool are listed, and a cloud voice is never a stand-in. A budget-driven kill switch (<code>tools/google-billing-killswitch/</code>) removes billing at the first cent as the backup. Setup: <code>docs/google-tts-setup.html</code>.</p>
+          <p class="kv pos"><b>What you see</b> Settings › AI providers shows one meter per tier against the 90 % stop, and a line under the Voice box shows the picked Google voice's tier. Two buttons open Google's billing report and API traffic pages for the configured project in the system browser.</p>
+        </div>
+      </article>
+
+      <article class="item shipped-item" data-phase="2" data-effort="M">
+        <div class="num">9c</div>
+        <div>
+          <h3>Add Gemini API voices for long recordings<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag">engines/gemini_tts.py</span>
+            <span class="tag">cloud_quota.DailyRequests</span>
+            <span class="tag">24000 Hz</span>
+            <span class="tag">28 tests</span>
+          </div>
+          <p class="kv"><b>Why</b> Ported from <code>C:\Backup\CoDiNG\GeminiTTS-automatizer</code>. Gemini reads with a style prompt and an AI Studio key has a free tier, but only about 10 requests a day per model and 3 a minute.</p>
+          <p class="kv pos"><b>How it fits</b> 30 voices (the same names as Chirp 3 HD; each speaks every language). They are in the Voices tab like every other voice and start hidden there (<code>hidden_voices</code>). One key: the Gemini API key from Summary serves both. Long recordings only: a live read is refused. A Gemini recording uses parts of 7000 characters (not 1500), one request at a time, 21 s apart. Every request is booked per Pacific day before it is sent; a used-up model falls back to the other one, then the job pauses with its parts kept (Resume after 9:00 Slovak time). The style text is in the cache key. Gemini voices end in <code>· free</code>, Google Cloud voices in <code>· cloud</code>; a limit line under the Long text Voice box shows today's requests, the model, the fallback and the reading style, only while a Gemini voice is picked. Full comparison: <code>docs/gemini-vs-google-cloud-voices.html</code>.</p>
+        </div>
+      </article>
+
+      <article class="item" data-phase="2" data-effort="L">
+        <div class="num">10</div>
+        <div>
+          <h3>Consider sherpa-onnx as the shared runtime</h3>
+          <div class="tags">
+            <span class="tag tag-effort">Effort L · ~8 days</span>
+            <span class="tag">optional</span>
+            <span class="tag">replaces 3 loaders</span>
+          </div>
+          <p class="kv"><b>Why</b> One ONNX runtime layer that already handles Piper/VITS, Kokoro and Supertonic 3, instead of three hand-written loaders with three sets of session options and three GPU-fallback paths. It is the reason the analysis names it first.</p>
+          <p class="kv pos"><b>Why here</b> Last in the phase, and marked optional on purpose. With one engine it is pure overhead; the payoff only arrives once you are maintaining three loaders — which is exactly after item 9. Your DirectML session tuning is also a real asset that sherpa-onnx may not expose, so treat this as a decision, not a certainty.</p>
+          <p class="kv refs"><b>Study</b> <a class="proj" href="https://github.com/k2-fsa/sherpa-onnx">k2-fsa/sherpa-onnx</a>, and specifically its <a class="proj" href="https://k2-fsa.github.io/sherpa/onnx/c-api/html/tts.html">TTS model docs</a>, which already spell out Supertonic 3's duration predictor, text encoder, vector estimator, vocoder and tokeniser. Read that page before you decide — it tells you whether your DirectML tuning survives. <a class="proj" href="https://github.com/vra/supertonic-mnn">vra/supertonic-mnn</a> is the alternative runtime to compare against if low-power ever matters.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- ============ PHASE 3 ============ -->
+  <div class="phase" data-phase="3" style="--phase: var(--p3)">
+    <div class="phase-head">
+      <div class="phase-tick">PHASE 3</div>
+      <div>
+        <h2 class="phase-title">From clipboard tool to audiobook tool</h2>
+        <p class="phase-when">~19 days total · the features that change what the app is for</p>
+      </div>
+    </div>
+    <p class="phase-why">
+      Your throughput is already there — 100 pages in about ten minutes on the
+      GPU. What is missing is everything around the text: getting it in, keeping
+      track of it, and getting it out in the format you want.
+    </p>
+    <div class="items">
+
+      <article class="item" data-phase="3" data-effort="L">
+        <div class="num">11</div>
+        <div>
+          <h3>Read EPUB, PDF, DOCX and Markdown files, with chapters</h3>
+          <div class="tags">
+            <span class="tag tag-effort">Effort L · ~9 days</span>
+            <span class="tag">new: ingest.py</span>
+            <span class="tag">jobs.py · per-chapter</span>
+          </div>
+          <p class="kv"><b>Why</b> Jobs take pasted text only, so every book means copy-paste by hand. Chapter detection gives you one audio file per chapter, metadata tags and cover art — the difference between a text reader and an audiobook maker. This is the highest-impact item outside Phase 0.</p>
+          <p class="kv pos"><b>Why here</b> It needs the job manifest from item 6 to be resumable: a 400-page book <em>will</em> fail somewhere, and restarting from chapter one is not acceptable. Doing this before item 6 means building it twice.</p>
+          <p class="kv refs"><b>Study</b> <a class="proj" href="https://github.com/DrewThomasson/ebook2audiobook">DrewThomasson/ebook2audiobook</a> — the single most transferable project in the list for this item: document parsing, chapter detection, per-chapter files, metadata tagging, cover art, resumable projects and a headless mode. <a class="proj" href="https://github.com/erew123/alltalk_tts">erew123/alltalk_tts</a> for narrator assignment, where dialogue and prose get different voices.</p>
+        </div>
+      </article>
+
+      <article class="item shipped-item" data-phase="3" data-effort="M">
+        <div class="num">12</div>
+        <div>
+          <h3>Build a voice browser that shows the licence<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag">static/index.html &middot; Voices tab</span>
+            <span class="tag">66 voices, 3 engines</span>
+            <span class="tag">all four licence fields</span>
+            <span class="tag">download manager UI</span>
+            <span class="tag">sample &amp; use-this-voice</span>
+          </div>
+          <p class="kv"><b>Why</b> Ten voices in a dropdown works. Thirty voices across three engines does not. Show samples, language labels, speaker metadata — and the licence, tracked as four separate things: app code, runtime, model weights, voice pack. They are genuinely different, and Piper's voice packs are the ones that will surprise you.</p>
+          <p class="kv pos"><b>Why here</b> Pointless before Phase 2 — one engine needs no browser. Necessary before item 15, because that is where a licence gate has to be enforced rather than remembered.</p>
+          <p class="kv refs"><b>Study</b> <a class="proj" href="https://github.com/ouor/supertonic-android">ouor/supertonic-android</a> for the control set worth copying — voice, speed, quality, language/auto, format — already designed around Supertonic. <a class="proj" href="https://github.com/rsxdalv/TTS-WebUI">rsxdalv/TTS-WebUI</a> for per-engine settings panels, and <a class="proj" href="https://github.com/erew123/alltalk_tts">erew123/alltalk_tts</a> for model management and sample handling.</p>
+        </div>
+      </article>
+
+      <article class="item shipped-item" data-phase="3" data-effort="M">
+        <div class="num">13</div>
+        <div>
+          <h3>Manage model downloads properly<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag">downloads.py</span>
+            <span class="tag">resume &middot; sha256 &middot; pinned</span>
+            <span class="tag">disk-space check</span>
+            <span class="tag">SUPERTONIC_OFFLINE=1</span>
+            <span class="tag">/api/models</span>
+          </div>
+          <p class="kv"><b>Why</b> Today one ~400 MB download lands in a cache folder. With three engines that becomes several downloads on someone else's flaky connection, and a half-written model file fails in a confusing way at inference time. Add resumable transfers, checksums, version pinning, a disk-space check and an explicit offline mode.</p>
+          <p class="kv pos"><b>Why here</b> After the engines exist, because the problem does not exist before them. Before you hand the app to anyone else, because a broken first-run download is the thing they will never get past.</p>
+          <p class="kv refs"><b>Study</b> <a class="proj" href="https://github.com/ouor/supertonic-android">ouor/supertonic-android</a> — it downloads model assets once and then runs fully offline, which is exactly the behaviour to copy. <a class="proj" href="https://github.com/PierrunoYT/Kokoro-TTS-Local">PierrunoYT/Kokoro-TTS-Local</a> for automatic downloads on a desktop, and <a class="proj" href="https://github.com/erew123/alltalk_tts">erew123/alltalk_tts</a> for readiness checks that fail loudly.</p>
+        </div>
+      </article>
+
+      <article class="item" data-phase="3" data-effort="S">
+        <div class="num">14</div>
+        <div>
+          <h3>Export Opus, FLAC and AAC too</h3>
+          <div class="tags">
+            <span class="tag tag-effort">Effort S · ~1.5 days</span>
+            <span class="tag">ffmpeg already required</span>
+          </div>
+          <p class="kv"><b>Why</b> ffmpeg is already a hard dependency for the <code>atempo</code> speed trick, so extra formats are one more subprocess call each. Opus is roughly half the size of MP3 at the same quality — worth having for a multi-hour audiobook.</p>
+          <p class="kv pos"><b>Why here</b> Nearly free, but genuinely low impact: WAV and MP3 already cover what you do. It sits late because "cheap" is not the same as "worth doing before the things that matter". Pull it forward to Phase 0 if you ever want it.</p>
+          <p class="kv refs"><b>Study</b> <a class="proj" href="https://github.com/ouor/supertonic-android">ouor/supertonic-android</a> — its export set (WAV, MP3, Opus/OGG, AAC/M4A) is the list to match. Doing all of it through ffmpeg also retires the libsndfile MP3 probe in <code>jobs.py</code>, which is the real reason to bother.</p>
+        </div>
+      </article>
+
+      <article class="item shipped-item" data-phase="3" data-effort="L">
+        <div class="num">16</div>
+        <div>
+          <h3>Word-by-word highlight from a forced aligner<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag tag-effort">Effort L</span>
+            <span class="tag">MMS forced aligner, ONNX, torch-free</span>
+          </div>
+          <p class="kv"><b>What shipped</b> <code>aligner.py</code> runs the MMS forced-aligner export as ONNX CTC + Viterbi — no torch, no whisper. Two modes, one setting (<code>word_timing_accurate</code>, default OFF): fast estimates word times in the browser from the clip's own duration, accurate serves measured rows from the server. Kokoro English rows come from the ONE timed synthesis run, so no second inference is ever paid. The 317 MB model is downloaded only after an explicit Yes, and the answer is kept server-side so one machine has one answer.</p>
+          <p class="kv"><b>Latin script only</b> The fold into the model's alphabet is NFKD plus ascii-ignore. For Latin-script languages that IS the romanisation — Slovak <code>ďeťi</code> becomes <code>deti</code>, which is what the training data says. It is <em>not</em> uroman: real uroman transliterates Cyrillic, Greek and CJK, while ascii-ignore deletes them. So Russian, Ukrainian, Bulgarian, Greek, Arabic, Hindi, Japanese, Korean and Chinese get segment-only highlight. The aligner says which script it refused, and the page says the same beside the checkbox — the limit is documented, never silent.</p>
+          <p class="kv"><b>Hotkey lane, browser highlight</b> <span class="badge-up done">shipped</span> When a page is listening, Ctrl+Alt+S and the summarize hotkey align each finished clip on a background thread and send the rows with the <code>segment</code> post, so the extension lights exact words instead of the estimate. Measured on 10 real sentences (EN and SK, speed 2.3): 10/10 aligned, identical to a direct aligner call; one align costs about 0.5 s wall and 0.9 CPU-s on two ORT threads (<code>intra_op_num_threads=2</code>, which also lightens the web page's accurate mode), and synthesis ran at most about 17% slower with the aligner looping flat out. Sentence 1 and any late sentence keep the estimate; no listener, <code>word_highlight</code> off or no model on disk means no thread, no load, no download. The reading card still estimates.</p>
+          <p class="kv"><b>Also in this range</b> <code>normalize.py</code> gained two unrelated but wanted fixes, kept deliberately: the dotted year-first date <code>2026.08.25</code> is read as a date instead of "two thousand and twenty-six point zero eight" with a stray <code>.25</code>, and a version number such as <code>1.2.3</code> is no longer read as "one point two.three". The four-digit lead is what tells the two apart. Both are pinned by tests in <code>tests/test_normalize.py</code>.</p>
+        </div>
+      </article>
+
+      <article class="item" data-phase="3" data-effort="M">
+        <div class="num">17</div>
+        <div>
+          <h3>Vendor a real uroman table for the aligner</h3>
+          <div class="tags">
+            <span class="tag tag-effort">Effort M</span>
+            <span class="tag">data + licence question</span>
+          </div>
+          <p class="kv"><b>Why</b> Item 16 ships Latin-script-only because its fold deletes every non-Latin letter. Supertonic speaks 31 languages, nine of which are written in a script the aligner cannot read, so those languages get segment-only highlight and nothing better is possible without transliteration.</p>
+          <p class="kv pos"><b>Why not now</b> This is a data-vendoring job, not a code job: it needs a uroman table for the scripts Supertonic actually serves, and that table comes with its own licence question — exactly the kind of thing <code>redistributable()</code> is strict about. Shipping the documented limit first is honest; shipping a half-table would be worse than saying no.</p>
+        </div>
+      </article>
+
+      <article class="item shipped-item" data-phase="3" data-effort="L">
+        <div class="num">18</div>
+        <div>
+          <h3>Voice library — install and remove voices from inside the app<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag">packs.py &middot; /api/packs</span>
+            <span class="tag">176 Piper voices, 52 languages</span>
+            <span class="tag">pinned sha256, ~1 MB to build</span>
+            <span class="tag">Installed only / All</span>
+          </div>
+          <p class="kv"><b>Why</b> Item 12 built a voice browser and item 13 built a download manager, but neither could show a voice that was not already on disk. <code>KNOWN_VOICES</code> held exactly two Piper voices, so the other 174 the project publishes did not exist as far as the app was concerned, and nothing could be removed again once fetched.</p>
+          <p class="kv"><b>What shipped</b> <code>packs.py</code> is a view over <code>downloads.py</code>, never a replacement: one pack per engine, one pack per Piper voice, each with its state, its size on disk and a <code>Last used</code> date from <code>usage.json</code>. <code>/api/packs</code> lists them, <code>/install</code> reuses the existing downloader, and <code>/remove</code> asks for <code>confirm</code>, refuses while a download or a job holds the engine, asserts every resolved path is under <code>downloads.CACHE_ROOT</code> before unlinking, and never opens <code>clipboard.json</code>. The Voices tab draws pack cards; the old per-file rows move under a <code>Details</code> toggle, because they are still the only place that says "unpinned — trusted by size only".</p>
+          <p class="kv"><b>The catalogue costs about 1 MB, not 11 GB</b> <code>scripts/gen_piper_catalogue.py</code> writes <code>engines/piper_voices.json</code>: 176 voices across 52 languages, every <code>.onnx</code> sha256 taken from the HuggingFace tree API's <code>lfs.oid</code> — which for git-lfs <em>is</em> the sha256 — and every ~5 KB <code>.onnx.json</code> downloaded and hashed locally. The models are never fetched to be checksummed. <code>MODEL_CARD</code> stays unchecksummed, because it is prose upstream may reword. The file is committed, so nothing reads a checksum off the network at run time and <code>list_voices()</code> still does no I/O outside its own directory.</p>
+          <p class="kv pos"><b>The rule the catalogue nearly broke</b> "One dropdown row per missing pack, never one per missing voice" was written when Kokoro's 54 voices threatened 54 greyed lines. 176 Piper packs made those two phrasings mean the same 174 lines. So an engine pack keeps its row, a half-downloaded voice keeps its row, and every untouched voice collapses into one <code>+ Browse more voices…</code> row that opens the tab and downloads nothing. For the same reason <code>Download &lt;engine&gt;</code> is no longer offered for Piper: it would now mean 11 GB in one click.</p>
+        </div>
+      </article>
+
+      <article class="item shipped-item" data-phase="3" data-effort="L">
+        <div class="num">19</div>
+        <div>
+          <h3>Slovak listening loop — the app checks its own hard/soft t, d, n<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag">tools/sk_loop/</span>
+            <span class="tag">phoneme judge, 318 MB int8 ONNX, CPU</span>
+            <span class="tag">3,686 words heard, 192 fixed, 279 held</span>
+          </div>
+          <p class="kv"><b>Why</b> Hard/soft mistakes were found one word at a time, by ear. Whisper cannot help: it writes spelling, and turns <code>deti</code> and <code>ďeti</code> into the same word.</p>
+          <p class="kv"><b>What shipped</b> A phoneme model (<code>facebook/wav2vec2-xlsr-53-espeak-cv-ft</code>, exported once to int8 ONNX in <code>~/.cache/supertonic3/sk_judge</code>) scores each t/d/n as soft vs hard by forced choice. <code>calibrate.py</code> sets one line per consonant and tests it on voices it was not tuned on: t, d, n 99–100 %; l vs ľ ~50 %, so l is never touched. <code>loop.py</code> hears each word in four sentence frames and two voices, searches spellings for the wrong ones, and writes <code>data/sk_fixes.supertonic.json</code>, which <code>slovak.engine_fixes()</code> applies after <code>soften()</code>. <code>verify_vowels.py</code> and <code>verify_real.py</code> (UD treebank sentences) re-check every fix.</p>
+          <p class="kv pos"><b>Result</b> Of all 3,686 words with a known truth, 3,118 were already right. 192 fixed, 61 of them by ear (e.g. <code>katedrála→katèdrála</code>, <code>gradient→gradyent</code>, <code>odísť→odýsť</code>, <code>nervózny→nèrvózny</code>, <code>terorista</code> no longer softened). Report: <code>docs/evidence/sk-loop-report.html</code>.</p>
+          <p class="kv refs"><b>Note</b> One truth source is not enough: WikiPron writes <code>krásne</code> hard, and the first run "fixed" it. Now a fix needs two sources to agree; otherwise the word is held for the ear and nothing changes.</p>
+        </div>
+      </article>
+
+      <article class="item shipped-item" data-phase="3" data-effort="M">
+        <div class="num">20</div>
+        <div>
+          <h3>Voices tab V1 — three states, folding groups, and the licences behind one disclosure<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag">static/index.html &middot; front-end only</span>
+            <span class="tag">Installed / Not installed / All</span>
+            <span class="tag">no endpoint, no schema, no new dependency</span>
+            <span class="tag">176 catalogue packs reachable</span>
+          </div>
+          <p class="kv"><b>Why</b> The tab drew all 71 voice cards &mdash; kokoro 54, supertonic 12 including 2 saved mixes, piper 5 &mdash; at full height in a 3-column grid inside a 720px <code>.wrap</code>, which is about 24 rows and four screens, and its <code>Show</code> control offered two answers: <em>Installed only</em> and <em>All</em>. Neither is the question you ask when you are hunting something you do not have, and item 18 made it worse by adding 176 catalogue packs &mdash; 171 of them not installed &mdash; that cannot speak at all. A list where 98&nbsp;% of the rows cannot be pressed is not a voice list.</p>
+          <p class="kv"><b>What shipped</b> <code>Not installed</code> is a third <code>&lt;option&gt;</code> on the existing <code>&lt;select&gt;</code>, not the segmented button group the mock-up drew, because <code>browse()</code> assigns <code>$("vScope").value</code> and a button group has no <code>.value</code>. It is a view and never a state change: no installed voice is hidden from the Quick dropdown, no <em>Use this voice</em> button is disabled, and <code>clipboard.json</code> is not written. The same switch drives all three lists on the tab, and its counts are honest: a half-downloaded pack is visible under both <em>Installed</em> and <em>Not installed</em>, because it genuinely is both. Engine groups fold with their row counts; the language <code>&lt;select&gt;</code> became chips that carry the pool size each one would yield, ordered by that size and held still while you type; and a sort orders rows <em>within</em> each group &mdash; never across them, which would place a playable Piper card beside an unplayable catalogue one. The four per-voice licence rows move behind a single native <code>&lt;details&gt;</code> whose summary counts the rows it wraps rather than a literal, and the cards you actually use get <em>in use now</em> and <em>mix</em> pills. 71 cards, 176 catalogue packs, 171 not installed, three states &mdash; all front-end, inside <code>renderVoiceGrid</code> and its neighbours.</p>
+          <p class="kv pos"><b>Nothing was deleted to make the old tests pass</b> The two-state contract in <code>tests/test_catalogue_ui_wiring.py</code> was updated to three, not narrowed: the one-line <code>renderPacks</code> ternary that could not express the middle state was pinned to the three-way filter that replaced it, and the same file's <code>renderVoiceGrid</code> assertions were re-derived. <code>tests/test_voices_tab_v1.py</code> extracts the real functions and executes them under node against a fixture measured from the live <code>/api/config</code>, so the assertions run against the code the page actually runs &mdash; which is how two of them caught a bug the mock-up had.</p>
+          <p class="kv pos"><b>Shipped 2026-10-23: voices in the menu</b> An installed voice can now be kept out of the Quick and Long Voice boxes without uninstalling it. The <em>Voices in the menu</em> card on the Voices tab groups voices by engine and language, so Kokoro's 54 voices are ten chips, not 54 checkboxes; <em>Only Slovak + English</em> does the common case in one click, and <em>Single voices</em> handles exceptions. Stored as <code>hidden_voices</code> in <code>clipboard.json</code> &mdash; a hide list, so a voice installed later shows up. A hidden voice the box shows right now stays until you pick another, and hiding everything hides nothing.</p>
+          <p class="kv pos"><b>Shipped 2026-10-23: pitch in mixes</b> The <em>Mix voices</em> card has one <em>Pitch</em> slider, &minus;6 to +6 semitones in half steps (left lower, right higher), and <em>Save mix</em> keeps it as part of the new voice. The shift is written into the recipe name &mdash; <code>M2+F1@0~-3</code> is M2 alone three semitones lower, <code>~+2</code> two higher &mdash; so the cache key, the settings, the hotkeys and the job queue tell it apart from the plain blend without learning anything; <code>mixes.json</code> rows gain a <code>pitch</code> field, and an old row without one reads as plain. Blending or extrapolating Supertonic style vectors moved pitch by noise only (M2 92 Hz, every blend 88&ndash;96 Hz), so the router shifts the finished clip with ffmpeg (<code>asetrate</code> + <code>atempo</code>). That chain is not sample-exact &mdash; a shift up lost up to 27 ms from the end &mdash; so 0.2 s of silence is fed behind the clip and the result is cut back to the exact length, which keeps word timings exact. Measured through the router: M2 93 Hz, <code>~-3</code> 77 Hz, <code>~+3</code> 111 Hz, same length. A clip whose pitch pass failed is served (at the right speed) but not cached, and with no working ffmpeg the mixer disables the slider and says why. <em>Voice B: None (pitch only)</em> saves one voice shifted as <code>M2~-3</code>, so a pitch-only voice needs no dummy parent at 0&nbsp;%, keeps its parent&rsquo;s gender and languages, and every pitch of one blend shares one style-cache entry. Speed and pitch run as one ffmpeg pass. <em>Edit</em> then <em>Save changes</em> replaces the edited mix instead of leaving the old card beside a new one, and an auto label is rebuilt for the new recipe. The phoneme aligner was checked on shifted audio: word starts moved 20&nbsp;ms at most (one frame) at &plusmn;6 semitones.</p>
+          <p class="kv pos"><b>Shipped 2026-10-24: pitch on every engine</b> The card is now <em>Custom voices</em> and offers every engine with an installed voice: Supertonic, Piper, Kokoro and Google Cloud. On an engine whose voices cannot be averaged, <em>Voice B</em> is fixed at <em>None (pitch only)</em> and greyed, the <em>Mix</em> slider is greyed, and one line says why; <em>Pitch</em> works on all of them and saves as <code>kokoro:af_alloy~-3</code>. The router asks the model for voice A itself and shifts the finished clip, so no adapter changed. Measured through the router: Kokoro af_alloy 143&nbsp;Hz, <code>~-3</code> 122&nbsp;Hz, <code>~+2</code> 160&nbsp;Hz, same length; one Piper clip 94.8&nbsp;Hz shifted to 79.3 (&minus;3) and 106.5 (+2). A saved blend row on a non-mixing engine is still dropped, and <code>POST /api/mixes</code> still refuses a blend there with a 400 that names the reason. Management: a <em>Saved custom voices</em> list under the mixer gives Play, Use, Edit and Delete for each one in one place, and <em>Cancel edit</em> leaves an Edit without saving.</p>
+        </div>
+      </article>
+
+      <article class="item shipped-item" data-phase="3" data-effort="L">
+        <div class="num">21</div>
+        <div>
+          <h3>Slovak pronunciation diff loop &mdash; what is said, per site, against what Slovak sources expect<span class="badge-up done">shipped</span></h3>
+          <div class="tags">
+            <span class="tag">tools/sk_diff/</span>
+            <span class="tag">16 reported words, 11 detected</span>
+            <span class="tag">29 fix rows shipped</span>
+          </div>
+          <p class="kv"><b>Why</b> The item 19 loop only judged t, d, n as soft or hard. Words the user reported also broke on voicing (<code>vtedy</code>), vowel length (<code>podíde</code>) and <code>ia</code> (<code>diaľnicu</code>), and nothing measured whether the judge could hear those.</p>
+          <p class="kv"><b>What shipped</b> <code>truth.py</code> builds the expected pronunciation of a word from several source families and marks each site <code>auto</code>, <code>conflict</code> or <code>hold-ear</code>. <code>hear.py</code> scores the audio by forced choice, one site at a time, from cached log-probs. <code>calibrate.py</code> fits a line per class on voices F1/M1 and tests it on F3/M3. <code>python -m tools.sk_diff.check</code> checks one word or sentence; <code>fixsearch.py</code> and <code>apply.py</code> measure respellings and stage rows apart from the live file.</p>
+          <p class="kv pos"><b>Result</b> Trusted: soft vs hard t d n (95% held-out, 40 words) and voiced vs voiceless (91%, 80 words). Excluded: vowel length (60%) and <code>ia</code> (69%). 0 of 200 frequent native words were flagged on a soft site. 11 of 16 reported words are detected. 29 rows shipped in <code>data/sk_fixes.supertonic.diff.json</code> for 6 lemmas (<code>tunel</code>, <code>tunik</code>, <code>panik</code>, <code>nekropol</code>, <code>kredenc</code>, <code>teurg</code>), which fixes 9 of the 16 words; e.g. <code>tunel&rarr;tunèl</code>. Held for the ear: <code>vtedy</code>, <code>odvtedy</code> (the only spelling that worked inserts an <code>h</code>) and <code>diaľnicu</code>. Stuck, no spelling passed: <code>podíde</code> and <code>audienciu</code>. <code>beštie</code> and <code>zvláštne</code> are not detected. Report: <code>docs/evidence/sk-diff-report-20261116.html</code>.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- ============ PHASE 4 ============ -->
+  <div class="phase" data-phase="4" style="--phase: var(--p4)">
+    <div class="phase-head">
+      <div class="phase-tick">PHASE 4</div>
+      <div>
+        <h2 class="phase-title">Gated by licence, not by effort</h2>
+        <p class="phase-when">~10 days · personal use only unless cleared</p>
+      </div>
+    </div>
+    <p class="phase-why">
+      Kept separate because the blocker is legal, not technical. Do not let this
+      leak into the default install path.
+    </p>
+    <div class="items">
+
+      <article class="item" data-phase="4" data-effort="L">
+        <div class="num">15</div>
+        <div>
+          <h3>Voice cloning behind a non-commercial switch</h3>
+          <div class="tags">
+            <span class="tag tag-effort">Effort L · ~10 days</span>
+            <span class="tag">XTTS-v2 or Chatterbox</span>
+            <span class="tag">GPU required</span>
+          </div>
+          <p class="kv"><b>Why</b> Cloning a voice from a short clip is the one capability none of your engines has. XTTS-v2 does it in 17 languages; Chatterbox is MIT-licensed and GPU-oriented.</p>
+          <p class="kv pos"><b>Why here</b> Last, on three counts. The XTTS-v2 <em>weights</em> are non-commercial no matter what the MPL-2.0 code licence says, so it must ship disabled behind an explicit personal-use flag. It needs a real GPU, which your integrated Radeon is not. And it drags in the heaviest dependency stack in the list — into an app whose whole appeal is that it starts in two seconds.</p>
+          <p class="kv refs"><b>Study</b> <a class="proj" href="https://github.com/resemble-ai/chatterbox">resemble-ai/chatterbox</a> first, not XTTS — it is MIT-licensed, so the licence gate may not be needed at all. <a class="proj" href="https://github.com/Saganaki22/chatterbox-WebUI">Saganaki22/chatterbox-WebUI</a> for a Windows one-click install path. Read <a class="proj" href="https://huggingface.co/coqui/XTTS-v2/blob/main/LICENSE.txt">coqui/XTTS-v2's LICENSE.txt</a> yourself before touching it. <a class="proj" href="https://github.com/erew123/alltalk_tts">erew123/alltalk_tts</a> for reference-sample management, which is the fiddly part of cloning.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <p class="empty" id="empty" hidden>No items match that filter.</p>
+
+  <section>
+    <h2>Every project, and what it is for</h2>
+    <p class="sub">
+      The same links gathered in one place, so you can pick a project and see
+      everything it feeds. Read them in the order of the items you actually plan
+      to build — nobody needs all sixteen.
+    </p>
+    <div class="t-scroll">
+      <table class="ref-table">
+        <thead>
+          <tr>
+            <th scope="col">Project</th>
+            <th scope="col">Take this from it</th>
+            <th scope="col">Feeds</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="feat"><a class="proj" href="https://github.com/DevGitPit/supertonic-android">DevGitPit/supertonic-android</a></td>
+            <td>Text normalisation and chunk boundaries for Supertonic specifically: abbreviations, numbers, currency, punctuation, language routing. Ignore the Android packaging.</td>
+            <td class="map">Item 2 · chunking upgrade · per-chunk language</td>
+          </tr>
+          <tr>
+            <td class="feat"><a class="proj" href="https://github.com/DrewThomasson/ebook2audiobook">DrewThomasson/ebook2audiobook</a></td>
+            <td>Document parsing, chapter detection, per-chapter output, metadata and cover art, resumability, headless mode.</td>
+            <td class="map">Items 6, 11</td>
+          </tr>
+          <tr>
+            <td class="feat"><a class="proj" href="https://github.com/OHF-Voice/piper1-gpl">OHF-Voice/piper1-gpl</a></td>
+            <td>A fast CPU engine, plus a small HTTP server that streams audio and shows phonemes, alignments and synthesis time in its own web UI.</td>
+            <td class="map">Items 5, 8, 12 · phoneme view</td>
+          </tr>
+          <tr>
+            <td class="feat"><a class="proj" href="https://github.com/erew123/alltalk_tts">erew123/alltalk_tts</a></td>
+            <td>Operational maturity: model-readiness checks, low-VRAM modes, long-text queueing, narrator assignment, paragraph regeneration, sample management.</td>
+            <td class="map">Items 3, 6, 11, 12, 13, 15</td>
+          </tr>
+          <tr>
+            <td class="feat"><a class="proj" href="https://github.com/ouor/supertonic-android">ouor/supertonic-android</a></td>
+            <td>The user-facing control set for Supertonic, multi-format export, and download-once-then-offline asset handling.</td>
+            <td class="map">Items 12, 13, 14</td>
+          </tr>
+          <tr>
+            <td class="feat"><a class="proj" href="https://github.com/k2-fsa/sherpa-onnx">k2-fsa/sherpa-onnx</a></td>
+            <td>One ONNX runtime for Piper/VITS, Kokoro and Supertonic 3. Its <a class="proj" href="https://k2-fsa.github.io/sherpa/onnx/c-api/html/tts.html">TTS docs page</a> is the thing to read, not the whole repo.</td>
+            <td class="map">Items 3, 7, 8, 10</td>
+          </tr>
+          <tr>
+            <td class="feat"><a class="proj" href="https://github.com/rsxdalv/TTS-WebUI">rsxdalv/TTS-WebUI</a></td>
+            <td>How one app hosts many engines: the extension boundary, per-engine settings, installer behaviour. Copy the boundary, never the dependency list.</td>
+            <td class="map">Items 7, 12</td>
+          </tr>
+          <tr>
+            <td class="feat"><a class="proj" href="https://github.com/matatonic/openedai-speech">matatonic/openedai-speech</a></td>
+            <td>The OpenAI <code>/v1/audio/speech</code> contract. Self-described as mostly obsolete — a spec to read once, not a dependency.</td>
+            <td class="map">Items 4, 5</td>
+          </tr>
+          <tr>
+            <td class="feat"><a class="proj" href="https://github.com/PierrunoYT/Kokoro-TTS-Local">PierrunoYT/Kokoro-TTS-Local</a></td>
+            <td>A desktop-local Kokoro wrapper: dynamic model loading, automatic downloads, voice and language selection. The closest project to your own shape.</td>
+            <td class="map">Items 9, 12, 13</td>
+          </tr>
+          <tr>
+            <td class="feat"><a class="proj" href="https://github.com/hexgrad/kokoro">hexgrad/kokoro</a></td>
+            <td>The 82M-parameter model itself, and the Apache-2.0 weights that make it the safe default.</td>
+            <td class="map">Item 9</td>
+          </tr>
+          <tr>
+            <td class="feat"><a class="proj" href="https://github.com/supertone-inc/supertonic">supertone-inc/supertonic</a></td>
+            <td>The authority on model asset layout, preprocessing and inference sequencing. Your adapter should match it so upgrades stay easy.</td>
+            <td class="map">Items 7, 13</td>
+          </tr>
+          <tr>
+            <td class="feat"><a class="proj" href="https://github.com/resemble-ai/chatterbox">resemble-ai/chatterbox</a><br><a class="proj" href="https://github.com/Saganaki22/chatterbox-WebUI">Saganaki22/chatterbox-WebUI</a></td>
+            <td>Expressive synthesis and voice cloning, MIT-licensed, with a Windows one-click install fork. The cloning route that needs no licence gate.</td>
+            <td class="map">Item 15</td>
+          </tr>
+          <tr>
+            <td class="feat"><a class="proj" href="https://github.com/coqui-ai/TTS">coqui-ai/TTS</a><br><a class="proj" href="https://github.com/idiap/coqui-ai-TTS">idiap/coqui-ai-TTS</a></td>
+            <td>Per-language normaliser structure and model abstraction. The idiap fork is the maintained one. Too dependency-heavy to become your runtime.</td>
+            <td class="map">Items 2, 7</td>
+          </tr>
+          <tr>
+            <td class="feat"><a class="proj" href="https://github.com/nedmah/supertonic-kmp">nedmah/supertonic-kmp</a></td>
+            <td>One idea only: keep the engine's lifetime separate from the playback path. That is the argument behind item 3.</td>
+            <td class="map">Item 3</td>
+          </tr>
+          <tr>
+            <td class="feat"><a class="proj" href="https://github.com/vra/supertonic-mnn">vra/supertonic-mnn</a></td>
+            <td>An alternative runtime to benchmark sherpa-onnx against, if low-power hardware ever matters. Not otherwise relevant to a Windows desktop.</td>
+            <td class="map">Item 10</td>
+          </tr>
+          <tr>
+            <td class="feat"><a class="proj" href="https://github.com/clowerweb/tts-studio">clowerweb/tts-studio</a><br><a class="proj" href="https://github.com/SWivid/F5-TTS">SWivid/F5-TTS</a><br><a class="proj" href="https://github.com/JarodMica/StyleTTS-WebUI">JarodMica/StyleTTS-WebUI</a></td>
+            <td><span class="none">Deliberately not on the roadmap.</span> tts-studio runs inference in the browser, which would throw away your DirectML path. F5-TTS has unclear checkpoint licensing and no clean CPU fallback. StyleTTS-WebUI is training-oriented with a fragile install.</td>
+            <td class="map">—</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="avoid">
+    <h2>Two things not to do</h2>
+    <ul>
+      <li><strong>Do not put every engine's parameters on the page.</strong> Your ten voices and one step-count slider are legible today. Three engines with their native controls exposed gives you combinations that silently do nothing — a Piper voice with a Supertonic step count. Keep one common control surface, and hide the engine-specific settings in an advanced panel that only shows what the selected adapter declares.</li>
+      <li><strong>Do not let the page reach into Python objects.</strong> <code>static/index.html</code> should only ever know the API contract from Phase 1. That is the whole reason Phase 1 comes before Phase 2: swap Supertonic for sherpa-onnx, add Kokoro, drop Piper — and the front end does not change.</li>
+    </ul>
+  </div>
+
+  <footer>
+    Effort figures are working-day estimates against the current 3,707-line
+    codebase, not calendar time. Impact is scored for your own use — a solo
+    Slovak/English desktop workflow — so item 11 outranks item 10 here in a way
+    it would not for a shared service. Licence notes are pointers, not legal
+    advice: check the model weights and the voice packs separately, every time.
+  </footer>
+
+</div>
+
+<script>
+  (function () {
+    /* ---- theme ---- */
+    var order = ["system", "light", "dark"];
+    var btn = document.getElementById("theme-btn");
+    var idx = 0;
+    function paint() {
+      var mode = order[idx];
+      if (mode === "system") document.documentElement.removeAttribute("data-theme");
+      else document.documentElement.setAttribute("data-theme", mode);
+      btn.textContent = "Theme: " + mode;
+    }
+    try {
+      var saved = localStorage.getItem("tts-roadmap-theme");
+      if (saved && order.indexOf(saved) > -1) idx = order.indexOf(saved);
+    } catch (e) { /* private window: stay on system */ }
+    paint();
+    btn.addEventListener("click", function () {
+      idx = (idx + 1) % order.length;
+      paint();
+      try { localStorage.setItem("tts-roadmap-theme", order[idx]); } catch (e) {}
+    });
+
+    /* ---- filters ---- */
+    var state = { phase: "all", effort: "all" };
+    var items = Array.prototype.slice.call(document.querySelectorAll(".item"));
+    var phases = Array.prototype.slice.call(document.querySelectorAll(".phase"));
+    var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+    var count = document.getElementById("count");
+    var empty = document.getElementById("empty");
+
+    function apply() {
+      var shown = 0;
+      items.forEach(function (el) {
+        var ok = (state.phase === "all" || el.dataset.phase === state.phase) &&
+                 (state.effort === "all" || el.dataset.effort === state.effort);
+        el.hidden = !ok;
+        if (ok) shown++;
+      });
+      phases.forEach(function (p) {
+        var live = p.querySelectorAll(".item:not([hidden])").length;
+        p.hidden = live === 0;
+      });
+      empty.hidden = shown !== 0;
+
+      if (state.phase === "all" && state.effort === "all") {
+        count.textContent = "Showing all 15 items.";
+      } else {
+        count.textContent = "Showing " + shown + " of 15 items" +
+          (state.phase !== "all" ? " · phase " + state.phase : "") +
+          (state.effort !== "all" ? " · effort " + state.effort : "") + ".";
+      }
+    }
+
+    chips.forEach(function (chip) {
+      chip.addEventListener("click", function () {
+        var group = chip.dataset.filter;
+        state[group] = chip.dataset.value;
+        chips.forEach(function (c) {
+          if (c.dataset.filter === group) {
+            c.setAttribute("aria-pressed", String(c === chip));
+          }
+        });
+        apply();
+      });
+    });
+
+    apply();
+  })();
+</script>
+</body>
+</html>

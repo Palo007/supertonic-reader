@@ -1,0 +1,79 @@
+{
+ "url": "https://www.technologyreview.com/2026/10/01/1145435/distributed-batteries/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Startups use small batteries in unexpected places because big NYC projects face tough regulation",
+   "any": [
+    "tough tangle of regulations",
+    "relatively small batteries in unexpected places"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Small units could add up to a lot of capacity (tens of gigawatts if every stove had one)",
+   "any": [
+    "could add up to a lot of capacity",
+    "tens of gigawatts"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Communities push back on big batteries over fire concerns",
+   "any": [
+    "battery fires"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "PopWheels batteries replace gas generators for food carts",
+   "any": [
+    "replace the gas generators"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Copper's induction stove battery avoids expensive electrical upgrades",
+   "any": [
+    "avoid expensive electrical upgrades"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Every Electric pays customers to cut use at high-stress times",
+   "any": [
+    "pays customers to reduce use during high-stress times"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Small plug-in batteries generally need no grid upgrades or extensive permitting",
+   "any": [
+    "don.t generally require grid upgrades or extensive permitting"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Large-scale storage is still needed to support wind and solar",
+   "any": [
+    "need for large-scale energy storage isn.t going to go away"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

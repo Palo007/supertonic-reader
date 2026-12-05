@@ -1,0 +1,77 @@
+{
+ "url": "https://www.startitup.sk/otec-modernej-ai-upozornuje-2-rocne-dieta-chape-svet-lepsie-nez-chatgpt-prezradil-aka-technologia-pride-po-nom/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "LeCun tvrdi, ze jazykove modely nikdy nebudu myslet ako clovek",
+   "any": [
+    "nikdy nebudú myslieť ako človek"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Roboty nerozumeju fyzickemu svetu tak dobre ako potkan",
+   "any": [
+    "tak dobre ako potkan"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Jazykove modely sa ucia predpovedat nasledujuce slovo",
+   "any": [
+    "predpovedať, ktoré slovo bude nasledovať"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Modely nemaju skutocne pochopenie, iba zhromazduju vedomosti",
+   "any": [
+    "nemajú skutočné pochopenie"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Aj male dieta chape, ze postavene pero spadne",
+   "any": [
+    "pero spadne"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Velke jazykove modely su pre robotiku beznadejne",
+   "any": [
+    "pre robotiku vo veľkej miere beznádejné"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "LeCun odisiel z Mety a zalozil AMI Labs vyvijajucu JEPA",
+   "any": [
+    "založil vlastnú výskumnú spoločnosť AMI Labs"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Podobnym smerom, modelmi sveta, ide aj DeepMind, World Labs a Oxford",
+   "any": [
+    "Google DeepMind, World Labs"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

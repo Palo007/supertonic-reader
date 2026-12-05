@@ -1,0 +1,78 @@
+{
+ "url": "https://www.ta3.com/clanok/1074491/brusel-s-nami-straca-trpezlivost-eurokomisia-zaluje-slovensko-pre-nesplnene-povinnosti-skoncit-to-moze-az-na-sude",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "EK posiela Slovensko na Súdny dvor EÚ, lebo nezaviedlo elektronický systém dočasného uskladnenia v letectve",
+   "any": [
+    "nezaviedli elektronick\\w+ systém"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Slovensko čelí jednej súdnej žalobe a ďalším dvom konaniam v ekonomickej oblasti",
+   "any": [
+    "jednej súdnej žalobe"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Slovensko a osem ďalších štátov nepredložili návrhy národných plánov obnovy budov",
+   "any": [
+    "nepredložil\\w* svoje návrhy národných plánov obnovy budov"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Plány obnovy budov sú strategický nástroj na dekarbonizáciu fondu budov do roku 2050",
+   "any": [
+    "strategick\\w+ nástroj\\w* na transformáciu"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "EK vyzýva Slovensko splniť rozhodnutie Súdneho dvora o uznávaní odborných kvalifikácií",
+   "any": [
+    "vyzýva Slovensko,? aby splnilo rozhodnutie"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Slovensko neodstránilo problém uznávania stáží absolvovaných v zahraničí",
+   "any": [
+    "uznávan\\w+ stáží absolvovaných v zahraničí"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Bez uspokojivej odpovede môže EK žiadať finančné sankcie pre Slovensko",
+   "any": [
+    "požiadať o uloženie finančných sankcií"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Lehota na nápravu je dva mesiace",
+   "any": [
+    "dvoch mesiacov",
+    "dva mesiace"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}

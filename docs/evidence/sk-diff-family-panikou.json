@@ -1,0 +1,199 @@
+{
+ "word": "panikou",
+ "sentence": null,
+ "date": "2026-11-17",
+ "stage": false,
+ "diagnosis": {
+  "verdict": "CANNOT_TELL",
+  "reason": "listeners-disagree",
+  "stem": "panik",
+  "lemmas": [],
+  "live_row": null,
+  "tracked": [
+   {
+    "class": "SOFT",
+    "letters": "ni",
+    "pos": "stem-internal",
+    "span": [
+     2,
+     4
+    ],
+    "verdict": "CANNOT_TELL",
+    "agreed": "hard"
+   }
+  ]
+ },
+ "lever_from": null,
+ "lever_kinds": {},
+ "group": {
+  "stem": "panik",
+  "lemmas": [],
+  "excluded_other_truth": 39,
+  "truncated": 21
+ },
+ "members": [
+  {
+   "member": "panikou",
+   "kind": "reported",
+   "site": "SOFT:ni@stem-internal",
+   "live": "CANNOT_TELL(listeners-disagree)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "cannot-tell",
+   "reasons": [
+    "live verdict CANNOT_TELL(listeners-disagree)"
+   ]
+  },
+  {
+   "member": "paniku",
+   "kind": "inflected",
+   "site": "SOFT:ni@stem-internal",
+   "live": "RIGHT",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "already-right",
+   "reasons": []
+  },
+  {
+   "member": "panika",
+   "kind": "inflected",
+   "site": "SOFT:ni@stem-internal",
+   "live": "RIGHT",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "already-right",
+   "reasons": []
+  },
+  {
+   "member": "panike",
+   "kind": "inflected",
+   "site": "SOFT:ni@stem-internal",
+   "live": "RIGHT",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "already-right",
+   "reasons": []
+  },
+  {
+   "member": "paniky",
+   "kind": "inflected",
+   "site": "SOFT:ni@stem-internal",
+   "live": "RIGHT",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "already-right",
+   "reasons": []
+  },
+  {
+   "member": "panikáriť",
+   "kind": "derived",
+   "site": "SOFT:ni@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "panikárim",
+   "kind": "derived",
+   "site": "SOFT:ni@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "panikáril",
+   "kind": "derived",
+   "site": "SOFT:ni@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "panikária",
+   "kind": "derived",
+   "site": "SOFT:ni@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "panikáriš",
+   "kind": "derived",
+   "site": "SOFT:ni@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "paničkou",
+   "kind": "derived",
+   "site": "SOFT:ni@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "panikárila",
+   "kind": "derived",
+   "site": "SOFT:ni@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "panikárili",
+   "kind": "derived",
+   "site": "SOFT:ni@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  }
+ ],
+ "counts": {
+  "cannot-tell": 1,
+  "already-right": 4,
+  "no-truth": 8
+ }
+}

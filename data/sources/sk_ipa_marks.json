@@ -1,0 +1,4338 @@
+{
+ "-fília": {
+  "loan": true,
+  "respell": null
+ },
+ "-fóbia": {
+  "loan": true,
+  "respell": null
+ },
+ "-grafia": {
+  "loan": true,
+  "respell": null
+ },
+ "-grafiami": {
+  "loan": true,
+  "respell": null
+ },
+ "-grafie": {
+  "loan": true,
+  "respell": null
+ },
+ "-grafii": {
+  "loan": true,
+  "respell": null
+ },
+ "-grafiou": {
+  "loan": true,
+  "respell": null
+ },
+ "-grafiu": {
+  "loan": true,
+  "respell": null
+ },
+ "-grafiách": {
+  "loan": true,
+  "respell": null
+ },
+ "-grafiám": {
+  "loan": true,
+  "respell": null
+ },
+ "-grafií": {
+  "loan": true,
+  "respell": null
+ },
+ "-lógia": {
+  "loan": true,
+  "respell": null
+ },
+ "Adela": {
+  "loan": false,
+  "respell": "ADela"
+ },
+ "Adelka": {
+  "loan": true,
+  "respell": null
+ },
+ "Aden": {
+  "loan": false,
+  "respell": "aDen"
+ },
+ "Agnesa": {
+  "loan": true,
+  "respell": null
+ },
+ "Alexander": {
+  "loan": false,
+  "respell": "aLexanDer"
+ },
+ "Alexandra": {
+  "loan": true,
+  "respell": null
+ },
+ "Alica": {
+  "loan": true,
+  "respell": null
+ },
+ "Amália": {
+  "loan": true,
+  "respell": null
+ },
+ "Anastázia": {
+  "loan": true,
+  "respell": null
+ },
+ "Andreides": {
+  "loan": true,
+  "respell": null
+ },
+ "Angelika": {
+  "loan": true,
+  "respell": null
+ },
+ "Antónia": {
+  "loan": true,
+  "respell": null
+ },
+ "Argentínčanka": {
+  "loan": false,
+  "respell": "argenTínčanka"
+ },
+ "Artemis": {
+  "loan": true,
+  "respell": null
+ },
+ "Arábia": {
+  "loan": true,
+  "respell": null
+ },
+ "Atlantický oceán": {
+  "loan": false,
+  "respell": "atlanTický oceán"
+ },
+ "Augustín": {
+  "loan": false,
+  "respell": "a+ugusTín"
+ },
+ "Aurélia": {
+  "loan": true,
+  "respell": null
+ },
+ "Austrália": {
+  "loan": true,
+  "respell": null
+ },
+ "Bangladéšanka": {
+  "loan": false,
+  "respell": "banglaDéšanka"
+ },
+ "Beneš": {
+  "loan": false,
+  "respell": "beNeš"
+ },
+ "Beránek": {
+  "loan": false,
+  "respell": "beráNek"
+ },
+ "Beňadik": {
+  "loan": false,
+  "respell": "beňaDik"
+ },
+ "Bolívia": {
+  "loan": true,
+  "respell": null
+ },
+ "Bolívie": {
+  "loan": true,
+  "respell": null
+ },
+ "Brazília": {
+  "loan": true,
+  "respell": null
+ },
+ "Britská Kolumbia": {
+  "loan": true,
+  "respell": null
+ },
+ "Cecília": {
+  "loan": true,
+  "respell": null
+ },
+ "Chládek": {
+  "loan": false,
+  "respell": "chláDek"
+ },
+ "Dalmácia": {
+  "loan": true,
+  "respell": null
+ },
+ "Demeter": {
+  "loan": true,
+  "respell": null
+ },
+ "Demikát": {
+  "loan": false,
+  "respell": "Demikát"
+ },
+ "Detvai": {
+  "loan": false,
+  "respell": "Detvaj"
+ },
+ "Dezider": {
+  "loan": true,
+  "respell": null
+ },
+ "Diana": {
+  "loan": true,
+  "respell": null
+ },
+ "Didek": {
+  "loan": false,
+  "respell": "DiDek"
+ },
+ "Dido": {
+  "loan": false,
+  "respell": "Dido"
+ },
+ "Dita": {
+  "loan": false,
+  "respell": "DIta"
+ },
+ "Dominika": {
+  "loan": false,
+  "respell": "domiNika"
+ },
+ "Dominikánka": {
+  "loan": false,
+  "respell": "domiNikánka"
+ },
+ "Dudek": {
+  "loan": false,
+  "respell": "duDek"
+ },
+ "Dárius": {
+  "loan": true,
+  "respell": null
+ },
+ "Edita": {
+  "loan": false,
+  "respell": "eDita"
+ },
+ "Elena": {
+  "loan": true,
+  "respell": null
+ },
+ "Eleonóra": {
+  "loan": true,
+  "respell": null
+ },
+ "Emília": {
+  "loan": true,
+  "respell": null
+ },
+ "Ernest": {
+  "loan": false,
+  "respell": "erNest"
+ },
+ "Etela": {
+  "loan": true,
+  "respell": null
+ },
+ "Etiópia": {
+  "loan": true,
+  "respell": null
+ },
+ "Eugénia": {
+  "loan": true,
+  "respell": null
+ },
+ "Európa": {
+  "loan": true,
+  "respell": null
+ },
+ "Európska únia": {
+  "loan": true,
+  "respell": null
+ },
+ "Európy": {
+  "loan": true,
+  "respell": null
+ },
+ "Ezechiel": {
+  "loan": true,
+  "respell": null
+ },
+ "Fajdek": {
+  "loan": true,
+  "respell": null
+ },
+ "Fašánek": {
+  "loan": false,
+  "respell": "fašáNek"
+ },
+ "Fekete": {
+  "loan": false,
+  "respell": "FekeTe"
+ },
+ "Filemonovi": {
+  "loan": false,
+  "respell": "fiLemonovi"
+ },
+ "Flander": {
+  "loan": true,
+  "respell": null
+ },
+ "Franek": {
+  "loan": false,
+  "respell": "fraNek"
+ },
+ "Gabriela": {
+  "loan": true,
+  "respell": null
+ },
+ "Gambia": {
+  "loan": true,
+  "respell": null
+ },
+ "Gašparides": {
+  "loan": true,
+  "respell": null
+ },
+ "Gdansk": {
+  "loan": true,
+  "respell": null
+ },
+ "Georgia": {
+  "loan": true,
+  "respell": null
+ },
+ "Goethe": {
+  "loan": false,
+  "respell": "gö-Te"
+ },
+ "Helena": {
+  "loan": true,
+  "respell": null
+ },
+ "Hortenzia": {
+  "loan": true,
+  "respell": null
+ },
+ "India": {
+  "loan": true,
+  "respell": null
+ },
+ "Indiana": {
+  "loan": true,
+  "respell": null
+ },
+ "Indonézia": {
+  "loan": true,
+  "respell": null
+ },
+ "Itália": {
+  "loan": true,
+  "respell": null
+ },
+ "Ivanides": {
+  "loan": true,
+  "respell": null
+ },
+ "Janig": {
+  "loan": true,
+  "respell": null
+ },
+ "Johannesburg": {
+  "loan": false,
+  "respell": "JohanNesburg"
+ },
+ "Juhoslávia": {
+  "loan": true,
+  "respell": null
+ },
+ "Juliana": {
+  "loan": true,
+  "respell": null
+ },
+ "Juliána": {
+  "loan": true,
+  "respell": null
+ },
+ "Jupiter": {
+  "loan": true,
+  "respell": null
+ },
+ "Justína": {
+  "loan": true,
+  "respell": null
+ },
+ "Južné Osetsko": {
+  "loan": false,
+  "respell": "južNé osetsko"
+ },
+ "Júlia": {
+  "loan": true,
+  "respell": null
+ },
+ "Július": {
+  "loan": true,
+  "respell": null
+ },
+ "Kajánek": {
+  "loan": false,
+  "respell": "kajáNek"
+ },
+ "Kalifornia": {
+  "loan": true,
+  "respell": null
+ },
+ "Kalifornčanka": {
+  "loan": false,
+  "respell": "kaLifornčanka"
+ },
+ "Kazachstan": {
+  "loan": true,
+  "respell": null
+ },
+ "Kirgizská republika": {
+  "loan": true,
+  "respell": null
+ },
+ "Klaudia": {
+  "loan": true,
+  "respell": null
+ },
+ "Kluvánek": {
+  "loan": false,
+  "respell": "kluváNek"
+ },
+ "Kolumbia": {
+  "loan": true,
+  "respell": null
+ },
+ "Kolumbie": {
+  "loan": true,
+  "respell": null
+ },
+ "Kornélia": {
+  "loan": true,
+  "respell": null
+ },
+ "Kristína": {
+  "loan": true,
+  "respell": null
+ },
+ "Králik": {
+  "loan": false,
+  "respell": "kráLik"
+ },
+ "Kundek": {
+  "loan": false,
+  "respell": "kunDek"
+ },
+ "Kurdistan": {
+  "loan": true,
+  "respell": null
+ },
+ "Laco": {
+  "loan": true,
+  "respell": null
+ },
+ "Lakatos": {
+  "loan": false,
+  "respell": "Lakatoš"
+ },
+ "Lengyel": {
+  "loan": false,
+  "respell": "Lenďel"
+ },
+ "Liana": {
+  "loan": true,
+  "respell": null
+ },
+ "Libreville": {
+  "loan": false,
+  "respell": "Librevil"
+ },
+ "Libéria": {
+  "loan": true,
+  "respell": null
+ },
+ "List Filemonovi": {
+  "loan": false,
+  "respell": "list fiLemonovi"
+ },
+ "List Filipanom": {
+  "loan": false,
+  "respell": "list fiLipanom"
+ },
+ "List Títovi": {
+  "loan": false,
+  "respell": "list Títovi"
+ },
+ "Liva": {
+  "loan": true,
+  "respell": null
+ },
+ "Louisiana": {
+  "loan": true,
+  "respell": null
+ },
+ "Lucia": {
+  "loan": true,
+  "respell": null
+ },
+ "Lívia": {
+  "loan": true,
+  "respell": null
+ },
+ "Magdaléna": {
+  "loan": false,
+  "respell": "magdaLéna"
+ },
+ "Malajzia": {
+  "loan": true,
+  "respell": null
+ },
+ "Martina": {
+  "loan": true,
+  "respell": null
+ },
+ "Mateides": {
+  "loan": true,
+  "respell": null
+ },
+ "Matilda": {
+  "loan": true,
+  "respell": null
+ },
+ "Mauritánia": {
+  "loan": true,
+  "respell": null
+ },
+ "Melánia": {
+  "loan": true,
+  "respell": null
+ },
+ "Michalides": {
+  "loan": true,
+  "respell": null
+ },
+ "Miriama": {
+  "loan": true,
+  "respell": null
+ },
+ "Molotovov koktail": {
+  "loan": false,
+  "respell": "molotovow kokTejl"
+ },
+ "Monika": {
+  "loan": true,
+  "respell": null
+ },
+ "Monte Carlo": {
+  "loan": true,
+  "respell": null
+ },
+ "Mária": {
+  "loan": true,
+  "respell": null
+ },
+ "Nagy": {
+  "loan": false,
+  "respell": "Naď"
+ },
+ "Namíbia": {
+  "loan": true,
+  "respell": null
+ },
+ "Natália": {
+  "loan": true,
+  "respell": null
+ },
+ "Nelinka": {
+  "loan": true,
+  "respell": null
+ },
+ "Nemes": {
+  "loan": false,
+  "respell": "Nemeš"
+ },
+ "Nežná revolúcia": {
+  "loan": true,
+  "respell": null
+ },
+ "Niamey": {
+  "loan": true,
+  "respell": null
+ },
+ "Niel": {
+  "loan": false,
+  "respell": "Niel"
+ },
+ "Nigéria": {
+  "loan": true,
+  "respell": null
+ },
+ "Nika": {
+  "loan": true,
+  "respell": null
+ },
+ "Nikolaides": {
+  "loan": true,
+  "respell": null
+ },
+ "Nikózia": {
+  "loan": true,
+  "respell": null
+ },
+ "Olympia": {
+  "loan": true,
+  "respell": null
+ },
+ "Olívia": {
+  "loan": true,
+  "respell": null
+ },
+ "Otília": {
+  "loan": true,
+  "respell": null
+ },
+ "Patrícia": {
+  "loan": true,
+  "respell": null
+ },
+ "Paulína": {
+  "loan": true,
+  "respell": null
+ },
+ "Pensylvánia": {
+  "loan": true,
+  "respell": null
+ },
+ "Peter": {
+  "loan": false,
+  "respell": "peTer"
+ },
+ "Petronela": {
+  "loan": true,
+  "respell": null
+ },
+ "Pretória": {
+  "loan": true,
+  "respell": null
+ },
+ "Rozália": {
+  "loan": true,
+  "respell": null
+ },
+ "Santiago": {
+  "loan": true,
+  "respell": null
+ },
+ "Saudská Arábia": {
+  "loan": true,
+  "respell": null
+ },
+ "Senegalčanka": {
+  "loan": false,
+  "respell": "seNegalčanka"
+ },
+ "Severozápadné teritóriá": {
+  "loan": false,
+  "respell": "Severozápadné Teritóriá"
+ },
+ "Sicília": {
+  "loan": true,
+  "respell": null
+ },
+ "Sicílie": {
+  "loan": true,
+  "respell": null
+ },
+ "Sicíliu": {
+  "loan": true,
+  "respell": null
+ },
+ "Simonides": {
+  "loan": true,
+  "respell": null
+ },
+ "Slovenská republika": {
+  "loan": true,
+  "respell": null
+ },
+ "Sládek": {
+  "loan": false,
+  "respell": "sláDek"
+ },
+ "Sofia": {
+  "loan": true,
+  "respell": null
+ },
+ "Stel": {
+  "loan": false,
+  "respell": "sTel"
+ },
+ "Tadžikistan": {
+  "loan": true,
+  "respell": null
+ },
+ "Urbánek": {
+  "loan": false,
+  "respell": "urbáNek"
+ },
+ "Uzbekistan": {
+  "loan": true,
+  "respell": null
+ },
+ "Viktória": {
+  "loan": true,
+  "respell": null
+ },
+ "Vilnius": {
+  "loan": false,
+  "respell": "vilNius"
+ },
+ "Wiesner": {
+  "loan": true,
+  "respell": null
+ },
+ "Wikipédia": {
+  "loan": true,
+  "respell": null
+ },
+ "Zambia": {
+  "loan": true,
+  "respell": null
+ },
+ "Zdenka": {
+  "loan": true,
+  "respell": null
+ },
+ "Zväz sovietskych socialistických republík": {
+  "loan": false,
+  "respell": "zväz sovietskych sociaListických repubLík"
+ },
+ "Západná Virgínia": {
+  "loan": true,
+  "respell": null
+ },
+ "abatiša": {
+  "loan": false,
+  "respell": "abaTiša"
+ },
+ "abdikácia": {
+  "loan": true,
+  "respell": null
+ },
+ "ablatív": {
+  "loan": false,
+  "respell": "ablaTíw"
+ },
+ "ableizmus": {
+  "loan": false,
+  "respell": "abLeizmus"
+ },
+ "ablácia": {
+  "loan": true,
+  "respell": null
+ },
+ "abolicionizmus": {
+  "loan": false,
+  "respell": "aboLicioNizmus"
+ },
+ "abolícia": {
+  "loan": true,
+  "respell": null
+ },
+ "absolutizmus": {
+  "loan": false,
+  "respell": "absoluTizmus"
+ },
+ "absorpcia": {
+  "loan": true,
+  "respell": null
+ },
+ "abstrakcionizmus": {
+  "loan": false,
+  "respell": "abstrakcioNizmus"
+ },
+ "acetaldehyd": {
+  "loan": false,
+  "respell": "acetalDehyd"
+ },
+ "acetylácia": {
+  "loan": true,
+  "respell": null
+ },
+ "adhézia": {
+  "loan": true,
+  "respell": null
+ },
+ "adjektívum": {
+  "loan": true,
+  "respell": null
+ },
+ "administratíva": {
+  "loan": false,
+  "respell": "admiNistraTíva"
+ },
+ "administrácia": {
+  "loan": true,
+  "respell": null
+ },
+ "adolescencia": {
+  "loan": true,
+  "respell": null
+ },
+ "adolescenčný": {
+  "loan": true,
+  "respell": null
+ },
+ "adorácia": {
+  "loan": true,
+  "respell": null
+ },
+ "adrenalín": {
+  "loan": false,
+  "respell": "adrenaLín"
+ },
+ "adventizmus": {
+  "loan": false,
+  "respell": "advenTizmus"
+ },
+ "aerolínia": {
+  "loan": true,
+  "respell": null
+ },
+ "aeronautika": {
+  "loan": true,
+  "respell": null
+ },
+ "aforizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "aglomerácia": {
+  "loan": true,
+  "respell": null
+ },
+ "agnosticizmus": {
+  "loan": false,
+  "respell": "agnosTicizmus"
+ },
+ "agorafóbia": {
+  "loan": true,
+  "respell": null
+ },
+ "agravácia": {
+  "loan": true,
+  "respell": null
+ },
+ "agregácia": {
+  "loan": true,
+  "respell": null
+ },
+ "agresia": {
+  "loan": true,
+  "respell": null
+ },
+ "agrobiológia": {
+  "loan": true,
+  "respell": null
+ },
+ "agronómia": {
+  "loan": true,
+  "respell": null
+ },
+ "agónia": {
+  "loan": true,
+  "respell": null
+ },
+ "akcelerácia": {
+  "loan": true,
+  "respell": null
+ },
+ "akcia": {
+  "loan": true,
+  "respell": null
+ },
+ "aklimatizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "akomodácia": {
+  "loan": true,
+  "respell": null
+ },
+ "akordeón": {
+  "loan": false,
+  "respell": "akorDeón"
+ },
+ "akreditácia": {
+  "loan": true,
+  "respell": null
+ },
+ "aktivizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "aktivácia": {
+  "loan": true,
+  "respell": null
+ },
+ "aktualita": {
+  "loan": false,
+  "respell": "aktuaLita"
+ },
+ "aktualizmus": {
+  "loan": false,
+  "respell": "aktuaLizmus"
+ },
+ "aktualizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "akumulácia": {
+  "loan": true,
+  "respell": null
+ },
+ "akuzatív": {
+  "loan": true,
+  "respell": null
+ },
+ "akvárium": {
+  "loan": true,
+  "respell": null
+ },
+ "albinizmus": {
+  "loan": false,
+  "respell": "albiNizmus"
+ },
+ "alchýmia": {
+  "loan": true,
+  "respell": null
+ },
+ "alegória": {
+  "loan": true,
+  "respell": null
+ },
+ "alergén": {
+  "loan": false,
+  "respell": "aLergén"
+ },
+ "alfabetizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "algoritmizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "alienácia": {
+  "loan": true,
+  "respell": null
+ },
+ "aliterácia": {
+  "loan": true,
+  "respell": null
+ },
+ "alkalizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "alkoholik": {
+  "loan": false,
+  "respell": "alkohoLik"
+ },
+ "alkoholika": {
+  "loan": true,
+  "respell": null
+ },
+ "alkoholizmus": {
+  "loan": false,
+  "respell": "alkohoLizmus"
+ },
+ "alkoholizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "allatív": {
+  "loan": false,
+  "respell": "alaTíw"
+ },
+ "alokácia": {
+  "loan": true,
+  "respell": null
+ },
+ "alpinizmus": {
+  "loan": false,
+  "respell": "alpiNizmus"
+ },
+ "alternátor": {
+  "loan": false,
+  "respell": "alTernátor"
+ },
+ "amalgamácia": {
+  "loan": true,
+  "respell": null
+ },
+ "ambivalencia": {
+  "loan": true,
+  "respell": null
+ },
+ "amerikanizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "amerikanizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "amnestia": {
+  "loan": true,
+  "respell": null
+ },
+ "amortizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "amplitúda": {
+  "loan": false,
+  "respell": "ampLitúda"
+ },
+ "amputácia": {
+  "loan": true,
+  "respell": null
+ },
+ "amúzia": {
+  "loan": true,
+  "respell": null
+ },
+ "anabaptizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "anachronizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "anachronizmus": {
+  "loan": false,
+  "respell": "anachroNizmus"
+ },
+ "anafylaxia": {
+  "loan": true,
+  "respell": null
+ },
+ "analfabetizmus": {
+  "loan": false,
+  "respell": "analfabeTizmus"
+ },
+ "analógia": {
+  "loan": true,
+  "respell": null
+ },
+ "anamnéza": {
+  "loan": false,
+  "respell": "anamNéza"
+ },
+ "anarchizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "anarchosyndikalizmus": {
+  "loan": false,
+  "respell": "anarchosynDikaLizmus"
+ },
+ "anatómia": {
+  "loan": true,
+  "respell": null
+ },
+ "anekdota": {
+  "loan": false,
+  "respell": "aNegdota"
+ },
+ "anestéziológia": {
+  "loan": true,
+  "respell": null
+ },
+ "anglikanizmus": {
+  "loan": false,
+  "respell": "angLikaNizmus"
+ },
+ "anihilácia": {
+  "loan": true,
+  "respell": null
+ },
+ "animatronik": {
+  "loan": true,
+  "respell": null
+ },
+ "antagonizmus": {
+  "loan": false,
+  "respell": "antagoNizmus"
+ },
+ "antiamerikanizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "antiboľševizmus": {
+  "loan": false,
+  "respell": "anTiboľševizmus"
+ },
+ "anticipácia": {
+  "loan": true,
+  "respell": null
+ },
+ "anticyklóna": {
+  "loan": false,
+  "respell": "anTicyklóna"
+ },
+ "antifašizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "antifašizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "antifeminizmus": {
+  "loan": false,
+  "respell": "anTifemiNizmus"
+ },
+ "antiglobalizmus": {
+  "loan": false,
+  "respell": "anTiglobaLizmus"
+ },
+ "antiglobalizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "antikapitalizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "antikapitalizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "antiklerikalizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "antikolonializmus": {
+  "loan": true,
+  "respell": null
+ },
+ "antikomunizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "antikomunizmus": {
+  "loan": false,
+  "respell": "anTikomuNizmus"
+ },
+ "antimilitarizmus": {
+  "loan": false,
+  "respell": "anTimiLitarizmus"
+ },
+ "antirasizmus": {
+  "loan": false,
+  "respell": "anTirasizmus"
+ },
+ "antisemita": {
+  "loan": true,
+  "respell": null
+ },
+ "antisemitizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "antisemitizmus": {
+  "loan": false,
+  "respell": "anTisemiTizmus"
+ },
+ "antisionizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "antisionizmus": {
+  "loan": false,
+  "respell": "anTisioNizmus"
+ },
+ "antológia": {
+  "loan": true,
+  "respell": null
+ },
+ "antropológia": {
+  "loan": true,
+  "respell": null
+ },
+ "antropomorfizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "anténa": {
+  "loan": false,
+  "respell": "anTéna"
+ },
+ "anémia": {
+  "loan": true,
+  "respell": null
+ },
+ "apelativizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "aperitív": {
+  "loan": false,
+  "respell": "aperiTíw"
+ },
+ "apetít": {
+  "loan": false,
+  "respell": "apeTít"
+ },
+ "aplikácia": {
+  "loan": true,
+  "respell": null
+ },
+ "aproximácia": {
+  "loan": true,
+  "respell": null
+ },
+ "arabizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "archeológia": {
+  "loan": true,
+  "respell": null
+ },
+ "arcidiecéza": {
+  "loan": true,
+  "respell": null
+ },
+ "argumentácia": {
+  "loan": true,
+  "respell": null
+ },
+ "aristokracia": {
+  "loan": true,
+  "respell": null
+ },
+ "arogancia": {
+  "loan": true,
+  "respell": null
+ },
+ "artikulovanie": {
+  "loan": true,
+  "respell": null
+ },
+ "artikulácia": {
+  "loan": true,
+  "respell": null
+ },
+ "artritída": {
+  "loan": false,
+  "respell": "artriTída"
+ },
+ "asertívny": {
+  "loan": false,
+  "respell": "aserTívny"
+ },
+ "asexualita": {
+  "loan": false,
+  "respell": "asexuaLita"
+ },
+ "asociácia": {
+  "loan": true,
+  "respell": null
+ },
+ "aspirácia": {
+  "loan": true,
+  "respell": null
+ },
+ "astigmatizmus": {
+  "loan": false,
+  "respell": "asTigmaTizmus"
+ },
+ "astrológia": {
+  "loan": true,
+  "respell": null
+ },
+ "astronautika": {
+  "loan": true,
+  "respell": null
+ },
+ "astronómia": {
+  "loan": true,
+  "respell": null
+ },
+ "asymetria": {
+  "loan": true,
+  "respell": null
+ },
+ "ateizmus": {
+  "loan": false,
+  "respell": "aTeizmus"
+ },
+ "atomizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "atrakcia": {
+  "loan": true,
+  "respell": null
+ },
+ "audiencia": {
+  "loan": true,
+  "respell": null
+ },
+ "autizmus": {
+  "loan": false,
+  "respell": "auTizmus"
+ },
+ "autoerotizmus": {
+  "loan": false,
+  "respell": "autoeroTizmus"
+ },
+ "autokracia": {
+  "loan": true,
+  "respell": null
+ },
+ "automatizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "autonómia": {
+  "loan": true,
+  "respell": null
+ },
+ "autorizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "bajonet": {
+  "loan": false,
+  "respell": "bajoNet"
+ },
+ "bakteriológia": {
+  "loan": true,
+  "respell": null
+ },
+ "baktéria": {
+  "loan": true,
+  "respell": null
+ },
+ "balistická raketa": {
+  "loan": false,
+  "respell": "baLisTická raketa"
+ },
+ "balkanizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "balneológia": {
+  "loan": true,
+  "respell": null
+ },
+ "baptista": {
+  "loan": false,
+  "respell": "bapTista"
+ },
+ "baptisti": {
+  "loan": false,
+  "respell": "bapTisti"
+ },
+ "barbarizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "basketbalista": {
+  "loan": false,
+  "respell": "baskedbaLista"
+ },
+ "baterka": {
+  "loan": false,
+  "respell": "baTerka"
+ },
+ "batéria": {
+  "loan": true,
+  "respell": null
+ },
+ "beatifikácia": {
+  "loan": true,
+  "respell": null
+ },
+ "bedmintonista": {
+  "loan": false,
+  "respell": "bedmintoNista"
+ },
+ "berýlium": {
+  "loan": true,
+  "respell": null
+ },
+ "betlehem": {
+  "loan": false,
+  "respell": "betLehem"
+ },
+ "biatlon": {
+  "loan": true,
+  "respell": null
+ },
+ "biatlonista": {
+  "loan": true,
+  "respell": null
+ },
+ "biatlonový": {
+  "loan": true,
+  "respell": null
+ },
+ "bibliofília": {
+  "loan": true,
+  "respell": null
+ },
+ "bibliografia": {
+  "loan": true,
+  "respell": null
+ },
+ "bidet": {
+  "loan": false,
+  "respell": "biDet"
+ },
+ "bifurkácia": {
+  "loan": true,
+  "respell": null
+ },
+ "biodiverzita": {
+  "loan": false,
+  "respell": "bioDiverzita"
+ },
+ "bioklimatológia": {
+  "loan": true,
+  "respell": null
+ },
+ "bioluminiscencia": {
+  "loan": true,
+  "respell": null
+ },
+ "biológia": {
+  "loan": true,
+  "respell": null
+ },
+ "biometeorológia": {
+  "loan": true,
+  "respell": null
+ },
+ "biotechnológia": {
+  "loan": true,
+  "respell": null
+ },
+ "biznismen": {
+  "loan": false,
+  "respell": "bizNismen"
+ },
+ "blenorea": {
+  "loan": true,
+  "respell": null
+ },
+ "bordel": {
+  "loan": false,
+  "respell": "borDel"
+ },
+ "bordelár": {
+  "loan": false,
+  "respell": "borDelár"
+ },
+ "botanika": {
+  "loan": true,
+  "respell": null
+ },
+ "boľševizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "breakdance": {
+  "loan": true,
+  "respell": null
+ },
+ "brigantína": {
+  "loan": false,
+  "respell": "briganTína"
+ },
+ "brunet": {
+  "loan": false,
+  "respell": "bruNet"
+ },
+ "bruneta": {
+  "loan": false,
+  "respell": "bruNeta"
+ },
+ "brunetka": {
+  "loan": false,
+  "respell": "bruNetka"
+ },
+ "brutalita": {
+  "loan": false,
+  "respell": "brutaLita"
+ },
+ "budhizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "bulímia": {
+  "loan": true,
+  "respell": null
+ },
+ "byrokracia": {
+  "loan": true,
+  "respell": null
+ },
+ "byrokratizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "bárium": {
+  "loan": true,
+  "respell": null
+ },
+ "cadik": {
+  "loan": true,
+  "respell": null
+ },
+ "cefalalgia": {
+  "loan": true,
+  "respell": null
+ },
+ "celebrita": {
+  "loan": false,
+  "respell": "ceLebrita"
+ },
+ "celiakia": {
+  "loan": true,
+  "respell": null
+ },
+ "celiakie": {
+  "loan": true,
+  "respell": null
+ },
+ "celiakii": {
+  "loan": true,
+  "respell": null
+ },
+ "celiakiou": {
+  "loan": true,
+  "respell": null
+ },
+ "celiakiu": {
+  "loan": true,
+  "respell": null
+ },
+ "centralizmus": {
+  "loan": false,
+  "respell": "centraLizmus"
+ },
+ "ceremoniálne": {
+  "loan": true,
+  "respell": null
+ },
+ "charakter": {
+  "loan": false,
+  "respell": "charakTer"
+ },
+ "charakteristický": {
+  "loan": true,
+  "respell": null
+ },
+ "charakteristika": {
+  "loan": true,
+  "respell": null
+ },
+ "charakterizovať": {
+  "loan": true,
+  "respell": null
+ },
+ "charakterizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "chasidizmus": {
+  "loan": false,
+  "respell": "chasiDizmus"
+ },
+ "chemoterapia": {
+  "loan": true,
+  "respell": null
+ },
+ "chiralita": {
+  "loan": false,
+  "respell": "chiraLita"
+ },
+ "choreografia": {
+  "loan": true,
+  "respell": null
+ },
+ "christianizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "chromatografia": {
+  "loan": true,
+  "respell": null
+ },
+ "chronológia": {
+  "loan": true,
+  "respell": null
+ },
+ "chronometria": {
+  "loan": true,
+  "respell": null
+ },
+ "chémia": {
+  "loan": true,
+  "respell": null
+ },
+ "cigória": {
+  "loan": true,
+  "respell": null
+ },
+ "cytológia": {
+  "loan": true,
+  "respell": null
+ },
+ "cézium": {
+  "loan": true,
+  "respell": null
+ },
+ "darvinista": {
+  "loan": false,
+  "respell": "darviNista"
+ },
+ "darvinistka": {
+  "loan": false,
+  "respell": "darviNistka"
+ },
+ "darvinizmus": {
+  "loan": false,
+  "respell": "darviNizmus"
+ },
+ "datív": {
+  "loan": false,
+  "respell": "daTíw"
+ },
+ "deadjektívum": {
+  "loan": false,
+  "respell": "Deadjektývum"
+ },
+ "deaktivovať": {
+  "loan": true,
+  "respell": null
+ },
+ "decht": {
+  "loan": false,
+  "respell": "Decht"
+ },
+ "dedikácia": {
+  "loan": true,
+  "respell": null
+ },
+ "defektívum": {
+  "loan": false,
+  "respell": "DEfektývum"
+ },
+ "defekácia": {
+  "loan": true,
+  "respell": null
+ },
+ "defenestrovať": {
+  "loan": true,
+  "respell": null
+ },
+ "defenestrácia": {
+  "loan": true,
+  "respell": null
+ },
+ "defenzíva": {
+  "loan": false,
+  "respell": "Defenzíva"
+ },
+ "defetizmus": {
+  "loan": false,
+  "respell": "DefeTizmus"
+ },
+ "defibrilácia": {
+  "loan": true,
+  "respell": null
+ },
+ "defibrilátor": {
+  "loan": false,
+  "respell": "Defibrilátor"
+ },
+ "definícia": {
+  "loan": true,
+  "respell": null
+ },
+ "deflácia": {
+  "loan": true,
+  "respell": null
+ },
+ "deista": {
+  "loan": false,
+  "respell": "Deista"
+ },
+ "dekadencia": {
+  "loan": true,
+  "respell": null
+ },
+ "dekolonizovanie": {
+  "loan": true,
+  "respell": null
+ },
+ "dekolonizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "delegácia": {
+  "loan": true,
+  "respell": null
+ },
+ "delfinárium": {
+  "loan": true,
+  "respell": null
+ },
+ "delfín": {
+  "loan": false,
+  "respell": "Delfín"
+ },
+ "demarkácia": {
+  "loan": true,
+  "respell": null
+ },
+ "demilitarizovať": {
+  "loan": true,
+  "respell": null
+ },
+ "demilitarizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "demografia": {
+  "loan": true,
+  "respell": null
+ },
+ "demokracia": {
+  "loan": true,
+  "respell": null
+ },
+ "demokratický": {
+  "loan": true,
+  "respell": null
+ },
+ "demokratizovať": {
+  "loan": true,
+  "respell": null
+ },
+ "demokratizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "demonštrácia": {
+  "loan": true,
+  "respell": null
+ },
+ "dendrológia": {
+  "loan": true,
+  "respell": null
+ },
+ "denominatívum": {
+  "loan": false,
+  "respell": "Denominatývum"
+ },
+ "deregulácia": {
+  "loan": true,
+  "respell": null
+ },
+ "derivatológia": {
+  "loan": true,
+  "respell": null
+ },
+ "dermatológia": {
+  "loan": true,
+  "respell": null
+ },
+ "derviš": {
+  "loan": false,
+  "respell": "Derviš"
+ },
+ "despotizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "destabilizovanie": {
+  "loan": true,
+  "respell": null
+ },
+ "destabilizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "destilát": {
+  "loan": false,
+  "respell": "DesTilát"
+ },
+ "detailný": {
+  "loan": false,
+  "respell": "Detajlný"
+ },
+ "determinant": {
+  "loan": false,
+  "respell": "DeTerminant"
+ },
+ "determinácia": {
+  "loan": true,
+  "respell": null
+ },
+ "detto": {
+  "loan": false,
+  "respell": "De.tto"
+ },
+ "devastácia": {
+  "loan": true,
+  "respell": null
+ },
+ "deverbatívum": {
+  "loan": false,
+  "respell": "Deverbatývum"
+ },
+ "deväťsto": {
+  "loan": false,
+  "respell": "{{PAGENAME"
+ },
+ "dezertér": {
+  "loan": false,
+  "respell": "DezerTér"
+ },
+ "dezertérsky": {
+  "loan": false,
+  "respell": "DezerTérsky"
+ },
+ "dešpekt": {
+  "loan": false,
+  "respell": "Dešpekt"
+ },
+ "deštrukcia": {
+  "loan": true,
+  "respell": null
+ },
+ "diabetický": {
+  "loan": true,
+  "respell": null
+ },
+ "diagnostický": {
+  "loan": true,
+  "respell": null
+ },
+ "diagonálne": {
+  "loan": true,
+  "respell": null
+ },
+ "diagonálny": {
+  "loan": true,
+  "respell": null
+ },
+ "diakon": {
+  "loan": true,
+  "respell": null
+ },
+ "diakonka": {
+  "loan": true,
+  "respell": null
+ },
+ "dialektický": {
+  "loan": true,
+  "respell": null
+ },
+ "dialektizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "dialektizmy": {
+  "loan": true,
+  "respell": null
+ },
+ "dialektológia": {
+  "loan": true,
+  "respell": null
+ },
+ "diamant": {
+  "loan": true,
+  "respell": null
+ },
+ "dielektrický": {
+  "loan": true,
+  "respell": null
+ },
+ "dietovať": {
+  "loan": true,
+  "respell": null
+ },
+ "digitalizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "diktafón": {
+  "loan": true,
+  "respell": null
+ },
+ "diktát": {
+  "loan": false,
+  "respell": "Diktát"
+ },
+ "dingo": {
+  "loan": false,
+  "respell": "Dingo"
+ },
+ "dingovia": {
+  "loan": false,
+  "respell": "Dingovia"
+ },
+ "dinosaurus": {
+  "loan": false,
+  "respell": "Dinosaurus"
+ },
+ "diplomacia": {
+  "loan": true,
+  "respell": null
+ },
+ "diskografia": {
+  "loan": true,
+  "respell": null
+ },
+ "diskriminácia": {
+  "loan": true,
+  "respell": null
+ },
+ "diskvalifikovanie": {
+  "loan": true,
+  "respell": null
+ },
+ "diskvalifikácia": {
+  "loan": true,
+  "respell": null
+ },
+ "disneyovka": {
+  "loan": true,
+  "respell": null
+ },
+ "disonancia": {
+  "loan": true,
+  "respell": null
+ },
+ "diva": {
+  "loan": false,
+  "respell": "Diva"
+ },
+ "divergencia": {
+  "loan": true,
+  "respell": null
+ },
+ "diverzita": {
+  "loan": false,
+  "respell": "Diverzita"
+ },
+ "divizionizmus": {
+  "loan": false,
+  "respell": "DivizioNizmus"
+ },
+ "dizajn": {
+  "loan": false,
+  "respell": "Dizajn"
+ },
+ "diéta": {
+  "loan": false,
+  "respell": "Diéta"
+ },
+ "dogmatizmus": {
+  "loan": false,
+  "respell": "dogmaTizmus"
+ },
+ "dokumentácia": {
+  "loan": true,
+  "respell": null
+ },
+ "domestikácia": {
+  "loan": true,
+  "respell": null
+ },
+ "donatizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "donatizmus": {
+  "loan": false,
+  "respell": "donaTizmus"
+ },
+ "doterajší": {
+  "loan": false,
+  "respell": "doTerajší"
+ },
+ "doteraz": {
+  "loan": false,
+  "respell": "doTeraz"
+ },
+ "dramatizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "drogéria": {
+  "loan": true,
+  "respell": null
+ },
+ "dualizmus": {
+  "loan": false,
+  "respell": "duaLizmus"
+ },
+ "duplikácia": {
+  "loan": true,
+  "respell": null
+ },
+ "dvadsaťjeden": {
+  "loan": false,
+  "respell": "dvadsaťjeDen"
+ },
+ "dvetisíc": {
+  "loan": false,
+  "respell": "{{PAGENAME"
+ },
+ "dynastia": {
+  "loan": true,
+  "respell": null
+ },
+ "dysgrafia": {
+  "loan": true,
+  "respell": null
+ },
+ "dyskalkúlia": {
+  "loan": true,
+  "respell": null
+ },
+ "dysplázia": {
+  "loan": true,
+  "respell": null
+ },
+ "dysprózium": {
+  "loan": true,
+  "respell": null
+ },
+ "dystrofia": {
+  "loan": true,
+  "respell": null
+ },
+ "dyzentéria": {
+  "loan": true,
+  "respell": null
+ },
+ "dínom-dánom": {
+  "loan": true,
+  "respell": null
+ },
+ "džihádista": {
+  "loan": false,
+  "respell": "džiháDista"
+ },
+ "džinizmus": {
+  "loan": false,
+  "respell": "džiNizmus"
+ },
+ "echokardiogram": {
+  "loan": false,
+  "respell": "echokarDiogram"
+ },
+ "echolokácia": {
+  "loan": true,
+  "respell": null
+ },
+ "editovanie": {
+  "loan": true,
+  "respell": null
+ },
+ "edičný plán": {
+  "loan": false,
+  "respell": "eDičný plán"
+ },
+ "efendi": {
+  "loan": true,
+  "respell": null
+ },
+ "egyptológia": {
+  "loan": true,
+  "respell": null
+ },
+ "eklampsia": {
+  "loan": true,
+  "respell": null
+ },
+ "eklekticizmus": {
+  "loan": false,
+  "respell": "ekLekTicizmus"
+ },
+ "eklektizmus": {
+  "loan": false,
+  "respell": "ekLekTizmus"
+ },
+ "ekofyziológia": {
+  "loan": true,
+  "respell": null
+ },
+ "ekonomizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "ekumenizmus": {
+  "loan": false,
+  "respell": "ekumeNizmus"
+ },
+ "elatív": {
+  "loan": false,
+  "respell": "elaTíw"
+ },
+ "elektrifikácia": {
+  "loan": true,
+  "respell": null
+ },
+ "elektrika": {
+  "loan": false,
+  "respell": "eLektrika"
+ },
+ "elektrina": {
+  "loan": false,
+  "respell": "eLektrina"
+ },
+ "električka": {
+  "loan": false,
+  "respell": "eLektrička"
+ },
+ "elektrolyt": {
+  "loan": false,
+  "respell": "eLektrolyt"
+ },
+ "elektromagnetizmus": {
+  "loan": false,
+  "respell": "eLektromagNeTizmus"
+ },
+ "elektroterapia": {
+  "loan": true,
+  "respell": null
+ },
+ "elektroterapie": {
+  "loan": true,
+  "respell": null
+ },
+ "elektroterapii": {
+  "loan": true,
+  "respell": null
+ },
+ "elektroterapiou": {
+  "loan": true,
+  "respell": null
+ },
+ "elektráreň": {
+  "loan": false,
+  "respell": "eLektráreň"
+ },
+ "element": {
+  "loan": false,
+  "respell": "eLement"
+ },
+ "eliminácia": {
+  "loan": true,
+  "respell": null
+ },
+ "elégia": {
+  "loan": true,
+  "respell": null
+ },
+ "emancipácia": {
+  "loan": true,
+  "respell": null
+ },
+ "embólia": {
+  "loan": true,
+  "respell": null
+ },
+ "emigrácia": {
+  "loan": true,
+  "respell": null
+ },
+ "encyklopédia": {
+  "loan": true,
+  "respell": null
+ },
+ "endemit": {
+  "loan": false,
+  "respell": "en.De.mit"
+ },
+ "entomológia": {
+  "loan": true,
+  "respell": null
+ },
+ "entuziastický": {
+  "loan": true,
+  "respell": null
+ },
+ "entuziazmus": {
+  "loan": true,
+  "respell": null
+ },
+ "enunciácia": {
+  "loan": true,
+  "respell": null
+ },
+ "epidemiológia": {
+  "loan": true,
+  "respell": null
+ },
+ "epidémia": {
+  "loan": true,
+  "respell": null
+ },
+ "epilepsia": {
+  "loan": true,
+  "respell": null
+ },
+ "epistemológia": {
+  "loan": true,
+  "respell": null
+ },
+ "erekcia": {
+  "loan": true,
+  "respell": null
+ },
+ "ergatív": {
+  "loan": false,
+  "respell": "ergaTíw"
+ },
+ "ergonómia": {
+  "loan": true,
+  "respell": null
+ },
+ "erupcia": {
+  "loan": true,
+  "respell": null
+ },
+ "esencia": {
+  "loan": true,
+  "respell": null
+ },
+ "eskalácia": {
+  "loan": true,
+  "respell": null
+ },
+ "etnológia": {
+  "loan": true,
+  "respell": null
+ },
+ "etológia": {
+  "loan": true,
+  "respell": null
+ },
+ "etylén": {
+  "loan": false,
+  "respell": "etyLén"
+ },
+ "etymológia": {
+  "loan": true,
+  "respell": null
+ },
+ "eugenika": {
+  "loan": true,
+  "respell": null
+ },
+ "euroskepticizmus": {
+  "loan": false,
+  "respell": "euroskepTicizmus"
+ },
+ "európium": {
+  "loan": true,
+  "respell": null
+ },
+ "eutanázia": {
+  "loan": true,
+  "respell": null
+ },
+ "evanjelium": {
+  "loan": true,
+  "respell": null
+ },
+ "evidencia": {
+  "loan": true,
+  "respell": null
+ },
+ "evolúcia": {
+  "loan": true,
+  "respell": null
+ },
+ "existencia": {
+  "loan": true,
+  "respell": null
+ },
+ "exspirácia": {
+  "loan": true,
+  "respell": null
+ },
+ "extravagancia": {
+  "loan": true,
+  "respell": null
+ },
+ "faktorizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "falzifikácia": {
+  "loan": true,
+  "respell": null
+ },
+ "fanatický": {
+  "loan": true,
+  "respell": null
+ },
+ "fanatik": {
+  "loan": false,
+  "respell": "fanaTik"
+ },
+ "farmácia": {
+  "loan": true,
+  "respell": null
+ },
+ "fascinácia": {
+  "loan": true,
+  "respell": null
+ },
+ "fašizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "federalizmus": {
+  "loan": false,
+  "respell": "feDeraLizmus"
+ },
+ "federalizovať": {
+  "loan": false,
+  "respell": "feDeraLizovať"
+ },
+ "federalizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "feminizmus": {
+  "loan": false,
+  "respell": "femiNizmus"
+ },
+ "feminizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "fenológia": {
+  "loan": true,
+  "respell": null
+ },
+ "fenomenalizmus": {
+  "loan": false,
+  "respell": "fenomenaLizmus"
+ },
+ "fermentácia": {
+  "loan": true,
+  "respell": null
+ },
+ "fernet": {
+  "loan": false,
+  "respell": "ferNet"
+ },
+ "festival": {
+  "loan": false,
+  "respell": "fesTival"
+ },
+ "feudalizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "feudalizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "filantropia": {
+  "loan": true,
+  "respell": null
+ },
+ "filmografia": {
+  "loan": true,
+  "respell": null
+ },
+ "filológia": {
+  "loan": true,
+  "respell": null
+ },
+ "filozofia": {
+  "loan": true,
+  "respell": null
+ },
+ "finalizmus": {
+  "loan": false,
+  "respell": "finaLizmus"
+ },
+ "flautista": {
+  "loan": false,
+  "respell": "flauTista"
+ },
+ "fluorescencia": {
+  "loan": true,
+  "respell": null
+ },
+ "fluoridácia": {
+  "loan": true,
+  "respell": null
+ },
+ "fonetika": {
+  "loan": false,
+  "respell": "foNeTika"
+ },
+ "fonológia": {
+  "loan": true,
+  "respell": null
+ },
+ "fonéma": {
+  "loan": false,
+  "respell": "foNéma"
+ },
+ "formalizmus": {
+  "loan": false,
+  "respell": "formaLizmus"
+ },
+ "fosilizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "fotografia": {
+  "loan": true,
+  "respell": null
+ },
+ "fotokópia": {
+  "loan": true,
+  "respell": null
+ },
+ "frazeológia": {
+  "loan": true,
+  "respell": null
+ },
+ "frekvencia": {
+  "loan": true,
+  "respell": null
+ },
+ "frenológia": {
+  "loan": true,
+  "respell": null
+ },
+ "frustrácia": {
+  "loan": true,
+  "respell": null
+ },
+ "fruštik": {
+  "loan": false,
+  "respell": "frušTik"
+ },
+ "fundamentalizmus": {
+  "loan": false,
+  "respell": "fundamentaLizmus"
+ },
+ "futbalista": {
+  "loan": false,
+  "respell": "fudbaLista"
+ },
+ "fyzioterapia": {
+  "loan": true,
+  "respell": null
+ },
+ "galaxia": {
+  "loan": true,
+  "respell": null
+ },
+ "galeóna": {
+  "loan": false,
+  "respell": "gaLeóna"
+ },
+ "galvanizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "galéria": {
+  "loan": true,
+  "respell": null
+ },
+ "gardénia": {
+  "loan": true,
+  "respell": null
+ },
+ "gardénie": {
+  "loan": true,
+  "respell": null
+ },
+ "gastrológia": {
+  "loan": true,
+  "respell": null
+ },
+ "gastronómia": {
+  "loan": true,
+  "respell": null
+ },
+ "genealógia": {
+  "loan": true,
+  "respell": null
+ },
+ "generalizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "generácia": {
+  "loan": true,
+  "respell": null
+ },
+ "generátor": {
+  "loan": false,
+  "respell": "geNerátor"
+ },
+ "genetický": {
+  "loan": true,
+  "respell": null
+ },
+ "genitív": {
+  "loan": false,
+  "respell": "geNiTíw"
+ },
+ "geografia": {
+  "loan": true,
+  "respell": null
+ },
+ "geografický": {
+  "loan": true,
+  "respell": null
+ },
+ "geológia": {
+  "loan": true,
+  "respell": null
+ },
+ "geomagnetizmus": {
+  "loan": false,
+  "respell": "geomagNeTizmus"
+ },
+ "geometria": {
+  "loan": true,
+  "respell": null
+ },
+ "germanizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "gerontológia": {
+  "loan": true,
+  "respell": null
+ },
+ "gestikulácia": {
+  "loan": true,
+  "respell": null
+ },
+ "gestácia": {
+  "loan": true,
+  "respell": null
+ },
+ "gigantizmus": {
+  "loan": false,
+  "respell": "giganTizmus"
+ },
+ "gilotína": {
+  "loan": false,
+  "respell": "giloTína"
+ },
+ "glaciológia": {
+  "loan": true,
+  "respell": null
+ },
+ "gladiátor": {
+  "loan": false,
+  "respell": "glaDiátor"
+ },
+ "globalizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "glorifikácia": {
+  "loan": true,
+  "respell": null
+ },
+ "glukometer": {
+  "loan": false,
+  "respell": "glukomeTer"
+ },
+ "gnosticizmus": {
+  "loan": false,
+  "respell": "gnosTicizmus"
+ },
+ "gradient": {
+  "loan": true,
+  "respell": null
+ },
+ "gradácia": {
+  "loan": true,
+  "respell": null
+ },
+ "gramatika": {
+  "loan": false,
+  "respell": "gramaTika"
+ },
+ "gravidita": {
+  "loan": false,
+  "respell": "graviDita"
+ },
+ "gravitácia": {
+  "loan": true,
+  "respell": null
+ },
+ "gubernia": {
+  "loan": true,
+  "respell": null
+ },
+ "gvardián": {
+  "loan": false,
+  "respell": "gvarDián"
+ },
+ "gymnastika": {
+  "loan": false,
+  "respell": "gymnasTika"
+ },
+ "gymnázia": {
+  "loan": true,
+  "respell": null
+ },
+ "gymnázium": {
+  "loan": true,
+  "respell": null
+ },
+ "gynekológ": {
+  "loan": false,
+  "respell": "gyNekolók"
+ },
+ "gynekológia": {
+  "loan": true,
+  "respell": null
+ },
+ "génius": {
+  "loan": true,
+  "respell": null
+ },
+ "halfvolej": {
+  "loan": false,
+  "respell": "halfvoLej"
+ },
+ "halucinácia": {
+  "loan": true,
+  "respell": null
+ },
+ "hedonizmus": {
+  "loan": false,
+  "respell": "hedoNizmus"
+ },
+ "hegemónia": {
+  "loan": true,
+  "respell": null
+ },
+ "heliometer": {
+  "loan": false,
+  "respell": "heLiomeTer"
+ },
+ "hematológia": {
+  "loan": true,
+  "respell": null
+ },
+ "hemeralopia": {
+  "loan": true,
+  "respell": null
+ },
+ "hemofília": {
+  "loan": true,
+  "respell": null
+ },
+ "heraldika": {
+  "loan": false,
+  "respell": "heralDika"
+ },
+ "hermafroditizmus": {
+  "loan": false,
+  "respell": "hermafroDiTizmus"
+ },
+ "heteronymum": {
+  "loan": false,
+  "respell": "heTeronymum"
+ },
+ "hierarchia": {
+  "loan": true,
+  "respell": null
+ },
+ "hinduizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "hinduizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "histopatológia": {
+  "loan": true,
+  "respell": null
+ },
+ "história": {
+  "loan": true,
+  "respell": null
+ },
+ "homofóbia": {
+  "loan": true,
+  "respell": null
+ },
+ "homosexualita": {
+  "loan": true,
+  "respell": null
+ },
+ "hospitalizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "hotel": {
+  "loan": false,
+  "respell": "hoTel"
+ },
+ "hotentot": {
+  "loan": false,
+  "respell": "hoTentot"
+ },
+ "hydrofóbia": {
+  "loan": true,
+  "respell": null
+ },
+ "hydrológia": {
+  "loan": true,
+  "respell": null
+ },
+ "hypokoristikon": {
+  "loan": false,
+  "respell": "hypokorisTikon"
+ },
+ "hypokoristikum": {
+  "loan": false,
+  "respell": "hypokorisTikum"
+ },
+ "hystéria": {
+  "loan": true,
+  "respell": null
+ },
+ "hélium": {
+  "loan": true,
+  "respell": null
+ },
+ "idea": {
+  "loan": false,
+  "respell": "iDea"
+ },
+ "idealizmus": {
+  "loan": false,
+  "respell": "iDeaLizmus"
+ },
+ "identifikácia": {
+  "loan": true,
+  "respell": null
+ },
+ "ideológia": {
+  "loan": true,
+  "respell": null
+ },
+ "idey": {
+  "loan": false,
+  "respell": "iDei"
+ },
+ "idiotský": {
+  "loan": false,
+  "respell": "iDiotský"
+ },
+ "ignorancia": {
+  "loan": true,
+  "respell": null
+ },
+ "illatív": {
+  "loan": false,
+  "respell": "illaTíw"
+ },
+ "iluminácia": {
+  "loan": true,
+  "respell": null
+ },
+ "imigrácia": {
+  "loan": true,
+  "respell": null
+ },
+ "imperializmu": {
+  "loan": true,
+  "respell": null
+ },
+ "imperializmus": {
+  "loan": true,
+  "respell": null
+ },
+ "impotentný": {
+  "loan": true,
+  "respell": null
+ },
+ "impresionizmus": {
+  "loan": false,
+  "respell": "impresioNizmus"
+ },
+ "individualizmus": {
+  "loan": false,
+  "respell": "inDividuaLizmus"
+ },
+ "inflácia": {
+  "loan": true,
+  "respell": null
+ },
+ "informácia": {
+  "loan": true,
+  "respell": null
+ },
+ "interakcia": {
+  "loan": true,
+  "respell": null
+ },
+ "interjekcia": {
+  "loan": true,
+  "respell": null
+ },
+ "internacionálny": {
+  "loan": true,
+  "respell": null
+ },
+ "internet": {
+  "loan": false,
+  "respell": "inTerNet"
+ },
+ "interpretácia": {
+  "loan": true,
+  "respell": null
+ },
+ "interrupcia": {
+  "loan": true,
+  "respell": null
+ },
+ "inzulín": {
+  "loan": true,
+  "respell": null
+ },
+ "inšpirácia": {
+  "loan": true,
+  "respell": null
+ },
+ "inštalácia": {
+  "loan": true,
+  "respell": null
+ },
+ "iracionalizmus": {
+  "loan": false,
+  "respell": "iracionaLizmus"
+ },
+ "irídium": {
+  "loan": true,
+  "respell": null
+ },
+ "iteratívum": {
+  "loan": false,
+  "respell": "iTeratývum"
+ },
+ "jeden": {
+  "loan": false,
+  "respell": "jeDen"
+ },
+ "jedenadvadsať": {
+  "loan": false,
+  "respell": "jeDen-a-dvadsať"
+ },
+ "jedenadvadsiati": {
+  "loan": false,
+  "respell": "jeDen-a-dvadsiati"
+ },
+ "jedenadvadsiatich": {
+  "loan": false,
+  "respell": "jeDen-a-dvadsiatich"
+ },
+ "jedenadvadsiatim": {
+  "loan": false,
+  "respell": "jeDen-a-dvadsiatim"
+ },
+ "jedenadvadsiatimi": {
+  "loan": false,
+  "respell": "jeDen-a-dvadsiatimi"
+ },
+ "jedenásti": {
+  "loan": false,
+  "respell": "jeDenásti"
+ },
+ "jedenástich": {
+  "loan": false,
+  "respell": "jeDenástich"
+ },
+ "jedenástim": {
+  "loan": false,
+  "respell": "jeDenástim"
+ },
+ "jedenástimi": {
+  "loan": false,
+  "respell": "jeDenástimi"
+ },
+ "jedenásť": {
+  "loan": false,
+  "respell": "jeDenásť"
+ },
+ "jeseter": {
+  "loan": false,
+  "respell": "jeseTer"
+ },
+ "judaizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "judaizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "jüan": {
+  "loan": true,
+  "respell": null
+ },
+ "kaldera": {
+  "loan": false,
+  "respell": "kalDera"
+ },
+ "kalendár": {
+  "loan": true,
+  "respell": null
+ },
+ "kaligrafia": {
+  "loan": true,
+  "respell": null
+ },
+ "kalkulácia": {
+  "loan": true,
+  "respell": null
+ },
+ "kampanológia": {
+  "loan": true,
+  "respell": null
+ },
+ "kanalizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "kandidóza": {
+  "loan": false,
+  "respell": "kanDidóza"
+ },
+ "kanibalizmus": {
+  "loan": false,
+  "respell": "kaNibaLizmus"
+ },
+ "kapitalista": {
+  "loan": true,
+  "respell": null
+ },
+ "kapitalizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "kapitalizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "kardiológia": {
+  "loan": true,
+  "respell": null
+ },
+ "kartografia": {
+  "loan": true,
+  "respell": null
+ },
+ "kataklizma": {
+  "loan": false,
+  "respell": "katakLizma"
+ },
+ "katedrála": {
+  "loan": false,
+  "respell": "kaTedrála"
+ },
+ "kilometer": {
+  "loan": true,
+  "respell": null
+ },
+ "kinematografia": {
+  "loan": true,
+  "respell": null
+ },
+ "klaustrofóbia": {
+  "loan": true,
+  "respell": null
+ },
+ "kleptokracia": {
+  "loan": true,
+  "respell": null
+ },
+ "klitoris": {
+  "loan": false,
+  "respell": "kLitoris"
+ },
+ "klystír": {
+  "loan": false,
+  "respell": "klysTír"
+ },
+ "koalícia": {
+  "loan": true,
+  "respell": null
+ },
+ "kolaudácia": {
+  "loan": true,
+  "respell": null
+ },
+ "koleda": {
+  "loan": false,
+  "respell": "koLeda"
+ },
+ "kolegyňa": {
+  "loan": false,
+  "respell": "koLegyňa"
+ },
+ "kolektivizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "kolofónia": {
+  "loan": true,
+  "respell": null
+ },
+ "kolonializmu": {
+  "loan": true,
+  "respell": null
+ },
+ "kolonializmus": {
+  "loan": true,
+  "respell": null
+ },
+ "komitatív": {
+  "loan": false,
+  "respell": "komitaTíw"
+ },
+ "komparatív": {
+  "loan": false,
+  "respell": "komparaTíw"
+ },
+ "komplic": {
+  "loan": false,
+  "respell": "kompLic"
+ },
+ "komunista": {
+  "loan": false,
+  "respell": "komuNista"
+ },
+ "komunisticky": {
+  "loan": false,
+  "respell": "komuNisTicky"
+ },
+ "komunistická": {
+  "loan": false,
+  "respell": "komuNisTická"
+ },
+ "komunistické": {
+  "loan": false,
+  "respell": "komuNisTické"
+ },
+ "komunistický": {
+  "loan": false,
+  "respell": "komuNisTický"
+ },
+ "komunizmami": {
+  "loan": false,
+  "respell": "komuNizmami"
+ },
+ "komunizme": {
+  "loan": false,
+  "respell": "komuNizme"
+ },
+ "komunizmoch": {
+  "loan": false,
+  "respell": "komuNizmoch"
+ },
+ "komunizmom": {
+  "loan": false,
+  "respell": "komuNizmom"
+ },
+ "komunizmov": {
+  "loan": false,
+  "respell": "komuNizmow"
+ },
+ "komunizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "komunizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "komunizmy": {
+  "loan": false,
+  "respell": "komuNizmy"
+ },
+ "konexia": {
+  "loan": true,
+  "respell": null
+ },
+ "konfirmácia": {
+  "loan": true,
+  "respell": null
+ },
+ "konfúzia": {
+  "loan": true,
+  "respell": null
+ },
+ "konjugácia": {
+  "loan": true,
+  "respell": null
+ },
+ "konotácia": {
+  "loan": true,
+  "respell": null
+ },
+ "kontajner": {
+  "loan": false,
+  "respell": "kontajNer"
+ },
+ "kontajnerový": {
+  "loan": false,
+  "respell": "kontajNerový"
+ },
+ "kontinent": {
+  "loan": false,
+  "respell": "konTiNent"
+ },
+ "konvergencia": {
+  "loan": true,
+  "respell": null
+ },
+ "konverzácia": {
+  "loan": true,
+  "respell": null
+ },
+ "konvokácia": {
+  "loan": true,
+  "respell": null
+ },
+ "konzervativizmus": {
+  "loan": false,
+  "respell": "konzervaTivizmus"
+ },
+ "konzervácia": {
+  "loan": true,
+  "respell": null
+ },
+ "konzílium": {
+  "loan": true,
+  "respell": null
+ },
+ "koordinácia": {
+  "loan": true,
+  "respell": null
+ },
+ "kornfleksy": {
+  "loan": true,
+  "respell": "korn.fLek.sy"
+ },
+ "korunovácia": {
+  "loan": true,
+  "respell": null
+ },
+ "korupcia": {
+  "loan": true,
+  "respell": null
+ },
+ "kreacionizmus": {
+  "loan": false,
+  "respell": "kreacioNizmus"
+ },
+ "krematórium": {
+  "loan": true,
+  "respell": null
+ },
+ "kremácia": {
+  "loan": true,
+  "respell": null
+ },
+ "kristianizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "krokodíl": {
+  "loan": false,
+  "respell": "krokoDíl"
+ },
+ "kto si počká, ten sa dočká": {
+  "loan": false,
+  "respell": "kto si počká Ten sa dočká"
+ },
+ "kuli": {
+  "loan": true,
+  "respell": null
+ },
+ "kultivovaný": {
+  "loan": false,
+  "respell": "kulTivovaný"
+ },
+ "kulturistika": {
+  "loan": true,
+  "respell": null
+ },
+ "kvadrienále": {
+  "loan": true,
+  "respell": null
+ },
+ "kvadriénium": {
+  "loan": true,
+  "respell": null
+ },
+ "kvadruplégia": {
+  "loan": true,
+  "respell": null
+ },
+ "kvalifikácia": {
+  "loan": true,
+  "respell": null
+ },
+ "kvaternión": {
+  "loan": false,
+  "respell": "kvaTerNión"
+ },
+ "kvisling": {
+  "loan": false,
+  "respell": "kvisLing"
+ },
+ "kvislingovia": {
+  "loan": false,
+  "respell": "kvisLingovia"
+ },
+ "kvotácia": {
+  "loan": true,
+  "respell": null
+ },
+ "kynizmus": {
+  "loan": false,
+  "respell": "kyNizmus"
+ },
+ "kólia": {
+  "loan": true,
+  "respell": null
+ },
+ "laboratórium": {
+  "loan": true,
+  "respell": null
+ },
+ "layout": {
+  "loan": false,
+  "respell": "Lejaut"
+ },
+ "legalizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "leninizmus": {
+  "loan": false,
+  "respell": "leniNizmus"
+ },
+ "leptón": {
+  "loan": false,
+  "respell": "Leptón"
+ },
+ "lepšejší": {
+  "loan": false,
+  "respell": "Lepšejší"
+ },
+ "lesbička": {
+  "loan": false,
+  "respell": "Lesbička"
+ },
+ "leveller": {
+  "loan": false,
+  "respell": "Le.ve.Ler"
+ },
+ "lexikón": {
+  "loan": false,
+  "respell": "Lexikón"
+ },
+ "liberalizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "libretista": {
+  "loan": false,
+  "respell": "LibreTista"
+ },
+ "lift": {
+  "loan": false,
+  "respell": "Lift"
+ },
+ "liter": {
+  "loan": false,
+  "respell": "LiTer"
+ },
+ "literatúra": {
+  "loan": false,
+  "respell": "LiTeratúra"
+ },
+ "lokatív": {
+  "loan": false,
+  "respell": "lokaTíw"
+ },
+ "lokomotíva": {
+  "loan": false,
+  "respell": "lokomoTíva"
+ },
+ "lukratívny": {
+  "loan": false,
+  "respell": "lukraTívny"
+ },
+ "lumpenproletár": {
+  "loan": false,
+  "respell": "lumpenproLetár"
+ },
+ "luterán": {
+  "loan": false,
+  "respell": "luTerán"
+ },
+ "luteránstvo": {
+  "loan": false,
+  "respell": "luTeránstvo"
+ },
+ "légia": {
+  "loan": true,
+  "respell": null
+ },
+ "lézia": {
+  "loan": true,
+  "respell": null
+ },
+ "lézie": {
+  "loan": true,
+  "respell": null
+ },
+ "líder": {
+  "loan": false,
+  "respell": "LíDer"
+ },
+ "magnet": {
+  "loan": false,
+  "respell": "magNet"
+ },
+ "magnetizmus": {
+  "loan": false,
+  "respell": "magNeTizmus"
+ },
+ "magnetizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "majonéza": {
+  "loan": false,
+  "respell": "majoNéza"
+ },
+ "majster": {
+  "loan": true,
+  "respell": null
+ },
+ "maklér": {
+  "loan": false,
+  "respell": "makLér"
+ },
+ "maltuzianizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "marxizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "marxizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "masturbácia": {
+  "loan": true,
+  "respell": null
+ },
+ "matematik": {
+  "loan": true,
+  "respell": null
+ },
+ "matematika": {
+  "loan": true,
+  "respell": null
+ },
+ "matika": {
+  "loan": true,
+  "respell": null
+ },
+ "meander": {
+  "loan": true,
+  "respell": null
+ },
+ "mediácia": {
+  "loan": true,
+  "respell": null
+ },
+ "medián": {
+  "loan": false,
+  "respell": "meDián"
+ },
+ "menštruácia": {
+  "loan": true,
+  "respell": null
+ },
+ "meteorit": {
+  "loan": false,
+  "respell": "meTeorit"
+ },
+ "meteorológia": {
+  "loan": true,
+  "respell": null
+ },
+ "miazma": {
+  "loan": true,
+  "respell": null
+ },
+ "miliarda": {
+  "loan": true,
+  "respell": null
+ },
+ "miliardtý": {
+  "loan": true,
+  "respell": null
+ },
+ "mililiter": {
+  "loan": false,
+  "respell": "miLiLiTer"
+ },
+ "milénium": {
+  "loan": true,
+  "respell": null
+ },
+ "mineralógia": {
+  "loan": true,
+  "respell": null
+ },
+ "mitochondria": {
+  "loan": true,
+  "respell": null
+ },
+ "moderný": {
+  "loan": false,
+  "respell": "moDerný"
+ },
+ "monarchia": {
+  "loan": true,
+  "respell": null
+ },
+ "monoftongizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "monoteizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "morbidita": {
+  "loan": false,
+  "respell": "morbiDita"
+ },
+ "mufti": {
+  "loan": false,
+  "respell": "mufTi"
+ },
+ "munícia": {
+  "loan": true,
+  "respell": null
+ },
+ "mykológia": {
+  "loan": true,
+  "respell": null
+ },
+ "mytológia": {
+  "loan": true,
+  "respell": null
+ },
+ "nacionalista": {
+  "loan": false,
+  "respell": "nacionaLista"
+ },
+ "nacionalizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "nacionalizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "nacizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "negatívum": {
+  "loan": false,
+  "respell": "Negatývum"
+ },
+ "neofašizmus": {
+  "loan": false,
+  "respell": "Neofašizmus"
+ },
+ "neogotika": {
+  "loan": false,
+  "respell": "NeogoTika"
+ },
+ "neonacizmus": {
+  "loan": false,
+  "respell": "Neonacizmus"
+ },
+ "neoprén": {
+  "loan": true,
+  "respell": null
+ },
+ "neurolingvistika": {
+  "loan": true,
+  "respell": null
+ },
+ "neuróza": {
+  "loan": false,
+  "respell": "Neuróza"
+ },
+ "nihónium": {
+  "loan": true,
+  "respell": null
+ },
+ "nitroglycerín": {
+  "loan": false,
+  "respell": "Nitroglycerín"
+ },
+ "nominatív": {
+  "loan": false,
+  "respell": "nominaTíw"
+ },
+ "normálne rozdelenie": {
+  "loan": false,
+  "respell": "normálNe rozdelenie"
+ },
+ "novogotika": {
+  "loan": false,
+  "respell": "novogoTika"
+ },
+ "nová gotika": {
+  "loan": false,
+  "respell": "nová goTika"
+ },
+ "nímand": {
+  "loan": false,
+  "respell": "Nímand"
+ },
+ "ofiografia": {
+  "loan": true,
+  "respell": null
+ },
+ "okapia": {
+  "loan": true,
+  "respell": null
+ },
+ "okupácia": {
+  "loan": true,
+  "respell": null
+ },
+ "oligarcha": {
+  "loan": false,
+  "respell": "oLigarcha"
+ },
+ "oligarchia": {
+  "loan": true,
+  "respell": null
+ },
+ "oligofrénia": {
+  "loan": true,
+  "respell": null
+ },
+ "onomastika": {
+  "loan": false,
+  "respell": "onomasTika"
+ },
+ "ontogenéza": {
+  "loan": false,
+  "respell": "ontogeNéza"
+ },
+ "ontológia": {
+  "loan": true,
+  "respell": null
+ },
+ "onymizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "optimizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "optimizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "orchidea": {
+  "loan": false,
+  "respell": "orchiDea"
+ },
+ "organizmus": {
+  "loan": false,
+  "respell": "orgaNizmus"
+ },
+ "organizovať": {
+  "loan": true,
+  "respell": null
+ },
+ "organizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "ornitológia": {
+  "loan": true,
+  "respell": null
+ },
+ "osemsto": {
+  "loan": false,
+  "respell": "{{PAGENAME"
+ },
+ "ovulácia": {
+  "loan": true,
+  "respell": null
+ },
+ "pacifizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "pacifizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "palatalizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "paleontológia": {
+  "loan": true,
+  "respell": null
+ },
+ "pandémia": {
+  "loan": true,
+  "respell": null
+ },
+ "partizán": {
+  "loan": false,
+  "respell": "parTizán"
+ },
+ "patizón": {
+  "loan": false,
+  "respell": "paTizón"
+ },
+ "patriotizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "pašalík": {
+  "loan": false,
+  "respell": "pašaLík"
+ },
+ "penis": {
+  "loan": false,
+  "respell": "peNis"
+ },
+ "perspektíva": {
+  "loan": false,
+  "respell": "perspekTíva"
+ },
+ "pesimizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "petit": {
+  "loan": false,
+  "respell": "peTit"
+ },
+ "piano": {
+  "loan": true,
+  "respell": null
+ },
+ "play-off": {
+  "loan": false,
+  "respell": "pLejof"
+ },
+ "pneumónia": {
+  "loan": true,
+  "respell": null
+ },
+ "pohrebné": {
+  "loan": false,
+  "respell": "pohrebNé"
+ },
+ "polemika": {
+  "loan": true,
+  "respell": null
+ },
+ "policajný": {
+  "loan": true,
+  "respell": null
+ },
+ "policajný štát": {
+  "loan": false,
+  "respell": "poLicajný štát"
+ },
+ "politik": {
+  "loan": true,
+  "respell": null
+ },
+ "politika": {
+  "loan": false,
+  "respell": "poLiTika"
+ },
+ "poloautomatický": {
+  "loan": true,
+  "respell": null
+ },
+ "polícia": {
+  "loan": true,
+  "respell": null
+ },
+ "pontifex": {
+  "loan": false,
+  "respell": "ponTifex"
+ },
+ "pontifikálny": {
+  "loan": false,
+  "respell": "ponTIfikálny"
+ },
+ "populizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "populizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "pornografia": {
+  "loan": true,
+  "respell": null
+ },
+ "pornografický": {
+  "loan": true,
+  "respell": null
+ },
+ "potenciálny": {
+  "loan": false,
+  "respell": "poTenciálny"
+ },
+ "poézia": {
+  "loan": true,
+  "respell": null
+ },
+ "precedens": {
+  "loan": true,
+  "respell": null
+ },
+ "presbyterián": {
+  "loan": false,
+  "respell": "presbyTerián"
+ },
+ "prezervatív": {
+  "loan": false,
+  "respell": "prezervaTíw"
+ },
+ "prezident": {
+  "loan": false,
+  "respell": "preziDent"
+ },
+ "problém": {
+  "loan": false,
+  "respell": "probLém"
+ },
+ "prokrastinácia": {
+  "loan": false,
+  "respell": "pro.kras.Ti.ná.cia"
+ },
+ "proletariát": {
+  "loan": false,
+  "respell": "proLetariát"
+ },
+ "proprium": {
+  "loan": true,
+  "respell": null
+ },
+ "provokácia": {
+  "loan": true,
+  "respell": null
+ },
+ "prozódia": {
+  "loan": true,
+  "respell": null
+ },
+ "päťsto": {
+  "loan": false,
+  "respell": "{{PAGENAME"
+ },
+ "radiátor": {
+  "loan": true,
+  "respell": null
+ },
+ "referencia": {
+  "loan": true,
+  "respell": null
+ },
+ "regenerácia": {
+  "loan": true,
+  "respell": null
+ },
+ "rekreácia": {
+  "loan": true,
+  "respell": null
+ },
+ "respirácia": {
+  "loan": true,
+  "respell": null
+ },
+ "revolúcia": {
+  "loan": true,
+  "respell": null
+ },
+ "revolúciu": {
+  "loan": true,
+  "respell": null
+ },
+ "rezervácia": {
+  "loan": true,
+  "respell": null
+ },
+ "reštaurácia": {
+  "loan": true,
+  "respell": null
+ },
+ "reštika": {
+  "loan": true,
+  "respell": null
+ },
+ "riťolez": {
+  "loan": false,
+  "respell": "riťoLez"
+ },
+ "rojalizmus": {
+  "loan": false,
+  "respell": "rojaLizmus"
+ },
+ "rusofóbia": {
+  "loan": true,
+  "respell": null
+ },
+ "rádia": {
+  "loan": true,
+  "respell": null
+ },
+ "rádio": {
+  "loan": false,
+  "respell": "ráDijo"
+ },
+ "rádioaparát": {
+  "loan": false,
+  "respell": "ráDioaparát"
+ },
+ "rádiu": {
+  "loan": true,
+  "respell": null
+ },
+ "salmonela": {
+  "loan": false,
+  "respell": "salmoNela"
+ },
+ "satén": {
+  "loan": false,
+  "respell": "saTén"
+ },
+ "saxofonista": {
+  "loan": false,
+  "respell": "saxofoNista"
+ },
+ "sedemsto": {
+  "loan": false,
+  "respell": "{{PAGENAME"
+ },
+ "seizmológia": {
+  "loan": true,
+  "respell": null
+ },
+ "separatizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "sionizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "situáciu": {
+  "loan": true,
+  "respell": null
+ },
+ "skepticizmus": {
+  "loan": false,
+  "respell": "skepTicizmus"
+ },
+ "skrutíniový": {
+  "loan": false,
+  "respell": "skruTíNiový"
+ },
+ "skrutínium": {
+  "loan": true,
+  "respell": null
+ },
+ "socializmu": {
+  "loan": true,
+  "respell": null
+ },
+ "socializmus": {
+  "loan": true,
+  "respell": null
+ },
+ "sociolingvistika": {
+  "loan": true,
+  "respell": null
+ },
+ "sociológia": {
+  "loan": true,
+  "respell": null
+ },
+ "sonet": {
+  "loan": false,
+  "respell": "soNet"
+ },
+ "sorabistika": {
+  "loan": false,
+  "respell": "sorabisTika"
+ },
+ "speleológia": {
+  "loan": true,
+  "respell": null
+ },
+ "spermia": {
+  "loan": true,
+  "respell": null
+ },
+ "spojler": {
+  "loan": false,
+  "respell": "spojLer"
+ },
+ "stalaktit": {
+  "loan": false,
+  "respell": "stalakTit"
+ },
+ "story": {
+  "loan": true,
+  "respell": null
+ },
+ "stupidita": {
+  "loan": false,
+  "respell": "stupiDita"
+ },
+ "stípliar": {
+  "loan": false,
+  "respell": "sTípliar"
+ },
+ "surrealizmus": {
+  "loan": false,
+  "respell": "surreaLizmus"
+ },
+ "suterén": {
+  "loan": false,
+  "respell": "suTerén"
+ },
+ "sveter": {
+  "loan": false,
+  "respell": "sveTer"
+ },
+ "symptomatológia": {
+  "loan": true,
+  "respell": null
+ },
+ "syntetizátor": {
+  "loan": false,
+  "respell": "synTeTizátor"
+ },
+ "sólista": {
+  "loan": false,
+  "respell": "sóLista"
+ },
+ "tamten": {
+  "loan": false,
+  "respell": "tamTen"
+ },
+ "tancmajster": {
+  "loan": false,
+  "respell": "tancmajsTer"
+ },
+ "tautológia": {
+  "loan": true,
+  "respell": null
+ },
+ "technológia": {
+  "loan": true,
+  "respell": null
+ },
+ "teda": {
+  "loan": false,
+  "respell": "Teda"
+ },
+ "telefón": {
+  "loan": false,
+  "respell": "TeLefón"
+ },
+ "telegraf": {
+  "loan": true,
+  "respell": null
+ },
+ "telegram": {
+  "loan": true,
+  "respell": null
+ },
+ "teleskop": {
+  "loan": true,
+  "respell": null
+ },
+ "televízia": {
+  "loan": true,
+  "respell": null
+ },
+ "ten": {
+  "loan": false,
+  "respell": "Ten"
+ },
+ "tendencia": {
+  "loan": true,
+  "respell": null
+ },
+ "tento": {
+  "loan": false,
+  "respell": "Tento"
+ },
+ "tenés": {
+  "loan": false,
+  "respell": "Tenés"
+ },
+ "teológ": {
+  "loan": false,
+  "respell": "Teológ"
+ },
+ "teológia": {
+  "loan": true,
+  "respell": null
+ },
+ "teonymum": {
+  "loan": false,
+  "respell": "Teonymum"
+ },
+ "teoretik": {
+  "loan": false,
+  "respell": "TeoreTik"
+ },
+ "terajší": {
+  "loan": false,
+  "respell": "Terajší"
+ },
+ "teraz": {
+  "loan": false,
+  "respell": "Teraz"
+ },
+ "teritórium": {
+  "loan": true,
+  "respell": null
+ },
+ "terminológia": {
+  "loan": true,
+  "respell": null
+ },
+ "terorista": {
+  "loan": false,
+  "respell": "Terorista"
+ },
+ "terorizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "terorizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "tetovanie": {
+  "loan": true,
+  "respell": null
+ },
+ "tetragón": {
+  "loan": false,
+  "respell": "Tetragón"
+ },
+ "teória": {
+  "loan": true,
+  "respell": null
+ },
+ "tiger": {
+  "loan": true,
+  "respell": null
+ },
+ "tigra": {
+  "loan": true,
+  "respell": null
+ },
+ "tigre": {
+  "loan": true,
+  "respell": null
+ },
+ "tiktoker": {
+  "loan": true,
+  "respell": null
+ },
+ "tipuľa": {
+  "loan": true,
+  "respell": null
+ },
+ "tiráž": {
+  "loan": true,
+  "respell": null
+ },
+ "tradicionalizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "tradicionalizmus": {
+  "loan": false,
+  "respell": "traDicionaLizmus"
+ },
+ "trajektória": {
+  "loan": true,
+  "respell": null
+ },
+ "transfóbia": {
+  "loan": true,
+  "respell": null
+ },
+ "triolet": {
+  "loan": false,
+  "respell": "trioLet"
+ },
+ "tristo": {
+  "loan": false,
+  "respell": "{{PAGENAME"
+ },
+ "trockizmu": {
+  "loan": true,
+  "respell": null
+ },
+ "trockizmus": {
+  "loan": true,
+  "respell": null
+ },
+ "turistika": {
+  "loan": true,
+  "respell": null
+ },
+ "typografia": {
+  "loan": true,
+  "respell": null
+ },
+ "tégeľ": {
+  "loan": false,
+  "respell": "Tégeľ"
+ },
+ "téglik": {
+  "loan": false,
+  "respell": "Téglik"
+ },
+ "tégľa": {
+  "loan": false,
+  "respell": "Tégľa"
+ },
+ "univerbizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "urbanizovať": {
+  "loan": true,
+  "respell": null
+ },
+ "urbanizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "urtikária": {
+  "loan": true,
+  "respell": null
+ },
+ "urtikárie": {
+  "loan": true,
+  "respell": null
+ },
+ "utilitarizmus": {
+  "loan": false,
+  "respell": "uTiLitarizmus"
+ },
+ "vakcinácia": {
+  "loan": true,
+  "respell": null
+ },
+ "valentinit": {
+  "loan": true,
+  "respell": null
+ },
+ "vandalizmus": {
+  "loan": false,
+  "respell": "vandaLizmus"
+ },
+ "vazektómia": {
+  "loan": true,
+  "respell": null
+ },
+ "veronika": {
+  "loan": false,
+  "respell": "veroNika"
+ },
+ "vestibul": {
+  "loan": false,
+  "respell": "vesTibul"
+ },
+ "vizualizácia": {
+  "loan": true,
+  "respell": null
+ },
+ "vokatív": {
+  "loan": false,
+  "respell": "vokaTíw"
+ },
+ "volejbalista": {
+  "loan": false,
+  "respell": "voLejbal"
+ },
+ "vorkoholizmus": {
+  "loan": false,
+  "respell": "vorkohoLizmus"
+ },
+ "vtedy": {
+  "loan": false,
+  "respell": "fTeDi"
+ },
+ "vulkanológia": {
+  "loan": true,
+  "respell": null
+ },
+ "xenofóbia": {
+  "loan": true,
+  "respell": null
+ },
+ "yeti": {
+  "loan": false,
+  "respell": "jeTi"
+ },
+ "zirkónium": {
+  "loan": true,
+  "respell": null
+ },
+ "zombia": {
+  "loan": true,
+  "respell": null
+ },
+ "zrno": {
+  "loan": true,
+  "respell": null
+ },
+ "Ázia": {
+  "loan": true,
+  "respell": null
+ },
+ "átrium": {
+  "loan": true,
+  "respell": null
+ },
+ "ópium": {
+  "loan": true,
+  "respell": null
+ },
+ "Česká republika": {
+  "loan": true,
+  "respell": null
+ },
+ "ľudová etymológia": {
+  "loan": true,
+  "respell": null
+ },
+ "Šimonides": {
+  "loan": true,
+  "respell": null
+ },
+ "Štefanides": {
+  "loan": true,
+  "respell": null
+ },
+ "Študent": {
+  "loan": true,
+  "respell": null
+ },
+ "šesťsto": {
+  "loan": false,
+  "respell": "{{PAGENAME"
+ },
+ "šnek": {
+  "loan": false,
+  "respell": "šNek"
+ },
+ "šnuptichel": {
+  "loan": false,
+  "respell": "šnupTichel"
+ },
+ "štatárium": {
+  "loan": true,
+  "respell": null
+ },
+ "študent": {
+  "loan": true,
+  "respell": null
+ },
+ "štvorlístok": {
+  "loan": false,
+  "respell": "štvorLístok"
+ },
+ "štyristo": {
+  "loan": false,
+  "respell": "{{PAGENAME"
+ },
+ "Ženevská konvencia": {
+  "loan": true,
+  "respell": null
+ },
+ "žiaden": {
+  "loan": false,
+  "respell": "žiaDen"
+ }
+}

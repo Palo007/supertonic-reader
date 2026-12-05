@@ -1,0 +1,77 @@
+{
+ "url": "https://www.ta3.com/clanok/1074315/odborari-hovoria-o-velkom-sklamani-a-chystaju-strajky-volkswagen-bez-milosti-vypovedal-viacero-kolektivnych-zmluv",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Volkswagen vypovie k 31. decembru viacero kolektívnych zmlúv, aby mohol znižovať počet zamestnancov",
+   "any": [
+    "vypovie niekoľko súčasných kolektívnych zmlúv"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Odbory to označili za veľké sklamanie a hrozia štrajkami",
+   "any": [
+    "pohrozili eskaláciou sporu vrátane štrajkov"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "VW zdôvodňuje krok tlakom na znižovanie nákladov a konkurenciou čínskych výrobcov lacnejších áut",
+   "any": [
+    "konkurencii čínskych výrobcov"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Odborár Gröger označil postup VW za zákerný faul voči zamestnancom",
+   "any": [
+    "zákerný faul"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Výpoveď sa netýka dohody z roku 2024 o zachovaní pracovných miest do konca 2030",
+   "any": [
+    "výpoveď sa netýka dohody"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Dohoda z 2024 počíta so zrušením pracovných miest výmenou za záväzok nezatvárať závody",
+   "any": [
+    "nebude prepúšťať z prevádzkových dôvodov ani zatvárať závody"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Dozorná rada v septembri schválila plán budúcnosti firmy do roku 2030 s cieľom zvýšiť ziskovosť",
+   "any": [
+    "dozorná rada schválila plán budúcnosti"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Jedna z vypovedaných zmlúv sa týka viac ako 100 000 zamestnancov v Nemecku",
+   "any": [
+    "viac ako 100 000 zamestnancov"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}

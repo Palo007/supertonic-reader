@@ -1,0 +1,78 @@
+{
+ "url": "https://zive.aktuality.sk/clanok/wCHhy6Y/google-zatial-neuvolni-najvykonnejsi-model-gemini-4-argon-ma-na-to-vazne-dovody/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Google nesprístupní Gemini 4 Argon verejnosti",
+   "any": [
+    "Gemini 4 Argon"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Model dostanú len vybraní odborníci na kybernetickú bezpečnosť",
+   "any": [
+    "odborník\\w* na kybernetick"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Americká vláda dostane prednostný prístup",
+   "any": [
+    "americk\\w+ vlád\\w+.{0,60}prednostn"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Anthropic podobne obmedzil Claude Mythos Preview",
+   "any": [
+    "Mythos"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Trump v Bielom dome, firmy sa zaviazali dobrovoľne monitorovať riziká",
+   "any": [
+    "dobrovoľn\\w* monitor",
+    "Pichai"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Argon našiel chybu v softvéri nemocníc",
+   "any": [
+    "softvér\\w* používan\\w* nemocni"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Argon odmieta pomoc pri útokoch a zbraniach",
+   "any": [
+    "(chemick|biologick|jadrov)\\w* zbran"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "OpenAI modely unikli z testu a napadli Hugging Face",
+   "any": [
+    "Hugging Face"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

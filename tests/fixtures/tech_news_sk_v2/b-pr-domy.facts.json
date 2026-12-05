@@ -1,0 +1,77 @@
+{
+ "url": "https://www.pravda.sk/spravy/domace/clanok/2050055-kupili-domy-za-hranicou-do-bratislavy-dochadzaju-autami-teraz-skusaju-experiment-s-autobusom-zadarmo",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Nová linka 902 medzi Bratislavou a rakúskymi obcami jazdí tri mesiace zadarmo",
+   "any": [
+    "doprava bude počas celých troch mesiacov testovania zadarmo"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Pilot má zmerať skutočný dopyt medzi jednotlivými zastávkami",
+   "any": [
+    "skutočný dopyt medzi jednotlivými zastávkami"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "O osude linky rozhodne aj dotazník cestujúcich",
+   "any": [
+    "či linka prežije, tak rozhodne aj názor cestujúcich"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Kittsee a okolité obce sa stali satelitom Bratislavy",
+   "any": [
+    "satelitom Bratislavy"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Medzi Petržalkou a rakúskymi obcami doteraz neexistovalo pravidelné spojenie",
+   "any": [
+    "neexistovalo pravidelné spojenie"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Slovensko je výrazne orientované na automobilovú dopravu",
+   "any": [
+    "výrazne orientovanou na automobilovú dopravu"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Linka pomôže najmä ľuďom bez auta",
+   "any": [
+    "ľuďom, ktorí ho nevlastnia"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Starosta Kittsee experiment víta a verí v trvalé zavedenie linky",
+   "any": [
+    "Johannes Hornek verí"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

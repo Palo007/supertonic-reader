@@ -1,0 +1,78 @@
+{
+ "url": "https://www.bbc.co.uk/news/articles/cvgyexx4g8ro",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Sodium ion batteries could end up much cheaper than lithium ion",
+   "any": [
+    "could end up much cheaper to build and operate than lithium ion"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "China leads sodium ion manufacturing so US rivals must work hard",
+   "any": [
+    "China leads the world in sodium ion battery manufacturing"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Chromium in Unigrid cathode may form toxic cancer-causing material; expert warns of red flags",
+   "any": [
+    "cancer-causing material",
+    "raise red flags"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Unigrid currently uses sodium ion cells made in China",
+   "any": [
+    "currently uses sodium ion cells made there"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Unigrid CEO calls toxicity concerns overblown",
+   "any": [
+    "overblown"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Sodium ion is less energy dense, so bigger and heavier",
+   "any": [
+    "not as energy dense as lithium ion batteries"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Peak Energy and GM partner to build a US sodium ion supply chain",
+   "any": [
+    "develop a US supply chain for sodium ion batteries"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Data centre electricity demand boom is a reason US firms think they can compete",
+   "any": [
+    "electricity demand boom from data centres"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

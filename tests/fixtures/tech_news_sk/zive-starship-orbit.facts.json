@@ -1,0 +1,78 @@
+{
+ "url": "https://zive.aktuality.sk/clanok/Ho2qUkl/starship-sa-prvykrat-uspesne-dostala-na-obeznu-drahu-zeme-no-ma-problemy-co-sa-pokazilo/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "14. testovací let 28. septembra",
+   "any": [
+    "28\\.\\s?septemb",
+    "štrnást\\w* test|14\\.\\s?testovac"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f2",
+   "desc": "Prvýkrát na obežnú dráhu Zeme",
+   "any": [
+    "prvýkrát.{0,40}obežn"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Výpadok vákuového motora Raptor",
+   "any": [
+    "vákuov\\w* motor"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Orbita vo výške 276 km",
+   "any": [
+    "276"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f5",
+   "desc": "Vypustené Starlinky tretej generácie",
+   "any": [
+    "tretej generácie|V3"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Predčasný návrat po zhruba troch hodinách namiesto 10",
+   "any": [
+    "trojhodinov|3 hodin|10 hodín"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f7",
+   "desc": "Pristátie v Tichom oceáne",
+   "any": [
+    "Tich\\w+ oceán"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f8",
+   "desc": "Starship nahradí Falcon 9 pri vynášaní Starlinkov",
+   "any": [
+    "Falcon 9"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

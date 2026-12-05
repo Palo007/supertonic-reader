@@ -1,0 +1,342 @@
+{
+  "offline": true,
+  "magic_divisor": 80,
+  "has_pred_dur": true,
+  "shapes": {
+    "output_names": [
+      "waveform",
+      "duration"
+    ],
+    "example": {
+      "audio": [
+        76800
+      ],
+      "pred_dur": [
+        49
+      ]
+    }
+  },
+  "divisor_holds_within_5pct": false,
+  "divisor_ratios": [
+    600.0,
+    600.0,
+    600.0,
+    600.0,
+    600.0,
+    600.0,
+    600.0,
+    600.0,
+    600.0,
+    600.0
+  ],
+  "sk_tokens_native_or_not": "native",
+  "bytes": {
+    "model": 325505369,
+    "voices": 28214398
+  },
+  "files": {
+    "model_dir": "C:\\Users\\alice\\.cache\\supertonic3\\kokoro",
+    "entries": {
+      "kokoro-v1.0.onnx": {
+        "path": "C:\\Users\\alice\\.cache\\supertonic3\\kokoro\\kokoro-v1.0.onnx",
+        "exists": true,
+        "bytes": 325505369
+      },
+      "voices-v1.0.bin": {
+        "path": "C:\\Users\\alice\\.cache\\supertonic3\\kokoro\\voices-v1.0.bin",
+        "exists": true,
+        "bytes": 28214398
+      },
+      "kokoro-v1.0-timestamped.onnx": {
+        "path": "C:\\Users\\alice\\.cache\\supertonic3\\kokoro\\kokoro-v1.0-timestamped.onnx",
+        "exists": false,
+        "bytes": 0
+      },
+      "model_timestamped.onnx": {
+        "path": "C:\\Users\\alice\\.cache\\supertonic3\\kokoro\\model_timestamped.onnx",
+        "exists": false,
+        "bytes": 0
+      },
+      "kokoro-82m-timestamped.onnx": {
+        "path": "C:\\Users\\alice\\.cache\\supertonic3\\kokoro\\kokoro-82m-timestamped.onnx",
+        "exists": false,
+        "bytes": 0
+      }
+    },
+    "timestamped_variant_present": false,
+    "espeak_data_path": "C:\\Backup\\Tools\\TTS\\.venv\\Lib\\site-packages\\espeakng_loader\\espeak-ng-data",
+    "espeak_lib_path": "C:\\Backup\\Tools\\TTS\\.venv\\Lib\\site-packages\\espeakng_loader\\espeak-ng.dll",
+    "vocab_size": 114
+  },
+  "rows": [
+    {
+      "text": "Hello world, this is a simple test sentence.",
+      "lang": "en",
+      "espeak_lang": "en-us",
+      "phonemes": "həlˈoʊ wˈɜːld, ðɪs ɪz ɐ sˈɪmpəl tˈɛst sˈɛntəns.",
+      "phoneme_chars": 47,
+      "known_chars": 47,
+      "coverage": 1.0,
+      "n_tokens": 47,
+      "audio_samples": 76800,
+      "audio_seconds": 3.2,
+      "pred_dur_len": 49,
+      "shapes": {
+        "audio": [
+          76800
+        ],
+        "pred_dur": [
+          49
+        ]
+      },
+      "divisor_ratio": 600.0,
+      "divisor_holds": false,
+      "ms": 1289.9
+    },
+    {
+      "text": "The quick brown fox jumps over the lazy dog.",
+      "lang": "en",
+      "espeak_lang": "en-us",
+      "phonemes": "ðə kwˈɪk bɹˈaʊn fˈɑːks dʒˈʌmps ˌoʊvɚ ðə lˈeɪzi dˈɑːɡ.",
+      "phoneme_chars": 53,
+      "known_chars": 53,
+      "coverage": 1.0,
+      "n_tokens": 53,
+      "audio_samples": 79200,
+      "audio_seconds": 3.3,
+      "pred_dur_len": 55,
+      "shapes": {
+        "audio": [
+          79200
+        ],
+        "pred_dur": [
+          55
+        ]
+      },
+      "divisor_ratio": 600.0,
+      "divisor_holds": false,
+      "ms": 1140.7
+    },
+    {
+      "text": "Speech synthesis should sound natural and clear.",
+      "lang": "en",
+      "espeak_lang": "en-us",
+      "phonemes": "spˈiːtʃ sˈɪnθəsˌɪs ʃˌʊd sˈaʊnd nˈætʃɚɹəl ænd klˈɪɹ.",
+      "phoneme_chars": 51,
+      "known_chars": 51,
+      "coverage": 1.0,
+      "n_tokens": 51,
+      "audio_samples": 79200,
+      "audio_seconds": 3.3,
+      "pred_dur_len": 53,
+      "shapes": {
+        "audio": [
+          79200
+        ],
+        "pred_dur": [
+          53
+        ]
+      },
+      "divisor_ratio": 600.0,
+      "divisor_holds": false,
+      "ms": 1214.6
+    },
+    {
+      "text": "Good morning! Would you like some coffee?",
+      "lang": "en",
+      "espeak_lang": "en-us",
+      "phonemes": "ɡˈʊd mˈɔːɹnɪŋ! wʊd juː lˈaɪk sˌʌm kˈɔfi?",
+      "phoneme_chars": 40,
+      "known_chars": 40,
+      "coverage": 1.0,
+      "n_tokens": 40,
+      "audio_samples": 64200,
+      "audio_seconds": 2.675,
+      "pred_dur_len": 42,
+      "shapes": {
+        "audio": [
+          64200
+        ],
+        "pred_dur": [
+          42
+        ]
+      },
+      "divisor_ratio": 600.0,
+      "divisor_holds": false,
+      "ms": 954.2
+    },
+    {
+      "text": "The reader highlights each word as it is spoken.",
+      "lang": "en",
+      "espeak_lang": "en-us",
+      "phonemes": "ðə ɹˈiːdɚ hˈaɪlaɪts ˈiːtʃ wˈɜːd ˌæzɪtˌɪz spˈoʊkən.",
+      "phoneme_chars": 50,
+      "known_chars": 50,
+      "coverage": 1.0,
+      "n_tokens": 50,
+      "audio_samples": 78000,
+      "audio_seconds": 3.25,
+      "pred_dur_len": 52,
+      "shapes": {
+        "audio": [
+          78000
+        ],
+        "pred_dur": [
+          52
+        ]
+      },
+      "divisor_ratio": 600.0,
+      "divisor_holds": false,
+      "ms": 1165.5
+    },
+    {
+      "text": "Dobrý deň, vitajte v našej aplikácii.",
+      "lang": "sk",
+      "espeak_lang": "sk",
+      "phonemes": "dˈobriː dʲˈeɲ, vˈitajtʲe v nˈaʃej ˈaplikˌaːtsii.",
+      "phoneme_chars": 48,
+      "known_chars": 48,
+      "coverage": 1.0,
+      "n_tokens": 48,
+      "audio_samples": 80400,
+      "audio_seconds": 3.35,
+      "pred_dur_len": 50,
+      "shapes": {
+        "audio": [
+          80400
+        ],
+        "pred_dur": [
+          50
+        ]
+      },
+      "divisor_ratio": 600.0,
+      "divisor_holds": false,
+      "ms": 1307.1
+    },
+    {
+      "text": "Počítač a telefón ležia na stole vedľa okna.",
+      "lang": "sk",
+      "espeak_lang": "sk",
+      "phonemes": "pˈotʃiːtatʃ a tˈelefoːn lˈeʒia nˈastole vˈedʎa ˈokna.",
+      "phoneme_chars": 53,
+      "known_chars": 53,
+      "coverage": 1.0,
+      "n_tokens": 53,
+      "audio_samples": 90600,
+      "audio_seconds": 3.775,
+      "pred_dur_len": 55,
+      "shapes": {
+        "audio": [
+          90600
+        ],
+        "pred_dur": [
+          55
+        ]
+      },
+      "divisor_ratio": 600.0,
+      "divisor_holds": false,
+      "ms": 1356.9
+    },
+    {
+      "text": "Včera sme kúpili čerstvý chlieb a mlieko.",
+      "lang": "sk",
+      "espeak_lang": "sk",
+      "phonemes": "ftʃˈera sme kˈuːpili tʃˈerstviː xliˈeb a mliˈeko.",
+      "phoneme_chars": 49,
+      "known_chars": 49,
+      "coverage": 1.0,
+      "n_tokens": 49,
+      "audio_samples": 79200,
+      "audio_seconds": 3.3,
+      "pred_dur_len": 51,
+      "shapes": {
+        "audio": [
+          79200
+        ],
+        "pred_dur": [
+          51
+        ]
+      },
+      "divisor_ratio": 600.0,
+      "divisor_holds": false,
+      "ms": 1102.1
+    },
+    {
+      "text": "Železničná stanica je ďaleko od centra mesta.",
+      "lang": "sk",
+      "espeak_lang": "sk",
+      "phonemes": "ʒˈelezɲˌitʃnaː stˈaɲitsa je dʲˈaleko ˈot tsˈentra mˈesta.",
+      "phoneme_chars": 57,
+      "known_chars": 57,
+      "coverage": 1.0,
+      "n_tokens": 57,
+      "audio_samples": 92400,
+      "audio_seconds": 3.85,
+      "pred_dur_len": 59,
+      "shapes": {
+        "audio": [
+          92400
+        ],
+        "pred_dur": [
+          59
+        ]
+      },
+      "divisor_ratio": 600.0,
+      "divisor_holds": false,
+      "ms": 1339.8
+    },
+    {
+      "text": "Kognitívny test prebehol v utorok ráno.",
+      "lang": "sk",
+      "espeak_lang": "sk",
+      "phonemes": "kˈoɡɲitˌiːvni tˈest prˈebehol v ˈutorok rˈaːno.",
+      "phoneme_chars": 47,
+      "known_chars": 47,
+      "coverage": 1.0,
+      "n_tokens": 47,
+      "audio_samples": 78600,
+      "audio_seconds": 3.275,
+      "pred_dur_len": 49,
+      "shapes": {
+        "audio": [
+          78600
+        ],
+        "pred_dur": [
+          49
+        ]
+      },
+      "divisor_ratio": 600.0,
+      "divisor_holds": false,
+      "ms": 1142.6
+    }
+  ],
+  "verdict": "SWAP",
+  "reason": "pred_dur + exact linear math (measured divisor 600, spread 0.0000, 10/10 EN+SK) + offline + SK token-native (vocab cov 1.00 via espeak-sk; no misaki in this stack, kokoro-onnx 0.6.1 is espeak-only) + create_timed join spans monotonic; plan's hypothesized 80 does NOT match this export's 25 ms duration grid - port must use 600",
+  "versions": {
+    "kokoro_onnx": "0.6.1+",
+    "onnxruntime": "1.29.0"
+  },
+  "measured_divisor": 600.0,
+  "measured_divisor_spread": 0.0,
+  "measured_divisor_self_consistent_5pct": true,
+  "create_timed_probe": [
+    {
+      "lang": "en-us",
+      "n_timings": 47,
+      "audio_seconds": 3.2,
+      "first_start": 0.35,
+      "last_end": 3.175,
+      "monotonic": true,
+      "ms": 1173.7
+    },
+    {
+      "lang": "sk",
+      "n_timings": 48,
+      "audio_seconds": 3.35,
+      "first_start": 0.375,
+      "last_end": 3.325,
+      "monotonic": true,
+      "ms": 1253.6
+    }
+  ]
+}

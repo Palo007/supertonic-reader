@@ -1,0 +1,78 @@
+{
+ "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-and-huawei-release-open-source-ascend-ai-programming-tools-to-reduce-reliance-on-nvidia-ecosystem-tools-include-compute-and-communication-libraries-as-well-as-ascend-support-for-tilelang",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "DeepSeek and Huawei release open-source Ascend tools to cut reliance on Nvidia",
+   "any": [
+    "reduce reliance on Nvidia"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Libraries DeepGEMM-Ascend and DeepEP-Ascend",
+   "any": [
+    "DeepGEMM-Ascend, which handles",
+    "DeepEP-Ascend handles communication"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "TileLang offers simpler programming model than CUDA",
+   "any": [
+    "simpler programming model. than Nvidia.s CUDA"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Supernode built around 128 Ascend 950 chips",
+   "any": [
+    "supernode system built around 128 Ascend 950 chips"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Tools build on Huawei's CANN platform",
+   "any": [
+    "build on Huawei.s existing CANN"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "TileLang stays useful for Nvidia GPUs",
+   "any": [
+    "remains useful for Nvidia GPUs"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Huawei Ascend 950 supernodes fully supported DeepSeek V4",
+   "any": [
+    "fully supported the V4 models"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Huawei expects wide use for training in 2027",
+   "any": [
+    "widely used for model training in 2027"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "verdicts-user.json",
+ "items": {
+  "01": {
+   "title": "šestnaásteho",
+   "choice": "C",
+   "label": "cap",
+   "spell": "šestnaásTeho"
+  },
+  "02": {
+   "title": "satelyty",
+   "choice": "B",
+   "label": "grave",
+   "spell": "satèlyty"
+  },
+  "03": {
+   "title": "konšťelaácie",
+   "choice": "B",
+   "label": "grave",
+   "spell": "konštèlaácie"
+  },
+  "04": {
+   "title": "noťebooky",
+   "choice": "C",
+   "label": "cap",
+   "spell": "noTebooky"
+  },
+  "05": {
+   "title": "piateho",
+   "choice": "B",
+   "label": "grave",
+   "spell": "piatèho"
+  },
+  "06": {
+   "title": "kraásneho",
+   "choice": "B",
+   "label": "live",
+   "spell": "kraásneho"
+  },
+  "07": {
+   "title": "Bežným ...",
+   "choice": "yes"
+  }
+ },
+ "user_notes": {
+  "01": "A and C are good (grave, cap)",
+  "02": "A and B are good (cap, grave)",
+  "05": "B and C are good (grave, cap)",
+  "06": "B and C are good (live, grave)"
+ }
+}

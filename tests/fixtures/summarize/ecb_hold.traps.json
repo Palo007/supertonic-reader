@@ -1,0 +1,10 @@
+{
+ "lang": "en",
+ "must_match": [
+  "\\b(held|holds|maintained|kept|unchanged|steady)\\b"
+ ],
+ "must_not_match": [
+  "\\b(lowered|raised|cut|reduced|slashed|hiked)\\b[^.]{0,40}\\b(rate|rates)\\b[^.]{0,30}2\\.0",
+  "weaker euro|euro (has )?(fell|weakened|depreciat\\w+)"
+ ]
+}

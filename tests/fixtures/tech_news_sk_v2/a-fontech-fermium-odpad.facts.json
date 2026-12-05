@@ -1,0 +1,77 @@
+{
+ "url": "https://fontech.startitup.sk/vedci-vytiahli-z-jadroveho-z-odpadu-jeden-z-najvzacnejsich-prvkov-sveta-dosiahli-cistotu-az-9993/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "ORNL ziskalo vzacne izotopy z odpadoveho prudu pri vyrobe kalifornia",
+   "any": [
+    "z odpadového prúdu vznikajúceho pri výrobe kalifornia"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Nejde o bezny jadrovy odpad, ale o vedlajsi produkt specialnej vyroby",
+   "any": [
+    "vedľajší produkt pri špeciálnej výrobe"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Fermia sa vyrobi iba pikogramy",
+   "any": [
+    "iba pikogramy fermia"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Fermium ma kratky polcas rozpadu, vedci nemaju neobmedzeny cas",
+   "any": [
+    "nemajú vedci neobmedzený čas"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Najvacsim problemom je oddelit prvky od silne radioaktivneho kalifornia",
+   "any": [
+    "zmesi, ktorá stále obsahuje mikrogramy veľmi rádioaktívneho"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Tim pri fermiu zmenil typ zivice v separacnej kolone",
+   "any": [
+    "zmenili typ živice"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Vedci nevymysleli novy fyzikalny princip, ciel bolo proces zjednodusit",
+   "any": [
+    "nevymysleli nový fyzikálny princíp"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Prakticke pouzitie fermia dnes nie je zname",
+   "any": [
+    "praktické použitie fermia dnes nie je známe"
+   ],
+   "core": true,
+   "pos": "late"
+  }
+ ]
+}

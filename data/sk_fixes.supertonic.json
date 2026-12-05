@@ -1,0 +1,1896 @@
+{
+ "version": 1,
+ "engine": "supertonic",
+ "note": "written by tools/sk_loop/loop.py - do not hand-edit",
+ "words": {
+  "odísť": {
+   "from": "odísť",
+   "say": "odýsť",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-24"
+  },
+  "žiaden": {
+   "from": "žiaden",
+   "say": "žiaDen",
+   "before": 0.5,
+   "after": 1.0,
+   "date": "2026-09-24",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "martin": {
+   "from": "martin",
+   "say": "martyn",
+   "before": 0.75,
+   "after": 1.0,
+   "date": "2026-09-24"
+  },
+  "nervózny": {
+   "from": "nervózny",
+   "say": "nèrvózny",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-24"
+  },
+  "bordel": {
+   "from": "borďel",
+   "say": "borDel",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-24",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "rádiu": {
+   "from": "rádiu",
+   "say": "rádyu",
+   "before": 0.75,
+   "after": 0.96,
+   "date": "2026-09-24"
+  },
+  "diana": {
+   "from": "diana",
+   "say": "dyana",
+   "before": 0.75,
+   "after": 0.92,
+   "date": "2026-09-24"
+  },
+  "diamant": {
+   "from": "diamant",
+   "say": "dyamant",
+   "before": 0.62,
+   "after": 0.92,
+   "date": "2026-09-24"
+  },
+  "terorista": {
+   "from": "ťerorista",
+   "say": "terorista",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-24"
+  },
+  "jedenásť": {
+   "from": "jedenásť",
+   "say": "jedènásť",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-24"
+  },
+  "india": {
+   "from": "india",
+   "say": "indya",
+   "before": 0.62,
+   "after": 0.96,
+   "date": "2026-09-24"
+  },
+  "baterka": {
+   "from": "baťerka",
+   "say": "baterka",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-24"
+  },
+  "piate": {
+   "from": "piate",
+   "say": "piatè",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-24"
+  },
+  "nervózni": {
+   "from": "nervózny",
+   "say": "nèrvózny",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-24"
+  },
+  "kontajner": {
+   "from": "kontajňer",
+   "say": "kontajner",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-24"
+  },
+  "predísť": {
+   "from": "predísť",
+   "say": "predýsť",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-24"
+  },
+  "meteorit": {
+   "from": "meteorit",
+   "say": "meTeorit",
+   "before": 0.75,
+   "after": 1.0,
+   "date": "2026-09-24",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "diéta": {
+   "from": "diéta",
+   "say": "dyéta",
+   "before": 0.0,
+   "after": 0.75,
+   "date": "2026-09-24"
+  },
+  "líder": {
+   "from": "líďer",
+   "say": "líder",
+   "before": 0.0,
+   "after": 0.75,
+   "date": "2026-09-24"
+  },
+  "monika": {
+   "from": "monika",
+   "say": "monyka",
+   "before": 0.62,
+   "after": 0.96,
+   "date": "2026-09-24"
+  },
+  "pekní": {
+   "from": "pekný",
+   "say": "pekný",
+   "before": 0.38,
+   "after": 1.0,
+   "date": "2026-09-24"
+  },
+  "krásne": {
+   "from": "krásňe",
+   "say": "krásnè",
+   "source": "ear",
+   "date": "2026-09-24"
+  },
+  "diabol": {
+   "from": "diabol",
+   "say": "ďiabol",
+   "source": "ear",
+   "date": "2026-09-24"
+  },
+  "vlastní": {
+   "from": "vlastný",
+   "say": "vlastný",
+   "source": "ear",
+   "date": "2026-09-24"
+  },
+  "tetovanie": {
+   "from": "ťetovaňie",
+   "say": "Tetovaňie",
+   "source": "ear",
+   "date": "2026-09-24",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "súrne": {
+   "from": "súrňe",
+   "say": "súrnè",
+   "source": "ear",
+   "date": "2026-09-24"
+  },
+  "rádia": {
+   "from": "ráďia",
+   "say": "rádya",
+   "source": "ear",
+   "date": "2026-09-24"
+  },
+  "martina": {
+   "from": "marťina",
+   "say": "martyna",
+   "source": "ear",
+   "date": "2026-09-24"
+  },
+  "valentína": {
+   "from": "valenťína",
+   "say": "valentýna",
+   "source": "ear",
+   "date": "2026-09-24"
+  },
+  "kalifornia": {
+   "from": "kaliforňia",
+   "say": "kalifornya",
+   "source": "ear",
+   "date": "2026-09-24"
+  },
+  "márne": {
+   "from": "márňe",
+   "say": "márnè",
+   "source": "ear",
+   "date": "2026-09-24"
+  },
+  "terorizmus": {
+   "from": "ťerorizmus",
+   "say": "Terorizmus",
+   "source": "ear",
+   "date": "2026-09-24",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "teritórium": {
+   "from": "ťeritórium",
+   "say": "Teritórium",
+   "source": "ear",
+   "date": "2026-09-24",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "terorizmu": {
+   "from": "ťerorizmu",
+   "say": "Terorizmu",
+   "source": "ear",
+   "date": "2026-09-24",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "maine": {
+   "from": "maiňe",
+   "say": "mainè",
+   "source": "ear",
+   "date": "2026-09-24"
+  },
+  "nero": {
+   "from": "ňero",
+   "say": "nèro",
+   "source": "ear",
+   "date": "2026-09-24"
+  },
+  "desiatej": {
+   "from": "ďesiatej",
+   "say": "ďesiatèj",
+   "source": "ear",
+   "judge": [
+    -0.67,
+    -1.35
+   ],
+   "date": "2026-09-24",
+   "note": "from repaired to the softened form; the first d stays soft"
+  },
+  "svätej": {
+   "from": "svätej",
+   "say": "sväTej",
+   "source": "ear",
+   "judge": [
+    1.36,
+    -1.01
+   ],
+   "date": "2026-09-24",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "prekliatej": {
+   "from": "prekliatej",
+   "say": "prekliaTej",
+   "source": "ear",
+   "judge": [
+    -1.39,
+    -1.73
+   ],
+   "date": "2026-09-24",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "skrytej": {
+   "from": "skrytej",
+   "say": "skryTej",
+   "source": "ear",
+   "judge": [
+    3.48,
+    -1.57
+   ],
+   "date": "2026-09-24",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "zamknutej": {
+   "from": "zamknutej",
+   "say": "zamknutèj",
+   "source": "ear",
+   "judge": [
+    -1.59,
+    -2.03
+   ],
+   "date": "2026-09-24"
+  },
+  "jedenástej": {
+   "from": "jedenástej",
+   "say": "jeDenástej",
+   "source": "judge+ear",
+   "date": "2026-09-24",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "frederik": {
+   "from": "frederik",
+   "say": "freDerik",
+   "before": 0.38,
+   "after": 1.0,
+   "date": "2026-09-24",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "dominika": {
+   "from": "domiňika",
+   "say": "dominyka",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "delfín": {
+   "from": "delfín",
+   "say": "Delfín",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "katedrála": {
+   "from": "katedrála",
+   "say": "kaTedrála",
+   "before": 0.62,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "vestibul": {
+   "from": "vesťibul",
+   "say": "vestybul",
+   "before": 0.25,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "radiátor": {
+   "from": "radiátor",
+   "say": "radyátor",
+   "before": 0.38,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "magnetizmus": {
+   "from": "magnetizmus",
+   "say": "magNetizmus",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "akordeón": {
+   "from": "akorďeón",
+   "say": "akordeón",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "gladiátor": {
+   "from": "glaďiátor",
+   "say": "gladyátor",
+   "before": 0.12,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "botanika": {
+   "from": "botanika",
+   "say": "botanyka",
+   "before": 0.5,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "bordelár": {
+   "from": "borďelár",
+   "say": "borDelár",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "diktát": {
+   "from": "diktát",
+   "say": "dyktát",
+   "before": 0.62,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "elektromagnetizmus": {
+   "from": "elektromagnetizmus",
+   "say": "elektromagNetizmus",
+   "before": 0.12,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "platina": {
+   "from": "platina",
+   "say": "platyna",
+   "before": 0.12,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "adela": {
+   "from": "adela",
+   "say": "adèla",
+   "before": 0.0,
+   "after": 0.88,
+   "date": "2026-09-25"
+  },
+  "podísť": {
+   "from": "podísť",
+   "say": "podýsť",
+   "before": 0.0,
+   "after": 0.96,
+   "date": "2026-09-25"
+  },
+  "radiátora": {
+   "from": "radiátora",
+   "say": "radyátora",
+   "before": 0.12,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "neón": {
+   "from": "neón",
+   "say": "nèón",
+   "before": 0.0,
+   "after": 0.88,
+   "date": "2026-09-25"
+  },
+  "mililiter": {
+   "from": "mililiťer",
+   "say": "mililiter",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "genealógia": {
+   "from": "genealógia",
+   "say": "genèalógia",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "agnesa": {
+   "from": "agnesa",
+   "say": "agNesa",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "diabetický": {
+   "from": "diabetický",
+   "say": "dyabetycký",
+   "before": 0.62,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "editovanie": {
+   "from": "editovaňie",
+   "say": "edytovaňie",
+   "before": 0.5,
+   "after": 0.96,
+   "date": "2026-09-25"
+  },
+  "nadísť": {
+   "from": "nadísť",
+   "say": "nadýsť",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "edita": {
+   "from": "edita",
+   "say": "edyta",
+   "before": 0.0,
+   "after": 0.75,
+   "date": "2026-09-25"
+  },
+  "fernet": {
+   "from": "fernet",
+   "say": "fernèt",
+   "before": 0.38,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "molybdén": {
+   "from": "molybdén",
+   "say": "molybDen",
+   "before": 0.5,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "presbyterián": {
+   "from": "presbyťerián",
+   "say": "presbyterián",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "dita": {
+   "from": "ďita",
+   "say": "dyta",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "dominikánka": {
+   "from": "domiňikánka",
+   "say": "dominykánka",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "stel": {
+   "from": "stel",
+   "say": "sTel",
+   "before": 0.38,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "leninizmus": {
+   "from": "leninizmus",
+   "say": "leninyzmus",
+   "before": 0.5,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "vokatív": {
+   "from": "vokatív",
+   "say": "vokatýv",
+   "before": 0.5,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "andreides": {
+   "from": "andreides",
+   "say": "andreiDes",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "beneš": {
+   "from": "beneš",
+   "say": "beNeš",
+   "before": 0.5,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "chládek": {
+   "from": "chládek",
+   "say": "chládèk",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "detvai": {
+   "from": "detvai",
+   "say": "dètvai",
+   "before": 0.0,
+   "after": 0.88,
+   "date": "2026-09-25"
+  },
+  "fašánek": {
+   "from": "fašánek",
+   "say": "fašánèk",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "kajánek": {
+   "from": "kajánek",
+   "say": "kajánèk",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "kluvánek": {
+   "from": "kluvánek",
+   "say": "kluvánèk",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "kundek": {
+   "from": "kundek",
+   "say": "kunDek",
+   "before": 0.62,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "michalides": {
+   "from": "michalydes",
+   "say": "michalydès",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "senegalčanka": {
+   "from": "seňegalčanka",
+   "say": "seNegalčanka",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "sládek": {
+   "from": "sládek",
+   "say": "sládèk",
+   "before": 0.0,
+   "after": 0.75,
+   "date": "2026-09-25"
+  },
+  "alpinizmus": {
+   "from": "alpinizmus",
+   "say": "alpinyzmus",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "demilitarizovať": {
+   "from": "demilytarizovať",
+   "say": "Demilytarizovať",
+   "before": 0.5,
+   "after": 0.88,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "diskár": {
+   "from": "diskár",
+   "say": "dyskár",
+   "before": 0.62,
+   "after": 0.83,
+   "date": "2026-09-25"
+  },
+  "libretista": {
+   "from": "libretista",
+   "say": "libretysta",
+   "before": 0.5,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "luteránstvo": {
+   "from": "luteránstvo",
+   "say": "luTeránstvo",
+   "before": 0.12,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "magnetizácia": {
+   "from": "magnetizácia",
+   "say": "magNetizácia",
+   "before": 0.5,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "neofašizmus": {
+   "from": "neofašizmus",
+   "say": "nèofašizmus",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "neonacizmus": {
+   "from": "neonacizmus",
+   "say": "nèonacizmus",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "neurolingvistika": {
+   "from": "neurolyngvistyka",
+   "say": "nèurolyngvistyka",
+   "before": 0.12,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "pederastia": {
+   "from": "pederastia",
+   "say": "pederastya",
+   "before": 0.5,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "tenés": {
+   "from": "tenés",
+   "say": "tènés",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "ľúteho": {
+   "from": "ľúteho",
+   "say": "ľúTeho",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "šnek": {
+   "from": "šnek",
+   "say": "šnèk",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "elektromagnetický": {
+   "from": "elektromagnetický",
+   "say": "elektromagnètický",
+   "before": 0.5,
+   "after": 1.0,
+   "date": "2026-09-24"
+  },
+  "dezertér": {
+   "from": "dezertér",
+   "say": "dezerter",
+   "before": 0.62,
+   "after": 1.0,
+   "date": "2026-09-24"
+  },
+  "magnetický": {
+   "from": "magnetický",
+   "say": "magNetický",
+   "before": 0.0,
+   "after": 0.88,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "dynastia": {
+   "from": "dynastia",
+   "say": "dynastya",
+   "before": 0.5,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "ironický": {
+   "from": "ironický",
+   "say": "ironycký",
+   "before": 0.62,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "sokrates": {
+   "from": "sokrates",
+   "say": "sokratès",
+   "before": 0.25,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "aden": {
+   "from": "aden",
+   "say": "adèn",
+   "before": 0.5,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "jedenástimi": {
+   "from": "jedenástymi",
+   "say": "jedenásťymi",
+   "before": 0.0,
+   "after": 0.96,
+   "date": "2026-09-25"
+  },
+  "klaudia": {
+   "from": "klaudia",
+   "say": "klaudya",
+   "before": 0.25,
+   "after": 0.96,
+   "date": "2026-09-25"
+  },
+  "etiópia": {
+   "from": "etiópia",
+   "say": "etyópia",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "decht": {
+   "from": "decht",
+   "say": "Decht",
+   "before": 0.0,
+   "after": 0.88,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "anekdota": {
+   "from": "aňekdota",
+   "say": "anèkdota",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "derviš": {
+   "from": "ďerviš",
+   "say": "derviš",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "neoprén": {
+   "from": "neoprén",
+   "say": "nèoprén",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "mantinel": {
+   "from": "mantynel",
+   "say": "mantynèl",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "neuróza": {
+   "from": "neuróza",
+   "say": "nèuróza",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "adelka": {
+   "from": "adelka",
+   "say": "aDelka",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "devastácia": {
+   "from": "devastácia",
+   "say": "Devastácia",
+   "before": 0.75,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "gvardián": {
+   "from": "gvardián",
+   "say": "gvardyán",
+   "before": 0.38,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "franek": {
+   "from": "fraňek",
+   "say": "franek",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "gradient": {
+   "from": "gradient",
+   "say": "gradyent",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "dielektrický": {
+   "from": "dielektrický",
+   "say": "dyelektrický",
+   "before": 0.0,
+   "after": 0.83,
+   "date": "2026-09-25"
+  },
+  "dardanely": {
+   "from": "dardanely",
+   "say": "dardanèly",
+   "before": 0.25,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "justína": {
+   "from": "justína",
+   "say": "justýna",
+   "before": 0.62,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "aragonit": {
+   "from": "aragonit",
+   "say": "aragonyt",
+   "before": 0.5,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "darvinizmus": {
+   "from": "darvinizmus",
+   "say": "darvinyzmus",
+   "before": 0.25,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "dešpekt": {
+   "from": "dešpekt",
+   "say": "Dešpekt",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "indium": {
+   "from": "indium",
+   "say": "indyum",
+   "before": 0.62,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "kontajnerový": {
+   "from": "kontajňerový",
+   "say": "kontajnerový",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "argentínčanka": {
+   "from": "argenťínčanka",
+   "say": "argentýnčanka",
+   "before": 0.5,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "beránek": {
+   "from": "beránek",
+   "say": "beránèk",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "beňadik": {
+   "from": "beňadik",
+   "say": "beňadyk",
+   "before": 0.0,
+   "after": 0.83,
+   "date": "2026-09-25"
+  },
+  "demikát": {
+   "from": "demikát",
+   "say": "Demikát",
+   "before": 0.12,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "dezider": {
+   "from": "dezider",
+   "say": "Dezider",
+   "before": 0.0,
+   "after": 0.88,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "fekete": {
+   "from": "fekete",
+   "say": "feketè",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "acetaldehyd": {
+   "from": "acetaldehyd",
+   "say": "acetaldèhyd",
+   "before": 0.62,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "anestéziológia": {
+   "from": "anestéziológia",
+   "say": "anèsteziológia",
+   "before": 0.62,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "cadik": {
+   "from": "cadik",
+   "say": "cadyk",
+   "before": 0.0,
+   "after": 0.88,
+   "date": "2026-09-25"
+  },
+  "deista": {
+   "from": "ďeista",
+   "say": "Deista",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "džinizmus": {
+   "from": "džinizmus",
+   "say": "džinyzmus",
+   "before": 0.0,
+   "after": 0.83,
+   "date": "2026-09-25"
+  },
+  "endemit": {
+   "from": "endemit",
+   "say": "enDemit",
+   "before": 0.5,
+   "after": 1.0,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "lokatív": {
+   "from": "lokatív",
+   "say": "lokatýv",
+   "before": 0.38,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "medián": {
+   "from": "medián",
+   "say": "medyán",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "neogotika": {
+   "from": "neogotyka",
+   "say": "nèogotyka",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "neptúnium": {
+   "from": "neptúnyum",
+   "say": "nèptúnyum",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "onomastika": {
+   "from": "onomasťika",
+   "say": "onomastyka",
+   "before": 0.25,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "sorabistika": {
+   "from": "sorabisťika",
+   "say": "sorabistyka",
+   "before": 0.12,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "stalaktit": {
+   "from": "stalaktit",
+   "say": "stalaktyt",
+   "before": 0.12,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "stípliar": {
+   "from": "sťípliar",
+   "say": "stýpliar",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "piatej": {
+   "from": "piatej",
+   "say": "piaTej",
+   "source": "ear",
+   "date": "2026-09-24",
+   "note": "ear 2026-09-25: capital as good as è, keeps e short"
+  },
+  "zlatej": {
+   "from": "zlatej",
+   "say": "zlaTej",
+   "source": "ear",
+   "judge": [
+    3.2,
+    -0.56
+   ],
+   "date": "2026-09-24",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "bohatej": {
+   "from": "bohatej",
+   "say": "bohaTej",
+   "source": "ear",
+   "judge": [
+    0.37,
+    -1.74
+   ],
+   "date": "2026-09-24",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "uzavretej": {
+   "from": "uzavretej",
+   "say": "uzavretèj",
+   "source": "ear",
+   "judge": [
+    2.09,
+    -0.83
+   ],
+   "date": "2026-09-24"
+  },
+  "rutherfordium": {
+   "from": "rutherfordium",
+   "say": "rutherfordyum",
+   "before": 0.25,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "chasidizmus": {
+   "from": "chasidizmus",
+   "say": "chasidyzmus",
+   "before": 0.75,
+   "after": 0.83,
+   "date": "2026-09-25"
+  },
+  "anarchosyndikalizmus": {
+   "from": "anarchosynďikalizmus",
+   "say": "anarchosyndykalizmus",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "melbourne": {
+   "from": "melbourňe",
+   "say": "melbourn",
+   "source": "ear",
+   "note": "WikiPron m e l b ø r n: final e is silent",
+   "date": "2026-09-25"
+  },
+  "šieste": {
+   "from": "šiesťe",
+   "say": "šiestè",
+   "source": "ear",
+   "date": "2026-09-25"
+  },
+  "deaktivovať": {
+   "from": "ďeakťivovať",
+   "say": "Deaktyvovať",
+   "source": "ear",
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "chemoterapia": {
+   "from": "chemoťerapia",
+   "say": "chemoTerapia",
+   "source": "ear",
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "precedens": {
+   "from": "preceďens",
+   "say": "preceDens",
+   "source": "ear",
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "dežo": {
+   "from": "ďežo",
+   "say": "dèžo",
+   "source": "ear",
+   "date": "2026-09-25"
+  },
+  "františek": {
+   "from": "františek",
+   "say": "franťišek",
+   "source": "ear",
+   "date": "2026-09-25"
+  },
+  "deštrukcia": {
+   "from": "ďeštrukcia",
+   "say": "Deštrukcia",
+   "source": "ear",
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "hlavní": {
+   "from": "hlavný",
+   "say": "hlavný",
+   "source": "ear",
+   "date": "2026-09-25"
+  },
+  "aristoteles": {
+   "from": "aristoťeles",
+   "say": "aristotèles",
+   "source": "ear",
+   "date": "2026-09-25"
+  },
+  "ferdinand": {
+   "from": "ferďinand",
+   "say": "ferdynand",
+   "source": "ear",
+   "date": "2026-09-25"
+  },
+  "henten": {
+   "from": "henťen",
+   "say": "henTen",
+   "source": "ear",
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "kaderníčka": {
+   "from": "kaderňíčka",
+   "say": "kaďerňíčka",
+   "source": "ear",
+   "date": "2026-09-25"
+  },
+  "impotentný": {
+   "from": "impoťentný",
+   "say": "impoTentný",
+   "source": "ear",
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "matej": {
+   "from": "matej",
+   "say": "maťej",
+   "source": "ear",
+   "date": "2026-09-25"
+  },
+  "františka": {
+   "from": "františka",
+   "say": "franťiška",
+   "source": "ear",
+   "date": "2026-09-25"
+  },
+  "radek": {
+   "from": "radek",
+   "say": "radèk",
+   "source": "ear",
+   "judge_hard": 0.5,
+   "date": "2026-09-25"
+  },
+  "diplomatický": {
+   "from": "diplomatický",
+   "say": "dyplomatický",
+   "source": "ear",
+   "judge_hard": 1,
+   "date": "2026-09-25"
+  },
+  "katéter": {
+   "from": "katéter",
+   "say": "katéTer",
+   "source": "ear",
+   "judge_hard": 1,
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital as good as è, keeps e short"
+  },
+  "temer": {
+   "from": "temer",
+   "say": "Temer",
+   "source": "ear",
+   "judge": [
+    -1.88,
+    -1.64
+   ],
+   "date": "2026-09-25"
+  },
+  "erotický": {
+   "from": "erotický",
+   "say": "erotycký",
+   "source": "ear",
+   "judge_hard": 1,
+   "date": "2026-09-25"
+  },
+  "drasticky": {
+   "from": "drasticky",
+   "say": "drastycky",
+   "source": "ear",
+   "judge_hard": 1,
+   "date": "2026-09-25"
+  },
+  "nika": {
+   "from": "ňika",
+   "say": "nýka",
+   "source": "ear",
+   "judge_hard": 0.5,
+   "date": "2026-09-25"
+  },
+  "egoistický": {
+   "from": "egoistický",
+   "say": "egoistycký",
+   "source": "ear",
+   "judge_hard": 1,
+   "date": "2026-09-25"
+  },
+  "chronický": {
+   "from": "chronický",
+   "say": "chronycký",
+   "source": "ear",
+   "judge": [
+    0.55,
+    -3.55
+   ],
+   "date": "2026-09-25"
+  },
+  "botanický": {
+   "from": "botanický",
+   "say": "botanycký",
+   "source": "ear",
+   "judge": [
+    4.68,
+    -2.73
+   ],
+   "date": "2026-09-25"
+  },
+  "drakonický": {
+   "from": "drakonický",
+   "say": "drakonycký",
+   "source": "ear",
+   "judge": [
+    0.66,
+    -3.96
+   ],
+   "date": "2026-09-25"
+  },
+  "botanicky": {
+   "from": "botanicky",
+   "say": "botanycky",
+   "source": "ear",
+   "judge": [
+    5.05,
+    -2.97
+   ],
+   "date": "2026-09-25"
+  },
+  "basseterre": {
+   "from": "basseťerre",
+   "say": "bastér",
+   "source": "ear",
+   "judge": [
+    5.81,
+    -2.64
+   ],
+   "date": "2026-09-25"
+  },
+  "gdynia": {
+   "from": "gdyňia",
+   "say": "gdyňa",
+   "source": "ear",
+   "judge": [
+    4.03,
+    5.85
+   ],
+   "date": "2026-09-25"
+  },
+  "wiesner": {
+   "from": "wiesňer",
+   "say": "vízner",
+   "source": "ear",
+   "judge": [
+    5.76,
+    -4.15
+   ],
+   "date": "2026-09-25"
+  },
+  "röntgénium": {
+   "from": "röntgéňium",
+   "say": "rentgénium",
+   "source": "ear",
+   "judge": [
+    3.86,
+    -1.97
+   ],
+   "date": "2026-09-25"
+  },
+  "meitnerium": {
+   "from": "meitňerium",
+   "say": "majtnérium",
+   "source": "ear",
+   "judge": [
+    4.78,
+    -4.12
+   ],
+   "date": "2026-09-25"
+  },
+  "komunistická": {
+   "from": "komunistická",
+   "say": "komunistycká",
+   "source": "ear",
+   "judge": [
+    -2.15,
+    -2.11
+   ],
+   "date": "2026-09-25"
+  },
+  "detailný": {
+   "from": "detailný",
+   "say": "Detajlný",
+   "source": "ear",
+   "judge": [
+    0.47,
+    -0.2
+   ],
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "etický": {
+   "from": "etický",
+   "say": "etycký",
+   "source": "ear",
+   "note": "ear: plain is soft-ish",
+   "date": "2026-09-25"
+  },
+  "vtedy": {
+   "from": "vtedy",
+   "say": "ftedy",
+   "source": "ear",
+   "judge": [
+    0.44,
+    0.59
+   ],
+   "date": "2026-09-25"
+  },
+  "tikať": {
+   "from": "tikať",
+   "say": "ťikať",
+   "source": "espeak+wikipron",
+   "before": 0.38,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "chudej": {
+   "from": "chudej",
+   "say": "chuďej",
+   "source": "espeak+wikipron",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "desaťboj": {
+   "from": "desaťboj",
+   "say": "ďesaťboj",
+   "source": "espeak+wikipron",
+   "before": 0.62,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "tesť": {
+   "from": "tesť",
+   "say": "ťesť",
+   "source": "espeak+wikipron",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "tepať": {
+   "from": "tepať",
+   "say": "ťepať",
+   "source": "espeak+wikipron",
+   "before": 0.0,
+   "after": 1.0,
+   "date": "2026-09-25"
+  },
+  "fyzikálni": {
+   "from": "fyzikálni",
+   "say": "fyzikálny",
+   "source": "ear",
+   "judge": [
+    2.72,
+    -4.7
+   ],
+   "date": "2026-09-25"
+  },
+  "manitoba": {
+   "from": "manitoba",
+   "say": "manytoba",
+   "source": "ear",
+   "judge": [
+    0.61,
+    -2.92
+   ],
+   "date": "2026-09-25"
+  },
+  "genitívny": {
+   "from": "genitívny",
+   "say": "genytývny",
+   "source": "ear",
+   "judge": [
+    5.44,
+    -0.51
+   ],
+   "date": "2026-09-25"
+  },
+  "bezideový": {
+   "from": "bezideový",
+   "say": "beziDeoví",
+   "source": "ear",
+   "judge": [
+    1.69,
+    -1.8
+   ],
+   "date": "2026-09-25",
+   "note": "ear 2026-09-25: capital letter instead of è (short e)"
+  },
+  "valentinit": {
+   "from": "valentiňit",
+   "say": "valentyňit",
+   "source": "ear",
+   "judge": [
+    4.51,
+    5.48
+   ],
+   "date": "2026-09-25"
+  },
+  "kader": {
+   "from": "kader",
+   "say": "kaDer",
+   "source": "ear",
+   "judge": [
+    4.42,
+    -0.73
+   ],
+   "date": "2026-09-25"
+  },
+  "nadide": {
+   "from": "naďiďe",
+   "say": "nadyďe",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "nadišiel": {
+   "from": "naďišiel",
+   "say": "nadyšiel",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "nadišla": {
+   "from": "naďišla",
+   "say": "nadyšla",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "nadišli": {
+   "from": "naďišli",
+   "say": "nadyšli",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "nadišlo": {
+   "from": "naďišlo",
+   "say": "nadyšlo",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "nenadišiel": {
+   "from": "ňenaďišiel",
+   "say": "ňenadyšiel",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "nenadišli": {
+   "from": "ňenaďišli",
+   "say": "ňenadyšli",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "nenadíde": {
+   "from": "ňenaďíďe",
+   "say": "ňenadýďe",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodide": {
+   "from": "ňeoďiďe",
+   "say": "ňeodyďe",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodidem": {
+   "from": "ňeoďiďem",
+   "say": "ňeodyďem",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodideme": {
+   "from": "ňeoďiďeme",
+   "say": "ňeodyďeme",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodidete": {
+   "from": "ňeoďiďeťe",
+   "say": "ňeodyďeťe",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodidu": {
+   "from": "ňeoďidu",
+   "say": "ňeodydu",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodišiel": {
+   "from": "ňeoďišiel",
+   "say": "ňeodyšiel",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodišla": {
+   "from": "ňeoďišla",
+   "say": "ňeodyšla",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodišli": {
+   "from": "ňeoďišli",
+   "say": "ňeodyšli",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodišlo": {
+   "from": "ňeoďišlo",
+   "say": "ňeodyšlo",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodíde": {
+   "from": "ňeoďíďe",
+   "say": "ňeodýďe",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodídem": {
+   "from": "ňeoďíďem",
+   "say": "ňeodýďem",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodídeme": {
+   "from": "ňeoďíďeme",
+   "say": "ňeodýďeme",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodídete": {
+   "from": "ňeoďíďeťe",
+   "say": "ňeodýďeťe",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodídeš": {
+   "from": "ňeoďíďeš",
+   "say": "ňeodýďeš",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodídu": {
+   "from": "ňeoďídu",
+   "say": "ňeodýdu",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodísť": {
+   "from": "ňeoďísť",
+   "say": "ňeodýsť",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodíšiel": {
+   "from": "ňeoďíšiel",
+   "say": "ňeodýšiel",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "neodíšli": {
+   "from": "ňeoďíšli",
+   "say": "ňeodýšli",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "nepodídeš": {
+   "from": "ňepoďíďeš",
+   "say": "ňepodýďeš",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "nepredišli": {
+   "from": "ňepreďišli",
+   "say": "ňepredyšli",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "nepredídeme": {
+   "from": "ňepreďíďeme",
+   "say": "ňepredýďeme",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "nepredídeš": {
+   "from": "ňepreďíďeš",
+   "say": "ňepredýďeš",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "nepredísť": {
+   "from": "ňepreďísť",
+   "say": "ňepredýsť",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odide": {
+   "from": "oďiďe",
+   "say": "odyďe",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odidem": {
+   "from": "oďiďem",
+   "say": "odyďem",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odideme": {
+   "from": "oďiďeme",
+   "say": "odyďeme",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odidete": {
+   "from": "oďiďeťe",
+   "say": "odyďeťe",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odideš": {
+   "from": "oďiďeš",
+   "say": "odyďeš",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odidu": {
+   "from": "oďidu",
+   "say": "odydu",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odíde": {
+   "from": "oďíďe",
+   "say": "odýďe",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odídem": {
+   "from": "oďíďem",
+   "say": "odýďem",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odídeme": {
+   "from": "oďíďeme",
+   "say": "odýďeme",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odídete": {
+   "from": "oďíďeťe",
+   "say": "odýďeťe",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odídeš": {
+   "from": "oďíďeš",
+   "say": "odýďeš",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odídi": {
+   "from": "oďíďi",
+   "say": "odýďi",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odídu": {
+   "from": "oďídu",
+   "say": "odýdu",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odíšiel": {
+   "from": "oďíšiel",
+   "say": "odýšiel",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odíšla": {
+   "from": "oďíšla",
+   "say": "odýšla",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odíšli": {
+   "from": "oďíšli",
+   "say": "odýšli",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "odíšlo": {
+   "from": "oďíšlo",
+   "say": "odýšlo",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "podišiel": {
+   "from": "poďišiel",
+   "say": "podyšiel",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "podišla": {
+   "from": "poďišla",
+   "say": "podyšla",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "podišli": {
+   "from": "poďišli",
+   "say": "podyšli",
+   "source": "rule",
+   "note": "prefix boundary od-/pod-/nad-/pred- + ísť is hard, as the approved odísť->odýsť fix",
+   "date": "2026-09-25"
+  },
+  "osemdesiatjeden": {
+   "from": "osemďesiatjeden",
+   "say": "osemďesiat jeden",
+   "source": "ear",
+   "note": "81: the one number the ear heard wrong as one word",
+   "date": "2026-09-25"
+  }
+ }
+}

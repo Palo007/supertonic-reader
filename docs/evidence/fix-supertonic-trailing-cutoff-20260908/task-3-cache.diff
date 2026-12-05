@@ -1,0 +1,14 @@
+diff --git a/audio_cache.py b/audio_cache.py
+index 0e11945..bff4d72 100644
+--- a/audio_cache.py
++++ b/audio_cache.py
+@@ -46,7 +46,8 @@ import soundfile as sf
+ # Bump to throw away every cached clip, e.g. after a change that alters what
+ # the same inputs produce. It is hashed into every key, so old files simply
+ # stop being asked for and age out of the size cap on their own.
+-KEY_VERSION = 2
++# v3: clips rendered at model 1.5x carry truncated tails; trim-at-serve cannot repair them.
++KEY_VERSION = 3
+ 
+ _DEFAULT_DIR = Path.home() / ".cache" / "supertonic3" / "audio"
+ _DEFAULT_CAP_MB = 512

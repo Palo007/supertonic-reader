@@ -1,0 +1,60 @@
+{
+  "caps_normalized": 0,
+  "display": [
+    "# Baseline",
+    "Some **bold** text with `code`.",
+    "- first item",
+    "- second item",
+    "See [docs]() for more."
+  ],
+  "langs": [
+    "en",
+    "en",
+    "en",
+    "en",
+    "en"
+  ],
+  "pauses": [
+    3.5,
+    1.6,
+    1.6,
+    2.5,
+    1.0
+  ],
+  "removed": 0,
+  "respelling_applied": true,
+  "respelling_replacements": 0,
+  "segments": [
+    "Baseline",
+    "Some bold text with code.",
+    "first item",
+    "second item",
+    "See [docs]() for more."
+  ],
+  "words": [
+    [
+      "Baseline"
+    ],
+    [
+      "Some",
+      "bold",
+      "text",
+      "with",
+      "code."
+    ],
+    [
+      "first",
+      "item"
+    ],
+    [
+      "second",
+      "item"
+    ],
+    [
+      "See",
+      "[docs]()",
+      "for",
+      "more."
+    ]
+  ]
+}

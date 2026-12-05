@@ -1,0 +1,80 @@
+{
+ "url": "https://www.bbc.co.uk/news/articles/cv8e30enrkxyo",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Bailey warns AI could trigger market shocks and UK must prepare",
+   "any": [
+    "could trigger financial market shocks",
+    "prepared for the fact that there will be.{0,40}shocks"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Everybody priced to be a winner but not everybody wins",
+   "any": [
+    "priced to be a winner",
+    "not everybody always wins"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Netscape example: Google was not first search leader",
+   "any": [
+    "Google was not the first market leader in internet search"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "AI is a much more powerful way of uncovering software vulnerabilities (cyber risk)",
+   "any": [
+    "much more powerful way of uncovering vulnerabilities"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Deepfake of Bailey fighting Farage; Bank struggled to trace origin",
+   "any": [
+    "deepfake images depicting him and Nigel Farage",
+    "struggled to find out where they came from"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "AI as tool speeding up work supporting the MPC, not deciding",
+   "any": [
+    "speeding up the work that supports the Monetary Policy Committee"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Nvidia is most valuable listed company at $5.5tn",
+   "any": [
+    "Nvidia is currently the world's most valuable listed company.{0,40}\\$5\\.5tn"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f8",
+   "desc": "UK 30-year bond yield above 6%, highest since 1998",
+   "any": [
+    "yield rose above 6%.{0,60}since 1998"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "_doc": "Pattern cards for Slovak spelling-vs-sound patterns. Matchers live in tools/sk_diff/patterns.py (same ids).",
+  "cards": [
+    {"id": "P1", "name": "adjective/pronoun/ordinal endings after d t n", "class": "SOFT", "expectation": "d/t/n before -e -e -eho -emu -ej in ADJ/DET/PRON/NUM stays hard (krasneho, mladej, piateho)", "status": "mapped-text"},
+    {"id": "P2", "name": "adjective vs adverb after a long syllable", "class": "SOFT", "expectation": "ADJ reading hard, ADV reading soft (zvlastne, krasne, spravne); needs context", "status": "mapped-text"},
+    {"id": "P3", "name": "prefix boundary od- nad- pod- pred- before i/e", "class": "SOFT", "expectation": "d stays hard at the prefix boundary (podisť, odist, predizba)", "status": "mapped-text"},
+    {"id": "P4", "name": "loan stem internal di ti ni de te ne", "class": "SOFT", "expectation": "stem-internal d/t/n before i/e stays hard in loan words", "status": "mapped-text"},
+    {"id": "P5", "name": "loan stem plus ending -i/-e", "class": "SOFT", "expectation": "stem-final d/t/n softens before the ending -i/-e (studenti, kabinete)", "status": "mapped-text"},
+    {"id": "P6", "name": "closed list of native hard words", "class": "SOFT", "expectation": "d/t/n before e stays hard (ten, teraz, vtedy, jeden, hoden)", "status": "mapped-text"},
+    {"id": "P7", "name": "final devoicing", "class": "VOICE", "expectation": "word-final voiced obstruent is voiceless (hrad -> hrat)", "status": "mapped-text"},
+    {"id": "P8", "name": "assimilation inside a word", "class": "VOICE", "expectation": "first member of a mixed-voicing obstruent cluster takes the voicing of the second (kde, nikdy)", "status": "mapped-text"},
+    {"id": "P9", "name": "one-letter prepositions s z k v before a word", "class": "VOICE", "expectation": "the preposition takes the voicing of the next word's first sound (s bratom, k domu)", "status": "mapped-text"},
+    {"id": "P10", "name": "v before a consonant or word-final", "class": "VOICE", "expectation": "v is voiceless (f) before a voiceless obstruent, else voiced (w) (pravda, krv, kredencov)", "status": "mapped-text"},
+    {"id": "P11", "name": "diphthong vs hiatus (ia ie iu au eu ou, ne+u)", "class": "HIATUS", "expectation": "list only: loans and ne+u keep a hiatus, native ia ie iu are diphthongs", "status": "list-only, needs ear"},
+    {"id": "P12", "name": "consonant cluster simplification", "class": "OTHER", "expectation": "list only: detsky, ludsky, dcera, srdce, makky, denny", "status": "list-only, needs ear"},
+    {"id": "P13", "name": "ae o^ l' r' and vowel length", "class": "LENGTH", "expectation": "list only: letters with a diacritic that marks length or a special vowel", "status": "list-only, needs ear"}
+  ]
+}

@@ -1,0 +1,83 @@
+{
+ "url": "https://zive.aktuality.sk/clanok/X2ChEq8/slovensko-na-cipovej-mape-dokazeme-prejst-od-montaze-automobilov-k-vyvoju-elektroniky/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Slovensko má ísť od montáže áut k návrhu čipov",
+   "any": [
+    "návrh\\w* (mikro)?čip",
+    "vývoj\\w* .{0,40}čip"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Andrej Tomášik, onsemi",
+   "any": [
+    "Tomášik",
+    "onsemi"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Tesla Piešťany, produkcia čipov pred 1993",
+   "any": [
+    "Tesl\\w* Piešťan",
+    "1993"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Elektromobil má vyše 3 000 čipov, spaľovacie auto 1 500",
+   "any": [
+    "3\\s?000",
+    "1\\s?500"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Výkonová elektronika zo SiC a GaN",
+   "any": [
+    "karbid\\w* kremík",
+    "nitrid\\w* galit"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Just in Time zlyhalo počas krízy čipov",
+   "any": [
+    "Just.in.Time"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Puzdrenie čipov prebieha v Ázii",
+   "any": [
+    "puzdren"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Chips Act: 20 % kapacity do roku 2030",
+   "any": [
+    "Chips Act",
+    "20\\s?%"
+   ],
+   "core": true,
+   "pos": "late"
+  }
+ ]
+}

@@ -1,0 +1,3480 @@
+{
+ "B": {
+  "n": 60,
+  "by_upos": {
+   "X": 1,
+   "DET": 2,
+   "PROPN": 4,
+   "VERB": 24,
+   "NOUN": 27,
+   "PART": 2
+  },
+  "by_end": {
+   "eho": 2,
+   "ej": 1,
+   "e": 57
+  },
+  "changed": 0
+ },
+ "B_adverbs": {
+  "n": 30,
+  "classifier_ADJ": 1,
+  "changed": 0
+ },
+ "split": "rule developed on UD train + kaikki only; A1 = top-40 frequency-ordered ADJ forms of dev+test in -eho/-emu/-ej not attested in train (53 distinct available); A2 = 20 ADJ -e sentences of dev+test (<=24 words, pos.decide says ADJ, rule acts; 20 distinct available, 10 of the forms also occur in train, the sentences are held-out)",
+ "items": {
+  "A1:vládneho": {
+   "group": "A1",
+   "form": "vládneho",
+   "text": "vládneho",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "unstable",
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.444,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 0.667,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "RIGHT"
+   },
+   "spell": "vládnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:rádioaktívneho": {
+   "group": "A1",
+   "form": "rádioaktívneho",
+   "text": "rádioaktívneho",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "spell": "rádioaktívnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:formálneho": {
+   "group": "A1",
+   "form": "formálneho",
+   "text": "formálneho",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "RIGHT"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "RIGHT"
+   },
+   "spell": "formálnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:súdnej": {
+   "group": "A1",
+   "form": "súdnej",
+   "text": "súdnej",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "súdnèj",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:vesmírneho": {
+   "group": "A1",
+   "form": "vesmírneho",
+   "text": "vesmírneho",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "spell": "vesmírnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:individuálnej": {
+   "group": "A1",
+   "form": "individuálnej",
+   "text": "individuálnej",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "individuálnèj",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:marginálnej": {
+   "group": "A1",
+   "form": "marginálnej",
+   "text": "marginálnej",
+   "acted": false,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL",
+    "same_text": true
+   }
+  },
+  "A1:homosexuálnemu": {
+   "group": "A1",
+   "form": "homosexuálnemu",
+   "text": "homosexuálnemu",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "RIGHT"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "RIGHT"
+   },
+   "spell": "homosexuálnèmu",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:federálneho": {
+   "group": "A1",
+   "form": "federálneho",
+   "text": "federálneho",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "federálnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:oficiálneho": {
+   "group": "A1",
+   "form": "oficiálneho",
+   "text": "oficiálneho",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "oficiálnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:štítnej": {
+   "group": "A1",
+   "form": "štítnej",
+   "text": "štítnej",
+   "acted": false,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL",
+    "same_text": true
+   }
+  },
+  "A1:katastrofálnej": {
+   "group": "A1",
+   "form": "katastrofálnej",
+   "text": "katastrofálnej",
+   "acted": false,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL",
+    "same_text": true
+   }
+  },
+  "A1:momentálnej": {
+   "group": "A1",
+   "form": "momentálnej",
+   "text": "momentálnej",
+   "acted": false,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL",
+    "same_text": true
+   }
+  },
+  "A1:kontinentálnej": {
+   "group": "A1",
+   "form": "kontinentálnej",
+   "text": "kontinentálnej",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "kontinentálnèj",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:medziplanetárnej": {
+   "group": "A1",
+   "form": "medziplanetárnej",
+   "text": "medziplanetárnej",
+   "acted": false,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL",
+    "same_text": true
+   }
+  },
+  "A1:mierneho": {
+   "group": "A1",
+   "form": "mierneho",
+   "text": "mierneho",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "unstable",
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.722,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 0.944,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "miernèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:fyzikálnej": {
+   "group": "A1",
+   "form": "fyzikálnej",
+   "text": "fyzikálnej",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "RIGHT"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "RIGHT"
+   },
+   "spell": "fyzikálnèj",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:agresívneho": {
+   "group": "A1",
+   "form": "agresívneho",
+   "text": "agresívneho",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "agresívnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:prísneho": {
+   "group": "A1",
+   "form": "prísneho",
+   "text": "prísneho",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "unstable",
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.389,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 0.722,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "RIGHT"
+   },
+   "spell": "prísnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:titulárneho": {
+   "group": "A1",
+   "form": "titulárneho",
+   "text": "titulárneho",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "spell": "titulárnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:korporátneho": {
+   "group": "A1",
+   "form": "korporátneho",
+   "text": "korporátneho",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "spell": "korporátnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:reprezentatívneho": {
+   "group": "A1",
+   "form": "reprezentatívneho",
+   "text": "reprezentatívneho",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "spell": "reprezentatívnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:vážnej": {
+   "group": "A1",
+   "form": "vážnej",
+   "text": "vážnej",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "vážnèj",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:prázdnej": {
+   "group": "A1",
+   "form": "prázdnej",
+   "text": "prázdnej",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "unstable",
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.667,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 0.667,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "RIGHT"
+   },
+   "spell": "prázdnèj",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:binárneho": {
+   "group": "A1",
+   "form": "binárneho",
+   "text": "binárneho",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "spell": "binárnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:alternatívneho": {
+   "group": "A1",
+   "form": "alternatívneho",
+   "text": "alternatívneho",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "spell": "alternatívnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:elementárnej": {
+   "group": "A1",
+   "form": "elementárnej",
+   "text": "elementárnej",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "RIGHT"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "RIGHT"
+   },
+   "spell": "elementárnèj",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:diferenciálnej": {
+   "group": "A1",
+   "form": "diferenciálnej",
+   "text": "diferenciálnej",
+   "acted": false,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL",
+    "same_text": true
+   }
+  },
+  "A1:dvadsiateho": {
+   "group": "A1",
+   "form": "dvadsiateho",
+   "text": "dvadsiateho",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "unstable",
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.5,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 0.278,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "dvadsiatèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:profesionálnej": {
+   "group": "A1",
+   "form": "profesionálnej",
+   "text": "profesionálnej",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "profesionálnèj",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:maximálnej": {
+   "group": "A1",
+   "form": "maximálnej",
+   "text": "maximálnej",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "maximálnèj",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:správneho": {
+   "group": "A1",
+   "form": "správneho",
+   "text": "správneho",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "správnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:feudálneho": {
+   "group": "A1",
+   "form": "feudálneho",
+   "text": "feudálneho",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "RIGHT"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "RIGHT"
+   },
+   "spell": "feudálnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:feudálnej": {
+   "group": "A1",
+   "form": "feudálnej",
+   "text": "feudálnej",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "RIGHT"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "RIGHT"
+   },
+   "spell": "feudálnèj",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:charitatívneho": {
+   "group": "A1",
+   "form": "charitatívneho",
+   "text": "charitatívneho",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "spell": "charitatívnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:generálnemu": {
+   "group": "A1",
+   "form": "generálnemu",
+   "text": "generálnemu",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "generálnèmu",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:protektorátneho": {
+   "group": "A1",
+   "form": "protektorátneho",
+   "text": "protektorátneho",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "spell": "protektorátnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:medziplanetárneho": {
+   "group": "A1",
+   "form": "medziplanetárneho",
+   "text": "medziplanetárneho",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "spell": "medziplanetárnèho",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A1:termonukleárnej": {
+   "group": "A1",
+   "form": "termonukleárnej",
+   "text": "termonukleárnej",
+   "acted": false,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL",
+    "same_text": true
+   }
+  },
+  "A1:iracionálnej": {
+   "group": "A1",
+   "form": "iracionálnej",
+   "text": "iracionálnej",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 18
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 18
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "iracionálnèj",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:čierne": {
+   "group": "A2",
+   "form": "čierne",
+   "text": "Záujem o čierne diery znovu vzplanul v roku 1967 s pokrokom v oblasti teórie a pokusov.",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "WRONG",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.0,
+      "n": 6
+     }
+    },
+    "word": "WRONG"
+   },
+   "spell": "čiernè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:rôzne": {
+   "group": "A2",
+   "form": "rôzne",
+   "text": "Toto cestovanie mladého Mateja prinútilo poznávať rôzne kúty Uhorska, ich zemepis, faunu a flóru.",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "RIGHT"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "RIGHT"
+   },
+   "spell": "rôznè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:fyzikálne": {
+   "group": "A2",
+   "form": "fyzikálne",
+   "text": "Fyzikálne charakteristiky",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.833,
+      "n": 6
+     }
+    },
+    "word": "RIGHT"
+   },
+   "on": {
+    "verdict": "WRONG",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.0,
+      "n": 6
+     }
+    },
+    "word": "WRONG"
+   },
+   "spell": "fyzikálnè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:štátne": {
+   "group": "A2",
+   "form": "štátne",
+   "text": "V roku 1930 bol Karol Wojtyła prijatý na Štátne chlapčenské gymnázium Marcina Wadowity vo Wadowiciach.",
+   "acted": true,
+   "off": {
+    "verdict": "WRONG",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.167,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.167,
+      "n": 6
+     }
+    },
+    "word": "WRONG"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "RIGHT"
+   },
+   "spell": "štátnè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:vážne": {
+   "group": "A2",
+   "form": "vážne",
+   "text": "Batoh s PLSS mal tendenciu ich prevažovať dozadu, ale ani jeden z astronautov nemal vážne problémy s udržaním stability.",
+   "acted": true,
+   "off": {
+    "verdict": "WRONG",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.167,
+      "n": 6
+     }
+    },
+    "word": "WRONG"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "vážnè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:sociálne": {
+   "group": "A2",
+   "form": "sociálne",
+   "text": "V súčasnosti nárečia neplnia všetky sociálne funkcie, ktoré náležia plnohodnotnému jazykovému útvaru.",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "RIGHT"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "RIGHT"
+   },
+   "spell": "sociálnè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:pozitívne": {
+   "group": "A2",
+   "form": "pozitívne",
+   "text": "Hoci vládne väčšinový konsenzus, že Bush uskutočnil významné zmeny, neexistuje konsenzus, či tieto zmeny boli pozitívne alebo negatívne.",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "WRONG",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.0,
+      "n": 6
+     }
+    },
+    "word": "WRONG"
+   },
+   "spell": "pozitívnè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:právne": {
+   "group": "A2",
+   "form": "právne",
+   "text": "Schválením tohto Najvyšší súd Floridy presiahol svoje právne kompetencie, čo hneď napadli právnici Georgea W. Busha.",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "WRONG",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.0,
+      "n": 6
+     }
+    },
+    "word": "WRONG"
+   },
+   "spell": "právnè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:environmentálne": {
+   "group": "A2",
+   "form": "environmentálne",
+   "text": "Environmentálne skupiny naznačujú, že mnohí členovia Bushovej vlády majú prepojenia s energetickým, automobilovým priemyslom a inými skupinami, ktoré sa stavajú proti ochrane životného prostredia.",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "RIGHT"
+   },
+   "on": {
+    "verdict": "WRONG",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.0,
+      "n": 6
+     }
+    },
+    "word": "WRONG"
+   },
+   "spell": "environmentálnè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:morálne": {
+   "group": "A2",
+   "form": "morálne",
+   "text": "Ďalšou dôležitou témou boli morálne otázky.",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "RIGHT"
+   },
+   "on": {
+    "verdict": "WRONG",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.0,
+      "n": 6
+     }
+    },
+    "word": "WRONG"
+   },
+   "spell": "morálnè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:masívne": {
+   "group": "A2",
+   "form": "masívne",
+   "text": "Je zaujímavé, že neexistuje dôkaz pre masívne čierne diery v stredoch uzavretých hviezdokop, čo ukazuje na ich fundamentálnu odlišnosť od galaxií.",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "spell": "masívnè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:nedávne": {
+   "group": "A2",
+   "form": "nedávne",
+   "text": "Nedávne objavy",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "WRONG",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.167,
+      "n": 6
+     }
+    },
+    "word": "WRONG"
+   },
+   "spell": "nedávnè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:miestne": {
+   "group": "A2",
+   "form": "miestne",
+   "text": "Stále stáda používajú miestne dialekty.",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "unstable",
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.667,
+      "n": 6
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "miestnè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:extrémne": {
+   "group": "A2",
+   "form": "extrémne",
+   "text": "V neskorších rokoch pápež kritizoval aj niektoré extrémne verzie korporátneho kapitalizmu.",
+   "acted": true,
+   "off": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "CANNOT_TELL",
+    "reason": "no-truth",
+    "listeners": {},
+    "word": "CANNOT_TELL"
+   },
+   "spell": "extrémnè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:ambiciózne": {
+   "group": "A2",
+   "form": "ambiciózne",
+   "text": "Ako riaditeľ mal ambiciózne plány.",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "WRONG",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.0,
+      "n": 6
+     }
+    },
+    "word": "WRONG"
+   },
+   "spell": "ambicióznè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:funkcionálne": {
+   "group": "A2",
+   "form": "funkcionálne",
+   "text": "Python podporuje objektovo orientované, štruktúrované aj funkcionálne programovanie.",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "RIGHT"
+   },
+   "on": {
+    "verdict": "WRONG",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.0,
+      "n": 6
+     }
+    },
+    "word": "WRONG"
+   },
+   "spell": "funkcionálnè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:efektívne": {
+   "group": "A2",
+   "form": "efektívne",
+   "text": "Numerická analýza skúma metódy na efektívne riešenie rôznych matematických problémov na počítačoch a zaokrúhľovacie chyby, ktoré pri numerickom riešení vznikajú.",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "WRONG",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.0,
+      "n": 6
+     }
+    },
+    "word": "WRONG"
+   },
+   "spell": "efektívnè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:zvláštne": {
+   "group": "A2",
+   "form": "zvláštne",
+   "text": "Zvláštne inštrukcie doručili tatárski poslovia miestodržiteľom provincií.",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.833,
+      "n": 6
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "WRONG",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.0,
+      "n": 6
+     }
+    },
+    "word": "WRONG"
+   },
+   "spell": "zvláštnè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:negatívne": {
+   "group": "A2",
+   "form": "negatívne",
+   "text": "Ďalšie negatívne hodnotenie vniesli novovekí historici, najmä E. Gibbon a J. Borckhardt.",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 1.0,
+      "n": 6
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "spell": "negatívnè",
+   "guard": "pass",
+   "guard_reasons": []
+  },
+  "A2:literárne": {
+   "group": "A2",
+   "form": "literárne",
+   "text": "Obsah časopisu Vedem tvorily básne, eseje, vtipy, dialógy, literárne kritiky, poviedky a kresby.",
+   "acted": true,
+   "off": {
+    "verdict": "RIGHT",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 1.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.833,
+      "n": 6
+     }
+    },
+    "word": "CANNOT_TELL"
+   },
+   "on": {
+    "verdict": "WRONG",
+    "reason": null,
+    "listeners": {
+     "phones": {
+      "right_fraction": 0.0,
+      "n": 6
+     },
+     "probe": {
+      "right_fraction": 0.0,
+      "n": 6
+     }
+    },
+    "word": "WRONG"
+   },
+   "spell": "literárnè",
+   "guard": "pass",
+   "guard_reasons": []
+  }
+ },
+ "harvest": {
+  "A1": [
+   "vládneho",
+   "rádioaktívneho",
+   "formálneho",
+   "súdnej",
+   "vesmírneho",
+   "individuálnej",
+   "marginálnej",
+   "homosexuálnemu",
+   "federálneho",
+   "oficiálneho",
+   "štítnej",
+   "katastrofálnej",
+   "momentálnej",
+   "kontinentálnej",
+   "medziplanetárnej",
+   "mierneho",
+   "fyzikálnej",
+   "agresívneho",
+   "prísneho",
+   "titulárneho",
+   "korporátneho",
+   "reprezentatívneho",
+   "vážnej",
+   "prázdnej",
+   "binárneho",
+   "alternatívneho",
+   "elementárnej",
+   "diferenciálnej",
+   "dvadsiateho",
+   "profesionálnej",
+   "maximálnej",
+   "správneho",
+   "feudálneho",
+   "feudálnej",
+   "charitatívneho",
+   "generálnemu",
+   "protektorátneho",
+   "medziplanetárneho",
+   "termonukleárnej",
+   "iracionálnej"
+  ],
+  "A2": [
+   {
+    "form": "čierne",
+    "sentence": "Záujem o čierne diery znovu vzplanul v roku 1967 s pokrokom v oblasti teórie a pokusov."
+   },
+   {
+    "form": "rôzne",
+    "sentence": "Toto cestovanie mladého Mateja prinútilo poznávať rôzne kúty Uhorska, ich zemepis, faunu a flóru."
+   },
+   {
+    "form": "fyzikálne",
+    "sentence": "Fyzikálne charakteristiky"
+   },
+   {
+    "form": "štátne",
+    "sentence": "V roku 1930 bol Karol Wojtyła prijatý na Štátne chlapčenské gymnázium Marcina Wadowity vo Wadowiciach."
+   },
+   {
+    "form": "vážne",
+    "sentence": "Batoh s PLSS mal tendenciu ich prevažovať dozadu, ale ani jeden z astronautov nemal vážne problémy s udržaním stability."
+   },
+   {
+    "form": "sociálne",
+    "sentence": "V súčasnosti nárečia neplnia všetky sociálne funkcie, ktoré náležia plnohodnotnému jazykovému útvaru."
+   },
+   {
+    "form": "pozitívne",
+    "sentence": "Hoci vládne väčšinový konsenzus, že Bush uskutočnil významné zmeny, neexistuje konsenzus, či tieto zmeny boli pozitívne alebo negatívne."
+   },
+   {
+    "form": "právne",
+    "sentence": "Schválením tohto Najvyšší súd Floridy presiahol svoje právne kompetencie, čo hneď napadli právnici Georgea W. Busha."
+   },
+   {
+    "form": "environmentálne",
+    "sentence": "Environmentálne skupiny naznačujú, že mnohí členovia Bushovej vlády majú prepojenia s energetickým, automobilovým priemyslom a inými skupinami, ktoré sa stavajú proti ochrane životného prostredia."
+   },
+   {
+    "form": "morálne",
+    "sentence": "Ďalšou dôležitou témou boli morálne otázky."
+   },
+   {
+    "form": "masívne",
+    "sentence": "Je zaujímavé, že neexistuje dôkaz pre masívne čierne diery v stredoch uzavretých hviezdokop, čo ukazuje na ich fundamentálnu odlišnosť od galaxií."
+   },
+   {
+    "form": "nedávne",
+    "sentence": "Nedávne objavy"
+   },
+   {
+    "form": "miestne",
+    "sentence": "Stále stáda používajú miestne dialekty."
+   },
+   {
+    "form": "extrémne",
+    "sentence": "V neskorších rokoch pápež kritizoval aj niektoré extrémne verzie korporátneho kapitalizmu."
+   },
+   {
+    "form": "ambiciózne",
+    "sentence": "Ako riaditeľ mal ambiciózne plány."
+   },
+   {
+    "form": "funkcionálne",
+    "sentence": "Python podporuje objektovo orientované, štruktúrované aj funkcionálne programovanie."
+   },
+   {
+    "form": "efektívne",
+    "sentence": "Numerická analýza skúma metódy na efektívne riešenie rôznych matematických problémov na počítačoch a zaokrúhľovacie chyby, ktoré pri numerickom riešení vznikajú."
+   },
+   {
+    "form": "zvláštne",
+    "sentence": "Zvláštne inštrukcie doručili tatárski poslovia miestodržiteľom provincií."
+   },
+   {
+    "form": "negatívne",
+    "sentence": "Ďalšie negatívne hodnotenie vniesli novovekí historici, najmä E. Gibbon a J. Borckhardt."
+   },
+   {
+    "form": "literárne",
+    "sentence": "Obsah časopisu Vedem tvorily básne, eseje, vtipy, dialógy, literárne kritiky, poviedky a kresby."
+   }
+  ],
+  "B_adverbs": {
+   "n": 30,
+   "classifier_ADJ": 1,
+   "changed": 0,
+   "items": [
+    {
+     "form": "reálne",
+     "decide": null,
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "intenzívne",
+     "decide": "ADV",
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "konkrétne",
+     "decide": null,
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "spektakulárne",
+     "decide": "ADV",
+     "changed": false,
+     "in_lexicon": false
+    },
+    {
+     "form": "mimoriadne",
+     "decide": null,
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "minimálne",
+     "decide": null,
+     "changed": false,
+     "in_lexicon": false
+    },
+    {
+     "form": "vážne",
+     "decide": null,
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "momentálne",
+     "decide": "ADV",
+     "changed": false,
+     "in_lexicon": false
+    },
+    {
+     "form": "vzácne",
+     "decide": "ADV",
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "definitívne",
+     "decide": null,
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "úplne",
+     "decide": "ADV",
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "niekde",
+     "decide": null,
+     "changed": false,
+     "in_lexicon": false
+    },
+    {
+     "form": "literárne",
+     "decide": null,
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "formálne",
+     "decide": null,
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "rituálne",
+     "decide": null,
+     "changed": false,
+     "in_lexicon": false
+    },
+    {
+     "form": "miestne",
+     "decide": null,
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "inštinktívne",
+     "decide": "ADV",
+     "changed": false,
+     "in_lexicon": false
+    },
+    {
+     "form": "nesmierne",
+     "decide": null,
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "smiešne",
+     "decide": null,
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "teatrálne",
+     "decide": "ADV",
+     "changed": false,
+     "in_lexicon": false
+    },
+    {
+     "form": "krásne",
+     "decide": null,
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "normálne",
+     "decide": "ADV",
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "rázne",
+     "decide": "ADV",
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "mierne",
+     "decide": "ADV",
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "agresívne",
+     "decide": null,
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "kolektívne",
+     "decide": "ADV",
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "oficiálne",
+     "decide": "ADV",
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "špeciálne",
+     "decide": null,
+     "changed": false,
+     "in_lexicon": true
+    },
+    {
+     "form": "víťazoslávne",
+     "decide": "ADV",
+     "changed": false,
+     "in_lexicon": false
+    },
+    {
+     "form": "priečne",
+     "decide": "ADJ",
+     "changed": false,
+     "in_lexicon": false
+    }
+   ],
+   "pool": 161
+  },
+  "B": {
+   "n": 60,
+   "by_upos": {
+    "X": 1,
+    "DET": 2,
+    "PROPN": 4,
+    "VERB": 24,
+    "NOUN": 27,
+    "PART": 2
+   },
+   "by_end": {
+    "eho": 2,
+    "ej": 1,
+    "e": 57
+   },
+   "changed": 0,
+   "changed_items": []
+  }
+ },
+ "v1_grave_e_rule_FAILED_GATE": {
+  "A1_eho_emu_ej": {
+   "n": 40,
+   "acted": 33,
+   "off": {
+    "CANNOT_TELL": 22,
+    "RIGHT": 18
+   },
+   "on": {
+    "RIGHT": 23,
+    "CANNOT_TELL": 17
+   },
+   "guard_pass": 33,
+   "guard_of_acted": 33,
+   "right_to_wrong": [],
+   "gained_right": [
+    "vládneho",
+    "mierneho",
+    "prísneho",
+    "prázdnej",
+    "dvadsiateho"
+   ]
+  },
+  "A2_e_sentences": {
+   "n": 20,
+   "acted": 20,
+   "off": {
+    "RIGHT": 15,
+    "WRONG": 2,
+    "CANNOT_TELL": 3
+   },
+   "on": {
+    "WRONG": 12,
+    "RIGHT": 6,
+    "CANNOT_TELL": 2
+   },
+   "guard_pass": 20,
+   "guard_of_acted": 20,
+   "right_to_wrong": [
+    "čierne",
+    "fyzikálne",
+    "pozitívne",
+    "právne",
+    "environmentálne",
+    "morálne",
+    "nedávne",
+    "ambiciózne",
+    "funkcionálne",
+    "efektívne",
+    "zvláštne",
+    "literárne"
+   ],
+   "gained_right": [
+    "štátne",
+    "vážne",
+    "miestne"
+   ]
+  },
+  "gate": {
+   "wrong_off": 2,
+   "wrong_on": 12,
+   "lower": false,
+   "right_to_wrong": [
+    "čierne",
+    "fyzikálne",
+    "pozitívne",
+    "právne",
+    "environmentálne",
+    "morálne",
+    "nedávne",
+    "ambiciózne",
+    "funkcionálne",
+    "efektívne",
+    "zvláštne",
+    "literárne"
+   ],
+   "guard_rate": 1.0,
+   "B_non_adjectives_changed": 0,
+   "pass": false
+  }
+ },
+ "v2_do_no_harm": {
+  "rule": "-e token, lexicon hit + pos.decide ADJ + chain wrote soft n/t/d before final e -> make that consonant hard again; no action on -eho/-emu/-ej; no grave e",
+  "text_check": {
+   "dev+test": {
+    "adj_e_tokens": 53,
+    "rewritten_by_chain": 42,
+    "left_alone": 11,
+    "restored_by_rule": 16
+   },
+   "train": {
+    "adj_e_tokens": 105,
+    "rewritten_by_chain": 63,
+    "left_alone": 42,
+    "restored_by_rule": 45
+   }
+  },
+  "audio": {
+   "n": 40,
+   "acted": 33,
+   "off": {
+    "RIGHT": 33,
+    "WRONG": 2,
+    "CANNOT_TELL": 5
+   },
+   "on": {
+    "RIGHT": 12,
+    "WRONG": 19,
+    "CANNOT_TELL": 9
+   },
+   "right_to_wrong": [
+    "fyzikálne",
+    "environmentálne",
+    "morálne",
+    "ambiciózne",
+    "funkcionálne",
+    "zvláštne",
+    "literárne",
+    "inštitucionálne",
+    "cirkevnoprávne",
+    "sexuálne",
+    "vizuálne",
+    "starodávne",
+    "vrúcne",
+    "kontinuálne",
+    "regionálne",
+    "oficiálne"
+   ],
+   "improved": [],
+   "gate": {
+    "no_right_to_wrong": false,
+    "wrong_on_le_off": false,
+    "right_on_ge_off": false,
+    "at_least_one_improved": false,
+    "pass": false
+   },
+   "by_group": {
+    "A2": {
+     "off": {
+      "RIGHT": 15,
+      "WRONG": 2,
+      "CANNOT_TELL": 3
+     },
+     "on": {
+      "RIGHT": 6,
+      "WRONG": 9,
+      "CANNOT_TELL": 5
+     },
+     "acted": 13
+    },
+    "T": {
+     "off": {
+      "RIGHT": 18,
+      "CANNOT_TELL": 2
+     },
+     "on": {
+      "WRONG": 10,
+      "CANNOT_TELL": 4,
+      "RIGHT": 6
+     },
+     "acted": 20
+    }
+   },
+   "a2_sentences_where_chain_rewrites_word_today": 18
+  },
+  "B_negative_controls": {
+   "B": {
+    "n": 60,
+    "by_upos": {
+     "X": 1,
+     "DET": 2,
+     "PROPN": 4,
+     "VERB": 24,
+     "NOUN": 27,
+     "PART": 2
+    },
+    "by_end": {
+     "eho": 2,
+     "ej": 1,
+     "e": 57
+    },
+    "changed": 0,
+    "changed_items": []
+   },
+   "B_adverbs": {
+    "n": 30,
+    "classifier_ADJ": 1,
+    "changed": 0,
+    "items": [
+     {
+      "form": "reálne",
+      "decide": null,
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "intenzívne",
+      "decide": "ADV",
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "konkrétne",
+      "decide": null,
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "spektakulárne",
+      "decide": "ADV",
+      "changed": false,
+      "in_lexicon": false
+     },
+     {
+      "form": "mimoriadne",
+      "decide": null,
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "minimálne",
+      "decide": null,
+      "changed": false,
+      "in_lexicon": false
+     },
+     {
+      "form": "vážne",
+      "decide": null,
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "momentálne",
+      "decide": "ADV",
+      "changed": false,
+      "in_lexicon": false
+     },
+     {
+      "form": "vzácne",
+      "decide": "ADV",
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "definitívne",
+      "decide": null,
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "úplne",
+      "decide": "ADV",
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "niekde",
+      "decide": null,
+      "changed": false,
+      "in_lexicon": false
+     },
+     {
+      "form": "literárne",
+      "decide": null,
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "formálne",
+      "decide": null,
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "rituálne",
+      "decide": null,
+      "changed": false,
+      "in_lexicon": false
+     },
+     {
+      "form": "miestne",
+      "decide": null,
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "inštinktívne",
+      "decide": "ADV",
+      "changed": false,
+      "in_lexicon": false
+     },
+     {
+      "form": "nesmierne",
+      "decide": null,
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "smiešne",
+      "decide": null,
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "teatrálne",
+      "decide": "ADV",
+      "changed": false,
+      "in_lexicon": false
+     },
+     {
+      "form": "krásne",
+      "decide": null,
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "normálne",
+      "decide": "ADV",
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "rázne",
+      "decide": "ADV",
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "mierne",
+      "decide": "ADV",
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "agresívne",
+      "decide": null,
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "kolektívne",
+      "decide": "ADV",
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "oficiálne",
+      "decide": "ADV",
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "špeciálne",
+      "decide": null,
+      "changed": false,
+      "in_lexicon": true
+     },
+     {
+      "form": "víťazoslávne",
+      "decide": "ADV",
+      "changed": false,
+      "in_lexicon": false
+     },
+     {
+      "form": "priečne",
+      "decide": "ADJ",
+      "changed": false,
+      "in_lexicon": false
+     }
+    ],
+    "pool": 161
+   }
+  },
+  "items": {
+   "A2:čierne": {
+    "group": "A2",
+    "form": "čierne",
+    "text": "Záujem o čierne diery znovu vzplanul v roku 1967 s pokrokom v oblasti teórie a pokusov.",
+    "acted": true,
+    "off_text": "Záujem o čierňe ďiery znovu vzplanul v roku 1967 s pokrokom v oblasťi teórie a pokusov.",
+    "on_text": "Záujem o čierne ďiery znovu vzplanul v roku 1967 s pokrokom v oblasťi teórie a pokusov.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "RIGHT",
+     "reason": null
+    }
+   },
+   "A2:rôzne": {
+    "group": "A2",
+    "form": "rôzne",
+    "text": "Toto cestovanie mladého Mateja prinútilo poznávať rôzne kúty Uhorska, ich zemepis, faunu a flóru.",
+    "acted": false,
+    "off_text": "Toto cestovaňie mladého Maťeja prinúťilo poznávať rôzne kúty Uhorska, ich zemepis, faunu a flóru.",
+    "on_text": "Toto cestovaňie mladého Maťeja prinúťilo poznávať rôzne kúty Uhorska, ich zemepis, faunu a flóru.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "same_text": true
+    }
+   },
+   "A2:fyzikálne": {
+    "group": "A2",
+    "form": "fyzikálne",
+    "text": "Fyzikálne charakteristiky",
+    "acted": true,
+    "off_text": "Fyzikálňe charakteristiky",
+    "on_text": "Fyzikálne charakteristiky",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "A2:štátne": {
+    "group": "A2",
+    "form": "štátne",
+    "text": "V roku 1930 bol Karol Wojtyła prijatý na Štátne chlapčenské gymnázium Marcina Wadowity vo Wadowiciach.",
+    "acted": false,
+    "off_text": "V roku 1930 bol Karol Wojtyła prijatý na Štátne chlapčenské gymnázium Marcina Wadowity vo Wadowiciach.",
+    "on_text": "V roku 1930 bol Karol Wojtyła prijatý na Štátne chlapčenské gymnázium Marcina Wadowity vo Wadowiciach.",
+    "off": {
+     "verdict": "WRONG",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null,
+     "same_text": true
+    }
+   },
+   "A2:vážne": {
+    "group": "A2",
+    "form": "vážne",
+    "text": "Batoh s PLSS mal tendenciu ich prevažovať dozadu, ale ani jeden z astronautov nemal vážne problémy s udržaním stability.",
+    "acted": false,
+    "off_text": "Batoh s PLSS mal tendenciu ich prevažovať dozadu, ale aňi jeden z astronautov ňemal vážne problémy s udržaňím stability.",
+    "on_text": "Batoh s PLSS mal tendenciu ich prevažovať dozadu, ale aňi jeden z astronautov ňemal vážne problémy s udržaňím stability.",
+    "off": {
+     "verdict": "WRONG",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null,
+     "same_text": true
+    }
+   },
+   "A2:sociálne": {
+    "group": "A2",
+    "form": "sociálne",
+    "text": "V súčasnosti nárečia neplnia všetky sociálne funkcie, ktoré náležia plnohodnotnému jazykovému útvaru.",
+    "acted": false,
+    "off_text": "V súčasnosťi nárečia ňeplňia všetky sociálne funkcie, ktoré náležia plnohodnotnému jazykovému útvaru.",
+    "on_text": "V súčasnosťi nárečia ňeplňia všetky sociálne funkcie, ktoré náležia plnohodnotnému jazykovému útvaru.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "same_text": true
+    }
+   },
+   "A2:pozitívne": {
+    "group": "A2",
+    "form": "pozitívne",
+    "text": "Hoci vládne väčšinový konsenzus, že Bush uskutočnil významné zmeny, neexistuje konsenzus, či tieto zmeny boli pozitívne alebo negatívne.",
+    "acted": true,
+    "off_text": "Hoci vládňe väčšinový konsenzus, že Bush uskutočňil významné zmeny, ňeexistuje konsenzus, či tieto zmeny boli pozitívňe alebo negatívne.",
+    "on_text": "Hoci vládňe väčšinový konsenzus, že Bush uskutočňil významné zmeny, ňeexistuje konsenzus, či tieto zmeny boli pozitívne alebo negatívne.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable"
+    }
+   },
+   "A2:právne": {
+    "group": "A2",
+    "form": "právne",
+    "text": "Schválením tohto Najvyšší súd Floridy presiahol svoje právne kompetencie, čo hneď napadli právnici Georgea W. Busha.",
+    "acted": true,
+    "off_text": "Schváleňím tohto Najvyšší súd Floridy presiahol svoje právňe kompetencie, čo hňeď napadli právňici Georgea W. Busha.",
+    "on_text": "Schváleňím tohto Najvyšší súd Floridy presiahol svoje právne kompetencie, čo hňeď napadli právňici Georgea W. Busha.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "RIGHT",
+     "reason": null
+    }
+   },
+   "A2:environmentálne": {
+    "group": "A2",
+    "form": "environmentálne",
+    "text": "Environmentálne skupiny naznačujú, že mnohí členovia Bushovej vlády majú prepojenia s energetickým, automobilovým priemyslom a inými skupinami, ktoré sa stavajú proti ochrane životného prostredia.",
+    "acted": true,
+    "off_text": "Environmentálňe skupiny naznačujú, že mnohí členovia Bushovej vlády majú prepojeňia s energetickým, automobilovým priemyslom a inými skupinami, ktoré sa stavajú proťi ochraňe životného prostreďia.",
+    "on_text": "Environmentálne skupiny naznačujú, že mnohí členovia Bushovej vlády majú prepojeňia s energetickým, automobilovým priemyslom a inými skupinami, ktoré sa stavajú proťi ochraňe životného prostreďia.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "A2:morálne": {
+    "group": "A2",
+    "form": "morálne",
+    "text": "Ďalšou dôležitou témou boli morálne otázky.",
+    "acted": true,
+    "off_text": "Ďalšou dôležitou témou boli morálňe otázky.",
+    "on_text": "Ďalšou dôležitou témou boli morálne otázky.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "A2:masívne": {
+    "group": "A2",
+    "form": "masívne",
+    "text": "Je zaujímavé, že neexistuje dôkaz pre masívne čierne diery v stredoch uzavretých hviezdokop, čo ukazuje na ich fundamentálnu odlišnosť od galaxií.",
+    "acted": true,
+    "off_text": "Je zaujímavé, že ňeexistuje dôkaz pre masívňe čierňe ďiery v stredoch uzavretých hviezdokop, čo ukazuje na ich fundamentálnu odlišnosť od galaxií.",
+    "on_text": "Je zaujímavé, že ňeexistuje dôkaz pre masívňe čierne ďiery v stredoch uzavretých hviezdokop, čo ukazuje na ich fundamentálnu odlišnosť od galaxií.",
+    "off": {
+     "verdict": "CANNOT_TELL",
+     "reason": "no-truth"
+    },
+    "on": {
+     "verdict": "CANNOT_TELL",
+     "reason": "no-truth"
+    }
+   },
+   "A2:nedávne": {
+    "group": "A2",
+    "form": "nedávne",
+    "text": "Nedávne objavy",
+    "acted": true,
+    "off_text": "Ňedávňe objavy",
+    "on_text": "Ňedávne objavy",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable"
+    }
+   },
+   "A2:miestne": {
+    "group": "A2",
+    "form": "miestne",
+    "text": "Stále stáda používajú miestne dialekty.",
+    "acted": false,
+    "off_text": "Stále stáda používajú miestne dialekty.",
+    "on_text": "Stále stáda používajú miestne dialekty.",
+    "off": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable"
+    },
+    "on": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "same_text": true
+    }
+   },
+   "A2:extrémne": {
+    "group": "A2",
+    "form": "extrémne",
+    "text": "V neskorších rokoch pápež kritizoval aj niektoré extrémne verzie korporátneho kapitalizmu.",
+    "acted": false,
+    "off_text": "V ňeskorších rokoch pápež kritizoval aj ňiektoré extrémňe verzie korporátneho kapitalizmu.",
+    "on_text": "V ňeskorších rokoch pápež kritizoval aj ňiektoré extrémňe verzie korporátneho kapitalizmu.",
+    "off": {
+     "verdict": "CANNOT_TELL",
+     "reason": "no-truth"
+    },
+    "on": {
+     "verdict": "CANNOT_TELL",
+     "reason": "no-truth",
+     "same_text": true
+    }
+   },
+   "A2:ambiciózne": {
+    "group": "A2",
+    "form": "ambiciózne",
+    "text": "Ako riaditeľ mal ambiciózne plány.",
+    "acted": true,
+    "off_text": "Ako riaďiťeľ mal ambiciózňe plány.",
+    "on_text": "Ako riaďiťeľ mal ambiciózne plány.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "A2:funkcionálne": {
+    "group": "A2",
+    "form": "funkcionálne",
+    "text": "Python podporuje objektovo orientované, štruktúrované aj funkcionálne programovanie.",
+    "acted": true,
+    "off_text": "Python podporuje objektovo orientované, štruktúrované aj funkcionálňe programovaňie.",
+    "on_text": "Python podporuje objektovo orientované, štruktúrované aj funkcionálne programovaňie.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "A2:efektívne": {
+    "group": "A2",
+    "form": "efektívne",
+    "text": "Numerická analýza skúma metódy na efektívne riešenie rôznych matematických problémov na počítačoch a zaokrúhľovacie chyby, ktoré pri numerickom riešení vznikajú.",
+    "acted": true,
+    "off_text": "Numerická analýza skúma metódy na efektívňe riešeňie rôznych matematických problémov na počítačoch a zaokrúhľovacie chyby, ktoré pri numerickom riešeňí vzňikajú.",
+    "on_text": "Numerická analýza skúma metódy na efektívne riešeňie rôznych matematických problémov na počítačoch a zaokrúhľovacie chyby, ktoré pri numerickom riešeňí vzňikajú.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "RIGHT",
+     "reason": null
+    }
+   },
+   "A2:zvláštne": {
+    "group": "A2",
+    "form": "zvláštne",
+    "text": "Zvláštne inštrukcie doručili tatárski poslovia miestodržiteľom provincií.",
+    "acted": true,
+    "off_text": "Zvláštňe inštrukcie doručili tatárski poslovia miestodržiťeľom provincií.",
+    "on_text": "Zvláštne inštrukcie doručili tatárski poslovia miestodržiťeľom provincií.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "A2:negatívne": {
+    "group": "A2",
+    "form": "negatívne",
+    "text": "Ďalšie negatívne hodnotenie vniesli novovekí historici, najmä E. Gibbon a J. Borckhardt.",
+    "acted": false,
+    "off_text": "Ďalšie negatívne hodnoťeňie vňiesli novovekí historici, najmä E. Gibbon a J. Borckhardt.",
+    "on_text": "Ďalšie negatívne hodnoťeňie vňiesli novovekí historici, najmä E. Gibbon a J. Borckhardt.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "same_text": true
+    }
+   },
+   "A2:literárne": {
+    "group": "A2",
+    "form": "literárne",
+    "text": "Obsah časopisu Vedem tvorily básne, eseje, vtipy, dialógy, literárne kritiky, poviedky a kresby.",
+    "acted": true,
+    "off_text": "Obsah časopisu Veďem tvorily básňe, eseje, vťipy, dialógy, literárňe kritiky, poviedky a kresby.",
+    "on_text": "Obsah časopisu Veďem tvorily básňe, eseje, vťipy, dialógy, literárne kritiky, poviedky a kresby.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "T:inštitucionálne": {
+    "group": "T",
+    "form": "inštitucionálne",
+    "text": "Vláda vytvorí systémové legislatívne a inštitucionálne predpoklady pre riešenie medzipodnikovej zadlženosti a s ňou súvisiacich pohľadávok štátu a verejných inštitúcií.",
+    "acted": true,
+    "off_text": "Vláda vytvorí systémové legislatívne a inštitucionálňe predpoklady pre riešeňie medzipodňikovej zadlženosťi a s ňou súvisiacich pohľadávok štátu a verejných inštitúcií.",
+    "on_text": "Vláda vytvorí systémové legislatívne a inštitucionálne predpoklady pre riešeňie medzipodňikovej zadlženosťi a s ňou súvisiacich pohľadávok štátu a verejných inštitúcií.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "T:cirkevnoprávne": {
+    "group": "T",
+    "form": "cirkevnoprávne",
+    "text": "Rovnakú spoluprácu so svetským sudcom predpokladajú v citovaných ustanoveniach aj sledované súdobé cirkevnoprávne príručky.",
+    "acted": true,
+    "off_text": "Rovnakú spoluprácu so svetským sudcom predpokladajú v citovaných ustanoveňiach aj sledované súdobé cirkevnoprávňe príručky.",
+    "on_text": "Rovnakú spoluprácu so svetským sudcom predpokladajú v citovaných ustanoveňiach aj sledované súdobé cirkevnoprávne príručky.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "T:sexuálne": {
+    "group": "T",
+    "form": "sexuálne",
+    "text": "Sexuálne puritánstvo Strany im nikto nevnútil.",
+    "acted": true,
+    "off_text": "Sexuálňe puritánstvo Strany im ňikto ňevnúťil.",
+    "on_text": "Sexuálne puritánstvo Strany im ňikto ňevnúťil.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "T:prekrásne": {
+    "group": "T",
+    "form": "prekrásne",
+    "text": "“ Bola si prekrásne bábätko,“ vravela mi.",
+    "acted": true,
+    "off_text": "“ Bola si prekrásňe bábätko,“ vravela mi.",
+    "on_text": "“ Bola si prekrásne bábätko,“ vravela mi.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable"
+    }
+   },
+   "T:legislatívne": {
+    "group": "T",
+    "form": "legislatívne",
+    "text": "Vláda vytvorí legislatívne, administratívne a kontrolné mechanizmy pre efektívne čerpanie zdrojov z fondov EÚ.",
+    "acted": true,
+    "off_text": "Vláda vytvorí legislatívne, administratívne a kontrolné mechanizmy pre efektívňe čerpaňie zdrojov z fondov EÚ.",
+    "on_text": "Vláda vytvorí legislatívne, administratívne a kontrolné mechanizmy pre efektívne čerpaňie zdrojov z fondov EÚ.",
+    "off": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable"
+    },
+    "on": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable"
+    }
+   },
+   "T:vizuálne": {
+    "group": "T",
+    "form": "vizuálne",
+    "text": "Vizuálne efekty: Armageddon",
+    "acted": true,
+    "off_text": "Vizuálňe efekty: Armageddon",
+    "on_text": "Vizuálne efekty: Armageddon",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "T:otázne": {
+    "group": "T",
+    "form": "otázne",
+    "text": "Je otázne, proti komu.",
+    "acted": true,
+    "off_text": "Je otázňe, proťi komu.",
+    "on_text": "Je otázne, proťi komu.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable"
+    }
+   },
+   "T:hodvábne": {
+    "group": "T",
+    "form": "hodvábne",
+    "text": "Blythe mi požičala prekrásne hodvábne modré šaty a v trojici sme sa zjavili v piatok večer na plese.",
+    "acted": true,
+    "off_text": "Blythe mi požičala prekrásňe hodvábňe modré šaty a v trojici sme sa zjavili v piatok večer na plese.",
+    "on_text": "Blythe mi požičala prekrásňe hodvábne modré šaty a v trojici sme sa zjavili v piatok večer na plese.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "RIGHT",
+     "reason": null
+    }
+   },
+   "T:trápne": {
+    "group": "T",
+    "form": "trápne",
+    "text": "Na chvíľu zavládlo trápne ticho, ale potom mu mama podala ruku.",
+    "acted": true,
+    "off_text": "Na chvíľu zavládlo trápňe ťicho, ale potom mu mama podala ruku.",
+    "on_text": "Na chvíľu zavládlo trápne ťicho, ale potom mu mama podala ruku.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "RIGHT",
+     "reason": null
+    }
+   },
+   "T:pôstne": {
+    "group": "T",
+    "form": "pôstne",
+    "text": "Kántrové pôstne dni sa spomínajú aj v Ladislavových a Kolomanových zákonoch.",
+    "acted": true,
+    "off_text": "Kántrové pôstňe dňi sa spomínajú aj v Laďislavových a Kolomanových zákonoch.",
+    "on_text": "Kántrové pôstne dňi sa spomínajú aj v Laďislavových a Kolomanových zákonoch.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "RIGHT",
+     "reason": null
+    }
+   },
+   "T:starodávne": {
+    "group": "T",
+    "form": "starodávne",
+    "text": "Na kozubovej rímse tikali starodávne hodiny s dvanásťhodinovým ciferníkom.",
+    "acted": true,
+    "off_text": "Na kozubovej rímse ťikali starodávňe hoďiny s dvanásťhoďinovým ciferňíkom.",
+    "on_text": "Na kozubovej rímse ťikali starodávne hoďiny s dvanásťhoďinovým ciferňíkom.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "T:vrúcne": {
+    "group": "T",
+    "form": "vrúcne",
+    "text": "Nechýbali vrúcne kontakty, dlhé lúčenie a pozvanie na ďalšie stretnutie.",
+    "acted": true,
+    "off_text": "Ňechýbali vrúcňe kontakty, dlhé lúčeňie a pozvaňie na ďalšie stretnuťie.",
+    "on_text": "Ňechýbali vrúcne kontakty, dlhé lúčeňie a pozvaňie na ďalšie stretnuťie.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "T:administratívne": {
+    "group": "T",
+    "form": "administratívne",
+    "text": "Vláda vytvorí legislatívne, administratívne a kontrolné mechanizmy pre efektívne čerpanie zdrojov z fondov EÚ.",
+    "acted": true,
+    "off_text": "Vláda vytvorí legislatívne, administratívne a kontrolné mechanizmy pre efektívňe čerpaňie zdrojov z fondov EÚ.",
+    "on_text": "Vláda vytvorí legislatívne, administratívne a kontrolné mechanizmy pre efektívne čerpaňie zdrojov z fondov EÚ.",
+    "off": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable"
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "T:kontinuálne": {
+    "group": "T",
+    "form": "kontinuálne",
+    "text": "Vláda zabezpečí kontinuálne transponovanie legislatívy EÚ pre bezpečnosť potravín a legislatívy politiky kvality a implementácie na podmienky potravinového dozoru v celom reťazci výroby potravín.",
+    "acted": true,
+    "off_text": "Vláda zabezpečí kontinuálňe transponovaňie legislatívy EÚ pre bezpečnosť potravín a legislatívy politiky kvality a implementácie na podmienky potravinového dozoru v celom reťazci výroby potravín.",
+    "on_text": "Vláda zabezpečí kontinuálne transponovaňie legislatívy EÚ pre bezpečnosť potravín a legislatívy politiky kvality a implementácie na podmienky potravinového dozoru v celom reťazci výroby potravín.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "T:regionálne": {
+    "group": "T",
+    "form": "regionálne",
+    "text": "Regionálne školstvo",
+    "acted": true,
+    "off_text": "Regionálňe školstvo",
+    "on_text": "Regionálne školstvo",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "T:čarokrásne": {
+    "group": "T",
+    "form": "čarokrásne",
+    "text": "Ja pred jej príchodom neprežívam nič čarokrásne.",
+    "acted": true,
+    "off_text": "Ja pred jej príchodom ňeprežívam ňič čarokrásňe.",
+    "on_text": "Ja pred jej príchodom ňeprežívam ňič čarokrásne.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable"
+    }
+   },
+   "T:škandalózne": {
+    "group": "T",
+    "form": "škandalózne",
+    "text": "V deň, keď som prišiel do bábkového divadla sám, pochopil som pravdu: naše správanie bolo škandalózne, skôr či neskôr by si nás všimli.",
+    "acted": true,
+    "off_text": "V ďeň, keď som prišiel do bábkového ďivadla sám, pochopil som pravdu: naše správaňie bolo škandalózňe, skôr či ňeskôr by si nás všimli.",
+    "on_text": "V ďeň, keď som prišiel do bábkového ďivadla sám, pochopil som pravdu: naše správaňie bolo škandalózne, skôr či ňeskôr by si nás všimli.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "RIGHT",
+     "reason": null
+    }
+   },
+   "T:oficiálne": {
+    "group": "T",
+    "form": "oficiálne",
+    "text": "Všetko prebehlo v tichosti, vedenie fakulty nevydalo nijaké oficiálne vyhlásenie.",
+    "acted": true,
+    "off_text": "Všetko prebehlo v ťichosťi, veďeňie fakulty ňevydalo ňijaké oficiálňe vyhláseňie.",
+    "on_text": "Všetko prebehlo v ťichosťi, veďeňie fakulty ňevydalo ňijaké oficiálne vyhláseňie.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "WRONG",
+     "reason": null
+    }
+   },
+   "T:rozvážne": {
+    "group": "T",
+    "form": "rozvážne",
+    "text": "Má tmavé pokojné oči a je to rozvážne stvorenie.“",
+    "acted": true,
+    "off_text": "Má tmavé pokojné oči a je to rozvážňe stvoreňie.“",
+    "on_text": "Má tmavé pokojné oči a je to rozvážne stvoreňie.“",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "RIGHT",
+     "reason": null
+    }
+   },
+   "T:smiešne": {
+    "group": "T",
+    "form": "smiešne",
+    "text": "Mal neuveriteľne dlhé, tenké nohy a smiešne, malé, hnedé a guľaté telíčko.",
+    "acted": true,
+    "off_text": "Mal ňeuveriťeľňe dlhé, ťenké nohy a smiešňe, malé, hňedé a guľaté ťelíčko.",
+    "on_text": "Mal ňeuveriťeľňe dlhé, ťenké nohy a smiešne, malé, hňedé a guľaté ťelíčko.",
+    "off": {
+     "verdict": "RIGHT",
+     "reason": null
+    },
+    "on": {
+     "verdict": "RIGHT",
+     "reason": null
+    }
+   }
+  },
+  "restored_examples_dev_test": [
+   [
+    "pozitívne",
+    "pozitívňe",
+    "pozitívne",
+    "Hoci vládne väčšinový konsenzus, že Bush uskutočnil významné zmeny, neexistuje konsenzus, či tieto zmeny boli pozitívne alebo negatívne.",
+    15
+   ],
+   [
+    "právne",
+    "právňe",
+    "právne",
+    "Schválením tohto Najvyšší súd Floridy presiahol svoje právne kompetencie, čo hneď napadli právnici Georgea W. Busha.",
+    7
+   ],
+   [
+    "Environmentálne",
+    "Environmentálňe",
+    "Environmentálne",
+    "Environmentálne skupiny naznačujú, že mnohí členovia Bushovej vlády majú prepojenia s energetickým, automobilovým priemyslom a inými skupinami, ktoré sa stavajú proti ochrane životného prostredia.",
+    0
+   ],
+   [
+    "morálne",
+    "morálňe",
+    "morálne",
+    "Ďalšou dôležitou témou boli morálne otázky.",
+    4
+   ],
+   [
+    "čierne",
+    "čierňe",
+    "čierne",
+    "Záujem o čierne diery znovu vzplanul v roku 1967 s pokrokom v oblasti teórie a pokusov.",
+    2
+   ],
+   [
+    "čierne",
+    "čierňe",
+    "čierne",
+    "Rotujúce čierne diery",
+    1
+   ],
+   [
+    "čierne",
+    "čierňe",
+    "čierne",
+    "Je zaujímavé, že neexistuje dôkaz pre masívne čierne diery v stredoch uzavretých hviezdokop, čo ukazuje na ich fundamentálnu odlišnosť od galaxií.",
+    7
+   ],
+   [
+    "Nedávne",
+    "Ňedávňe",
+    "Ňedávne",
+    "Nedávne objavy",
+    0
+   ],
+   [
+    "Fyzikálne",
+    "Fyzikálňe",
+    "Fyzikálne",
+    "Fyzikálne charakteristiky",
+    0
+   ],
+   [
+    "Čierne",
+    "Čierňe",
+    "Čierne",
+    "Čierne diery by sa vyparili.",
+    0
+   ],
+   [
+    "ambiciózne",
+    "ambiciózňe",
+    "ambiciózne",
+    "Ako riaditeľ mal ambiciózne plány.",
+    3
+   ],
+   [
+    "funkcionálne",
+    "funkcionálňe",
+    "funkcionálne",
+    "Python podporuje objektovo orientované, štruktúrované aj funkcionálne programovanie.",
+    6
+   ],
+   [
+    "efektívne",
+    "efektívňe",
+    "efektívne",
+    "Numerická analýza skúma metódy na efektívne riešenie rôznych matematických problémov na počítačoch a zaokrúhľovacie chyby, ktoré pri numerickom riešení vznikajú.",
+    5
+   ],
+   [
+    "Zvláštne",
+    "Zvláštňe",
+    "Zvláštne",
+    "Zvláštne inštrukcie doručili tatárski poslovia miestodržiteľom provincií.",
+    0
+   ],
+   [
+    "fyzikálne",
+    "fyzikálňe",
+    "fyzikálne",
+    "Základné fyzikálne a chemické vlastnosti",
+    1
+   ],
+   [
+    "literárne",
+    "literárňe",
+    "literárne",
+    "Obsah časopisu Vedem tvorily básne, eseje, vtipy, dialógy, literárne kritiky, poviedky a kresby.",
+    8
+   ]
+  ]
+ }
+}

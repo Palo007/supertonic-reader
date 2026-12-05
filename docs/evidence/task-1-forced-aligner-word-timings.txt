@@ -1,0 +1,94 @@
+# Todo 1 — Choose and record the aligner (D1-D5)
+
+Work: forced-aligner-word-timings. Date: 2026-09-10. No product code changed.
+Plan: `.cline/plans/forced-aligner-word-timings.md` todo 1.
+
+## Env (measured 2026-09-10)
+
+Python 3.13.14, onnxruntime 1.29.0, providers
+['DmlExecutionProvider','CPUExecutionProvider']. torch NOT installed
+(ModuleNotFoundError). numpy 2.5.2. requirements.txt has no torch/onnx.
+
+## D1 — Aligner choice
+
+DECISION: MMS forced-aligner, upstream weights
+MahmoudAshraf/mms-300m-1130-forced-aligner, runtime as ONNX (~317 MB
+quantized) with CTC + Viterbi in numpy (todo 3). CORRECTION: the plan's
+shorthand facebook/mms-300m-1130-forced-aligner is not a real HF id
+(HF API 401/EXC 2026-09-10); lineage = facebook/mms-300m pretrain
+(CC-BY-NC, tags sk+en, usedStorage 2539320425) -> torchaudio align fine-tune
+-> MahmoudAshraf HF conversion -> community ONNX exports.
+
+| Candidate | sk+en 1 model | Licence | ONNX | Size | torch? |
+|---|---|---|---|---|---|
+| MMS forced-aligner | YES (tags en+sk; 1130-lang align model, 31K hrs, fairseq MMS tree) | CC-BY-NC 4.0 | YES: onnx-community model_quantized.onnx 317341762 B, model_int8 317341664 B; romara model.q8 356289622 B, fp32 1262408964 B | ~317 MB q | NO (ort 1.29 present) |
+| whisper+stable-ts | yes | Apache-2.0 (whisper-base ~1.8 GB) | no shipped ONNX | ~1.8 GB | YES (absent; plan OUT bans) |
+| Vosk | NO (per-lang; no SK pack in alphacephei index slice) | Apache-2.0 mostly | no (Kaldi runtime) | ~40-50 MB small | extra vosk dep |
+
+Rejected whisper (torch+banned), Vosk (per-lang+non-ONNX+weak SK).
+No tie; tie-break rule (permissive licence wins) recorded unused.
+
+KEY FINDING for todo 3: every export vocab.json is 31 ids (blank/pad/eos/unk
++ 26 ASCII lowercase + apostrophe; 286 B identical MahmoudAshraf/romara).
+Aligner consumes UROMANIZED text, not raw Slovak: deti-fold before emission
+map, served row w stays the D5 plain token. Todo 3 implements+verifies fold.
+
+## D2 — Licence
+
+DECISION: weights CC-BY-NC 4.0 (both HF cards; fairseq tree: "code and model
+weights ... CC-BY-NC 4.0"). Record in Licences.weights; NOT redistributable.
+TRAP (verified engines/base.py:67-77): NOT_CLEARLY_FREE=(unknown,custom,"")
+so literal "cc-by-nc-4.0" would pass redistributable()->True. Todo 2 must use
+code "custom" (+notes/URL naming CC-BY-NC 4.0) or extend tuple, with assert.
+If NC unacceptable: STOP after todo 2 per gates (L6).
+
+## D3 — Audio source
+
+DECISION: new POST /api/timings keyed by audio cache key, from cache, never
+re-synthesized. /api/segments calls _supertonic_word_timings wav=None
+(app.py:1037-1038) -> [] at app.py:935-938 even on GO; piper same shape
+(app.py:770-805; stubs raise _AlignerUnavailable app.py:743-752/900-910).
+Key = audio_cache.key_for (audio_cache.py:77-100): KEY_VERSION=3+engine+
+version+text+voice+lang+steps+speed; provider absent by design (:87-89).
+Rejected: timings-in-/api/speak header (blocks first sound).
+
+## D4 — When alignment runs
+
+DECISION: seg 0 SEG-ONLY first play (rows on replay from row cache); N+1 on
+prefetch lane (pipeOnSegStart static/index.html:2476; PIPE_FIRST_BUDGET_MS=500
+at :2407). Fresh 10-word SK synth = 3445 ms cold / 992 ms warm (DirectML,
+total_steps=8); /api/segments initiation (NO-GO []) = 57/4/4 ms x3 runs.
+P50 align budget alone 400 ms (app.py:710): on-demand seg-0 align cannot fit
+first-sound+500 ms. Aligner wall-time unmeasurable pre-todo-3; re-measure td8.
+
+## D5 — Row w for Slovak
+
+DECISION: align SOFTENED, serve PRE-SOFTENING token as w. Measured:
+soften('Deti sa hraju vonku')->'Ďeťi sa hraju vonku'; _word_tokens ->
+[deti,sa,hraju,vonku] vs _supertonic_spoken_tokens(sk,F1) ->
+[ďeťi,sa,hraju,vonku] (app.py:825-842; FRONT=iíeé slovak.py:89). Lengths 4==4
+— todo 5 asserts positional + [] on mismatch; segWordMap (:2283) needs plain
+w. With D1: three parallel strings (softened=align, ascii-fold=emissions,
+plain=row w).
+
+## Baselines (for F6/td11)
+
+POST /api/segments supertonic:F1 SK: segs=2 timings=[] 57/4/4 ms.
+pronunciation live/bak 3/3 healthy. word_map+kokoro-groups 18 passed.
+rich_text_view_js: 15 passed, 2 pre-existing FAILED (see pytest baseline below).
+
+## Pytest baseline (2026-09-10, pre-change)
+
+- tests/test_word_map_js.py + tests/test_kokoro_word_groups.py: 18 passed.
+- tests/test_rich_text_view_js.py: 15 passed, 2 FAILED (matches plan's "two
+  pre-existing failures" baseline): test_rich_reader_contract (node harness
+  TypeError el.addEventListener is not a function at harness.js:637) and
+  test_hostile_seg_err_and_lang_render_inert (node harness non-zero exit).
+  Both fail inside the node harness, unrelated to timings. Count must not grow.
+
+## QA close-out
+
+- Happy: one model + one licence string named in D1/D2 above.
+- Failure: no candidate tie; tie-break recorded unused.
+- Todo 2 pins: exact ONNX URL + file version/commit + sha256 + byte size +
+  Licences record (D2 trap assert) + disk-space + OFFLINE refusal.

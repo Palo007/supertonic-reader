@@ -1,0 +1,77 @@
+{
+ "url": "https://fontech.startitup.sk/mieri-priamo-na-nas-v-nasej-galaxii-objavili-desivy-luc-z-ciernej-diery/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Astronomi objavili prvy potvrdeny mikroblazar v Mliecnej ceste",
+   "any": [
+    "prvý potvrdený mikroblazar"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Zadne bezprostredne nebezpecenstvo nehrozi",
+   "any": [
+    "Žiadne bezprostredné nebezpečenstvo"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Objekt unikal pozornosti, lebo medzihviezdny prach tlmil jeho svetlo",
+   "any": [
+    "medzihviezdneho prachu, ktoré tlmilo jeho svetlo"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Tim vedeny Josepom Martim si vsimol periodicke blikanie",
+   "any": [
+    "všimol jemné periodické blikanie"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Jeden prud mieri na nas, co sposobuje relativisticke zosilnenie ziarenia",
+   "any": [
+    "relativistického zosilnenia žiarenia"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Opacny prud narazil do molekularneho mracna a vyfukol gigantickú bublinu",
+   "any": [
+    "vyfúkol gigantickú bublinu"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Udaje Gaia a siete VLBI vylucili vzdialenu galaxiu v pozadi",
+   "any": [
+    "vylúčili možnosť, že ide o vzdialenú galaxiu"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Mikroblazary predpovedali teoreticki astrofyzici pred viac ako 30 rokmi",
+   "any": [
+    "pred viac ako 30 rokmi"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+TODO-5 EVIDENCE — single-rich-input-reader / 5. Continuous reader DOM
+Date: 2026-09-09. Files owned: static/index.html (#segs region),
+tools/qa_single_reader.py. Fixture: tests/fixtures/single_reader_spanning.json.
+Test touch-up (allowlisted): tests/test_rich_text_view_js.py driver needle +
+sink Counter (see sections 3-4). tests/test_single_paste.py untouched.
+
+1. SPANNING-PROBE GATE (runs BEFORE the join rule; rule REQUIRED, not deleted)
+Fixture (each a single >280-char sentence so the cutter must cut mid-block):
+  heading: "# Spanning probe heading alpha beta ..." (360 chars)
+  list:    "- spanning list item alpha beta ..."     (360 chars)
+  quote:   "> spanning quote line alpha beta ..."    (360 chars)
+Pipeline per case: structure.annotate -> preprocess.display_text ->
+app.split_with_pauses. Result: EVERY case split into 2 pieces —
+first piece carries the marker (# / - / >), continuation is bare:
+  SPANS: {'heading': True, 'list': True, 'quote': True}
+Committed cross-boundary fixture (real POST /api/segments, lang en):
+  kinds:  ['h', 'p', 'li', 'p', 'q', 'p', 'p']   (7 segments)
+  pauses: [1.0, 1.6, 1.0, 2.5, 1.0, 2.5, 1.0]
+i.e. heading segs 0-1, list segs 2-3, quote segs 4-5, trailing para seg 6.
+Note seg1 pause is 1.6 not 3.5: the pinned todo-3 heading-abutting-list
+quirk (_BULLET_RE eats annotate's blank run) — locked as-is, and the join
+rule keys continuations off pauses<2.5 + kind-change, so it is unaffected.
+Because blocks DO span segments, the join rule ships (documented in the
+renderSegs code comment): a heading/list/quote block OPENS at the marked
+segment and CLOSES at segment i+n; it stays open across segments that open
+no new block while the pause after the previous segment is < 2.5; a new
+marker, a heading (never merges), or a >= 2.5 pause closes it first.
+
+2. CREATION-TIME INNERHTML SINK AUDIT (new reader sinks only)
+Total `.innerHTML =` in static/index.html after this todo: 17 assignments;
+delta +1 vs the 16 counted by tests/test_rich_text_view_js.py before
+(todo-2 removed mdPreview, correction removed the interim root sink).
+The ONE new sink:
+  * `$("fenceNotice").innerHTML = dropped
+      ? esc("Fenced code blocks were skipped (not spoken).") : "";`
+    (setFenceNotice, single assignment site -> Counter '$("fenceNotice")': 1)
+    Justification: value is esc() of a CONSTANT — no user/segment text ever
+    flows in, so the parsed result is literal text by construction
+    (text-only, never raw innerHTML). textContent would also be safe; esc()
+    is used so the sink stays inside the file's esc-first invariant (D5)
+    and grep-auditable. The element is a static <div id="fenceNotice"> in
+    the #out card (markup, not a sink).
+Reused (same target, same count — content shape changed, sink did not):
+  * `$("segs").innerHTML = html;` — value is ONE <article class="flow">
+    built from displayHTML(i) (esc-first word spans + mdLite fixed tags,
+    unchanged byte-shape) + esc(langTag) + esc(err-label into a .seg-err
+    span) + fixed block tags (article/h1-h6/ul/li/blockquote/p/span with
+    constant classes). No segment/user string is interpolated unescaped.
+  * `$("meta").innerHTML = bits.map(...)` — bits are internal counters +
+    the new `timing estimate ~Ns` badge (numbers only, exact string
+    "timing estimate" for the todo-9 DOM-text query). No user text.
+Moved OFF innerHTML (sink count preserved by reusing the two above):
+  * per-segment error labels: were ` — ${esc(msg)}` inside the segs HTML
+    string; now an always-emitted <span class="seg-err"> updated via
+    textContent in onBlobReady (never parsed).
+Not added: no new fetch (all data flows through the existing apiErr-gated
+/api/segments + /api/speak calls); no CDN/fonts; no Python deps; rule f,
+/api shapes, converter, editor, paste, history, transport untouched.
+Why data-seg lives on .seg-bg, not .w: displayHTML's output shape is
+byte-pinned by tests/test_rich_text_view_js.py (`class="w" data-k="0">`,
+exact `<b><span class="w" data-k="0">` adjacency) — an extra attribute on
+.w would break the pin. Origin segment therefore resolves via the closest
+.seg-bg ancestor (data-i/data-seg), which is also what clicks use.
+
+3. PIN-PRESERVATION (todo-1 matrix + node harnesses)
+Source substrings kept verbatim for the pinned asserts:
+  P.segs.map((t, i) => { | if (i === P.idx) cls.push("on"); |
+  $("segs").onclick = (e) => { | jumpTo(+row.dataset.i); |
+  (row now comes from e.target.closest(".seg-bg")). jumpTo/prev/next/
+  Space/arrows/Ctrl+Enter bodies untouched. displayHTML/mdLite/esc
+  byte-identical. setWordMark still queries `.seg[data-i=".."]` (spans keep
+  the seg class). synthLoop's per-blob renderSegs() became onBlobReady(i)
+  (in-place tint, no full re-render); .on cursor still via renderSegs()
+  in playCurrent/stopPlayback. No test pins synthLoop's body.
+tests/test_rich_text_view_js.py allowlisted updates (todo 5 owns the #segs
+region; only test_single_paste.py is off-limits):
+  (a) sink Counter +1 '$("fenceNotice")': 1 with justification comment;
+  (b) segOn driver needle `includes('class="seg on"')` -> regex
+      /class="seg[^"]*\bon\b/ — the old exact string cannot survive the
+      mandated extra seg-bg class in ANY compliant implementation — plus
+      new segBg>=2 and flowArticle==1 asserts.
+
+4. VERIFICATION TRANSCRIPTS
+(a) pytest target suites (each green):
+  tests/test_rich_text_view_js.py ... 5 passed in 0.21s
+  tests/test_single_reader_baseline.py ... 24 passed in 3.19s
+    (incl. jump-latency p50 live < 2.0s cap; golden p50 0.00455s untouched)
+  tests/test_submit_edge.py ... 17 passed in 3.22s
+(b) full suite: 1279 passed, 1 skipped, 1 xfailed in 78.09s (0 failures).
+(c) node --check on the single inline <script> block: OK.
+    (Playwright runs also assert zero pageerrors on every pass.)
+(d) Playwright tools/qa_single_reader.py (system python, real server,
+    fixture response canned, /api/speak silent-WAV, /api/history sinkholed):
+  QA_SINGLE_READER_OK — 19 checks x (720px + 380px) x (light + dark),
+  0 FAIL. Printed measurements:
+    contrast .w-on light 5.12 / dark 5.85 (require >= 4.5)
+    contrast seg-tint light 3.36 / dark 3.33 (require >= 3:1,
+      pair := .seg-bg background vs article background)
+    word-40 click -> jumpTo [2] in 0.43-0.46s (require < 2.0s cap;
+      proves segment-level restart, never word offset 40)
+  Coverage: single article.flow; 7/7 .seg-bg with data-i 0-6; 214/214
+  display words wrapped (.w[data-k] + segment ancestor); h1/li/blockquote
+  cross-boundary joins incl. trailing own-para; probe-attr survival proves
+  onBlobReady never re-renders; 24px min heights all segs; 380px reader
+  region (card + segs) no h-overflow — NOTE the top tab bar overflows 380px
+  by 38px pre-existing (BUTTON.#tabHistory L338 R418), out of scope, not
+  asserted; timing-estimate badge in #meta; fenceNotice visible + text-only
+  (0 element children); full-playback word-clock sweep leaves .w-on only
+  on .w (chrome: .seg-err/.seg-lang/CSS ::before bullets); segment pad
+  pixel click -> jumpTo(5); prev/next/jumpTo semantics intact.
+(e) Pre-existing suites re-verified green by the full run (input_baseline,
+    paste_roundtrip, rich_text_view, res critics — 0 failures).
+
+5. BEHAVIOUR NOTES FOR TODO 6 / 8 / 9
+- Processed := P.blobs[i] exists (DECIDED); played-cursor out of scope.
+- Estimate: audioSeconds(actual ready) + pendingWords x rate, rate =
+  audioSeconds/readyWords else 0.4 s/word; badge always rendered when n>0.
+- Fence trigger: getEditorMarkdown.hadFences = (stripFencesPreSubmit(raw)
+  !== raw) — true only when the strip actually removed something (mirrors
+  server rule b); the current TipTap serializer never emits fences, so the
+  editor path sets it only for literal-``` text the strip consumes; the
+  400 catch path unhides #out so the slot is visible with the error.
+- Clicks: word -> closest .seg-bg -> jumpTo(data-i); segment pad ->
+  same; no data-k ever reaches jumpTo (asserted: jumps never contain 40).

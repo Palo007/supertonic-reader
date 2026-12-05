@@ -1,0 +1,78 @@
+{
+ "url": "https://www.aktuality.sk/clanok/fjqcssE/virtualni-influenceri-su-coraz-beznejsi-su-tiez-coraz-viac-pritomni-v-reklame/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Virtuálni influenceri majú trikrát vyššiu angažovanosť",
+   "any": [
+    "trikrát vyšš\\w+ angažovanos"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Jakub Muszkiet: dostupnosť 24/7 bez rizika pre imidž",
+   "any": [
+    "Muszkiet"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Trh avatarovej ekonomiky: 93,4 mld. USD do 2035, ~31 % ročne",
+   "any": [
+    "93,4",
+    "31\\s?%"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Google Gemini Avatar",
+   "any": [
+    "Gemini Avatar"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Snoop Dogg má virtuálneho dvojníka",
+   "any": [
+    "Snoop Dogg"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Obavy z dezinformácií a dôvery",
+   "any": [
+    "dezinform"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Instagram a TikTok obmedzujú dosah, Pinterest propaguje ľudský obsah",
+   "any": [
+    "Pinterest"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "V Poľsku by AI influencera sledovala iba štvrtina",
+   "any": [
+    "štvrtin\\w+"
+   ],
+   "core": true,
+   "pos": "late"
+  }
+ ]
+}

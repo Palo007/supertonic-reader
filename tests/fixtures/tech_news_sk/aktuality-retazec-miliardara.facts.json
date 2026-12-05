@@ -1,0 +1,81 @@
+{
+ "url": "https://www.aktuality.sk/clanok/pJUzB2r/retazec-ktory-vlastni-znamy-miliardar-je-vo-velkych-problemoch-na-slovensku-zatvara-predajne-v-cesku-bojuje-o-prezitie/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Sieť PetCenter je v problémoch",
+   "any": [
+    "PetCenter"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Počet predajní klesol na 23 na Slovensku a 59 v Česku",
+   "any": [
+    "\\b59\\b"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Česká firma žiada ochranu pred veriteľmi, Petr Vinklář",
+   "any": [
+    "ochran\\w* pred veriteľ",
+    "Vinklář"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Dlhy presahujú 765 mil. Kč (31,4 mil. eur)",
+   "any": [
+    "765",
+    "31,4"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Miliardár Tomáš Chrenek vlastnil sieť od 2019",
+   "any": [
+    "Chrenek"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Slovenské tržby 8,80 mil. eur, zisk 93 233 eur",
+   "any": [
+    "93\\s?233",
+    "8,80"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Ohrozených necelých 500 pracovných vzťahov",
+   "any": [
+    "500 pracovn"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Plán: predať dve tretiny zásob; Penta predávala v 2014",
+   "any": [
+    "dve tretiny",
+    "Penta"
+   ],
+   "core": false,
+   "pos": "early"
+  }
+ ]
+}

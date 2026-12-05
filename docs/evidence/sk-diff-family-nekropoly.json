@@ -1,0 +1,81 @@
+{
+ "word": "nekropoly",
+ "sentence": null,
+ "date": "2026-11-17",
+ "stage": true,
+ "diagnosis": {
+  "verdict": "CANNOT_TELL",
+  "reason": "class-untrusted",
+  "stem": "nekropol",
+  "lemmas": [],
+  "live_row": "nèkropoly",
+  "tracked": [
+   {
+    "class": "SOFT",
+    "letters": "ne",
+    "pos": "stem-internal",
+    "span": [
+     0,
+     2
+    ],
+    "verdict": "CANNOT_TELL",
+    "agreed": "hard"
+   }
+  ]
+ },
+ "lever_from": "nèkropoly",
+ "borrowed_from": null,
+ "lever_kinds": {
+  "SOFT|ne": "lever"
+ },
+ "group": {
+  "stem": "nekropol",
+  "lemmas": [],
+  "excluded_other_truth": 0,
+  "truncated": 0
+ },
+ "members": [
+  {
+   "member": "nekropoly",
+   "kind": "reported",
+   "site": "SOFT:ne@stem-internal",
+   "live": "CANNOT_TELL(class-untrusted)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "cannot-tell",
+   "reasons": [
+    "live verdict CANNOT_TELL(class-untrusted)"
+   ]
+  },
+  {
+   "member": "nekropolis",
+   "kind": "derived",
+   "site": "SOFT:ne@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "nekropolisu",
+   "kind": "derived",
+   "site": "SOFT:ne@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  }
+ ],
+ "counts": {
+  "cannot-tell": 1,
+  "no-truth": 2
+ }
+}

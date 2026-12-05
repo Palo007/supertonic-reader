@@ -1,0 +1,79 @@
+{
+ "url": "https://www.wired.com/story/2-driverless-cars-crashed-going-155-mph-that-could-be-a-good-thing/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Two driverless race cars crashed at Imola in the A2RL event with no drivers at risk",
+   "any": [
+    "both cars crashed in an area called Rivazza",
+    "slammed into Unimore.s slowing vehicle"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Unimore car stopped after losing lidar and radar data, lacking a reliable fallback",
+   "any": [
+    "lacked a reliable fallback",
+    "losing all data from its lidar and radar sensors"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f3",
+   "desc": "PoliMove says a collision was physically impossible to avoid",
+   "any": [
+    "collision was physically impossible to avoid"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Autonomous racing pitched as a laboratory with guardrails",
+   "any": [
+    "laboratory with guardrails"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Organizer chose a hard track because anyone can do easy",
+   "any": [
+    "everybody can do .easy."
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f6",
+   "desc": "TUM retired after a brake stuck, a mechanical fault software cannot fix",
+   "any": [
+    "rear-left brake became stuck"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Companies are not required to share precise vehicle data",
+   "any": [
+    "aren.t required to share the precise data"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Only two of five cars completed the race",
+   "any": [
+    "Only two of the five cars in the final completed the race"
+   ],
+   "core": false,
+   "pos": "early"
+  }
+ ]
+}

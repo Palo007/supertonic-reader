@@ -1,0 +1,8 @@
+{
+  "first_sound_ms": 13.603100000182167,
+  "machine_class": "Windows/AMD64/16cpu",
+  "ms_per_char": 0.015114555555757962,
+  "note": "median of 7x POST /api/segments for the 900-char probe (pre-render cost before first sound); todo 15 diffs the normalized ms_per_char against this",
+  "probe_chars": 900,
+  "samples": 7
+}

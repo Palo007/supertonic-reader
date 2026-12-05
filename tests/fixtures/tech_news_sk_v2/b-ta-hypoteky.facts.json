@@ -1,0 +1,77 @@
+{
+ "url": "https://www.ta3.com/clanok/1074445/slovaci-si-beru-viac-hypotek-no-vlastne-byvanie-sa-im-vzdaluje-mozu-za-to-rastuce-ceny-aj-vysoke-uroky",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Ceny bývania rástli v Q2 najpomalšie za vyše dva roky, dostupnosť sa napriek tomu zhoršila",
+   "any": [
+    "rástli najpomalšie za viac než dva roky"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Rast miezd zaostal za rastom cien nehnuteľností a vzrástli úroky",
+   "any": [
+    "rast miezd zaostal za rastom cien nehnuteľností"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Rast objemu hypoték ťahá vyššia suma úverov, nie ich počet",
+   "any": [
+    "nestojí prudký nárast ich počtu,? ale najmä vyššia suma"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Obrat pri sadzbách spôsobil globálny rast sadzieb a rizikových prirážok vrátane neistoty z Blízkeho východu",
+   "any": [
+    "globálny rast úrokových sadzieb a rizikových prirážok"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Časť klientov si hypotéky predzásobila pred očakávaným rastom úrokov",
+   "any": [
+    "predzásobeni"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Refinancovanie hypoték po aprílovom vrchole začalo slabnúť",
+   "any": [
+    "refinancovanie hypoték začalo po aprílovom vrchole slabnúť"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "NBS nevidí výrazné zhoršovanie kvality hypotekárneho portfólia",
+   "any": [
+    "nevidí výrazné zhoršovanie kvality hypotekárneho"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Priemerná sadzba pri nových hypotékach vzrástla z 3,5 na 3,9 percenta",
+   "any": [
+    "z 3,5 na 3,9"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}

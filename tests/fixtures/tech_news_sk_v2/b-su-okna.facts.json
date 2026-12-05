@@ -1,0 +1,77 @@
+{
+ "url": "https://www.startitup.sk/tradicny-vyrobca-okien-po-75-rokoch-vyhlasil-bankrot-o-pracu-moze-prist-325-ludi/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Bavorský výrobca okien Höhbauer podal návrh na insolvenciu",
+   "any": [
+    "podala návrh na insolvenciu"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Insolvencia zatiaľ neznamená okamžité zatvorenie závodu",
+   "any": [
+    "neznamená okamžité zatvorenie závodu"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Pod problémy sa podpísal útlm stavebného trhu, drahé energie a financovanie",
+   "any": [
+    "útlm stavebného trhu"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Súd nariadil predbežnú správu a vymenoval insolvenčného správcu",
+   "any": [
+    "vymenoval právnika"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Mzdy zamestnancov zabezpečuje insolvenčná podpora Spolkovej agentúry práce",
+   "any": [
+    "insolvenčnej podpory Spolkovej agentúry práce"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Správca zatiaľ neoznámil, koľko pracovných miest môže byť ohrozených",
+   "any": [
+    "neoznámil, koľko pracovných miest"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Na Slovensku je počet dokončených bytov najnižší od roku 2000",
+   "any": [
+    "najnižší počet dokončených bytov"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Na Slovensku sa v druhom štvrťroku dokončilo 2 368 bytov",
+   "any": [
+    "2 368 bytov"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

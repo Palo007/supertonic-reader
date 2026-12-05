@@ -1,0 +1,77 @@
+{
+ "url": "https://touchit.sk/mercedes-benz-vle-je-uz-na-slovensku-elektricky-grand-limousine-ponukne-priestor-pre-osem-ludi/917541/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Mercedes-Benz VLE je novy elektricky model v kategorii Grand Limousine",
+   "any": [
+    "kategóri\\w+ s označením Grand Limousine"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Do interieru sa zmesti az osem cestujucich",
+   "any": [
+    "zmestí až osem cestujúcich"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Mercedes uvadza koeficient odporu vzduchu",
+   "any": [
+    "koeficient odporu vzduchu"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Panoramaticka strecha Sky View privadza do interieru viac svetla",
+   "any": [
+    "panoramatická strecha Sky View"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Novy operacny system MB.OS umozni bezdrotove aktualizacie",
+   "any": [
+    "bezdrôtov\\w+ aktualizáci"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Pohodlie zabezpecuje vzduchove pruzenie AIRMATIC",
+   "any": [
+    "vzduchové pruženie AIRMATIC"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Dojazd je viac ako 700 kilometrov",
+   "any": [
+    "dojazd viac ako 700 kilometrov"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "VLE moze byt alternativou aj pre rodiny hladajuce jedno velke auto",
+   "any": [
+    "alternatívou aj pre rodiny"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

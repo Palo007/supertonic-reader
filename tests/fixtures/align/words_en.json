@@ -1,0 +1,25 @@
+{
+  "words": [
+    "brown",
+    "fox",
+    "jumps",
+    "lazy",
+    "cat",
+    "fish"
+  ],
+  "voice": "en_US-lessac-medium",
+  "lang": "en",
+  "sample_rate": 22050,
+  "gap_s": 0.15,
+  "strip_floor": 0.08,
+  "strip_keep_s": 0.03,
+  "known_start_s": [
+    0.0,
+    0.5626,
+    1.1263,
+    1.7317,
+    2.3802,
+    2.879
+  ],
+  "clip_s": 3.285
+}

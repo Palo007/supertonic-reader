@@ -1,0 +1,14 @@
+zive-gemini-4-argon	https://zive.aktuality.sk/clanok/wCHhy6Y/google-zatial-neuvolni-najvykonnejsi-model-gemini-4-argon-ma-na-to-vazne-dovody/	384
+zive-starship-orbit	https://zive.aktuality.sk/clanok/Ho2qUkl/starship-sa-prvykrat-uspesne-dostala-na-obeznu-drahu-zeme-no-ma-problemy-co-sa-pokazilo/	839
+zive-slovensko-cipova-mapa	https://zive.aktuality.sk/clanok/X2ChEq8/slovensko-na-cipovej-mape-dokazeme-prejst-od-montaze-automobilov-k-vyvoju-elektroniky/	698
+zive-novy-windows	https://zive.aktuality.sk/clanok/ki30UxY/microsoft-ma-novy-windows-prinasa-cenne-vylepsenia-ako-velku-aktualizaciu-ziskat-co-najskor/	613
+zive-chatbot-na-starom-telefone	https://zive.aktuality.sk/clanok/FwhYyr9/moderny-chatbot-bezi-aj-na-prastarom-telefone-ako-je-to-mozne/	933
+zive-trump-statny-chatbot	https://zive.aktuality.sk/clanok/ZESaICM/donald-trump-spustil-statneho-chatbota-niektore-odpovede-vzbudili-pozornost/	366
+zive-iphone-duo	https://zive.aktuality.sk/clanok/RLwFzyh/prve-skusenosti-s-iphonom-duo-8-detailov-ktore-pri-predstaveni-lahko-unikli/	459
+zive-mars-jazero	https://www.aktuality.sk/clanok/eiD2a8e/prelom-v-patrani-po-zivote-na-marse-nasli-sa-stopy-pobrezia-s-vlnobitim/	558
+aktuality-heslo-od-mobilu	https://www.aktuality.sk/clanok/6PHERNy/zdielat-ci-nezdielat-s-partnerom-heslo-od-mobilu-odpoved-vas-zrejme-prekvapi/	965
+aktuality-virtualni-influenceri	https://www.aktuality.sk/clanok/fjqcssE/virtualni-influenceri-su-coraz-beznejsi-su-tiez-coraz-viac-pritomni-v-reklame/	412
+aktuality-cistky-na-envirorezorte	https://www.aktuality.sk/clanok/5g0Al4N/na-ministerstve-zivotneho-prostredia-zacinaju-cistky-podla-danka-uz-tarabovi-nominanti-vsetko-skartuju/	537
+aktuality-realitny-trh-brzda	https://www.aktuality.sk/clanok/fqBxWJH/realitne-sialenstvo-narazilo-na-brzdu-z-trhu-miznu-nielen-kupci-ale-aj-jedna-klucova-skupina/	477
+aktuality-retazec-miliardara	https://www.aktuality.sk/clanok/pJUzB2r/retazec-ktory-vlastni-znamy-miliardar-je-vo-velkych-problemoch-na-slovensku-zatvara-predajne-v-cesku-bojuje-o-prezitie/	692
+aktuality-prieskum-ako	https://www.aktuality.sk/clanok/68dCaVz/novy-prieskum-ako-ps-kleslo-pod-20-percent-pohorsili-si-aj-dalsi/	458

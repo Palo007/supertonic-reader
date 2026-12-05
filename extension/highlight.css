@@ -1,0 +1,21 @@
+/* Paint targets for the Custom Highlight API. paint.js registers Range
+ * objects under these names in the page's MAIN world - it registers them,
+ * never touches the DOM directly - and these two rules are what makes them
+ * visible. Different properties on purpose, so the sentence tint and the
+ * word tint compose instead of one hiding the other. */
+
+::highlight(supertonic-sentence) {
+  background-color: rgba(255, 213, 79, 0.35);
+}
+
+::highlight(supertonic-word) {
+  /* ::highlight() only honours a small property set: color,
+   * background-color, text-decoration (+longhands), text-shadow,
+   * text-underline-offset/position and the -webkit-text-stroke-* pair; any
+   * bold/weight styling is silently ignored. A saturated background with an
+   * explicit foreground reads clearly on both light and dark pages; the
+   * page's own text color is never relied on. */
+  background-color: #d81b1b;
+  color: #ffffff;
+  text-shadow: 0 0 1px rgba(0, 0, 0, 0.6);
+}

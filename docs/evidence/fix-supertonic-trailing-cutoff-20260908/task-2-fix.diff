@@ -1,0 +1,74 @@
+diff --git a/app.py b/app.py
+index 1181b05..9fd4c5d 100644
+--- a/app.py
++++ b/app.py
+@@ -336,7 +336,12 @@ def synthesize(text: str, voice: str, lang: str, total_steps: int, speed: float,
+     of a sentence no longer fit and are never spoken at all. Measured: 100% of
+     the words up to 1.5x, 97% at 1.8x, 90% at 2.0x. Anything faster than the
+     limit is done afterwards with ffmpeg, which keeps every word and leaves
+-    the pitch alone.
++    the pitch alone. Even under the limit the estimator can under-run a short
++    sentence and drop its last word, so the router adds headroom: the model is
++    asked for `model_speed / (1 + h)` and ffmpeg finishes the speed-up, the
++    slider's delivered value unchanged (Supertonic ships h = 0.25, measured
++    across all ten voices:
++    `.cline/evidence/fix-supertonic-trailing-cutoff-20260908/task-1-headroom-choice.md`).
+ 
+     `role` is passed straight through. What "preview", "job" and "job-cpu"
+     cost is the engine's business — for Supertonic it decides which session
+@@ -380,10 +385,19 @@ def synthesize(text: str, voice: str, lang: str, total_steps: int, speed: float,
+     # sub-linear, so a slider saying 2x delivered 1.54x. See its adapter.
+     caps = eng.capabilities
+     model_speed = min(speed, caps.model_speed_limit) if caps.handles_speed else 1.0
+-    extra = speed / model_speed
++    # Headroom: the model's duration estimate under-runs short sentences at
++    # speed, so the tail word is dropped. Ask for `model_speed / (1 + h)` -
++    # still inside the clamp above, so nothing over the limit is ever asked -
++    # and let ffmpeg finish the speed-up. Delivered speed is unchanged; the
++    # tail word fits instead of being cut. Measured, h = 0.25, all 10 Supertonic
++    # voices whole: .cline/evidence/fix-supertonic-trailing-cutoff-20260908/
++    # task-1-headroom-choice.md
++    asked = (model_speed / (1.0 + caps.model_speed_headroom)
++             if model_speed > 1.0 else model_speed)
++    extra = speed / asked
+ 
+     out = eng.synthesize(text, chosen.id, lang, total_steps=total_steps,
+-                         speed=model_speed, role=role)
++                         speed=asked, role=role)
+     wav, dur, elapsed = out.wav, out.duration, out.elapsed
+ 
+     if abs(extra - 1.0) > 0.001:
+diff --git a/engines/base.py b/engines/base.py
+index d93a67e..f721595 100644
+--- a/engines/base.py
++++ b/engines/base.py
+@@ -129,6 +129,15 @@ class Capabilities:
+     speed_min: float = 0.5
+     speed_max: float = 3.0
+     model_speed_limit: float = 3.0
++
++    #: Fraction of the model's own speed held back as headroom (0.0 = none).
++    #:
++    #: The model's duration estimator under-predicts short sentences, so at
++    #: speed the last word is dropped. The router asks the model for
++    #: `model_speed / (1 + h)` so the word fits, and hands the complement to
++    #: ffmpeg - the delivered speed is unchanged. An engine whose estimator
++    #: keeps up leaves this at 0.0.
++    model_speed_headroom: float = 0.0
+     steps: tuple[int, int] | None = None
+     default_steps: int | None = None
+     gpu: bool = False                # can use a GPU at all
+diff --git a/engines/supertonic.py b/engines/supertonic.py
+index c91dd39..72f2c74 100644
+--- a/engines/supertonic.py
++++ b/engines/supertonic.py
+@@ -195,6 +195,9 @@ class SupertonicEngine(TTSEngine):
+     capabilities = Capabilities(
+         speed_min=0.7, speed_max=3.0,
+         model_speed_limit=MODEL_SPEED_LIMIT,
++        # h = 0.25: the only tested ask (1.2) keeping the tail whole on all
++        # 10 voices - measured, .cline/evidence/fix-supertonic-trailing-cutoff-20260908/task-1-headroom-choice.md
++        model_speed_headroom=0.25,
+         steps=(1, 16), default_steps=8,
+         gpu=True, phonemes=False, validates_text=True,
+         native_g2p=frozenset(),              # letters only; needs slovak.py

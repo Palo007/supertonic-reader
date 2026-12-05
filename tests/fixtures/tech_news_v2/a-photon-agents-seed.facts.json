@@ -1,0 +1,77 @@
+{
+ "url": "https://techcrunch.com/2026/10/01/photon-held-a-funeral-for-mobile-apps-now-it-has-4-5m-to-help-replace-them-with-agents/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Photon builds tools for agents over iMessage and WhatsApp, raises seed funding",
+   "any": [
+    "helps developers build agents that work over iMessage and WhatsApp"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Photon held a funeral for mobile apps",
+   "any": [
+    "held a funeral for the latter"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Thesis: users no longer want to install new apps",
+   "any": [
+    "users no longer want to install new apps"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Toolkit: unified API, channel framework, CLI, observability",
+   "any": [
+    "unified API, an extensible channel framework"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Founders hit the problem of getting people to discover apps",
+   "any": [
+    "getting people to discover it"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Vision of an agent-to-agent communication layer",
+   "any": [
+    "A-to-A communication layer"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Over 40,000 developers signed up",
+   "any": [
+    "40,000 developers"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f8",
+   "desc": "Seed round co-led by Gradient and A*, with Vercel",
+   "any": [
+    "co-led by Gradient"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

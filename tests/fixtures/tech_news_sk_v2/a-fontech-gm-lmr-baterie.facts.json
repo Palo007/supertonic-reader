@@ -1,0 +1,77 @@
+{
+ "url": "https://fontech.startitup.sk/lacne-elektromobily-s-obrovskym-dojazdom-gm-ma-bateriu-s-hustotou-vyssou-o-33/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "GM a LG potvrdili masovu vyrobu novej generacie bateriii",
+   "any": [
+    "masovej výroby novej generácie batérií"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Ultium Cells bude prvym vyrobcom prizmatickych clankov LMR vo velkom",
+   "any": [
+    "prvým výrobcom na svete"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Zapadne automobilky hladaju odpoved na lacnu cinsku konkurenciu",
+   "any": [
+    "lacnú čínsku konkurenciu"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Novu chemiu charakterizuje nizka vyrobna cena a vysoka energeticka hustota",
+   "any": [
+    "kombinácia nízkej výrobnej ceny a vysokej energetickej hustoty"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Mangan namiesto kobaltu a niklu znizuje naklady",
+   "any": [
+    "mangánu namiesto drahého kobaltu a niklu"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "LMR baterie nasadia primarne do elektrickych pick-upov a velkych SUV",
+   "any": [
+    "elektrických pick-upov a veľkých SUV"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "GM bude vo fabrikach kombinovat nikel, LFP aj LMR technologie",
+   "any": [
+    "kombinovať technológie s vysokým obsahom niklu"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Plny nabeh liniek v Spring Hill je naplanovany na rok 2028",
+   "any": [
+    "nábeh liniek je naplánovaný na rok 2028"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}

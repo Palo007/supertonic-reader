@@ -1,0 +1,175 @@
+"""Write the third-party licence notice for whatever the payload really ships.
+
+Run by `installer\\build.ps1` with the BUNDLED runtime, against the payload's
+own `site-packages`. Reading the payload rather than a hand-kept list is the
+point: a notice that is typed out by hand goes stale the first time a
+dependency changes, and a stale notice is worse than none, because it makes a
+claim nobody checked.
+
+    python collect_licences.py <site-packages> <out-dir>
+
+It writes `<out-dir>\\THIRD-PARTY.md` and copies each package's own licence
+file into `<out-dir>\\python-packages\\<name>\\`. It exits non-zero only if it
+cannot read the directory at all - an unknown licence is reported as unknown,
+never guessed.
+"""
+
+from __future__ import annotations
+
+import re
+import shutil
+import sys
+from pathlib import Path
+
+# Substrings that mark a licence as copyleft, and therefore as something the
+# person shipping this has to act on rather than merely list.
+COPYLEFT = ("GPL", "AGPL", "GNU General Public", "GNU Affero")
+# LGPL is copyleft too, but weakly: it is satisfied by shipping the library
+# separately and not static-linking it. Reported in its own column, not lumped
+# in with the ones that reach into the whole program.
+WEAK = ("LGPL", "GNU Lesser", "GNU Library", "MPL", "Mozilla Public")
+
+#: Metadata cannot see a native binary a wheel carries, so for a few packages
+#: the declared licence is not the whole story. These are stated by hand and
+#: kept short on purpose: the list is for what a machine CANNOT find out, not a
+#: second copy of what it can. `espeakng-loader` is the one that matters - it
+#: declares nothing and ships espeak-ng itself, which is GPL-3.0-or-later, and
+#: is the reason `INSTALLER-LICENSE.txt` names espeak-ng at all.
+BUNDLES = {
+    "espeakng-loader": "ships the espeak-ng library and data: GPL-3.0-or-later",
+    "kokoro-onnx": "declares no licence in its metadata; upstream is MIT",
+    "piper-tts": "phonemises through espeak-ng, hence its own GPL-3.0-or-later",
+}
+
+
+def _field(meta: str, name: str) -> str:
+    m = re.search(rf"^{name}:\s*(.+)$", meta, re.MULTILINE)
+    return m.group(1).strip() if m else ""
+
+
+def _licence_of(meta: str) -> str:
+    """The best licence string the metadata offers, in order of reliability."""
+    expr = _field(meta, "License-Expression")          # PEP 639, unambiguous
+    if expr:
+        return expr
+    classifiers = re.findall(r"^Classifier:\s*License\s*::\s*(.+)$",
+                             meta, re.MULTILINE)
+    if classifiers:
+        # "OSI Approved :: MIT License" -> "MIT License"
+        return "; ".join(c.split("::")[-1].strip() for c in classifiers)
+    lic = _field(meta, "License")
+    if lic and len(lic) < 120:                          # not a pasted full text
+        return lic
+    return "unknown - see the package's own licence file"
+
+
+def _kind(lic: str) -> str:
+    up = lic.upper()
+    if any(w.upper() in up for w in WEAK):
+        return "weak copyleft"
+    if any(c.upper() in up for c in COPYLEFT):
+        return "COPYLEFT"
+    if "UNKNOWN" in up:
+        return "unknown"
+    return "permissive"
+
+
+def main(argv: list[str]) -> int:
+    if len(argv) != 3:
+        print(__doc__)
+        return 2
+    sp, out = Path(argv[1]), Path(argv[2])
+    if not sp.is_dir():
+        print(f"not a directory: {sp}", file=sys.stderr)
+        return 1
+    pkg_out = out / "python-packages"
+    pkg_out.mkdir(parents=True, exist_ok=True)
+
+    rows: list[tuple[str, str, str, str]] = []
+    for info in sorted(sp.glob("*.dist-info")):
+        meta_file = info / "METADATA"
+        meta = meta_file.read_text(encoding="utf-8", errors="replace") if meta_file.exists() else ""
+        name = _field(meta, "Name") or info.name.split("-")[0]
+        version = _field(meta, "Version") or "?"
+        lic = _licence_of(meta)
+        rows.append((name, version, lic, _kind(lic)))
+
+        # The package's own licence file is the authority; the table only points at it.
+        dest = pkg_out / name
+        found = False
+        for src in list(info.glob("licenses/**/*")) + list(info.glob("LICENSE*")) + \
+                   list(info.glob("COPYING*")) + list(info.glob("NOTICE*")):
+            if src.is_file():
+                dest.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(src, dest / src.name)
+                found = True
+        if not found:
+            dest.mkdir(parents=True, exist_ok=True)
+            (dest / "NO-LICENCE-FILE.txt").write_text(
+                f"{name} {version} ships no licence file in its distribution.\n"
+                f"Metadata says: {lic}\n", encoding="utf-8")
+
+    hard = [r for r in rows if r[3] == "COPYLEFT"]
+    weak = [r for r in rows if r[3] == "weak copyleft"]
+    unknown = [r for r in rows if r[3] == "unknown"]
+
+    lines = [
+        "# Third-party licences in this build",
+        "",
+        "Generated by `installer/collect_licences.py` from the packages this",
+        "build actually ships - not from a hand-kept list. Each package's own",
+        "licence file is copied into `python-packages/<name>/`.",
+        "",
+        f"{len(rows)} Python packages. "
+        f"{len(hard)} copyleft, {len(weak)} weak copyleft, {len(unknown)} unknown.",
+        "",
+    ]
+    if hard:
+        lines += [
+            "## Copyleft - these decide the licence of the bundle",
+            "",
+            "These are imported into the same process as the application code, so",
+            "the installer as a whole is distributed under their terms. See",
+            "`INSTALLER-LICENSE.txt`.",
+            "",
+            "| Package | Version | Licence |",
+            "|---|---|---|",
+        ] + [f"| {n} | {v} | {l} |" for n, v, l, _ in hard] + [""]
+    if weak:
+        lines += [
+            "## Weak copyleft - satisfied by shipping them replaceably",
+            "",
+            "| Package | Version | Licence |",
+            "|---|---|---|",
+        ] + [f"| {n} | {v} | {l} |" for n, v, l, _ in weak] + [""]
+    extra = [r for r in rows if r[0].lower() in BUNDLES]
+    if extra:
+        lines += [
+            "## What the metadata cannot tell you",
+            "",
+            "A wheel's metadata describes the wheel, not a native binary inside it.",
+            "These are stated by hand because no scan can find them:",
+            "",
+            "| Package | Version | Declared | What it actually carries |",
+            "|---|---|---|---|",
+        ] + [f"| {n} | {v} | {l} | {BUNDLES[n.lower()]} |" for n, v, l, _ in extra] + [""]
+
+    lines += [
+        "## Everything else",
+        "",
+        "| Package | Version | Licence |",
+        "|---|---|---|",
+    ] + [f"| {n} | {v} | {l} |"
+         for n, v, l, k in rows if k in ("permissive", "unknown")] + [""]
+
+    (out / "THIRD-PARTY.md").write_text("\n".join(lines), encoding="utf-8")
+
+    # The build script reads these two lines to decide what to say.
+    print(f"packages={len(rows)} copyleft={len(hard)} weak={len(weak)} unknown={len(unknown)}")
+    for n, v, l, _ in hard:
+        print(f"COPYLEFT {n} {v} :: {l}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv))

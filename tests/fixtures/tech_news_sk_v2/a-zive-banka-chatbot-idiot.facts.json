@@ -1,0 +1,78 @@
+{
+ "url": "https://zive.aktuality.sk/clanok/ghXBwox/virtualny-asistent-velkej-banky-vulgarne-vynadal-klientovi-aku-to-ma-dohru/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Asistent Lia rumunskej banky nazval pouzivatela idiotom",
+   "any": [
+    "nazval\\w* používateľa „?idiot"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Banka verejne priznala chybu",
+   "any": [
+    "verejne priznala chybu"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Banka zaviedla dodatocne bezpecnostne opatrenia a filtre",
+   "any": [
+    "dodatočn\\w+ bezpečnostn\\w+ opatren",
+    "implementovali filtre"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Vysvetlenie: model sa mohol neumyselne naucit nevhodny jazyk od pouzivatelov",
+   "any": [
+    "neúmyselne naučiť nevhodný jazyk"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f5",
+   "desc": "Klient pred tym napisal, ze s asistentom straca cas",
+   "any": [
+    "Strácam s tebou čas"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Klient si ulozil rozhovor a podal staznost",
+   "any": [
+    "uložil priebeh rozhovoru a podal sťažnosť"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Hlavnou ulohou Lie je rychlo odpovedat na bezne otazky",
+   "any": [
+    "rýchlo odpovedať na bežné otázky"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Banka: Lia nesmie prevziat zlu stranku ludskeho spravania",
+   "any": [
+    "nesmie prevziať"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "url": "https://www.aktuality.sk/clanok/0ptRQUF/narodna-banka-slovenska-zlepsila-vyhlad-rastu-slovenskej-ekonomiky-inflacia-ma-dosiahnut-36-percent/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "NBS zlepšila výhľad rastu slovenskej ekonomiky v tomto roku",
+   "any": [
+    "zlepšila výhľad rastu slovenskej ekonomiky"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "NBS predpokladá nižšiu infláciu než v lete",
+   "any": [
+    "predpokladá nižšiu infláciu"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Kažimír: výhľad rastu na ďalšie dva roky sa nezhoršuje",
+   "any": [
+    "nezhoršujeme náš výhľad rastu"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Firmy viac investujú a lepšie sa vyvíja export",
+   "any": [
+    "firmy viac investujú"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Trh práce je odolný a mzdy rastú rýchlejšie, než sa čakalo",
+   "any": [
+    "mzdy rastú oproti predpokladom rýchlejšie"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Priaznivejšie ceny v tomto roku spôsobil najmä vývoj cien potravín",
+   "any": [
+    "kvôli vývoju cien potravín"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Prognóza inflácie na budúci rok a 2028 sa zvýšila",
+   "any": [
+    "zvýšila prognózu inflácie v budúcom roku"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Riziká vidí NBS pri raste smerom nadol, pri inflácii nahor",
+   "any": [
+    "pri ekonomickom raste smerom nadol"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

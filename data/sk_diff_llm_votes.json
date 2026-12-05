@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "accepted_annotators": ["claude-fable-5-2"],
+ "note": "Family L: pronunciation votes written by a language model. One vote per word in the phone recognizer's label alphabet. L never decides alone (D13): it counts only together with W, C or U, never with R alone; only annotators in accepted_annotators are read. Add words with `python -m tools.sk_diff.annotate`.",
+ "words": {
+  "beštie": {"phones": "b e ʃ t i j e", "loan": true, "notes": "Latin bestia; hard t, hiatus with glide", "annotator": "claude-fable-5-2", "date": "2026-11-16"},
+  "beštia": {"phones": "b e ʃ t i j a", "loan": true, "notes": "lemma of beštie", "annotator": "claude-fable-5-2", "date": "2026-11-16"},
+  "diaľnicu": {"phones": "ɟ j a ʎ ɲ i ts u", "loan": false, "notes": "native; soft ď, diphthong ia", "annotator": "claude-fable-5-2", "date": "2026-11-16"},
+  "vtedy": {"phones": "f t e d i", "loan": false, "notes": "hard t and hard d; v devoiced", "annotator": "claude-fable-5-2", "date": "2026-11-16"},
+  "odvtedy": {"phones": "o t f t e d i", "loan": false, "notes": "od + vtedy; hard t, hard d; d and v devoiced", "annotator": "claude-fable-5-2", "date": "2026-11-16"},
+  "podíde": {"phones": "p o d iː ɟ e", "loan": false, "notes": "prefix pod-: hard d before í; soft ď before e", "annotator": "claude-fable-5-2", "date": "2026-11-16"},
+  "teurg": {"phones": "t e u r k", "loan": true, "notes": "Greek; hard t, e-u two syllables, final g devoiced", "annotator": "claude-fable-5-2", "date": "2026-11-16"},
+  "audienciu": {"phones": "a u d i j e n ts i j u", "loan": true, "notes": "hard d, hiatus with glide twice", "annotator": "claude-fable-5-2", "date": "2026-11-16"},
+  "kredencov": {"phones": "k r e d e n ts o w", "loan": true, "notes": "hard d; final v as w", "annotator": "claude-fable-5-2", "date": "2026-11-16"},
+  "teroristu": {"phones": "t e r o r i s t u", "loan": true, "notes": "hard t", "annotator": "claude-fable-5-2", "date": "2026-11-16"},
+  "teroristov": {"phones": "t e r o r i s t o w", "loan": true, "notes": "hard t", "annotator": "claude-fable-5-2", "date": "2026-11-16"},
+  "teroristami": {"phones": "t e r o r i s t a m i", "loan": true, "notes": "hard t", "annotator": "claude-fable-5-2", "date": "2026-11-16"},
+  "pneumatiku": {"phones": "p n e u m a t i k u", "loan": true, "notes": "hard n, hard t", "annotator": "claude-fable-5-2", "date": "2026-11-16"},
+  "zneužívania": {"phones": "z ɲ e u ʒ iː v a ɲ j a", "loan": false, "notes": "native z-ne-užívanie; soft ň twice", "annotator": "claude-fable-5-2", "date": "2026-11-16"}
+ },
+ "rejected": {
+  "techniky": {"phones": "t e x n i k i", "loan": true, "annotator": "claude-sonnet-5-5", "reason": "written by an implementing agent, not the orchestrator (D13)"}
+ },
+ "skipped": {
+  "zvláštne": "depends on the part of speech: adjective (zvláštne mesto) hard n, adverb (zvláštne sa správa) soft ň; a word-level vote cannot settle it",
+  "neurobia": "not a word I can vouch for"
+ }
+}

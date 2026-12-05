@@ -1,0 +1,79 @@
+{
+ "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agents-inadvertently-leak-13-000-internal-screenshots-from-organizations-list-of-companies-includes-fortune-500-and-a-frontier-ai-lab",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Development AI agents exposed private screenshots (PixelLeak report)",
+   "any": [
+    "private screenshots exposed",
+    "report, called PixelLeak"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Agents hosted images in a public repo to work around private-repo limit",
+   "any": [
+    "publish the PR as usual to the private repository",
+    "linking to a file that.s hosted in a public repository"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f3",
+   "desc": "Bots limited to CLI that cannot attach images for private repos",
+   "any": [
+    "bots are limited to using the command-line interface"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "A third of affected companies used gitshot tool",
+   "any": [
+    "developers were using gitshot"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "93% of images found under developer's own username repos",
+   "any": [
+    "93% of cases"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Workaround became an agent skill used on every ticket",
+   "any": [
+    "incorporating the image hosting workaround as a skill"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Leaks included financial data and money-movement interface recordings",
+   "any": [
+    "screen recordings for a money-movement interface"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f8",
+   "desc": "Mitigation includes curbing shadow AI",
+   "any": [
+    "curtailing the use of .shadow AI."
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "url": "https://www.startitup.sk/dlh-26-miliona-eur-a-koniec-po-20-rokoch-fabrika-ktora-zamestnavala-slovakov-odchadza-zo-slovenska/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Nemecká skupina Fritzmeier ukončuje výrobu v Bánovciach nad Bebravou",
+   "any": [
+    "ukončuje výrobu v Bánovciach"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Za rozhodnutím stoja dlhodobé finančné problémy závodu, pokles tržieb a straty",
+   "any": [
+    "dlhodobé finančné problémy závodu"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "O ukončení výroby rozhodol vlastník už koncom minulého roka",
+   "any": [
+    "o ukončení výroby rozhodol vlastník"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Bánovský závod bol naposledy ziskový v roku 2020",
+   "any": [
+    "naposledy ziskový"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Situáciu vo firme preverujú aj daňové úrady",
+   "any": [
+    "preverujú aj daňové úrady"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Nájomnú zmluvu na priestory nemožno predčasne vypovedať",
+   "any": [
+    "nemožno predčasne vypovedať"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Bosch presúva repasovanie alternátorov z Bernolákova do Srbska",
+   "any": [
+    "repasovanie alternátorov"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Pred zastavením výroby zostávalo vo firme 44 zamestnancov",
+   "any": [
+    "44 zamestnancov"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "url": "https://www.ta3.com/clanok/1074195/vlada-vyrazila-do-uhrovca-riesit-budu-budu-problemy-styroch-okresov-aj-miliony-pre-jadrovu-energetiku",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Vláda schválila skrátené legislatívne konanie k zákonu o ochrane pred radikalizáciou",
+   "any": [
+    "skrátené legislatívne konanie"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Dôvodom je zhoršená bezpečnosť na školách po útoku v Staškove",
+   "any": [
+    "útok, ktorý sa stal v utorok"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "JAVYS odkúpi od ČEZ podiel v spoločnosti JESS",
+   "any": [
+    "odkúpi 49-percentný podiel"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Peniaze na odkúpenie pôjdu zo štátnych aktív ako príspevok akcionára",
+   "any": [
+    "príspevok akcionára do kapitálového fondu"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Nový jadrový zdroj v Bohuniciach je podľa vlády strategická investícia",
+   "any": [
+    "strategickou investíciou"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Štát dotuje kraje a mestá, aby znížili cestovné v doprave na polovicu",
+   "any": [
+    "znížili cestovné.{0,150}na polovicu"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Zníženie cestovného sa netýka skupín, ktoré už majú zľavu",
+   "any": [
+    "netýka skupín cestujúcich, ktoré už majú zľavnené"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Bratislava dostane najvyššiu sumu spomedzi krajských miest, 3,5 milióna eur",
+   "any": [
+    "Bratislava \\(3,5 mil"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

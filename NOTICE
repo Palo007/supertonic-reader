@@ -1,0 +1,51 @@
+Supertonic TTS
+Copyright 2025-2026 the Supertonic TTS contributors
+
+This product includes software developed as part of the Supertonic TTS project,
+licensed under the Apache License, Version 2.0. See the LICENSE file.
+
+------------------------------------------------------------------------------
+THE SOURCE AND THE INSTALLER ARE NOT UNDER THE SAME LICENCE
+------------------------------------------------------------------------------
+
+This repository is Apache-2.0. Reuse the code under those terms.
+
+The packaged installer that `installer/build.ps1` produces is NOT Apache-2.0.
+It bundles two GPL-3.0 components that the application imports into its own
+process, so the installer, as one combined work, is distributed under the
+GPL-3.0:
+
+  espeak-ng   GPL-3.0-or-later   https://github.com/espeak-ng/espeak-ng
+  phonemizer  GPL-3.0            https://github.com/bootphon/phonemizer
+
+They provide the letter-to-sound rules that Piper voices, Kokoro voices and
+`slovak.py`'s softening all depend on. Nothing in this repository links to them
+at build time; the dependency is created by installing them, which is what the
+installer does.
+
+`installer/collect_licences.py` regenerates the full notice from whatever a
+build actually ships, and the build writes it to `licences/THIRD-PARTY.md`
+inside the payload. Do not hand-maintain that list here: a notice nobody
+checks is a claim nobody checked.
+
+------------------------------------------------------------------------------
+NOTABLE THIRD-PARTY COMPONENTS
+------------------------------------------------------------------------------
+
+  ffmpeg                LGPL. Not part of this repository and not part of the
+                        installer: setup downloads it as an optional step, and
+                        `installer/fetch-ffmpeg.ps1` checks its sha256 and then
+                        runs it and refuses any build reporting --enable-gpl.
+                        The app runs it as a separate child process and never
+                        links to it.     https://ffmpeg.org
+  CPython (embeddable)  PSF License      https://python.org
+  Tcl/Tk                BSD-style        https://tcl.tk
+  Neutralinojs shell    MIT              https://neutralino.js.org
+  onnxruntime-directml  MIT              https://onnxruntime.ai
+  piper-tts, kokoro-onnx, sumy, nltk, numpy, FastAPI, soundfile and the rest:
+                        see licences/THIRD-PARTY.md in a built payload.
+
+Models and voices are not part of this repository or of the installer. Each is
+downloaded on first use under its own licence, which the Voices tab reports per
+voice; `redistributable()` in `engines/base.py` is deliberately strict about
+what may be passed on.

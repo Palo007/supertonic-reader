@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rewrite Feasibility</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--fg:#16181d;--muted:#6b7280;--line:#e3e6ea;--accent:#3b5bfd;--good:#15803d;--bad:#b91c1c;--warn-bg:#fdf3e3;--warn-line:#edc689}
+@media (prefers-color-scheme:dark){:root{--bg:#101216;--card:#181b21;--fg:#e8eaee;--muted:#9aa1ad;--line:#2a2f39;--accent:#6b83ff;--good:#4ade80;--bad:#f87171;--warn-bg:#2a2210;--warn-line:#574620}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,Segoe UI,sans-serif}
+main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:36px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px}h3{font-size:16px;margin:22px 0 6px}
+.meta{color:var(--muted);margin-bottom:20px}
+.verdict{background:var(--card);border:2px solid var(--accent);border-radius:10px;padding:16px 18px}
+.note{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:8px;padding:10px 14px}
+table{width:100%;border-collapse:collapse;background:var(--card);margin:8px 0 4px;font-size:14px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--bg)}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.wrap{overflow-x:auto}
+.g{color:var(--good);font-weight:600}.b{color:var(--bad);font-weight:600}
+code{background:var(--line);border-radius:4px;padding:0 4px;font-size:13px}
+small{color:var(--muted)}
+</style>
+</head>
+<body><main>
+
+<h1>Rewrite Feasibility</h1>
+<div class="meta">Supertonic TTS · research work-id <code>rewrite-feasibility-research</code> · 2026-09-25 · scored on speed 40 %, memory 30 %, stability 30 % (porting cost not scored, by owner decision)</div>
+
+<div class="verdict">
+<strong>Verdict.</strong> A rewrite will <strong>not</strong> make speech faster. ONNX Runtime does 99.8 % of the synthesis work, and every language calls the same <code>onnxruntime.dll</code>. Python adds only 0.1–0.2 % (measured).
+A rewrite <strong>can</strong> save about 85 MB of RAM (about 50 MB measured in Rust test apps, the rest estimated), start about 1 second faster, and remove two classes of stability bugs: data races, and problems between the app's 5 separate processes. The Rust test apps confirmed the speech speed is the same (§5).
+<br><br>
+<strong>Best target: Rust + Tauri 2</strong>, as one process. It reuses <code>static/index.html</code> in the same WebView2, so the look stays almost exactly the same. <strong>Runner-up: C# / .NET 10 + WebView2.</strong>
+<br><br>
+<strong>Bigger and faster win first:</strong> three small fixes in the current Python app give more memory back than the whole rewrite (up to about 880 MB, see §6).
+</div>
+
+<h2>1. Baseline — this PC, today</h2>
+<p><small>Evidence: <code>.kilo/evidence/task-baseline-rewrite-feasibility-research.txt</code>. WS = working set (real RAM). Priv = private commit (memory Windows has reserved for the process).</small></p>
+
+<h3>1a. Where the speech time goes (Supertonic, 2 sentences × 3 runs)</h3>
+<div class="wrap"><table>
+<tr><th>Lane</th><th>Model load</th><th>Warm synth total</th><th>Inside ONNX Runtime</th><th>Python around it</th></tr>
+<tr><td>CPU</td><td class="n">1.35 s</td><td class="n">6.663 s</td><td class="n">6.657 s</td><td class="n"><b>0.1 %</b></td></tr>
+<tr><td>GPU (DirectML)</td><td class="n">2.38 s</td><td class="n">6.783 s</td><td class="n">6.773 s</td><td class="n"><b>0.2 %</b></td></tr>
+</table></div>
+<p>The first Slovak sentence after load had a one-time Python warm-up of 0.03–1.6 s. The server import takes 0.9 s (onnxruntime 0.19 s + app 0.69 s). A native binary starts in about 0.05 s.</p>
+
+<h3>1b. Where the memory goes</h3>
+<div class="wrap"><table>
+<tr><th>Part</th><th>WS MB</th><th>Priv MB</th><th>Language-bound?</th></tr>
+<tr><td>Python + numpy + onnxruntime + FastAPI + app import</td><td class="n">83</td><td class="n">543</td><td>Yes. About 67 MB of it is Python itself; onnxruntime is ~16 MB in any language</td></tr>
+<tr><td>… of which numpy/OpenBLAS thread buffers</td><td class="n">~1</td><td class="n"><b>482</b></td><td>No. <code>OPENBLAS_NUM_THREADS=1</code> drops it to 17 MB</td></tr>
+<tr><td>Supertonic GPU session (model weights)</td><td class="n">+270</td><td class="n">+524</td><td>No, same in every language</td></tr>
+<tr><td>Supertonic CPU copy (loaded on first job, never unloaded — <code>app.py:5639</code>)</td><td class="n">+407</td><td class="n">+408</td><td>No, a design choice</td></tr>
+<tr><td>One Piper voice</td><td class="n">+85</td><td class="n">+124</td><td>No</td></tr>
+<tr><td>WebView2 UI (already single-process, GPU off)</td><td class="n">201</td><td class="n">79</td><td>No: Tauri uses the same WebView2</td></tr>
+<tr><td>Neutralino host exe</td><td class="n">19</td><td class="n">5</td><td>Replaced by the Tauri host (similar size)</td></tr>
+<tr><td>Hotkey process (<code>speak_clipboard.py</code>) + its launcher stub</td><td class="n">42</td><td class="n">22</td><td>Yes: goes away in one native process</td></tr>
+<tr><td>Server launcher stub (<code>python.exe</code> → <code>python3.13.exe</code>)</td><td class="n">7</td><td class="n">2</td><td>Yes</td></tr>
+</table></div>
+<p><strong>Typical total while reading on the GPU: about 620 MB WS.</strong> After any long-text job: about 1 030 MB. The language-bound part is about 116 MB, which is 19 % of the typical total.</p>
+<p>For comparison, a Tauri app on this PC (<code>com.pais.handy</code>) uses WebView2 in normal multi-process mode: 7 processes, about 465 MB WS. So Tauri itself does not give a smaller WebView. It gives a smaller host.</p>
+
+<h3>1c. Size and stability</h3>
+<ul>
+<li>Installer 99 MB. Payload 321 MB, and the bundled Python runtime is 314 MB of it. Models (2.0 GB) download apart, the same in every stack.</li>
+<li><code>hk.log</code> holds 208 tracebacks. <strong>All are fake:</strong> the tests inject them (<code>tests/test_clipboard_rich.py:281</code>, <code>tests/test_hotkey_resilience.py:149</code>) and write into the real log. <code>server.log</code> has 0.</li>
+<li>Git: 69 of 237 commits mention crash / die / hang / deadlock / leak / silent. The real failure classes are listed in §4.</li>
+</ul>
+
+<h2>2. The gain ceiling</h2>
+<div class="wrap"><table>
+<tr><th>Area</th><th>Best possible gain from any language change</th></tr>
+<tr><td>Speed per sentence</td><td class="b">≈ 0 %. ONNX Runtime is the same C++ library</td></tr>
+<tr><td>Cold start → window</td><td>−0.9 s (Python import time)</td></tr>
+<tr><td>Cold start → first audio</td><td>−0.9 s of about 3.3–4.3 s. Model load (1.35–2.4 s) does not change</td></tr>
+<tr><td>RAM (WS)</td><td>about −85 MB of about 620 MB (−14 %), measured in the Rust spikes (§5). About −280 MB if the WebView is also replaced by a native UI (see §3, option B2)</td></tr>
+<tr><td>Reserved memory (priv)</td><td>−482 MB, but Python gets the same with one environment variable</td></tr>
+<tr><td>Stability</td><td>Removes data races (the compiler rejects them) and all problems between processes (one process only). DirectML driver faults stay: they live inside the DLL</td></tr>
+<tr><td>Installer <small>(not scored)</small></td><td>99 MB → about 35–45 MB (estimate: native exe + onnxruntime/DirectML DLLs + espeak data)</td></tr>
+</table></div>
+
+<h2>3. Candidate stacks — scorecard</h2>
+<p><small>Scores 1–10. Weighted: speed 0.4, memory 0.3, stability 0.3. Library evidence: <code>.kilo/evidence/task-libraries-rewrite-feasibility-research.txt</code>.</small></p>
+<div class="wrap"><table>
+<tr><th>#</th><th>Stack</th><th>Speed</th><th>Memory</th><th>Stability</th><th>Weighted</th><th>Why</th></tr>
+<tr><td>B</td><td><strong>Rust + Tauri 2 (WebView2), one process, <code>ort</code> crate</strong></td><td class="n">8</td><td class="n">7</td><td class="n">8</td><td class="n g">7.7</td><td>No GC. Compile-time thread safety. Tray, hotkey and clipboard crates from the Tauri org (2026). axum SSE. Reuses index.html as is</td></tr>
+<tr><td>D</td><td>C# / .NET 10 + WebView2</td><td class="n">7.5</td><td class="n">6.5</td><td class="n">8</td><td class="n">7.4</td><td>First-party ORT DirectML NuGet, NAudio, SoundTouch/NWaves WSOLA. Runtime about 40–60 MB. GC is manageable with pooled audio buffers</td></tr>
+<tr><td>E</td><td>C++ + WebView2 or Qt 6</td><td class="n">8.5</td><td class="n">8</td><td class="n">5</td><td class="n">7.3</td><td>Most complete native libraries (espeak-ng, SoundTouch, ORT). But manual memory safety brings its own crash risk</td></tr>
+<tr><td>F</td><td>Go + Wails</td><td class="n">7.5</td><td class="n">7</td><td class="n">5</td><td class="n">6.6</td><td>The DirectML binding is a community hack (onnxruntime_go issue #30). No espeak-ng, WSOLA or CTC libraries</td></tr>
+<tr><td>A</td><td>Python, tuned (§6)</td><td class="n">7</td><td class="n">6</td><td class="n">6</td><td class="n">6.4</td><td>Same speech speed. 0.9 s slower start. About 116 MB extra RAM. 5 processes to coordinate</td></tr>
+<tr><td>B2</td><td>Rust + native UI (Slint / egui)</td><td class="n">8.5</td><td class="n">9</td><td class="n">8</td><td class="n">8.5</td><td class="b">Fails the hard rule.</td></tr>
+</table></div>
+<p><strong>Why B2 is out:</strong> the Quick tab needs a rich-text editor with a live word highlight, and the settings need a command palette and a drawer. No native Rust toolkit has a rich-text editor that can match the <code>contenteditable</code> editor at 95 % visual parity. B2 saves the most RAM (about 180 MB more), but it breaks the visual rule.</p>
+
+<h3>Libraries that must be hand-ported in every stack</h3>
+<p>CTC forced alignment (the word timer), Slovak number words, the Slovak softening rules, and the sumy-style summary. No stack has these ready. Everything else has a current library in Rust, C# and C++.</p>
+<div class="note"><strong>Stack-neutral warning:</strong> Microsoft put DirectML in maintenance mode (fixes only). The new path is <strong>Windows ML</strong> (built on ONNX Runtime, with vendor execution providers, and DirectML as a fallback on Win11 24H2+). Plan for it in any stack, including Python.</div>
+
+<h2>4. Stability — which bug classes a rewrite removes</h2>
+<div class="wrap"><table>
+<tr><th>Past failure (from git and notes)</th><th>Rust + Tauri</th><th>Tuned Python</th></tr>
+<tr><td>Synth thread died silently under pythonw (<code>0b857c1</code>)</td><td class="g">Panic hook plus typed errors; a lost thread is always visible</td><td>Fixable: <code>threading.excepthook</code> plus a log</td></tr>
+<tr><td>asyncio.Queue fed from a sync thread; "two unlocked reads" (<code>30cc27b</code>)</td><td class="g">Compiler rejects it</td><td>Needs discipline and review</td></tr>
+<tr><td>Hotkey re-registration race, port kill, window watcher misses (<code>run.bat</code>)</td><td class="g">Gone: one process owns the hotkeys, the server and the window</td><td>Partly: merge the hotkey process into the server</td></tr>
+<tr><td>Second llama-server leaked (<code>a340481</code>)</td><td>Same risk (sidecar stays); child processes can be tied to a Windows job object</td><td>Same fix is possible</td></tr>
+<tr><td>DirectML "parameter is incorrect"; Kokoro crash on DirectML</td><td class="b">Unchanged: inside onnxruntime.dll</td><td class="b">Unchanged</td></tr>
+<tr><td>Tray init deadlock in the UI JS (<code>907998b</code>)</td><td>Unchanged: the UI stays JS</td><td>Unchanged</td></tr>
+</table></div>
+
+<h2>5. Spikes — built and measured in Rust</h2>
+<p><small>Code: <code>tools/rust_spike/</code>. Evidence: <code>.kilo/evidence/task-spike-replay-rewrite-feasibility-research.txt</code>. Rust 1.98.1 (GNU toolchain) with MinGW binutils from WinLibs GCC 16.2.0.</small></p>
+
+<h3>5a. Speed: the same 22 model calls, the same engine</h3>
+<p>Python recorded every ONNX call of two real sentences. Python and Rust (<code>ort</code> 2.0.0-rc.13) then replayed them on ONNX Runtime 1.24.4 DirectML (the Microsoft-signed build), 3 rounds × 10 runs.</p>
+<div class="wrap"><table>
+<tr><th>Lane</th><th>Python (mean of medians)</th><th>Rust</th><th>Difference</th></tr>
+<tr><td>CPU</td><td class="n">3.85 s</td><td class="n">4.00 s</td><td>+4 %, inside the run-to-run drift (3.2–4.2 s)</td></tr>
+<tr><td>GPU</td><td class="n">1.46 s</td><td class="n">1.48 s</td><td>+2 %, noise</td></tr>
+<tr><td>Model load</td><td class="n">1.6–2.3 s</td><td class="n">1.3–1.9 s</td><td>Rust 0.3–0.9 s faster</td></tr>
+</table></div>
+
+<h3>5b. Memory: the process that runs the models</h3>
+<div class="wrap"><table>
+<tr><th>Lane</th><th>Python + numpy + onnxruntime (one BLAS thread)</th><th>Rust</th><th>Saved</th></tr>
+<tr><td>CPU</td><td class="n">WS 500 / priv 496</td><td class="n">WS 472 / priv 480</td><td>~28 MB WS, 16 MB priv</td></tr>
+<tr><td>GPU</td><td class="n">priv 587</td><td class="n">priv 571</td><td>16 MB priv (WS is noisy on DirectML)</td></tr>
+</table></div>
+<p>The real server also loads FastAPI and the app code: +36 MB WS (measured in §1b). A Rust HTTP server needs only a few MB for this, so the server side saves about <strong>60 MB WS</strong> (28 measured + about 33 estimated).</p>
+
+<h3>5c. Memory: window + tray + hotkeys</h3>
+<div class="wrap"><table>
+<tr><th>Shell</th><th>WS MB</th><th>Priv MB</th></tr>
+<tr><td>Today: Neutralino window + WebView2 + Python hotkey process</td><td class="n">260.5</td><td class="n">98.9</td></tr>
+<tr><td>Rust <code>tts_shell</code>: tao + wry (same WebView2 flags) + tray-icon + global-hotkey, one process</td><td class="n">236.8</td><td class="n">89.3</td></tr>
+<tr><td><strong>Saved</strong></td><td class="n"><strong>~24</strong></td><td class="n"><strong>~10</strong></td></tr>
+</table></div>
+<p>The host programs are the same size (Rust 18.3 MB, Neutralino 20.3 MB). The whole saving comes from dropping the separate Python hotkey process. WebView2 is the same engine in both, so it stays at about 200 MB.</p>
+
+<h3>5d. Total and lessons</h3>
+<p><strong>Rust instead of tuned Python: about −85 MB RAM</strong> (24 shell + ~60 server), which is about 14 % of the ~620 MB typical total. Speech speed is unchanged.</p>
+<ul>
+<li><code>ort</code> rc.13 has two traps: <code>GraphOptimizationLevel::Level3</code> is <em>layout only</em> (use <code>::All</code>), and its DirectML helper asks for API version 0, which ONNX Runtime refuses. The spike registers DirectML itself.</li>
+<li>The <code>onnxruntime.dll</code> in the venv is a stray 1.29 CPU build. Python does not use it; do not use it for native tests.</li>
+<li>A Rust rewrite on Windows needs a full C toolchain (MSVC Build Tools, about 7 GB, or MinGW binutils). The small Rust GNU install alone builds programs that crash at start-up.</li>
+</ul>
+
+<h2>6. Do these first — in Python, no rewrite needed</h2>
+<div class="note"><strong>Applied 2026-09-25: fixes 1 and 2.</strong> Measured with the real model:
+<code>import app</code> reserved memory went from 543 → 58 MB. Freeing the idle CPU copy took the RAM from 782 → 421 MB (reserved memory 1000 → 594 MB). The copy reloads on the next use.
+Code: <code>app.py</code> (top, <code>OPENBLAS_NUM_THREADS</code>) and <code>engines/supertonic.py</code> (<code>release_idle_cpu</code>, 600 s idle). Tests: <code>tests/test_cpu_idle_release.py</code>.</div>
+<div class="wrap"><table>
+<tr><th>#</th><th>Change</th><th>Measured gain</th></tr>
+<tr><td>1</td><td>Set <code>OPENBLAS_NUM_THREADS=1</code> before numpy loads (in <code>run.bat</code> and the installer launcher)</td><td class="g">−482 MB reserved per server process</td></tr>
+<tr><td>2</td><td>Unload the Supertonic CPU copy after some idle minutes (it is loaded by <code>warm_cpu_engine</code>, <code>app.py:5639</code>, and never freed)</td><td class="g">−~400 MB RAM after any long-text job</td></tr>
+<tr><td>2b</td><td><strong>Applied 2026-09-25:</strong> the hotkey lane runs as a thread of the server (<code>speak_clipboard.start_in_server</code>); <code>run.bat</code> starts the separate reader only with <code>SUPERTONIC_HOTKEYS_EXTERNAL=1</code></td><td class="g">−42 MB, 2 fewer processes, no Ctrl+Alt+S start-up race</td></tr>
+<tr><td>3</td><td>Start <code>python3.13.exe</code> / <code>pythonw3.13.exe</code> directly, without the venv launcher stub</td><td>−15 MB, 2 fewer processes</td></tr>
+<tr><td>4</td><td>Stop the tests from writing into the real <code>hk.log</code></td><td>The log shows real faults again</td></tr>
+<tr><td>5</td><td>Add <code>threading.excepthook</code> + <code>sys.unraisablehook</code> logging for pythonw</td><td>No silent thread death</td></tr>
+</table></div>
+
+<h2>7. If you go ahead with Rust + Tauri — the order</h2>
+<ol>
+<li><strong>Shell first.</strong> The Tauri host loads <code>static/index.html</code> and starts the Python server as a sidecar. Visual parity is 100 % from day one. Replace the Neutralino calls (tray, window) with Tauri APIs.</li>
+<li><strong>Native desktop parts.</strong> Hotkeys, clipboard (CF_HTML), tray and the reading-card overlay move into Rust. The hotkey process disappears.</li>
+<li><strong>Engines.</strong> Supertonic, Kokoro and Piper on <code>ort</code> (Windows ML / DirectML, with CPU fallback). Keep <code>llama-server.exe</code> as a sidecar in a job object.</li>
+<li><strong>Text pipeline.</strong> normalize, preprocess, respelling, Slovak softening and numbers. These are deterministic, so check them byte for byte against a golden corpus that the Python code produces.</li>
+<li><strong>Aligner, WSOLA stretch and ramp, audio cache, jobs, history, summaries.</strong></li>
+<li><strong>HTTP API.</strong> Keep every route and payload; the Chrome extension only uses <code>GET /api/now-playing</code> (SSE) and <code>POST /api/read-text</code>. Then remove Python.</li>
+</ol>
+<h3>Parity test plan</h3>
+<ul>
+<li>Function: replay the recorded requests against both servers for every route in <code>docs/parity-inventory.html</code>, and compare the JSON.</li>
+<li>Audio: the engines are stochastic. Compare durations, word counts and style vectors, never bytes or RMS.</li>
+<li>Visual: screenshot every tab, drawer and dialog in both builds. Pass if SSIM ≥ 0.95 per screen.</li>
+<li>User data: load today's <code>clipboard.json</code>, <code>profiles.json</code>, <code>mixes.json</code>, <code>history.jsonl</code> and <code>pronunciation.json</code> without migration.</li>
+</ul>
+
+<h2>8. Open questions</h2>
+<ul>
+<li>Can the Python stack use Windows ML today? Check the package before you take on DirectML's maintenance-mode risk.</li>
+<li>Would you accept a separate "lite" window for the hotkey card only? That would allow a native overlay without WebView2.</li>
+</ul>
+
+</main></body></html>

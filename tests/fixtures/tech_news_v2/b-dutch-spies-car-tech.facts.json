@@ -1,0 +1,79 @@
+{
+ "url": "https://www.theguardian.com/technology/2026/oct/01/cars-smart-features-spy-gps-chinese-imports",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Dutch AIVD warns smart car microphones, cameras, GPS could be used by hostile states to spy",
+   "any": [
+    "awareness of espionage risks around modern vehicles",
+    "could be used by hostile states to spy on them"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Microphones and cameras can technically be activated remotely",
+   "any": [
+    "technically possible to activate",
+    "switched on remotely"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Warning names no country but adds to concern about Chinese car imports",
+   "any": [
+    "did not mention an individual country"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Advice: do not hold confidential conversations in or around the vehicle",
+   "any": [
+    "not hold confidential conversations"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f5",
+   "desc": "Connected phones can let attackers extract data via the vehicle",
+   "any": [
+    "extract data from connected devices via the vehicle"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "MPs worry China's intelligence law requires companies to assist the state",
+   "any": [
+    "national intelligence law requires"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "MoD reportedly banned cars with Chinese parts from sensitive military sites",
+   "any": [
+    "banned cars with Chinese parts from sensitive military sites"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Chinese-owned brands are 15% of new UK registrations",
+   "any": [
+    "15% of all new cars registered in the UK"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}

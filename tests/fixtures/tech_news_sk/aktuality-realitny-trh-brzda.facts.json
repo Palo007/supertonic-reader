@@ -1,0 +1,79 @@
+{
+ "url": "https://www.aktuality.sk/clanok/fqBxWJH/realitne-sialenstvo-narazilo-na-brzdu-z-trhu-miznu-nielen-kupci-ale-aj-jedna-klucova-skupina/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Byty v auguste zdraželi o 8,9 % medziročne",
+   "any": [
+    "8,9"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Prvý jednociferný rast od októbra 2024",
+   "any": [
+    "jednocifern",
+    "októbr\\w* 2024"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Pred rokom ceny rástli o 15,2 %",
+   "any": [
+    "15,2"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Mojmír Plavec, Realitná únia SR",
+   "any": [
+    "Plavec"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Menej obhliadok, kupujúci šetria (Fabianová)",
+   "any": [
+    "Fabianov"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Fixácia na tri roky okolo 3,7 %, úroky rastú",
+   "any": [
+    "3,7"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Chýbajú aj predávajúci, preto ceny nepadajú",
+   "any": [
+    "zlacň"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Kubrický neočakáva plošné zlacnenie; vojna na Blízkom východe",
+   "any": [
+    "Kubrick",
+    "Blízkom východe"
+   ],
+   "core": true,
+   "pos": "late"
+  }
+ ]
+}

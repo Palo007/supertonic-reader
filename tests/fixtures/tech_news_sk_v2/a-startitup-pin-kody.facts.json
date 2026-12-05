@@ -1,0 +1,77 @@
+{
+ "url": "https://www.startitup.sk/tvoj-pin-moze-byt-ovela-lahsie-uhadnutelny-nez-si-myslis-tieto-kombinacie-pouzivaju-ludia-najcastejsie/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Teoreticky ma kazdy styrmiestny PIN rovnaku sancu na nahodne uhadnutie",
+   "any": [
+    "rovnakú šancu na náhodné uhádnutie"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "V praxi ludia volia jednoduche, dobre zapamatatelne kombinacie",
+   "any": [
+    "tendencia vyberať si jednoduché kombinácie"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Utocnici mozu vyuzit slovnikove utoky",
+   "any": [
+    "slovníkové útoky"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Najrizikovejsie su vzostupne alebo opakujuce sa sekvencie",
+   "any": [
+    "vzostupné alebo opakujúce sa sekvencie"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Rizikove su aj PIN-y vytvarajuce jednoduchy obrazec na klavesnici",
+   "any": [
+    "vytvárajú jednoduchý obrazec"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Have I Been Pwned analyzoval milióny uniknutych hesiel",
+   "any": [
+    "miliónov uniknutých hesiel"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Zriedkavejsie kombinacie nie su matematicky bezpecnejsie, len nepôsobia jednoducho",
+   "any": [
+    "nepôsobia ako jednoduché alebo často používané"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "PIN 1234 pouziva az 9 percent ludi",
+   "any": [
+    "1234 používa až 9 percent"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

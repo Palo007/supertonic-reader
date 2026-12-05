@@ -1,0 +1,207 @@
+ tests/test_engine_interface.py | 132 ++++++++++++++++++++++++++++++++++++++++-
+ tests/test_piper_engine.py     |  17 ++++--
+ 2 files changed, 142 insertions(+), 7 deletions(-)
+diff --git a/tests/test_engine_interface.py b/tests/test_engine_interface.py
+index 1d39663..e5c9df1 100644
+--- a/tests/test_engine_interface.py
++++ b/tests/test_engine_interface.py
+@@ -65,6 +65,34 @@ class FakeEngine(TTSEngine):
+         return Synth(np.zeros(10, dtype="float32"), 0.1, self.sample_rate, "CPU")
+ 
+ 
++class HeadroomEngine(TTSEngine):
++    """A stand-in that declares headroom, so the router's speed split can be
++    pinned against a capability that differs from Supertonic's own.
++
++    It copies Supertonic's `model_speed_limit` (1.5) but declares a smaller
++    headroom (0.1 vs 0.25): if the router ever hardcodes Supertonic's numbers
++    instead of reading `capabilities.model_speed_headroom`, these tests go red.
++    """
++
++    id = "fakeh"
++    label = "Fake Headroom"
++    version = "1"
++    sample_rate = 16000
++    capabilities = Capabilities(model_speed_limit=1.5, model_speed_headroom=0.1)
++
++    def __init__(self):
++        self.voices = [
++            Voice(id="A1", label="A1", languages=("en",), gender="male"),
++        ]
++
++    def list_voices(self):
++        return self.voices
++
++    def synthesize(self, text, voice, lang, *, total_steps=None, speed=1.0,
++                   role="job"):
++        return Synth(np.zeros(10, dtype="float32"), 0.1, self.sample_rate, "CPU")
++
++
+ @pytest.fixture
+ def clean_registry():
+     """Snapshot the registry's module globals and restore them afterward.
+@@ -126,6 +154,31 @@ def router(monkeypatch, calls):
+     monkeypatch.setattr(app_module, "audio_cache", NoCache())
+ 
+ 
++@pytest.fixture
++def headroom_router(monkeypatch, clean_registry):
++    """The real router running against the h=0.1 stand-in: registry resolve,
++    the speed clamp and the headroom split all run for real; the model call,
++    ffmpeg and the disk cache are recorders. `clean_registry` keeps "fakeh"
++    out of every other test file's registry.
++    """
++    engines.register("fakeh", HeadroomEngine)
++    eng = engines.get("fakeh")
++    seen = {"engine": [], "faster": []}
++
++    def record(text, voice, lang, *, total_steps=None, speed=1.0, role="job"):
++        seen["engine"].append(speed)
++        return Synth(np.zeros(10, dtype="float32"), 0.1, eng.sample_rate, "CPU")
++
++    def fake_faster(wav, factor, rate):
++        seen["faster"].append(factor)
++        return wav
++
++    monkeypatch.setattr(eng, "synthesize", record)
++    monkeypatch.setattr(app_module, "audio_cache", NoCache())
++    monkeypatch.setattr(app_module, "_faster", fake_faster)
++    return seen
++
++
+ # --------------------------------------------------------------------------
+ # 1. the registry - turning a voice name into an engine and a Voice
+ # --------------------------------------------------------------------------
+@@ -270,6 +323,12 @@ def test_capabilities_match_the_spec(fresh_supertonic):
+     assert caps.speed_min == 0.7
+     assert caps.speed_max == 3.0
+     assert caps.model_speed_limit == 1.5
++    # Duration headroom: the router asks the model for `speed / (1 + h)` so
++    # the tail word of a fast short sentence fits, ffmpeg does the rest.
++    # h = 0.25 is the only measured ask keeping all ten voices' tails whole -
++    # .cline/evidence/fix-supertonic-trailing-cutoff-20260908/task-1-headroom-choice.md
++    assert caps.model_speed_headroom == 0.25
++    assert st.MODEL_SPEED_LIMIT == 1.5   # the limit itself never moved
+     assert caps.steps == (1, 16)
+     assert caps.default_steps == 8
+     assert caps.gpu is True
+@@ -337,10 +396,16 @@ def test_speed_above_the_model_limit_is_clamped_and_ffmpeg_makes_up_the_rest(
+         return wav
+ 
+     monkeypatch.setattr(app_module, "_faster", fake_faster)
++    # The clamp now leaves room for the declared duration headroom: the model
++    # is asked `model_speed / (1 + h)` and ffmpeg stretches the remainder, so
++    # the delivered speed still equals the slider's value. Expectations come
++    # from the capability, never a hardcoded h.
++    caps = st.SupertonicEngine.capabilities
++    asked = min(2.0, caps.model_speed_limit) / (1.0 + caps.model_speed_headroom)
+     app_module.synthesize("ahoj", "F1", "sk", 8, 2.0, role=app_module.JOB)
+-    assert calls[-1]["speed"] == pytest.approx(1.5)
++    assert calls[-1]["speed"] == pytest.approx(asked)
+     assert faster_calls, "_faster was never called for a speed past the model limit"
+-    assert faster_calls[-1][0] == pytest.approx(2.0 / 1.5)
++    assert faster_calls[-1][0] == pytest.approx(2.0 / asked)
+ 
+ 
+ def test_speed_at_the_model_limit_never_calls_ffmpeg(router, calls, monkeypatch):
+@@ -351,6 +416,69 @@ def test_speed_at_the_model_limit_never_calls_ffmpeg(router, calls, monkeypatch)
+     assert not ran, "_faster ran even though speed never exceeded the model limit"
+ 
+ 
++# --------------------------------------------------------------------------
++# 4b. the headroom split - the router reads h from the capability
++# --------------------------------------------------------------------------
++
++def test_a_headroom_engine_is_asked_model_speed_over_one_plus_h(headroom_router):
++    """The plan's Todo-4 arithmetic, pinned literally: the stand-in declares
++    `model_speed_limit = 1.5` and `model_speed_headroom = 0.1`, so a 3.0x call
++    asks the model for 1.5/1.1 and hands ffmpeg 3.0/(1.5/1.1). The numbers are
++    hardcoded on purpose - deriving them from the capability the way the router
++    does would re-run the code under test and never catch a formula regression.
++    """
++    app_module.synthesize("ahoj", "fakeh:A1", "en", 8, 3.0, role=app_module.JOB)
++
++    asked = 1.5 / 1.1
++    assert headroom_router["engine"] == [pytest.approx(asked)]
++    assert headroom_router["faster"] == [pytest.approx(3.0 / asked)]
++
++
++def test_headroom_never_applies_at_one_times(headroom_router):
++    app_module.synthesize("ahoj", "fakeh:A1", "en", 8, 1.0, role=app_module.JOB)
++
++    assert headroom_router["engine"] == [1.0]
++    assert headroom_router["faster"] == []
++
++
++def test_headroom_never_applies_below_one_times(headroom_router):
++    """0.7x is slower than the model already speaks: there is no squeezed tail
++    to save, and dividing the ask would speed the model back up.
++    """
++    app_module.synthesize("ahoj", "fakeh:A1", "en", 8, 0.7, role=app_module.JOB)
++
++    assert headroom_router["engine"] == [0.7]
++    assert headroom_router["faster"] == []
++
++
++def test_an_h_of_zero_leaves_the_router_byte_identical(monkeypatch, clean_registry):
++    """Kokoro/Piper regression guard: a default `Capabilities()` carries
++    `model_speed_headroom = 0.0`, and dividing by (1 + 0.0) must be exactly
++    dividing by 1.0 - the engine is asked the speed itself and ffmpeg is never
++    woken. No `pytest.approx` here: byte-identity is the point.
++    """
++    engines.register("fake", FakeEngine)
++    eng = engines.get("fake")
++    asked_speeds, faster_factors = [], []
++
++    def record(text, voice, lang, *, total_steps=None, speed=1.0, role="job"):
++        asked_speeds.append(speed)
++        return Synth(np.zeros(10, dtype="float32"), 0.1, eng.sample_rate, "CPU")
++
++    def fake_faster(wav, factor, rate):
++        faster_factors.append(factor)
++        return wav
++
++    monkeypatch.setattr(eng, "synthesize", record)
++    monkeypatch.setattr(app_module, "audio_cache", NoCache())
++    monkeypatch.setattr(app_module, "_faster", fake_faster)
++
++    app_module.synthesize("ahoj", "fake:A1", "en", 8, 3.0, role=app_module.JOB)
++
++    assert asked_speeds == [3.0]
++    assert faster_factors == []
++
++
+ def test_the_cache_key_changes_when_only_the_engine_id_differs():
+     a = audio_cache.key_for("ahoj", "F1", "sk", 8, 1.0, engine="supertonic", version="3")
+     b = audio_cache.key_for("ahoj", "F1", "sk", 8, 1.0, engine="other", version="3")
+diff --git a/tests/test_piper_engine.py b/tests/test_piper_engine.py
+index 994a921..c465c72 100644
+--- a/tests/test_piper_engine.py
++++ b/tests/test_piper_engine.py
+@@ -306,14 +306,21 @@ def test_piper_at_speed_one_never_calls_ffmpeg(recorder):
+ 
+ def test_supertonic_still_handles_its_own_speed_unlike_piper(recorder):
+     """Contrast case: Supertonic's `handles_speed` is True, so the router
+-    must ask the adapter for the real speed and never touch ffmpeg for a
+-    speed at or under its model limit.
++    still drives the model's own speed control - but it holds back the
++    engine's declared duration headroom (`model_speed_headroom`) so the
++    tail word fits, and ffmpeg finishes the speed-up. Piper gets no such
++    trust: `handles_speed=False` sends the model 1.0 and ffmpeg does the
++    whole job. Expectations are computed from the declared capability, so
++    this pin follows whatever headroom ships.
+     """
+-    app_module.synthesize("ahoj", "supertonic:F1", "sk", 8, 1.2,
++    h = app_module._supertonic.capabilities.model_speed_headroom
++    speed = 1.2
++    asked = speed / (1.0 + h)
++    app_module.synthesize("ahoj", "supertonic:F1", "sk", 8, speed,
+                           role=app_module.JOB)
+ 
+-    assert recorder["supertonic"] == [{"speed": 1.2}]
+-    assert recorder["faster"] == []
++    assert recorder["supertonic"] == [{"speed": pytest.approx(asked)}]
++    assert recorder["faster"] == [pytest.approx(speed / asked)]
+ 
+ 
+ # --------------------------------------------------------------------------

@@ -1,0 +1,4163 @@
+{
+ "built_from": "sk_measure_report.json",
+ "endings_held_for_the_ear": {
+  "lej": {
+   "counter_examples": [
+    "balej",
+    "bazilej",
+    "halfvolej",
+    "mašlej",
+    "molej",
+    "naďalej",
+    "olej",
+    "orlej",
+    "ulej"
+   ],
+   "why": "lemmas that are roots, not endings"
+  }
+ },
+ "endings_shipped": {
+  "deho": {
+   "why": "no root lemma ends this way"
+  },
+  "dej": {
+   "counter_examples": [
+    "beznádej",
+    "dej",
+    "zlodej"
+   ],
+   "why": "confirmed by ear before the lexicons"
+  },
+  "demu": {
+   "why": "no root lemma ends this way"
+  },
+  "leho": {
+   "why": "no root lemma ends this way"
+  },
+  "lemu": {
+   "why": "no root lemma ends this way"
+  },
+  "neho": {
+   "why": "no root lemma ends this way"
+  },
+  "nej": {
+   "counter_examples": [
+    "najmenej",
+    "panej",
+    "slonej"
+   ],
+   "why": "confirmed by ear before the lexicons"
+  },
+  "nemu": {
+   "why": "no root lemma ends this way"
+  },
+  "teho": {
+   "why": "no root lemma ends this way"
+  },
+  "tej": {
+   "counter_examples": [
+    "matej",
+    "pištej",
+    "timotej"
+   ],
+   "why": "confirmed by ear before the lexicons"
+  },
+  "temu": {
+   "why": "no root lemma ends this way"
+  }
+ },
+ "exact_words": {
+  "dido": {
+   "from": [
+    "dido"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "didone": {
+   "from": [
+    "dido"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "didonou": {
+   "from": [
+    "dido"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "didonu": {
+   "from": [
+    "dido"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "didony": {
+   "from": [
+    "dido"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "dielektricka": {
+   "from": [
+    "dielektrický"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "dielektricke": {
+   "from": [
+    "dielektrický"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "dielektrickeho": {
+   "from": [
+    "dielektrický"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "dielektrickej": {
+   "from": [
+    "dielektrický"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "dielektrickemu": {
+   "from": [
+    "dielektrický"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "dielektricki": {
+   "from": [
+    "dielektrický"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "dielektrickom": {
+   "from": [
+    "dielektrický"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "dielektrickou": {
+   "from": [
+    "dielektrický"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "dielektricku": {
+   "from": [
+    "dielektrický"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "dielektricky": {
+   "from": [
+    "dielektrický"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "dielektrickych": {
+   "from": [
+    "dielektrický"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "dielektrickym": {
+   "from": [
+    "dielektrický"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "dielektrickymi": {
+   "from": [
+    "dielektrický"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "div": {
+   "from": [
+    "diva"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "diva": {
+   "from": [
+    "diva"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "divach": {
+   "from": [
+    "diva"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "divam": {
+   "from": [
+    "diva"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "divami": {
+   "from": [
+    "diva"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "hortenzia": {
+   "from": [
+    "hortenzia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "hortenziach": {
+   "from": [
+    "hortenzia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "hortenziam": {
+   "from": [
+    "hortenzia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "hortenziami": {
+   "from": [
+    "hortenzia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "hortenzie": {
+   "from": [
+    "hortenzia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "hortenzii": {
+   "from": [
+    "hortenzia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "hortenziou": {
+   "from": [
+    "hortenzia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "hortenziu": {
+   "from": [
+    "hortenzia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "idey": {
+   "from": [
+    "idey"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "kondicia": {
+   "from": [
+    "kondícia"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "ear-hard word whose stem collides with a soft word; matched whole"
+  },
+  "kondiciach": {
+   "from": [
+    "kondícia"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "ear-hard word whose stem collides with a soft word; matched whole"
+  },
+  "kondiciam": {
+   "from": [
+    "kondícia"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "ear-hard word whose stem collides with a soft word; matched whole"
+  },
+  "kondiciami": {
+   "from": [
+    "kondícia"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "ear-hard word whose stem collides with a soft word; matched whole"
+  },
+  "kondicie": {
+   "from": [
+    "kondícia"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "ear-hard word whose stem collides with a soft word; matched whole"
+  },
+  "kondicii": {
+   "from": [
+    "kondícia"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "ear-hard word whose stem collides with a soft word; matched whole"
+  },
+  "kondiciou": {
+   "from": [
+    "kondícia"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "ear-hard word whose stem collides with a soft word; matched whole"
+  },
+  "kondiciu": {
+   "from": [
+    "kondícia"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "ear-hard word whose stem collides with a soft word; matched whole"
+  },
+  "kundek": {
+   "from": [
+    "kundek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "kundeka": {
+   "from": [
+    "kundek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "kundekmi": {
+   "from": [
+    "kundek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "kundekoch": {
+   "from": [
+    "kundek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "kundekom": {
+   "from": [
+    "kundek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "kundekov": {
+   "from": [
+    "kundek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "kundekova": {
+   "from": [
+    "kundek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "kundekovcami": {
+   "from": [
+    "kundek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "kundekovci": {
+   "from": [
+    "kundek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "kundekovcoch": {
+   "from": [
+    "kundek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "kundekovcom": {
+   "from": [
+    "kundek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "kundekovcov": {
+   "from": [
+    "kundek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "kundekovi": {
+   "from": [
+    "kundek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "kundekovia": {
+   "from": [
+    "kundek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "neuroticky": {
+   "from": [
+    "neuróza"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "neuroz": {
+   "from": [
+    "neuróza"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "neuroza": {
+   "from": [
+    "neuróza"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "neurozach": {
+   "from": [
+    "neuróza"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "neurozam": {
+   "from": [
+    "neuróza"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "neurozami": {
+   "from": [
+    "neuróza"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "neuroze": {
+   "from": [
+    "neuróza"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "neurozou": {
+   "from": [
+    "neuróza"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "neurozu": {
+   "from": [
+    "neuróza"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "neurozy": {
+   "from": [
+    "neuróza"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "niel": {
+   "from": [
+    "niel"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "nitroglycerin": {
+   "from": [
+    "nitroglycerín"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "nitroglycerine": {
+   "from": [
+    "nitroglycerín"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "nitroglycerinmi": {
+   "from": [
+    "nitroglycerín"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "nitroglycerinoch": {
+   "from": [
+    "nitroglycerín"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "nitroglycerinom": {
+   "from": [
+    "nitroglycerín"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "nitroglycerinov": {
+   "from": [
+    "nitroglycerín"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "nitroglycerinovy": {
+   "from": [
+    "nitroglycerín"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "nitroglycerinu": {
+   "from": [
+    "nitroglycerín"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "nitroglyceriny": {
+   "from": [
+    "nitroglycerín"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "radiator": {
+   "from": [
+    "radiátor"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "radiatora": {
+   "from": [
+    "radiátor"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "radiatore": {
+   "from": [
+    "radiátor"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "radiatormi": {
+   "from": [
+    "radiátor"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "radiatoroch": {
+   "from": [
+    "radiátor"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "radiatorom": {
+   "from": [
+    "radiátor"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "radiatorov": {
+   "from": [
+    "radiátor"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "radiatorovy": {
+   "from": [
+    "radiátor"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "radiatoru": {
+   "from": [
+    "radiátor"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "radiatory": {
+   "from": [
+    "radiátor"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "sladek": {
+   "from": [
+    "sládek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "sladkami": {
+   "from": [
+    "sládek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "sladkoch": {
+   "from": [
+    "sládek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "sladkov": {
+   "from": [
+    "sládek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "sladkova": {
+   "from": [
+    "sládek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "sladkovcami": {
+   "from": [
+    "sládek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "sladkovci": {
+   "from": [
+    "sládek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "sladkovcoch": {
+   "from": [
+    "sládek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "sladkovcom": {
+   "from": [
+    "sládek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "sladkovcov": {
+   "from": [
+    "sládek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "sladkovi": {
+   "from": [
+    "sládek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "sladkovia": {
+   "from": [
+    "sládek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "snek": {
+   "from": [
+    "šnek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "sneka": {
+   "from": [
+    "šnek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "snekmi": {
+   "from": [
+    "šnek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "snekoch": {
+   "from": [
+    "šnek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "snekom": {
+   "from": [
+    "šnek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "snekov": {
+   "from": [
+    "šnek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "sneky": {
+   "from": [
+    "šnek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "stel": {
+   "from": [
+    "stel"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "tim": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timami": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "time": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timoch": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timom": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timov": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timova": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timove": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timoveho": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timovej": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timovemu": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timovi": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timovo": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timovom": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timovou": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timovu": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timovy": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timovych": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timovym": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timovymi": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timu": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "timy": {
+   "from": [
+    "tím"
+   ],
+   "src": [
+    "ear"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "turistik": {
+   "from": [
+    "turistika"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "turistika": {
+   "from": [
+    "turistika"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "turistikach": {
+   "from": [
+    "turistika"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "turistikam": {
+   "from": [
+    "turistika"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "turistikami": {
+   "from": [
+    "turistika"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "turistike": {
+   "from": [
+    "turistika"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "turistikou": {
+   "from": [
+    "turistika"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "turistiku": {
+   "from": [
+    "turistika"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "turistiky": {
+   "from": [
+    "turistika"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "why": "prefix reached another word; matched whole"
+  },
+  "yeti": {
+   "from": [
+    "yeti"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "yetiami": {
+   "from": [
+    "yeti"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "yetiho": {
+   "from": [
+    "yeti"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "yetim": {
+   "from": [
+    "yeti"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "yetimu": {
+   "from": [
+    "yeti"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "yetioch": {
+   "from": [
+    "yeti"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "yetiom": {
+   "from": [
+    "yeti"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "yetiov": {
+   "from": [
+    "yeti"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  },
+  "yetiovia": {
+   "from": [
+    "yeti"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "stem under 5 characters; matched whole"
+  }
+ },
+ "forms_dropped_for_a_collision": {
+  "nika": {
+   "collides_with": [
+    "nika",
+    "nikach",
+    "nikami",
+    "nike",
+    "nikou",
+    "niku"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ },
+ "held_for_the_ear": {
+  "bakteriológia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "balneológia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "basseterre": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "biometeorológia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "biotechnológia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "buďte": {
+   "case": "case2",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "chemoterapia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "chorvatistika": {
+   "case": "case2",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "choďte": {
+   "case": "case2",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "darmštátium": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "deaktivovať": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "dedikácia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "defenestrovať": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "defenestrácia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "deizmus": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "dekapitácia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "delfinárium": {
+   "case": "handled",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "demarkácia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "demeter": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "demilitarizovať": {
+   "case": "handled",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "demografia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "dendrológia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "deprivácia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "deregulácia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "derivatológia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "dermatológia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "desaťsten": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "desaťtisíci": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "deväťdesiat": {
+   "case": "case2",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "deväťdesiaty": {
+   "case": "case2",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "dezider": {
+   "case": "case2",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "dežo": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "dubnium": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "edičný plán": {
+   "case": "case1",
+   "src": [
+    "S2"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "epidemiológia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "epistemológia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "etela": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "eugénia": {
+   "case": "handled",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "fajdek": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "flander": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "formaldehyd": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "gašparides": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "hegemónia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "hemendex": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "henten": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "hneťte": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "impotentný": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "ivanides": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "iďte": {
+   "case": "case2",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "janig": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "kinematografia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "konexia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "kornel": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "kristianizácia": {
+   "case": "handled",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "krone": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "krásne": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "kvadriénium": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "list títovi": {
+   "case": "case1",
+   "src": [
+    "S2"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "maine": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "mateides": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "meander": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "meitnerium": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "melbourne": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "melánia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "mendelevium": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "mendelévium": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "meteorológia": {
+   "case": "handled",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "mineralógia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "monoteizmus": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "márne": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "neodým": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "nero": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "normálne rozdelenie": {
+   "case": "case1",
+   "src": [
+    "S2"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "paládium": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "pandeizmus": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "panteizmus": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "petronela": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "prométium": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "príďte": {
+   "case": "case2",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "päťdesiat": {
+   "case": "case2",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "päťdesiaty": {
+   "case": "case2",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "radiátora": {
+   "case": "handled",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "ruténium": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "rádiu": {
+   "case": "handled",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "rénium": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "ródium": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "severozápadné teritóriá": {
+   "case": "case1",
+   "src": [
+    "S2"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "sidónia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "simonides": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "skrutínium": {
+   "case": "handled",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "sofoniáš": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "stela": {
+   "case": "handled",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "svastiku": {
+   "case": "handled",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "synergia": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "súrne": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "teizmus": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "telúr": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "temešvár": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "tendencia": {
+   "case": "handled",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "terbium": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "teritórium": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "terst": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "tetovanie": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "tigriňa": {
+   "case": "handled",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "tipuľa": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "vaďte": {
+   "case": "case2",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "víkende": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "wiesner": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "yterbium": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "zdenka": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "šesťdesiat": {
+   "case": "case2",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "šesťdesiaty": {
+   "case": "case2",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "šieste": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "šimonides": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  },
+  "žaneta": {
+   "case": "case1",
+   "src": [
+    "S1"
+   ],
+   "why": "one source only; needs the ear"
+  }
+ },
+ "kept_by_ear": [
+  "delta",
+  "demokra",
+  "integrit",
+  "inzinier",
+  "jedenast",
+  "kandidat",
+  "kognitiv",
+  "meteor",
+  "motel",
+  "nikotin",
+  "satelit",
+  "tendenc"
+ ],
+ "min_stem": 5,
+ "needed_sources": 2,
+ "refused_by_ear": {
+  "janig": "the ear said soft",
+  "menej": "the ear said soft",
+  "nika": "the ear said soft",
+  "nádej": "the ear said soft",
+  "panej": "the ear said soft",
+  "tipuľa": "the ear said soft"
+ },
+ "rejected": {
+  "bidet": {
+   "collides_with": [
+    "bidetovy"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "word": "bidet"
+  },
+  "deist": {
+   "collides_with": [
+    "deistka"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "word": "deista"
+  },
+  "demokrati": {
+   "covered_by": "demok",
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "word": "demokratický"
+  },
+  "denominati": {
+   "covered_by": "denom",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "word": "denominatívum"
+  },
+  "diele": {
+   "reaches_another_word": [
+    "diele"
+   ],
+   "shipped_as": "13 exact forms",
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "word": "dielektrický"
+  },
+  "heterosexuali": {
+   "covered_by": "heter",
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "word": "heterosexualita"
+  },
+  "horte": {
+   "reaches_another_word": [
+    "horte"
+   ],
+   "shipped_as": "8 exact forms",
+   "src": [
+    "S1",
+    "ear"
+   ],
+   "word": "hortenzia"
+  },
+  "kondi": {
+   "collides_with": [
+    "kondis"
+   ],
+   "shipped_as": "8 exact forms (ear)",
+   "src": [
+    "ear"
+   ],
+   "word": "kondícia"
+  },
+  "kunde": {
+   "reaches_another_word": [
+    "kunde"
+   ],
+   "shipped_as": "14 exact forms",
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "word": "kundek"
+  },
+  "lider": {
+   "collides_with": [
+    "lidersky"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "word": "líder"
+  },
+  "neuro": {
+   "reaches_another_word": [
+    "neurob",
+    "neurobenie",
+    "neurobeny",
+    "neurobi",
+    "neurobia",
+    "neurobiac"
+   ],
+   "shipped_as": "15 exact forms",
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "word": "neuróza"
+  },
+  "nika": {
+   "collides_with": [
+    "nika",
+    "nikach",
+    "nikami",
+    "nike",
+    "nikou",
+    "niku"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "word": "nika"
+  },
+  "nitro": {
+   "reaches_another_word": [
+    "nitrou"
+   ],
+   "shipped_as": "9 exact forms",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "word": "nitroglycerín"
+  },
+  "penis": {
+   "collides_with": [
+    "penise",
+    "penisu"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "word": "penis"
+  },
+  "radia": {
+   "reaches_another_word": [
+    "radia",
+    "radiach",
+    "radiam",
+    "radiami"
+   ],
+   "shipped_as": "10 exact forms",
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "word": "radiátor"
+  },
+  "slade": {
+   "reaches_another_word": [
+    "slade"
+   ],
+   "shipped_as": "12 exact forms",
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "word": "sládek"
+  },
+  "turisti": {
+   "reaches_another_word": [
+    "turisti"
+   ],
+   "shipped_as": "9 exact forms",
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "word": "turistika"
+  }
+ },
+ "stems": {
+  "abati": {
+   "from": [
+    "abatiša"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "abdik": {
+   "from": [
+    "abdikácia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "acetalde": {
+   "from": [
+    "acetaldehyd"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "agnes": {
+   "from": [
+    "agnesa"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "aktini": {
+   "from": [
+    "aktínium"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "alexande": {
+   "from": [
+    "alexander"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "alfabeti": {
+   "from": [
+    "alfabetizácia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "alite": {
+   "from": [
+    "aliterácia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "amnesti": {
+   "from": [
+    "amnestia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "andreide": {
+   "from": [
+    "andreides"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "aneste": {
+   "from": [
+    "anestéziológia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "antisioni": {
+   "from": [
+    "antisionizmu"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "antoni": {
+   "from": [
+    "antónia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "apeti": {
+   "from": [
+    "apetít"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "arcidi": {
+   "from": [
+    "arcidiecéza"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "artriti": {
+   "from": [
+    "artritída"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "astigmati": {
+   "from": [
+    "astigmatizmus"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "astronauti": {
+   "from": [
+    "astronautika"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "ateiz": {
+   "from": [
+    "ateizmus"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "augusti": {
+   "from": [
+    "augustín"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "bajone": {
+   "from": [
+    "bajonet"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "balkani": {
+   "from": [
+    "balkanizácia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "benes": {
+   "from": [
+    "beneš"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "berane": {
+   "from": [
+    "beránek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "bezcharakte": {
+   "from": [
+    "bezcharakterný"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "biodi": {
+   "from": [
+    "biodiverzita"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "biolumini": {
+   "from": [
+    "bioluminiscencia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "bioti": {
+   "from": [
+    "biotit"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "bizni": {
+   "from": [
+    "biznismen"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "briganti": {
+   "from": [
+    "brigantína"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "brune": {
+   "from": [
+    "brunet",
+    "bruneta",
+    "brunetka"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "chlade": {
+   "from": [
+    "chládek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "christiani": {
+   "from": [
+    "christianizácia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "dardane": {
+   "from": [
+    "dardanely"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "deadjekti": {
+   "from": [
+    "deadjektívum"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "decht": {
+   "from": [
+    "decht"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "delfi": {
+   "from": [
+    "delfín"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "demik": {
+   "from": [
+    "demikát"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "demili": {
+   "from": [
+    "demilitarizácia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "deminuti": {
+   "from": [
+    "deminutívum"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "demok": {
+   "from": [
+    "demokracia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "demon": {
+   "from": [
+    "demonštrácia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "denis": {
+   "from": [
+    "denis"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "denom": {
+   "from": [
+    "denominácia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "despe": {
+   "from": [
+    "dešpekt"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "detto": {
+   "from": [
+    "detto"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "detva": {
+   "from": [
+    "detvai"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "devas": {
+   "from": [
+    "devastácia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "deverbati": {
+   "from": [
+    "deverbatívum"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "dicho": {
+   "from": [
+    "dichotómia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "didek": {
+   "from": [
+    "didek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "dingo": {
+   "from": [
+    "dingo",
+    "dingovia"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "dinos": {
+   "from": [
+    "dinosaurus"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "disne": {
+   "from": [
+    "disneyovka"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "diver": {
+   "from": [
+    "divergencia",
+    "diverzita"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "divizioni": {
+   "from": [
+    "divizionizmus"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "dizaj": {
+   "from": [
+    "dizajn"
+   ],
+   "src": [
+    "S2",
+    "ear"
+   ]
+  },
+  "dudek": {
+   "from": [
+    "dudek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "dvadsatjede": {
+   "from": [
+    "dvadsaťjeden"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "dynasti": {
+   "from": [
+    "dynastia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "efendi": {
+   "from": [
+    "efendi"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "einsteini": {
+   "from": [
+    "einsteinium"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "encyklopedi": {
+   "from": [
+    "encyklopédia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "endem": {
+   "from": [
+    "endemit"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "ernes": {
+   "from": [
+    "ernest"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "etiop": {
+   "from": [
+    "etiópia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "eugeni": {
+   "from": [
+    "eugenika"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "extradi": {
+   "from": [
+    "extradícia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "fasane": {
+   "from": [
+    "fašánek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "fekete": {
+   "from": [
+    "fekete"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "femini": {
+   "from": [
+    "feminizácia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "ferne": {
+   "from": [
+    "fernet"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "festi": {
+   "from": [
+    "festival"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "fotogeni": {
+   "from": [
+    "fotogenický"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "frede": {
+   "from": [
+    "frederik"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "frigidi": {
+   "from": [
+    "frigidita"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "fyziote": {
+   "from": [
+    "fyzioterapia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "giloti": {
+   "from": [
+    "gilotína"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "gradi": {
+   "from": [
+    "gradient"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "gravidi": {
+   "from": [
+    "gravidita"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "guberni": {
+   "from": [
+    "gubernia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "gvardi": {
+   "from": [
+    "gvardián"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "gymnasti": {
+   "from": [
+    "gymnastika"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "hafni": {
+   "from": [
+    "hafnium"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "heraldi": {
+   "from": [
+    "heraldika"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "hermafroditi": {
+   "from": [
+    "hermafroditizmus"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "heter": {
+   "from": [
+    "heteronymum"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "hoten": {
+   "from": [
+    "hotentot"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "hypokoristi": {
+   "from": [
+    "hypokoristikon",
+    "hypokoristikum"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "iridi": {
+   "from": [
+    "irídium"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "jesete": {
+   "from": [
+    "jeseter"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "jidis": {
+   "from": [
+    "jidiš"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "johanne": {
+   "from": [
+    "johannesburg"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "jupite": {
+   "from": [
+    "jupiter"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "kajane": {
+   "from": [
+    "kajánek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "kalde": {
+   "from": [
+    "kaldera"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "kandi": {
+   "from": [
+    "kandidóza"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "kanibali": {
+   "from": [
+    "kanibalizmus"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "klaudi": {
+   "from": [
+    "klaudia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "kluvane": {
+   "from": [
+    "kluvánek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "klysti": {
+   "from": [
+    "klystír"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "konstanti": {
+   "from": [
+    "konštantín"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "konzervati": {
+   "from": [
+    "konzervativizmus"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "koperni": {
+   "from": [
+    "kopernícium"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "kristi": {
+   "from": [
+    "kristián",
+    "kristína"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "krokodi": {
+   "from": [
+    "krokodíl"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "kulturisti": {
+   "from": [
+    "kulturistika"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "kvaterni": {
+   "from": [
+    "kvaternión"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "litiu": {
+   "from": [
+    "lítium"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "luter": {
+   "from": [
+    "luterán",
+    "luteránstvo"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "lydia": {
+   "from": [
+    "lýdia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "mantine": {
+   "from": [
+    "mantinel"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "matil": {
+   "from": [
+    "matilda"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "mauritani": {
+   "from": [
+    "mauritánia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "medit": {
+   "from": [
+    "medit"
+   ],
+   "src": [
+    "ear"
+   ]
+  },
+  "meteo": {
+   "from": [
+    "meteorit"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "michalide": {
+   "from": [
+    "michalides"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "mileni": {
+   "from": [
+    "milénium"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "monoteisti": {
+   "from": [
+    "monoteistický"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "morbidi": {
+   "from": [
+    "morbidita"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "mufti": {
+   "from": [
+    "mufti"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "munic": {
+   "from": [
+    "munícia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "nelin": {
+   "from": [
+    "nelinka"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "nemes": {
+   "from": [
+    "nemes"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "neofa": {
+   "from": [
+    "neofašizmus"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "neogoti": {
+   "from": [
+    "neogotika"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "neona": {
+   "from": [
+    "neonacizmus"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "neptuni": {
+   "from": [
+    "neptúnium"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "neurolingvisti": {
+   "from": [
+    "neurolingvistika"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "niger": {
+   "from": [
+    "nigéria"
+   ],
+   "src": [
+    "S1",
+    "S3",
+    "ear"
+   ]
+  },
+  "nihoni": {
+   "from": [
+    "nihónium"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "nikel": {
+   "from": [
+    "nikel"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "nikoz": {
+   "from": [
+    "nikózia"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "niman": {
+   "from": [
+    "nímand"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "orchide": {
+   "from": [
+    "orchidea"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "otili": {
+   "from": [
+    "otília"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "pederasti": {
+   "from": [
+    "pederastia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "pensylvani": {
+   "from": [
+    "pensylvánia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "petit": {
+   "from": [
+    "petit"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "plutoni": {
+   "from": [
+    "plutónium"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "pneumati": {
+   "from": [
+    "pneumatika"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "pneumoni": {
+   "from": [
+    "pneumónia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "ponti": {
+   "from": [
+    "pontifex",
+    "pontifikálny"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "popodi": {
+   "from": [
+    "popodišiel",
+    "popodísť"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "prokrasti": {
+   "from": [
+    "prokrastinácia"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "protaktini": {
+   "from": [
+    "protaktínium"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "radiu": {
+   "from": [
+    "rádium"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "rubidi": {
+   "from": [
+    "rubídium"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "sakristi": {
+   "from": [
+    "sakristia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "salmone": {
+   "from": [
+    "salmonela"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "sardini": {
+   "from": [
+    "sardínia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "segedi": {
+   "from": [
+    "segedín"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "sioni": {
+   "from": [
+    "sionizmu"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "skrutini": {
+   "from": [
+    "skrutíniový"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "snupti": {
+   "from": [
+    "šnuptichel"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "sociolingvisti": {
+   "from": [
+    "sociolingvistika"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "sonet": {
+   "from": [
+    "sonet"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "stupidi": {
+   "from": [
+    "stupidita"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "substanti": {
+   "from": [
+    "substantívum"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "suter": {
+   "from": [
+    "suterén"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "svasti": {
+   "from": [
+    "svastika"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "tamte": {
+   "from": [
+    "tamten"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "tanzani": {
+   "from": [
+    "tanzánia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "tenes": {
+   "from": [
+    "tenés"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "tetra": {
+   "from": [
+    "tetragón"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "tigri": {
+   "from": [
+    "tigris"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "tikto": {
+   "from": [
+    "tiktoker"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "tiraz": {
+   "from": [
+    "tiráž"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "titan": {
+   "from": [
+    "titán"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "titov": {
+   "from": [
+    "títovi"
+   ],
+   "src": [
+    "S1",
+    "ear"
+   ]
+  },
+  "urbane": {
+   "from": [
+    "urbánek"
+   ],
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "urtik": {
+   "from": [
+    "urtikária",
+    "urtikárie"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "utili": {
+   "from": [
+    "utilitarizmus"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "vilni": {
+   "from": [
+    "vilnius"
+   ],
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "wikipedi": {
+   "from": [
+    "wikipédia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "xenia": {
+   "from": [
+    "xénia"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "zirkoni": {
+   "from": [
+    "zirkónium"
+   ],
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "chosen": [
+  {
+   "word": "tunika",
+   "spell": "tunyka",
+   "lever": "y",
+   "n": 30,
+   "right_frac": 1.0,
+   "remeasure_n30": false
+  },
+  {
+   "word": "tunike",
+   "spell": "tunyke",
+   "lever": "y",
+   "n": 30,
+   "right_frac": 0.9,
+   "remeasure_n30": false
+  },
+  {
+   "word": "tunel",
+   "spell": "tunèl",
+   "lever": "è",
+   "n": 30,
+   "right_frac": 1.0,
+   "remeasure_n30": false
+  },
+  {
+   "word": "tunela",
+   "spell": "tunèla",
+   "lever": "è",
+   "n": 30,
+   "right_frac": 1.0,
+   "remeasure_n30": false
+  },
+  {
+   "word": "paniky",
+   "spell": "panyky",
+   "lever": "y",
+   "n": 30,
+   "right_frac": 0.9,
+   "remeasure_n30": false
+  },
+  {
+   "word": "panike",
+   "spell": "panyke",
+   "lever": "y",
+   "n": 30,
+   "right_frac": 1.0,
+   "remeasure_n30": false
+  },
+  {
+   "word": "nekropoly",
+   "spell": "nèkropoly",
+   "lever": "è",
+   "n": 30,
+   "right_frac": 1.0,
+   "remeasure_n30": false
+  },
+  {
+   "word": "kredencov",
+   "spell": "kredèncov",
+   "lever": "è",
+   "n": 30,
+   "right_frac": 1.0,
+   "remeasure_n30": true
+  },
+  {
+   "word": "teurg",
+   "spell": "tèurg",
+   "lever": "è",
+   "n": 30,
+   "right_frac": 0.9666666666666667,
+   "remeasure_n30": false
+  }
+ ],
+ "needs_ear": [
+  {
+   "word": "vtedy",
+   "spell": "vtedhy",
+   "reason": "inserted h: needs an ear check"
+  },
+  {
+   "word": "odvtedy",
+   "spell": "odvtedhy",
+   "reason": "inserted h: needs an ear check"
+  }
+ ],
+ "stuck": [
+  {
+   "word": "podíde",
+   "status": "stuck"
+  },
+  {
+   "word": "audienciu",
+   "status": "stuck"
+  }
+ ],
+ "unsupported": [],
+ "dropped": {
+  "tunel": [
+   {
+    "form": "tunelové",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "tunelový",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "tunelovanie",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "tunelovacie",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "tunelová",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "tunelovým",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "tunelovom",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "tunelovaním",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "tunelového",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "tunelujúci",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "tunelovaní",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "tunelovacej",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "tunelovaciu",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "tunelárske",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "tunelov.",
+    "reason": "punctuation / not a clean token"
+   },
+   {
+    "form": "tunely.",
+    "reason": "punctuation / not a clean token"
+   },
+   {
+    "form": "tuneloval",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "tunelujú",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "tunelovú",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "tunelovať",
+    "reason": "not a noun inflection (derived word)"
+   }
+  ],
+  "tunik": [],
+  "panik": [
+   {
+    "form": "panikáriť",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "panikári",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "panikárim",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "panikáril",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "panikária",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "panikáriš",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "panikárila",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "panikárili",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "panikárte",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "panikár",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "panikárite",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "paniku-",
+    "reason": "punctuation / not a clean token"
+   },
+   {
+    "form": "panikarit",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "panikárit",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "panikárme",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "panikáriaci",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "panikárčenie",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "paniko-domina",
+    "reason": "punctuation / not a clean token"
+   },
+   {
+    "form": "panikahol",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "panikarim",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "panikárenia",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "panikaria",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "panikárči",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "panikárov",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "panika---budeš",
+    "reason": "punctuation / not a clean token"
+   },
+   {
+    "form": "panikáriacich",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "panikárime",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "panikárčila",
+    "reason": "ending longer than 4 letters"
+   },
+   {
+    "form": "panikárniť",
+    "reason": "ending longer than 4 letters"
+   }
+  ],
+  "nekropol": [
+   {
+    "form": "nekropolis",
+    "reason": "not a noun inflection (derived word)"
+   },
+   {
+    "form": "nekropolisu",
+    "reason": "not a noun inflection (derived word)"
+   }
+  ],
+  "kredenc": [],
+  "teurg": []
+ },
+ "collisions": [],
+ "unverified": [],
+ "pin_disagrees": [
+  {
+   "word": "kredencov",
+   "pinned": "kredèncov",
+   "choose": "kreDencov"
+  }
+ ],
+ "per_lemma": {
+  "tunel": {
+   "found": 10,
+   "verified": 10,
+   "unverified": 0,
+   "dropped": 20
+  },
+  "tunik": {
+   "found": 5,
+   "verified": 5,
+   "unverified": 0,
+   "dropped": 0
+  },
+  "panik": {
+   "found": 5,
+   "verified": 5,
+   "unverified": 0,
+   "dropped": 29
+  },
+  "nekropol": {
+   "found": 1,
+   "verified": 1,
+   "unverified": 0,
+   "dropped": 2
+  },
+  "kredenc": {
+   "found": 7,
+   "verified": 7,
+   "unverified": 0,
+   "dropped": 0
+  },
+  "teurg": {
+   "found": 1,
+   "verified": 1,
+   "unverified": 0,
+   "dropped": 0
+  }
+ },
+ "totals": {
+  "rows": 29,
+  "renders": 270,
+  "failed": 0,
+  "seconds": 325
+ }
+}

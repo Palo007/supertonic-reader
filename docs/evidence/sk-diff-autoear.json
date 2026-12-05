@@ -1,0 +1,1465 @@
+{
+ "date": "2026-11-16",
+ "renders": 1182,
+ "failed": 0,
+ "words": [
+  {
+   "word": "odvtedy",
+   "decision": "fix",
+   "spelling": "otfTedy",
+   "right_frac": 1.0,
+   "n": 30,
+   "guard": "pass",
+   "live": {
+    "n": 30,
+    "all_right_frac": 0.0,
+    "e_mean": 1.401566644839035,
+    "sites": [
+     {
+      "class": "SOFT",
+      "letters": "te",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hard",
+      "right_frac": 0.0,
+      "n": 30,
+      "checked": true
+     },
+     {
+      "class": "VOICE",
+      "letters": "d",
+      "occ": 0,
+      "status": "auto",
+      "expected": "voiceless",
+      "right_frac": 0.0,
+      "n": 30,
+      "checked": true
+     },
+     {
+      "class": "VOICE",
+      "letters": "v",
+      "occ": 0,
+      "status": "auto",
+      "expected": "voiceless",
+      "right_frac": 0.36666666666666664,
+      "n": 30,
+      "checked": true
+     }
+    ]
+   },
+   "candidates": [
+    {
+     "label": "lever+voice",
+     "spell": "otftèdy",
+     "n": 30,
+     "right_frac": 1.0,
+     "guard": "cannot-judge",
+     "accepted": false,
+     "reasons": [
+      "guard cannot-judge"
+     ],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "te",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 1.0,
+       "n": 30,
+       "checked": true
+      },
+      {
+       "class": "VOICE",
+       "letters": "d",
+       "occ": 0,
+       "status": "auto",
+       "expected": "voiceless",
+       "right_frac": 1.0,
+       "n": 30,
+       "checked": true
+      },
+      {
+       "class": "VOICE",
+       "letters": "v",
+       "occ": 0,
+       "status": "auto",
+       "expected": "voiceless",
+       "right_frac": 1.0,
+       "n": 30,
+       "checked": true
+      }
+     ]
+    },
+    {
+     "label": "cap+voice",
+     "spell": "otfTedy",
+     "n": 30,
+     "right_frac": 1.0,
+     "guard": "pass",
+     "accepted": true,
+     "reasons": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "te",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 1.0,
+       "n": 30,
+       "checked": true
+      },
+      {
+       "class": "VOICE",
+       "letters": "d",
+       "occ": 0,
+       "status": "auto",
+       "expected": "voiceless",
+       "right_frac": 1.0,
+       "n": 30,
+       "checked": true
+      },
+      {
+       "class": "VOICE",
+       "letters": "v",
+       "occ": 0,
+       "status": "auto",
+       "expected": "voiceless",
+       "right_frac": 1.0,
+       "n": 30,
+       "checked": true
+      }
+     ]
+    },
+    {
+     "label": "raw+voice",
+     "spell": "otftedy",
+     "n": 12,
+     "right_frac": 0.6666666666666666,
+     "guard": null,
+     "accepted": null,
+     "reasons": null,
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "te",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 0.6666666666666666,
+       "n": 12,
+       "checked": true
+      },
+      {
+       "class": "VOICE",
+       "letters": "d",
+       "occ": 0,
+       "status": "auto",
+       "expected": "voiceless",
+       "right_frac": 1.0,
+       "n": 12,
+       "checked": true
+      },
+      {
+       "class": "VOICE",
+       "letters": "v",
+       "occ": 0,
+       "status": "auto",
+       "expected": "voiceless",
+       "right_frac": 1.0,
+       "n": 12,
+       "checked": true
+      }
+     ]
+    },
+    {
+     "label": "raw",
+     "spell": "odvtedy",
+     "n": 12,
+     "right_frac": 0.25,
+     "guard": null,
+     "accepted": null,
+     "reasons": null,
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "te",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 0.6666666666666666,
+       "n": 12,
+       "checked": true
+      },
+      {
+       "class": "VOICE",
+       "letters": "d",
+       "occ": 0,
+       "status": "auto",
+       "expected": "voiceless",
+       "right_frac": 0.25,
+       "n": 12,
+       "checked": true
+      },
+      {
+       "class": "VOICE",
+       "letters": "v",
+       "occ": 0,
+       "status": "auto",
+       "expected": "voiceless",
+       "right_frac": 0.5,
+       "n": 12,
+       "checked": true
+      }
+     ]
+    },
+    {
+     "label": "lever",
+     "spell": "odvtèdy",
+     "n": 12,
+     "right_frac": 0.0,
+     "guard": null,
+     "accepted": null,
+     "reasons": null,
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "te",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 1.0,
+       "n": 12,
+       "checked": true
+      },
+      {
+       "class": "VOICE",
+       "letters": "d",
+       "occ": 0,
+       "status": "auto",
+       "expected": "voiceless",
+       "right_frac": 0.0,
+       "n": 12,
+       "checked": true
+      },
+      {
+       "class": "VOICE",
+       "letters": "v",
+       "occ": 0,
+       "status": "auto",
+       "expected": "voiceless",
+       "right_frac": 0.9166666666666666,
+       "n": 12,
+       "checked": true
+      }
+     ]
+    },
+    {
+     "label": "cap",
+     "spell": "odvTedy",
+     "n": 12,
+     "right_frac": 0.0,
+     "guard": null,
+     "accepted": null,
+     "reasons": null,
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "te",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 1.0,
+       "n": 12,
+       "checked": true
+      },
+      {
+       "class": "VOICE",
+       "letters": "d",
+       "occ": 0,
+       "status": "auto",
+       "expected": "voiceless",
+       "right_frac": 0.0,
+       "n": 12,
+       "checked": true
+      },
+      {
+       "class": "VOICE",
+       "letters": "v",
+       "occ": 0,
+       "status": "auto",
+       "expected": "voiceless",
+       "right_frac": 0.3333333333333333,
+       "n": 12,
+       "checked": true
+      }
+     ]
+    }
+   ],
+   "gain_over_live": 1.0,
+   "row": {
+    "from": "odvťedy",
+    "say": "otfTedy",
+    "class": "SOFT_OVER",
+    "lemma": "odvtedy",
+    "lever": "other",
+    "renders": 30,
+    "right_frac": 1.0,
+    "before": 0.0,
+    "after": 1.0,
+    "guard": "pass",
+    "source": "sk_diff.autoear",
+    "date": "2026-11-16"
+   }
+  },
+  {
+   "word": "vtedy",
+   "decision": "keep-ear-row",
+   "spelling": "ftedy",
+   "right_frac": 1.0,
+   "n": 30,
+   "guard": null,
+   "live": {
+    "n": 30,
+    "all_right_frac": 1.0,
+    "e_mean": 2.4907714126535776,
+    "sites": [
+     {
+      "class": "SOFT",
+      "letters": "te",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hard",
+      "right_frac": 1.0,
+      "n": 30,
+      "checked": true
+     },
+     {
+      "class": "VOICE",
+      "letters": "v",
+      "occ": 0,
+      "status": "auto",
+      "expected": "voiceless",
+      "right_frac": 1.0,
+      "n": 30,
+      "checked": true
+     }
+    ]
+   }
+  },
+  {
+   "word": "beštie",
+   "decision": "fix",
+   "spelling": "beštye",
+   "right_frac": 0.9333333333333333,
+   "n": 30,
+   "guard": "pass",
+   "live": {
+    "n": 30,
+    "all_right_frac": 0.13333333333333333,
+    "e_mean": null,
+    "sites": [
+     {
+      "class": "HIATUS",
+      "letters": "ie",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hiatus",
+      "right_frac": null,
+      "n": 0,
+      "checked": false
+     },
+     {
+      "class": "SOFT",
+      "letters": "tie",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hard",
+      "right_frac": 0.13333333333333333,
+      "n": 30,
+      "checked": true
+     }
+    ]
+   },
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "beštye",
+     "n": 30,
+     "right_frac": 0.9333333333333333,
+     "guard": "pass",
+     "accepted": true,
+     "reasons": [],
+     "sites": [
+      {
+       "class": "HIATUS",
+       "letters": "ie",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hiatus",
+       "right_frac": null,
+       "n": 0,
+       "checked": false
+      },
+      {
+       "class": "SOFT",
+       "letters": "tie",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 0.9333333333333333,
+       "n": 30,
+       "checked": true
+      }
+     ]
+    },
+    {
+     "label": "raw",
+     "spell": "beštie",
+     "n": 30,
+     "right_frac": 0.2,
+     "guard": "pass",
+     "accepted": false,
+     "reasons": [
+      "site SOFT:tie right 0.20 < 0.8"
+     ],
+     "sites": [
+      {
+       "class": "HIATUS",
+       "letters": "ie",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hiatus",
+       "right_frac": null,
+       "n": 0,
+       "checked": false
+      },
+      {
+       "class": "SOFT",
+       "letters": "tie",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 0.2,
+       "n": 30,
+       "checked": true
+      }
+     ]
+    },
+    {
+     "label": "cap",
+     "spell": "bešTie",
+     "n": 12,
+     "right_frac": 0.16666666666666666,
+     "guard": null,
+     "accepted": null,
+     "reasons": null,
+     "sites": [
+      {
+       "class": "HIATUS",
+       "letters": "ie",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hiatus",
+       "right_frac": null,
+       "n": 0,
+       "checked": false
+      },
+      {
+       "class": "SOFT",
+       "letters": "tie",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 0.16666666666666666,
+       "n": 12,
+       "checked": true
+      }
+     ]
+    }
+   ],
+   "gain_over_live": 0.8,
+   "row": {
+    "from": "bešťie",
+    "say": "beštye",
+    "class": "SOFT_OVER",
+    "lemma": "beštie",
+    "lever": "y",
+    "renders": 30,
+    "right_frac": 0.9333333333333333,
+    "before": 0.13333333333333333,
+    "after": 0.9333333333333333,
+    "guard": "pass",
+    "source": "sk_diff.autoear",
+    "date": "2026-11-16"
+   }
+  },
+  {
+   "word": "podíde",
+   "decision": "stuck",
+   "spelling": null,
+   "right_frac": 0.06666666666666667,
+   "n": 30,
+   "guard": "pass",
+   "live": {
+    "n": 30,
+    "all_right_frac": 0.0,
+    "e_mean": 2.3064795716528774,
+    "sites": [
+     {
+      "class": "LENGTH",
+      "letters": "í",
+      "occ": 0,
+      "status": "auto",
+      "expected": "long",
+      "right_frac": null,
+      "n": 0,
+      "checked": false
+     },
+     {
+      "class": "SOFT",
+      "letters": "de",
+      "occ": 0,
+      "status": "hold-ear",
+      "expected": "soft",
+      "right_frac": 1.0,
+      "n": 30,
+      "checked": false
+     },
+     {
+      "class": "SOFT",
+      "letters": "dí",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hard",
+      "right_frac": 0.0,
+      "n": 30,
+      "checked": true
+     }
+    ]
+   },
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "podýde",
+     "n": 30,
+     "right_frac": 0.06666666666666667,
+     "guard": "pass",
+     "accepted": false,
+     "reasons": [
+      "site SOFT:dí right 0.07 < 0.8"
+     ],
+     "sites": [
+      {
+       "class": "LENGTH",
+       "letters": "í",
+       "occ": 0,
+       "status": "auto",
+       "expected": "long",
+       "right_frac": null,
+       "n": 0,
+       "checked": false
+      },
+      {
+       "class": "SOFT",
+       "letters": "de",
+       "occ": 0,
+       "status": "hold-ear",
+       "expected": "soft",
+       "right_frac": 1.0,
+       "n": 30,
+       "checked": false
+      },
+      {
+       "class": "SOFT",
+       "letters": "dí",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 0.06666666666666667,
+       "n": 30,
+       "checked": true
+      }
+     ]
+    },
+    {
+     "label": "cap",
+     "spell": "poDíde",
+     "n": 30,
+     "right_frac": 0.0,
+     "guard": "pass",
+     "accepted": false,
+     "reasons": [
+      "site SOFT:dí right 0.00 < 0.8"
+     ],
+     "sites": [
+      {
+       "class": "LENGTH",
+       "letters": "í",
+       "occ": 0,
+       "status": "auto",
+       "expected": "long",
+       "right_frac": null,
+       "n": 0,
+       "checked": false
+      },
+      {
+       "class": "SOFT",
+       "letters": "de",
+       "occ": 0,
+       "status": "hold-ear",
+       "expected": "soft",
+       "right_frac": 1.0,
+       "n": 30,
+       "checked": false
+      },
+      {
+       "class": "SOFT",
+       "letters": "dí",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 0.0,
+       "n": 30,
+       "checked": true
+      }
+     ]
+    }
+   ],
+   "best_spell": "podýde"
+  },
+  {
+   "word": "audienciu",
+   "decision": "ok-as-is",
+   "spelling": null,
+   "right_frac": 0.9666666666666667,
+   "n": 30,
+   "guard": null,
+   "live": {
+    "n": 30,
+    "all_right_frac": 0.9666666666666667,
+    "e_mean": null,
+    "sites": [
+     {
+      "class": "HIATUS",
+      "letters": "au",
+      "occ": 0,
+      "status": "auto",
+      "expected": "split",
+      "right_frac": null,
+      "n": 0,
+      "checked": false
+     },
+     {
+      "class": "HIATUS",
+      "letters": "ie",
+      "occ": 0,
+      "status": "conflict",
+      "expected": "hiatus",
+      "right_frac": null,
+      "n": 0,
+      "checked": false
+     },
+     {
+      "class": "HIATUS",
+      "letters": "iu",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hiatus",
+      "right_frac": null,
+      "n": 0,
+      "checked": false
+     },
+     {
+      "class": "SOFT",
+      "letters": "die",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hard",
+      "right_frac": 0.9666666666666667,
+      "n": 30,
+      "checked": true
+     }
+    ]
+   }
+  },
+  {
+   "word": "teurg",
+   "decision": "ok-as-is",
+   "spelling": null,
+   "right_frac": 1.0,
+   "n": 30,
+   "guard": null,
+   "live": {
+    "n": 30,
+    "all_right_frac": 1.0,
+    "e_mean": 2.100188363771055,
+    "sites": [
+     {
+      "class": "HIATUS",
+      "letters": "eu",
+      "occ": 0,
+      "status": "hold-ear",
+      "expected": "split",
+      "right_frac": null,
+      "n": 0,
+      "checked": false
+     },
+     {
+      "class": "SOFT",
+      "letters": "teu",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hard",
+      "right_frac": 1.0,
+      "n": 30,
+      "checked": true
+     },
+     {
+      "class": "VOICE",
+      "letters": "g",
+      "occ": 0,
+      "status": "hold-ear",
+      "expected": "voiceless",
+      "right_frac": 0.6,
+      "n": 30,
+      "checked": false
+     }
+    ]
+   }
+  },
+  {
+   "word": "kredencov",
+   "decision": "ok-as-is",
+   "spelling": null,
+   "right_frac": 1.0,
+   "n": 30,
+   "guard": null,
+   "live": {
+    "n": 30,
+    "all_right_frac": 1.0,
+    "e_mean": 3.9870359789365564,
+    "sites": [
+     {
+      "class": "SOFT",
+      "letters": "de",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hard",
+      "right_frac": 1.0,
+      "n": 30,
+      "checked": true
+     },
+     {
+      "class": "VOICE",
+      "letters": "v",
+      "occ": 0,
+      "status": "hold-ear",
+      "expected": "w",
+      "right_frac": null,
+      "n": 0,
+      "checked": false
+     }
+    ]
+   }
+  },
+  {
+   "word": "diaľnicu",
+   "decision": "ok-as-is",
+   "spelling": null,
+   "right_frac": 0.9333333333333333,
+   "n": 30,
+   "guard": null,
+   "live": {
+    "n": 30,
+    "all_right_frac": 0.9333333333333333,
+    "e_mean": null,
+    "sites": [
+     {
+      "class": "HIATUS",
+      "letters": "ia",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hiatus",
+      "right_frac": null,
+      "n": 0,
+      "checked": false
+     },
+     {
+      "class": "SOFT",
+      "letters": "dia",
+      "occ": 0,
+      "status": "auto",
+      "expected": "soft",
+      "right_frac": 0.9333333333333333,
+      "n": 30,
+      "checked": true
+     },
+     {
+      "class": "SOFT",
+      "letters": "ni",
+      "occ": 0,
+      "status": "auto",
+      "expected": "soft",
+      "right_frac": 1.0,
+      "n": 30,
+      "checked": true
+     }
+    ]
+   }
+  },
+  {
+   "word": "zvláštne",
+   "decision": "needs-annotation",
+   "spelling": null,
+   "right_frac": null,
+   "n": null,
+   "guard": null,
+   "sites": [
+    {
+     "class": "SOFT",
+     "letters": "ne",
+     "status": "hold-ear"
+    }
+   ]
+  },
+  {
+   "word": "teroristov",
+   "decision": "fix",
+   "spelling": "teroristov",
+   "right_frac": 1.0,
+   "n": 30,
+   "guard": "pass",
+   "live": {
+    "n": 30,
+    "all_right_frac": 0.0,
+    "e_mean": 3.6640667160085783,
+    "sites": [
+     {
+      "class": "SOFT",
+      "letters": "te",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hard",
+      "right_frac": 0.0,
+      "n": 30,
+      "checked": true
+     },
+     {
+      "class": "VOICE",
+      "letters": "v",
+      "occ": 0,
+      "status": "hold-ear",
+      "expected": "w",
+      "right_frac": null,
+      "n": 0,
+      "checked": false
+     }
+    ]
+   },
+   "candidates": [
+    {
+     "label": "raw",
+     "spell": "teroristov",
+     "n": 30,
+     "right_frac": 1.0,
+     "guard": "pass",
+     "accepted": true,
+     "reasons": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "te",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 1.0,
+       "n": 30,
+       "checked": true
+      },
+      {
+       "class": "VOICE",
+       "letters": "v",
+       "occ": 0,
+       "status": "hold-ear",
+       "expected": "w",
+       "right_frac": null,
+       "n": 0,
+       "checked": false
+      }
+     ]
+    },
+    {
+     "label": "lever",
+     "spell": "tèroristov",
+     "n": 30,
+     "right_frac": 1.0,
+     "guard": "pass",
+     "accepted": true,
+     "reasons": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "te",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 1.0,
+       "n": 30,
+       "checked": true
+      },
+      {
+       "class": "VOICE",
+       "letters": "v",
+       "occ": 0,
+       "status": "hold-ear",
+       "expected": "w",
+       "right_frac": null,
+       "n": 0,
+       "checked": false
+      }
+     ]
+    }
+   ],
+   "gain_over_live": 1.0,
+   "row": {
+    "from": "ťeroristov",
+    "say": "teroristov",
+    "class": "SOFT_OVER",
+    "lemma": "teroristov",
+    "lever": "none",
+    "renders": 30,
+    "right_frac": 1.0,
+    "before": 0.0,
+    "after": 1.0,
+    "guard": "pass",
+    "source": "sk_diff.autoear",
+    "date": "2026-11-16"
+   }
+  },
+  {
+   "word": "neurobia",
+   "decision": "needs-annotation",
+   "spelling": null,
+   "right_frac": null,
+   "n": null,
+   "guard": null,
+   "sites": [
+    {
+     "class": "SOFT",
+     "letters": "neu",
+     "status": "hold-ear"
+    }
+   ]
+  },
+  {
+   "word": "teroristami",
+   "decision": "fix",
+   "spelling": "teroristami",
+   "right_frac": 1.0,
+   "n": 30,
+   "guard": "pass",
+   "live": {
+    "n": 30,
+    "all_right_frac": 0.0,
+    "e_mean": 3.4685763762797195,
+    "sites": [
+     {
+      "class": "SOFT",
+      "letters": "te",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hard",
+      "right_frac": 0.0,
+      "n": 30,
+      "checked": true
+     }
+    ]
+   },
+   "candidates": [
+    {
+     "label": "raw",
+     "spell": "teroristami",
+     "n": 30,
+     "right_frac": 1.0,
+     "guard": "pass",
+     "accepted": true,
+     "reasons": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "te",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 1.0,
+       "n": 30,
+       "checked": true
+      }
+     ]
+    },
+    {
+     "label": "lever",
+     "spell": "tèroristami",
+     "n": 30,
+     "right_frac": 1.0,
+     "guard": "pass",
+     "accepted": true,
+     "reasons": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "te",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 1.0,
+       "n": 30,
+       "checked": true
+      }
+     ]
+    }
+   ],
+   "gain_over_live": 1.0,
+   "row": {
+    "from": "ťeroristami",
+    "say": "teroristami",
+    "class": "SOFT_OVER",
+    "lemma": "teroristami",
+    "lever": "none",
+    "renders": 30,
+    "right_frac": 1.0,
+    "before": 0.0,
+    "after": 1.0,
+    "guard": "pass",
+    "source": "sk_diff.autoear",
+    "date": "2026-11-16"
+   }
+  },
+  {
+   "word": "teroristu",
+   "decision": "fix",
+   "spelling": "teroristu",
+   "right_frac": 1.0,
+   "n": 30,
+   "guard": "pass",
+   "live": {
+    "n": 30,
+    "all_right_frac": 0.0,
+    "e_mean": 3.4580951671112343,
+    "sites": [
+     {
+      "class": "SOFT",
+      "letters": "te",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hard",
+      "right_frac": 0.0,
+      "n": 30,
+      "checked": true
+     }
+    ]
+   },
+   "candidates": [
+    {
+     "label": "raw",
+     "spell": "teroristu",
+     "n": 30,
+     "right_frac": 1.0,
+     "guard": "pass",
+     "accepted": true,
+     "reasons": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "te",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 1.0,
+       "n": 30,
+       "checked": true
+      }
+     ]
+    },
+    {
+     "label": "lever",
+     "spell": "tèroristu",
+     "n": 30,
+     "right_frac": 1.0,
+     "guard": "pass",
+     "accepted": true,
+     "reasons": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "te",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 1.0,
+       "n": 30,
+       "checked": true
+      }
+     ]
+    }
+   ],
+   "gain_over_live": 1.0,
+   "row": {
+    "from": "ťeroristu",
+    "say": "teroristu",
+    "class": "SOFT_OVER",
+    "lemma": "teroristu",
+    "lever": "none",
+    "renders": 30,
+    "right_frac": 1.0,
+    "before": 0.0,
+    "after": 1.0,
+    "guard": "pass",
+    "source": "sk_diff.autoear",
+    "date": "2026-11-16"
+   }
+  },
+  {
+   "word": "pneumatiku",
+   "decision": "ok-as-is",
+   "spelling": null,
+   "right_frac": 1.0,
+   "n": 30,
+   "guard": null,
+   "live": {
+    "n": 30,
+    "all_right_frac": 1.0,
+    "e_mean": 1.0046812784886623,
+    "sites": [
+     {
+      "class": "HIATUS",
+      "letters": "eu",
+      "occ": 0,
+      "status": "auto",
+      "expected": "split",
+      "right_frac": null,
+      "n": 0,
+      "checked": false
+     },
+     {
+      "class": "SOFT",
+      "letters": "neu",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hard",
+      "right_frac": 1.0,
+      "n": 30,
+      "checked": true
+     },
+     {
+      "class": "SOFT",
+      "letters": "ti",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hard",
+      "right_frac": 1.0,
+      "n": 30,
+      "checked": true
+     }
+    ]
+   }
+  },
+  {
+   "word": "zneužívania",
+   "decision": "no-checkable-site",
+   "spelling": null,
+   "right_frac": null,
+   "n": null,
+   "guard": null,
+   "live": {
+    "n": 30,
+    "all_right_frac": null,
+    "e_mean": 2.218388133788296,
+    "sites": [
+     {
+      "class": "HIATUS",
+      "letters": "eu",
+      "occ": 0,
+      "status": "hold-ear",
+      "expected": "split",
+      "right_frac": null,
+      "n": 0,
+      "checked": false
+     },
+     {
+      "class": "HIATUS",
+      "letters": "ia",
+      "occ": 0,
+      "status": "conflict",
+      "expected": "hiatus",
+      "right_frac": null,
+      "n": 0,
+      "checked": false
+     },
+     {
+      "class": "LENGTH",
+      "letters": "í",
+      "occ": 0,
+      "status": "hold-ear",
+      "expected": "long",
+      "right_frac": null,
+      "n": 0,
+      "checked": false
+     },
+     {
+      "class": "SOFT",
+      "letters": "neu",
+      "occ": 0,
+      "status": "hold-ear",
+      "expected": "soft",
+      "right_frac": 1.0,
+      "n": 30,
+      "checked": false
+     },
+     {
+      "class": "SOFT",
+      "letters": "nia",
+      "occ": 0,
+      "status": "hold-ear",
+      "expected": "soft",
+      "right_frac": 1.0,
+      "n": 30,
+      "checked": false
+     }
+    ]
+   }
+  },
+  {
+   "word": "techniky",
+   "decision": "fix",
+   "spelling": "technyky",
+   "right_frac": 0.9,
+   "n": 30,
+   "guard": "pass",
+   "live": {
+    "n": 30,
+    "all_right_frac": 0.13333333333333333,
+    "e_mean": 4.437255152907195,
+    "sites": [
+     {
+      "class": "SOFT",
+      "letters": "ni",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hard",
+      "right_frac": 0.13333333333333333,
+      "n": 30,
+      "checked": true
+     },
+     {
+      "class": "SOFT",
+      "letters": "te",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hard",
+      "right_frac": 1.0,
+      "n": 30,
+      "checked": true
+     }
+    ]
+   },
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "technyky",
+     "n": 30,
+     "right_frac": 0.9,
+     "guard": "pass",
+     "accepted": true,
+     "reasons": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "ni",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 0.9,
+       "n": 30,
+       "checked": true
+      },
+      {
+       "class": "SOFT",
+       "letters": "te",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 1.0,
+       "n": 30,
+       "checked": true
+      }
+     ]
+    },
+    {
+     "label": "cap",
+     "spell": "techNiky",
+     "n": 30,
+     "right_frac": 0.2,
+     "guard": "pass",
+     "accepted": false,
+     "reasons": [
+      "site SOFT:ni right 0.20 < 0.8"
+     ],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "ni",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 0.2,
+       "n": 30,
+       "checked": true
+      },
+      {
+       "class": "SOFT",
+       "letters": "te",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 1.0,
+       "n": 30,
+       "checked": true
+      }
+     ]
+    }
+   ],
+   "gain_over_live": 0.767,
+   "row": {
+    "from": "techniky",
+    "say": "technyky",
+    "class": "SOFT_OVER",
+    "lemma": "techniky",
+    "lever": "y",
+    "renders": 30,
+    "right_frac": 0.9,
+    "before": 0.13333333333333333,
+    "after": 0.9,
+    "guard": "pass",
+    "source": "sk_diff.autoear",
+    "date": "2026-11-16"
+   }
+  },
+  {
+   "word": "manikúru",
+   "decision": "fix",
+   "spelling": "maNikúru",
+   "right_frac": 0.9666666666666667,
+   "n": 30,
+   "guard": "pass",
+   "live": {
+    "n": 30,
+    "all_right_frac": 0.16666666666666666,
+    "e_mean": null,
+    "sites": [
+     {
+      "class": "LENGTH",
+      "letters": "ú",
+      "occ": 0,
+      "status": "hold-ear",
+      "expected": "long",
+      "right_frac": null,
+      "n": 0,
+      "checked": false
+     },
+     {
+      "class": "SOFT",
+      "letters": "ni",
+      "occ": 0,
+      "status": "auto",
+      "expected": "hard",
+      "right_frac": 0.16666666666666666,
+      "n": 30,
+      "checked": true
+     }
+    ]
+   },
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "manykúru",
+     "n": 30,
+     "right_frac": 0.9333333333333333,
+     "guard": "pass",
+     "accepted": true,
+     "reasons": [],
+     "sites": [
+      {
+       "class": "LENGTH",
+       "letters": "ú",
+       "occ": 0,
+       "status": "hold-ear",
+       "expected": "long",
+       "right_frac": null,
+       "n": 0,
+       "checked": false
+      },
+      {
+       "class": "SOFT",
+       "letters": "ni",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 0.9333333333333333,
+       "n": 30,
+       "checked": true
+      }
+     ]
+    },
+    {
+     "label": "cap",
+     "spell": "maNikúru",
+     "n": 30,
+     "right_frac": 0.9666666666666667,
+     "guard": "pass",
+     "accepted": true,
+     "reasons": [],
+     "sites": [
+      {
+       "class": "LENGTH",
+       "letters": "ú",
+       "occ": 0,
+       "status": "hold-ear",
+       "expected": "long",
+       "right_frac": null,
+       "n": 0,
+       "checked": false
+      },
+      {
+       "class": "SOFT",
+       "letters": "ni",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "right_frac": 0.9666666666666667,
+       "n": 30,
+       "checked": true
+      }
+     ]
+    }
+   ],
+   "gain_over_live": 0.8,
+   "row": {
+    "from": "manikúru",
+    "say": "maNikúru",
+    "class": "SOFT_OVER",
+    "lemma": "manikúru",
+    "lever": "cap",
+    "renders": 30,
+    "right_frac": 0.9666666666666667,
+    "before": 0.16666666666666666,
+    "after": 0.9666666666666667,
+    "guard": "pass",
+    "source": "sk_diff.autoear",
+    "date": "2026-11-16"
+   }
+  }
+ ]
+}

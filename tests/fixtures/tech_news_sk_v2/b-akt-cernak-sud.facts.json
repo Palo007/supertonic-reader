@@ -1,0 +1,78 @@
+{
+ "url": "https://www.aktuality.sk/clanok/ErULbtZ/tuti-papas-a-mikulas-cernak-ako-pri-urade-vlady-vybuchli-mafiani/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Mestský súd v Bratislave schválil dohodu o vine a treste s bossom Mikulášom Černákom",
+   "any": [
+    "schválil dohodu o vine a treste"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Nový trest Černákovi nevymerali, lebo už má doživotie",
+   "any": [
+    "nový trest mu nevymerali"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Pri výbuchu auta pri ministerstve financií zahynuli Tuti a jeho brat Papas",
+   "any": [
+    "zahynul recidivista"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Tuti bol známy agresívnym správaním voči taxikárom a obsluhe v baroch",
+   "any": [
+    "agresívnym správaním voči taxikárom"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Bossovia sa dohodli na likvidácii Tutiho, aby posilnili Sýkorovu pozíciu",
+   "any": [
+    "posilniť Sýkorovu pozíciu"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Černák mal zabezpečiť trhavinu priemyselného typu",
+   "any": [
+    "zabezpečiť trhavinu"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Róbert Lališ, ktorý mal nálož odpáliť, vinu popiera a súdi sa osobitne",
+   "any": [
+    "akúkoľvek vinu odmieta",
+    "všetko popiera"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Podľa polície nálož odpálili približne o 13.38",
+   "any": [
+    "13\\.38"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "source": "verdicts-user.json",
+ "items": {
+  "01": {
+   "title": "satelyt",
+   "choice": "B",
+   "label": "live",
+   "spell": "satelyt"
+  },
+  "02": {
+   "title": "satelytov",
+   "choice": "B",
+   "label": "grave",
+   "spell": "satèlytov"
+  },
+  "03": {
+   "title": "konšťelaácia",
+   "choice": "C",
+   "label": "grave",
+   "spell": "konštèlaácia"
+  },
+  "04": {
+   "title": "noťebook",
+   "choice": "C",
+   "label": "cap",
+   "spell": "noTebook"
+  },
+  "05": {
+   "title": "noťebooku",
+   "choice": "C",
+   "label": "cap",
+   "spell": "noTebooku"
+  },
+  "06": {
+   "title": "paňikou",
+   "choice": "C",
+   "label": "cap",
+   "spell": "paNikou"
+  },
+  "07": {
+   "title": "Vzďelaňííí",
+   "choice": "A",
+   "label": "hard",
+   "spell": "Vzdelanýý"
+  },
+  "08": {
+   "title": "tunèlom",
+   "choice": "B",
+   "label": "live",
+   "spell": "tunèlom"
+  },
+  "09": {
+   "title": "kredènc",
+   "choice": "same"
+  },
+  "10": {
+   "title": "nèkropoly",
+   "choice": "A",
+   "label": "live",
+   "spell": "nèkropoly"
+  },
+  "11": {
+   "title": "OtfTedy",
+   "choice": "A",
+   "label": "live",
+   "spell": "OtfTedy"
+  },
+  "12": {
+   "title": "teroristov",
+   "choice": "same"
+  }
+ }
+}

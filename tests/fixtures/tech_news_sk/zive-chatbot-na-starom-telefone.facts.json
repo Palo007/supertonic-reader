@@ -1,0 +1,80 @@
+{
+ "url": "https://zive.aktuality.sk/clanok/FwhYyr9/moderny-chatbot-bezi-aj-na-prastarom-telefone-ako-je-to-mozne/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Nokia 6300 z roku 2007 s 8 MB RAM",
+   "any": [
+    "Nokia 6300",
+    "8\\s?MB"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Projekt Claude S40 od Emira Karsiyakaliho",
+   "any": [
+    "Claude S40",
+    "Karsiyakali"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Model nebeží v telefóne, ide o terminál cez sprostredkovateľský server",
+   "any": [
+    "sprostredkovateľsk\\w* server"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Staré TLS 1.0 bolo väčšou prekážkou",
+   "any": [
+    "TLS 1\\.0"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Aplikácia Java ME má okolo 100 kB",
+   "any": [
+    "Java ME",
+    "100\\s?kB"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f6",
+   "desc": "Vyhľadávanie na internete cez server",
+   "any": [
+    "vyhľadáv\\w* na internete"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Séria 40: viac ako 1,5 miliardy zariadení",
+   "any": [
+    "1,5 miliard"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Treba lacný VPS a platiť API Claude",
+   "any": [
+    "VPS"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

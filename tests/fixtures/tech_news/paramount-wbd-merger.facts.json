@@ -1,0 +1,83 @@
+{
+ "url": "https://arstechnica.com/tech-policy/2026/09/paramount-wbd-merger-conditions-give-the-public-virtually-nothing-judge-is-told/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Advocacy groups urged a judge to block California's settlement letting Paramount finalize its $111 billion Warner Bros. Discovery merger",
+   "any": [
+    "\\$111 billion",
+    "advocacy groups|free speech"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "They say the deal gives the public 'virtually nothing'",
+   "any": [
+    "virtually nothing"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "States sued in July; the judge had found the merger would likely substantially reduce competition",
+   "any": [
+    "martínez-olguín|martinez-olguin|judge",
+    "reduce competition|lessen competition|antitrust"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Judge said the court is not a rubber stamp and wants to rule out collusion",
+   "any": [
+    "rubber stamp",
+    "collusion"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Commitment to release 30 films a year is below what the companies forecast independently (19 + 15)",
+   "any": [
+    "30 (films|movies)",
+    "19 films|15 or more"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f6",
+   "desc": "If films are missed, Paramount must divest Miramax and pay $30 million per missed film",
+   "any": [
+    "miramax",
+    "\\$30 million"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Editorial Independence Board for CBS News and CNN is picked by Paramount and reports to its board",
+   "any": [
+    "editorial independence board"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Bonta defended the settlement as resolving antitrust concerns with enforceable guardrails; Sen. Booker also challenged it",
+   "any": [
+    "bonta",
+    "booker"
+   ],
+   "core": false,
+   "pos": "early"
+  }
+ ]
+}

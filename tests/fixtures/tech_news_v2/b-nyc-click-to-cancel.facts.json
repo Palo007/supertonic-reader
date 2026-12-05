@@ -1,0 +1,77 @@
+{
+ "url": "https://www.theverge.com/policy/1003426/nyc-click-to-cancel-subscriptions-rule",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "NYC click-to-cancel rule took effect: cancelling must be as easy as signing up",
+   "any": [
+    "as easy to cancel a subscription as it is to sign up"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "First municipality to enforce it after appeals court struck down the federal version",
+   "any": [
+    "appeals court struck down a federal version"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "DCWP commissioner Levine says implementing it locally was night and day versus FTC",
+   "any": [
+    "night and day"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Portal takes complaints about unclear terms, delayed cancellation, undisclosed auto-renewal",
+   "any": [
+    "failed to inform them the subscription would auto-renew"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Complaints go to real people, not a chatbot doom loop",
+   "any": [
+    "actual people whose full-time job is to help them"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Levine bets more municipalities will act before the FTC",
+   "any": [
+    "betting that more municipalities will do so first"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Levine mocks America.gov as just an AI chatbot layered on federal infrastructure",
+   "any": [
+    "just an AI chatbot layered on top"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Fines start at $525 per violation",
+   "any": [
+    "fines starting at \\$525 per violation"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

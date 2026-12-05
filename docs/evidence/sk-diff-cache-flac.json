@@ -1,0 +1,15 @@
+{
+ "rate": "own (lossless)",
+ "wav_before": 23406,
+ "kept_full": 141,
+ "keep_list": 141,
+ "to_convert": 23265,
+ "bytes_before": 7188216780,
+ "converted": 23260,
+ "empty_left_as_wav": 5,
+ "failed": 0,
+ "failed_names": [],
+ "bytes_wav": 7188216560,
+ "bytes_flac": 2443095887,
+ "date": "2026-11-19"
+}

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parity Inventory</title>
+<style>
+  :root {
+    --bg:#f6f7f9; --card:#ffffff; --fg:#16181d; --muted:#6b7280;
+    --line:#e3e6ea; --accent:#3b5bfd; --accent-fg:#ffffff; --field:#fbfbfd;
+    --code-bg:#eceff4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:#101216; --card:#181b21; --fg:#e8eaee; --muted:#9aa1ad;
+      --line:#2a2f39; --accent:#6b83ff; --accent-fg:#0b0d11; --field:#12151a;
+      --code-bg:#22262e;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin:0; padding:24px; background:var(--bg); color:var(--fg);
+    font-family: -apple-system, "Segoe UI", Arial, sans-serif; font-size:14px; line-height:1.5;
+  }
+  h1 { font-size:26px; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0 0 24px; }
+  h2 {
+    font-size:17px; margin:36px 0 4px; padding-bottom:6px; border-bottom:2px solid var(--accent);
+  }
+  .section-note { color:var(--muted); margin:0 0 10px; font-size:13px; }
+  .counts {
+    display:flex; flex-wrap:wrap; gap:10px; margin:16px 0 8px; padding:14px;
+    background:var(--card); border:1px solid var(--line); border-radius:10px;
+  }
+  .count-chip {
+    background:var(--field); border:1px solid var(--line); border-radius:8px;
+    padding:6px 12px; font-size:13px;
+  }
+  .count-chip b { color:var(--accent); }
+  table { width:100%; border-collapse:collapse; margin:0 0 8px; background:var(--card);
+    border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  th, td { text-align:left; padding:7px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:var(--field); font-size:12px; text-transform:uppercase; letter-spacing:.03em; color:var(--muted); }
+  tr:last-child td { border-bottom:none; }
+  td code, .mono { font-family: "Cascadia Code", Consolas, monospace; background:var(--code-bg);
+    padding:1px 5px; border-radius:4px; font-size:12.5px; }
+  .colcb { width:46px; text-align:center; }
+  input[type=checkbox] { width:16px; height:16px; }
+  .note { font-size:12.5px; color:var(--muted); margin:24px 0 4px; }
+  .swatch { display:inline-block; width:12px; height:12px; border-radius:3px; border:1px solid var(--line);
+    vertical-align:middle; margin-right:6px; }
+  footer { margin-top:40px; color:var(--muted); font-size:12px; }
+</style>
+</head>
+<body>
+
+<h1>Parity Inventory</h1>
+<p class="sub">C:\Backup\Tools\TTS — checklist a future rewrite must pass for 100% function parity and &ge;95% visual parity. Compiled by grep against the current tree, 2026-09-25.</p>
+
+<div class="counts">
+  <div class="count-chip"><b>65</b> HTTP endpoints</div>
+  <div class="count-chip"><b>6</b> top-level tabs</div>
+  <div class="count-chip"><b>~70</b> settings/UI controls</div>
+  <div class="count-chip"><b>14</b> persistent files</div>
+  <div class="count-chip"><b>4</b> hotkeys</div>
+  <div class="count-chip"><b>3</b> tray toggles</div>
+  <div class="count-chip"><b>4</b> engines</div>
+  <div class="count-chip"><b>9</b> pipeline steps</div>
+  <div class="count-chip"><b>6</b> extension features/files</div>
+  <div class="count-chip"><b>21</b> CSS custom properties</div>
+</div>
+
+<h2 id="endpoints">1. HTTP endpoints (app.py)</h2>
+<p class="section-note">65 routes found via <code>@app.(get|post|put|delete|websocket)</code>. Extension-called endpoints confirmed by grepping <code>fetch(</code> in extension/*.js: service-worker.js calls a "now playing" URL (2x, likely <code>/api/now-playing/state</code> or similar SSE/poll) and a "read text" URL (<code>/api/read-text</code>) — exact constants NOW_PLAYING_URL / READ_TEXT_URL are defined near service-worker.js:150-335 and should be confirmed against app.py's <code>/api/now-playing*</code> and <code>/api/read-text</code> routes.</p>
+<table>
+<tr><th class="colcb">✓</th><th>Method</th><th>Path</th><th>Line</th><th>Used by extension</th></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/segments</code></td><td>1646</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/timings</code></td><td>1832</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/settings</code></td><td>2494</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/settings</code></td><td>2517</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/profiles</code></td><td>2606</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/profiles</code></td><td>2611</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>DELETE</td><td><code>/api/profiles/{name}</code></td><td>2647</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/profiles/{name}/apply</code></td><td>2658</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/pronunciation</code></td><td>2772</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/pronunciation</code></td><td>2778</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/pronunciation/import</code></td><td>2811</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/pronunciation/export</code></td><td>2892</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/pronunciation/preview</code></td><td>2936</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/detect-lang</code></td><td>2948</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/detect-lang</code></td><td>2956</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/config</code></td><td>2964</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/ffmpeg</code></td><td>3128</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/ffmpeg/recheck</code></td><td>3134</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/ffmpeg/install</code></td><td>3146</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/ffmpeg/cancel</code></td><td>3208</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/models</code></td><td>3215</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/nim/models</code></td><td>3238</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/summarize/local/status</code></td><td>3274</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/summarize/local/models</code></td><td>3303</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/summarize/local/model</code></td><td>3317</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/summarize/local/llama</code></td><td>3349</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/summarize/local/llama/update</code></td><td>3361</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/summarize/local/preload</code></td><td>3379</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/google/models</code></td><td>3400</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/openrouter/models</code></td><td>3456</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/models/download</code></td><td>3427</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/models/cancel</code></td><td>3447</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/packs</code></td><td>3489</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/packs/{pack_id}/install</code></td><td>3506</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/packs/{pack_id}/remove</code></td><td>3537</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/mixes</code></td><td>3577</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/mixes</code></td><td>3583</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>DELETE</td><td><code>/api/mixes/{name}</code></td><td>3625</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/phonemes</code></td><td>3652</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/cache</code></td><td>3690</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/cache/clear</code></td><td>3696</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/hotkeys/alive</code></td><td>3753</td><td>likely (hotkey heartbeat)</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/hotkeys/status</code></td><td>3764</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/read-text</code></td><td>3823</td><td>yes — READ_TEXT_URL, service-worker.js:333</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/read-inbox</code></td><td>3841</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/now-playing</code></td><td>3910</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/now-playing</code></td><td>3974</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/now-playing/state</code></td><td>3983</td><td>likely — NOW_PLAYING_URL, service-worker.js:156,175</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/overlay/metrics</code></td><td>4020</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/overlay/test</code></td><td>4070</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/speak</code></td><td>4191</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/v1/audio/speech</code></td><td>4391</td><td>OpenAI-compatible TTS endpoint</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/history</code> (201)</td><td>5151</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/history</code></td><td>5170</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/history/prune</code></td><td>5190</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/history/stats</code></td><td>5269</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/history/{entry_id}</code></td><td>5359</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>DELETE</td><td><code>/api/history/{entry_id}</code></td><td>5416</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/summarize</code></td><td>5450</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/jobs</code></td><td>5732</td><td>long-text audiobook job creation</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/jobs</code></td><td>5785</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/jobs/cleanup</code></td><td>5790</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/jobs/{job_id}</code></td><td>5814</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/jobs/{job_id}/segments/{index}/rerender</code></td><td>5822</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/jobs/{job_id}/{action}</code></td><td>5844</td><td>pause/resume/cancel job</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>DELETE</td><td><code>/api/jobs/{job_id}</code></td><td>5858</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/jobs/{job_id}/download</code></td><td>5865</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/favicon.ico</code></td><td>5876</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/api/tab-events</code></td><td>5917</td><td></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>POST</td><td><code>/api/shutdown</code></td><td>5940</td><td>tray Quit / full close</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>GET</td><td><code>/</code></td><td>5954</td><td>serves static/index.html</td></tr>
+</table>
+
+<h2 id="screens">2. Screens / tabs / panels (static/index.html)</h2>
+<p class="section-note">Top nav is 6 buttons acting as tabs; body has one <code>&lt;h1&gt;</code> ("Supertonic TTS"). The Settings tab additionally exposes a search box, a "settings drawer", a command palette, and a setting picker (ids <code>setSearch</code>, <code>setDrawerSearch</code>, <code>setPalInput</code>, <code>setPickInput</code>) — a rewrite must replicate this quick-jump UX, not just the raw fields.</p>
+<table>
+<tr><th class="colcb">✓</th><th>Screen / tab</th><th>Element id</th><th>Line</th></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Quick (default speak tab)</td><td><code>tabQuick</code></td><td>974</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Long text (audiobook/job mode)</td><td><code>tabLong</code></td><td>975</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Dictionary (pronunciation overrides)</td><td><code>tabDict</code></td><td>976</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Voices (voice browser)</td><td><code>tabVoices</code></td><td>977</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>History (past reads)</td><td><code>tabHistory</code></td><td>978</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Settings (⚙)</td><td><code>tabSettings</code></td><td>982</td></tr>
+</table>
+
+<h2 id="controls">3. Settings / UI controls</h2>
+<p class="section-note">~70 labelled inputs found via <code>&lt;input id=&gt;</code> / <code>&lt;select id=&gt;</code> across the tabs above (not exhaustive of every field on the ~10,500-line page — a rewrite should re-grep before sign-off). Representative set below.</p>
+<table>
+<tr><th class="colcb">✓</th><th>Control</th><th>Type</th><th>Line</th><th>Belongs to</th></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>lang</code></td><td>select</td><td>1027</td><td>Quick</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>voice</code></td><td>select</td><td>1031</td><td>Quick</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>speed</code></td><td>range</td><td>1035</td><td>Quick</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>steps</code></td><td>range</td><td>1105</td><td>Settings (quality/steps)</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>gap</code></td><td>range</td><td>1109</td><td>Settings</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>preprocessEnabled</code></td><td>checkbox</td><td>1117</td><td>Settings — text pipeline</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>normalizeEnabled</code></td><td>checkbox</td><td>1118</td><td>Settings — text pipeline</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>autoVoiceSwitch</code></td><td>checkbox</td><td>1119</td><td>Settings</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>wordHighlightEnabled</code></td><td>checkbox</td><td>1120</td><td>Settings</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>wordTimingAccurate</code></td><td>checkbox</td><td>1121</td><td>Settings — aligner toggle</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>rampEnabled</code></td><td>checkbox</td><td>1122</td><td>Settings — speech ramp</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>overlayEnabled</code></td><td>checkbox</td><td>1127</td><td>Settings — floating card</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>overlaySkipInPage</code></td><td>checkbox</td><td>1132</td><td>Settings</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>overlayRich</code></td><td>checkbox</td><td>1137</td><td>Settings</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>overlayRows</code></td><td>number</td><td>1139</td><td>Settings</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>overlayFontSize</code></td><td>number</td><td>1144</td><td>Settings</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>overlayWidth</code></td><td>number</td><td>1148</td><td>Settings</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>minimizeToTray</code></td><td>checkbox</td><td>1160</td><td>Settings — desktop/tray</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>closeToTray</code></td><td>checkbox</td><td>1161</td><td>Settings — desktop/tray</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>startToTray</code></td><td>checkbox</td><td>1162</td><td>Settings — desktop/tray</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>rampThreshold</code> / <code>rampSeconds</code></td><td>range</td><td>1172, 1176</td><td>Settings — ramp</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>sumAlgo</code> / <code>sumRatio</code> / <code>sumSentences</code></td><td>select/range</td><td>1185, 1203, 1207</td><td>Settings — summarizer</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>nimKey</code> / <code>nimModel</code></td><td>password/select</td><td>1219, 1223</td><td>Settings — NIM summarizer</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>googleKey</code> / <code>googleModel</code></td><td>password/select</td><td>1234, 1238</td><td>Settings — Google summarizer</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>openrouterKey</code> / <code>openrouterModel</code></td><td>password/select</td><td>1343, 1347</td><td>Settings — OpenRouter summarizer</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>chainBlock</code> / <code>chainList</code></td><td>sortable list</td><td></td><td>Settings — Ordered fallback (<code>summarize_chain</code>; algorithm <code>chain</code>)</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>localModelPath</code> / <code>llmPath</code></td><td>text</td><td>1249, 8165</td><td>Settings — local LLM</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>tplPick</code></td><td>select</td><td>1266</td><td>Settings — summary prompt template</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>hkSpeak</code> / <code>hkPause</code> / <code>hkStop</code> / <code>hkSummarize</code></td><td>text</td><td>1288-1291</td><td>Settings — hotkey editor</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>jobInherit</code></td><td>checkbox</td><td>1292</td><td>Long text</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>file</code> / <code>jname</code> / <code>llang</code> / <code>lvoice</code> / <code>lsteps</code> / <code>lspeed</code></td><td>various</td><td>1305-1335</td><td>Long text — job form</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>dictOn</code> / <code>dLang</code> / <code>dAddWord</code> / <code>dAddRepl</code> / <code>dAddCase</code> / <code>dFile</code></td><td>various</td><td>1357-1403</td><td>Dictionary</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>mixEngine</code> / <code>mixA</code> / <code>mixB</code> / <code>mixRatio</code> / <code>mixPitch</code> / <code>mixLabel</code></td><td>various</td><td>1452-1474</td><td>Voices — voice mixer</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>vSearch</code> / <code>vLang</code> / <code>vEngine</code> / <code>vScope</code></td><td>various</td><td>1497-1513</td><td>Voices — filter bar</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>listenDays</code> / <code>histSearch</code> / <code>histOrigin</code> / <code>histRich</code> / <code>histDays</code></td><td>various</td><td>1535-1572</td><td>History — filter bar</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>setSearch</code> / <code>setDrawerSearch</code> / <code>setPalInput</code> / <code>setPickInput</code></td><td>search</td><td>1596-1657</td><td>Settings — quick-jump search/palette</td></tr>
+</table>
+
+<h2 id="files">4. Settings keys and persistent files</h2>
+<p class="section-note">Files the app reads/writes at the repo root plus <code>data/</code>. Setting keys taken from <code>clipboard.default.json</code> (top-level) and <code>profiles.json</code> (per-profile <code>settings</code> object) — both share most of the same key set.</p>
+<table>
+<tr><th class="colcb">✓</th><th>File</th><th>Purpose</th></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>clipboard.default.json</code></td><td>Factory defaults for every clipboard-mode setting (server, lang, voice, voices per language, total_steps, speed, gap, ramp_*, max_chars, summarize_*, preprocess/normalize/highlight/timing toggles, overlay_*)</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>clipboard.json</code></td><td>Live/current settings, user-edited copy of the default</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>profiles.json</code></td><td>Named saved setting profiles (<code>items[].name/created/settings</code>), applied via <code>/api/profiles/{name}/apply</code></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>pronunciation.default.json</code></td><td>Factory pronunciation/respelling dictionary (enabled, version, entries)</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>pronunciation.json</code></td><td>Live user pronunciation dictionary — noted as untracked/fragile; the .bak is the real undo</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>pronunciation.bak.json</code></td><td>Backup of the live pronunciation dictionary</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>mixes.json</code></td><td>Saved voice mixes ({"mixes": [{engine, a, b, pct, pitch, label, created}]}); <code>b</code> empty = a solo pitch-only recipe</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>history.jsonl</code></td><td>Append-only log of past reads (one JSON object per line)</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>history.jsonl.pre-split</code></td><td>Pre-migration backup of history.jsonl</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>engines/piper_voices.json</code></td><td>Piper voice catalogue (176 voices, sha256 checksums)</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>data/sk_fixes.supertonic.json</code></td><td>Slovak pronunciation auto-fix overrides for the Supertonic engine</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>data/sk_judge_thresholds.json</code></td><td>Thresholds for the Slovak phoneme-judge scoring model</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>window/neutralino.config.json</code></td><td>Desktop window/tray shell configuration</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>ab_verdicts.json</code></td><td>A/B ear-test verdicts (listening evaluation records)</td></tr>
+</table>
+<p class="section-note">Representative setting keys (from clipboard.default.json / profiles.json): <code>server, lang, voice, voices{en,sk,...}, total_steps, speed, gap, ramp_enabled, ramp_threshold, ramp_seconds, max_chars, summarize_algorithm, summarize_ratio, summarize_sentences, preprocess_enabled, normalize_enabled, auto_voice_switch, word_highlight, word_timing_accurate, overlay_enabled, overlay_rich, overlay_rows, nim_api_key, nim_model, minimize_to_tray, close_to_tray, start_to_tray</code> (tray keys are Neutralino-shell-only, per app.py:2472-2479).</p>
+
+<h2 id="hotkeys">5. Hotkeys and tray</h2>
+<table>
+<tr><th class="colcb">✓</th><th>Hotkey / item</th><th>Line</th><th>Purpose</th></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>Ctrl+Alt+S</code></td><td>speak_clipboard.py:6,77</td><td>Speak the clipboard</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>Ctrl+Alt+P</code></td><td>speak_clipboard.py:7,78</td><td>Pause / resume</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>Ctrl+Alt+X</code></td><td>speak_clipboard.py:8,79</td><td>Stop</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>Ctrl+Alt+A</code></td><td>speak_clipboard.py:80</td><td>Summarize selection or clipboard</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Hotkeys are user-remappable</td><td>speak_clipboard.py:1990-2043; index.html:1288-1291</td><td>Combos stored under settings key <code>hotkeys</code>, edited via hkSpeak/hkPause/hkStop/hkSummarize fields</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Minimize to tray</td><td>neutralino.config.json:13; index.html:1160</td><td>Desktop-shell-only toggle (<code>minimize_to_tray</code>)</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Close (X) to tray</td><td>neutralino.config.json:13; index.html:1161</td><td>Desktop-shell-only toggle (<code>close_to_tray</code>)</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Start into tray</td><td>neutralino.config.json:13; index.html:1162</td><td>Desktop-shell-only toggle (<code>start_to_tray</code>)</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Tray Quit / full close</td><td>app.py:5940-5954</td><td>Stops the Python server too, not just the shell window (POST /api/shutdown)</td></tr>
+</table>
+<p class="section-note">The desktop tray icon/menu itself is built by the Neutralino shell (<code>os.setTray</code>, neutralino.config.json:13) — the actual menu item list lives in shell-side JS not captured by this grep pass; verify against the shell bundle before sign-off.</p>
+
+<h2 id="engines">6. Engines, voices, languages, text pipeline</h2>
+<table>
+<tr><th class="colcb">✓</th><th>Component</th><th>File</th><th>Purpose</th></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Engine base class</td><td>engines/base.py</td><td>Common engine interface</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Kokoro engine</td><td>engines/kokoro.py</td><td>Kokoro TTS backend (stochastic output — same input differs)</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Piper engine</td><td>engines/piper.py, engines/piper_voices.json</td><td>Piper TTS backend; 176-voice catalogue, accepts raw inline IPA</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Supertonic engine</td><td>engines/supertonic.py</td><td>Supertonic TTS backend; voice mixing (M/F blends), no per-word durations from the model itself</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Text normalization</td><td>normalize.py</td><td>Reads numbers, dates, abbreviations aloud</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Preprocess</td><td>preprocess.py</td><td>Cleans markdown/code/citations before synthesis</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Pronunciation / respelling</td><td>respelling.py, check_sk_word.py</td><td>Dictionary-based word respelling and overrides</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Slovak softening</td><td>slovak.py</td><td>Slovak hard/soft consonant handling (ni/ti/di/li → ny/ty/dy/ly trick)</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Language detection</td><td>detect_lang.py</td><td>Auto language detection for voice switching</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Summarization</td><td>app.py (/api/summarize*)</td><td>google / NIM / Google Gemini / OpenRouter / local-LLM summarizer backends / ordered-fallback chain</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Word alignment</td><td>aligner.py</td><td>Accurate per-word timing (wav2vec2-style; one duration number per sentence otherwise)</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Speech ramp/stretch</td><td>ramp.py</td><td>WSOLA-based fast-speech ramp (never uses setPlaybackRate — it stops audio)</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Audio cache</td><td>audio_cache.py</td><td>Caches rendered audio clips</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Downloads / voice packs</td><td>downloads.py, packs.py</td><td>Model/voice pack download and install</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Voice mixes</td><td>mixes.py, mixes.json</td><td>Blends two voices at a ratio</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Job queue (long text)</td><td>jobs.py</td><td>Audiobook-style long-text render jobs</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Overlay reading card</td><td>overlay.py</td><td>Floating always-on-top reading card for the hotkey lane</td></tr>
+</table>
+
+<h2 id="extension">7. Chrome extension features</h2>
+<table>
+<tr><th class="colcb">✓</th><th>Feature</th><th>File</th><th>Notes</th></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Manifest (MV3)</td><td>extension/manifest.json</td><td>Permissions, background service worker registration</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Service worker / SSE-like polling</td><td>extension/service-worker.js</td><td>fetch()+ReadableStream keeps MV3 worker alive; polls NOW_PLAYING_URL (lines 156, 175) and posts to READ_TEXT_URL (line 333); localhost fetch must run in the background worker, not a content script, or it is CORS/LNA-blocked</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Reader mode (Readability)</td><td>extension/reader.js, extension/Readability.js, extension/Readability.LICENSE.md</td><td>Extracts article text for "Read this page"</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Word/segment highlight</td><td>extension/paint.js, extension/highlight.css</td><td>CSS.highlights API must be registered in the MAIN world (isolated world paints nothing, no error); spoken segments use expanded display text, must skip missing words</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Popup controls</td><td>extension/popup.html, extension/popup.js</td><td>Buttons/fields: <code>read</code> (Read this page), <code>readNote</code>, <code>status</code>, <code>lastEventAge</code>, <code>lastEventType</code>, <code>lastMatch</code>, <code>note</code>, <code>reconnect</code>, <code>selftest</code> (Test paint), <code>selftestNote</code></td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Content script / word-estimate</td><td>extension/content.js, extension/word-estimate.js</td><td>In-page content script; estimates word positions for highlight sync</td></tr>
+</table>
+
+<h2 id="tokens">8. Visual design tokens (CSS custom properties, static/index.html)</h2>
+<p class="section-note">Defined twice: light theme (<code>:root, :root[data-theme="light"]</code>, line 16) and dark theme (<code>:root[data-theme="dark"]</code>, line 29). A rewrite must reproduce both palettes exactly for ≥95% visual parity.</p>
+<table>
+<tr><th class="colcb">✓</th><th>Token</th><th>Light value</th><th>Dark value</th></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--bg</code></td><td><span class="swatch" style="background:#f6f7f9"></span>#f6f7f9</td><td><span class="swatch" style="background:#101216"></span>#101216</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--card</code></td><td><span class="swatch" style="background:#ffffff"></span>#ffffff</td><td><span class="swatch" style="background:#181b21"></span>#181b21</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--fg</code></td><td><span class="swatch" style="background:#16181d"></span>#16181d</td><td><span class="swatch" style="background:#e8eaee"></span>#e8eaee</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--muted</code></td><td><span class="swatch" style="background:#6b7280"></span>#6b7280</td><td><span class="swatch" style="background:#9aa1ad"></span>#9aa1ad</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--line</code></td><td><span class="swatch" style="background:#e3e6ea"></span>#e3e6ea</td><td><span class="swatch" style="background:#2a2f39"></span>#2a2f39</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--accent</code></td><td><span class="swatch" style="background:#3b5bfd"></span>#3b5bfd</td><td><span class="swatch" style="background:#6b83ff"></span>#6b83ff</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--accent-fg</code></td><td><span class="swatch" style="background:#ffffff"></span>#ffffff</td><td><span class="swatch" style="background:#0b0d11"></span>#0b0d11</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--field</code></td><td><span class="swatch" style="background:#fbfbfd"></span>#fbfbfd</td><td><span class="swatch" style="background:#12151a"></span>#12151a</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--glow</code></td><td><span class="swatch" style="background:#e8ecff"></span>#e8ecff</td><td><span class="swatch" style="background:#1d2440"></span>#1d2440</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--hist-key</code></td><td><span class="swatch" style="background:#2563eb"></span>#2563eb</td><td><span class="swatch" style="background:#7aa2ff"></span>#7aa2ff</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--hist-web</code></td><td><span class="swatch" style="background:#16a34a"></span>#16a34a</td><td><span class="swatch" style="background:#4ade80"></span>#4ade80</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--warn-fg</code></td><td><span class="swatch" style="background:#92400e"></span>#92400e</td><td><span class="swatch" style="background:#f3bf5c"></span>#f3bf5c</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--warn-bg</code></td><td><span class="swatch" style="background:#fdf3e3"></span>#fdf3e3</td><td><span class="swatch" style="background:#2a2210"></span>#2a2210</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--warn-line</code></td><td><span class="swatch" style="background:#edc689"></span>#edc689</td><td><span class="swatch" style="background:#574620"></span>#574620</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--chart-a</code></td><td><span class="swatch" style="background:#3b5bfd"></span>#3b5bfd</td><td><span class="swatch" style="background:#6b83ff"></span>#6b83ff</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--chart-b</code></td><td><span class="swatch" style="background:#16a34a"></span>#16a34a</td><td><span class="swatch" style="background:#33a865"></span>#33a865</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--code-bg</code></td><td><span class="swatch" style="background:#eceff4"></span>#eceff4</td><td><span class="swatch" style="background:#22262e"></span>#22262e</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--seg-tint</code></td><td><span class="swatch" style="background:#e7ebf7"></span>#e7ebf7 (read segment tint)</td><td><span class="swatch" style="background:#232a3a"></span>#232a3a</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--seg-on</code></td><td><span class="swatch" style="background:#ccd7ff"></span>#ccd7ff (spoken-now fill)</td><td><span class="swatch" style="background:#33406f"></span>#33406f</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td><code>--tabsh</code></td><td colspan="2">63px — fixed tab-bar height (line 265)</td></tr>
+<tr><td class="colcb"><input type="checkbox" disabled></td><td>Dark-mode overlay tint</td><td colspan="2"><code>:root[data-theme="dark"] .set-shade { background: rgba(0,0,0,.6); }</code> (line 192)</td></tr>
+</table>
+
+<footer>
+Compiled by grepping the working tree with rg / the Grep tool. Sections 1, 5, 6, 8 are close to exhaustive for the patterns searched; sections 2, 3, 7 are representative samples (the UI file is ~10,500 lines) — re-grep before treating this as a final gate. No product file was modified to produce this inventory.
+</footer>
+
+</body>
+</html>

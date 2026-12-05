@@ -1,0 +1,646 @@
+{
+ "date": "2026-11-16",
+ "thresholds_sha256": "bc563fccef100e0ab2f9760332aeb7198ad774a7c5e9464c3ca7241822dfe385",
+ "voices": [
+  "F1",
+  "M1"
+ ],
+ "takes": 5,
+ "words": {
+  "tunika": {
+   "verdict": "DETECTED",
+   "renders": 30,
+   "sites": [
+    {
+     "site": "SOFT:ni",
+     "class": "SOFT",
+     "subtype": "n",
+     "expected": "hard",
+     "truth_status": "auto",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 1.0,
+     "all": {
+      "soft": 30
+     },
+     "mean_margins": {
+      "m": 3.1
+     },
+     "heard_different": true
+    }
+   ]
+  },
+  "tunike": {
+   "verdict": "DETECTED",
+   "renders": 30,
+   "sites": [
+    {
+     "site": "SOFT:ni",
+     "class": "SOFT",
+     "subtype": "n",
+     "expected": "hard",
+     "truth_status": "auto",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 1.0,
+     "all": {
+      "soft": 30
+     },
+     "mean_margins": {
+      "m": 3.27
+     },
+     "heard_different": true
+    }
+   ]
+  },
+  "vtedy": {
+   "verdict": "not-detected",
+   "renders": 30,
+   "sites": [
+    {
+     "site": "VOICE:v",
+     "class": "VOICE",
+     "subtype": "v/f",
+     "expected": "voiceless",
+     "truth_status": "auto",
+     "class_status": "trusted",
+     "heard": "voiceless",
+     "fraction": 1.0,
+     "all": {
+      "voiceless": 30
+     },
+     "mean_margins": {
+      "m": -3.73,
+      "w": -9.09
+     },
+     "heard_different": false
+    },
+    {
+     "site": "SOFT:te",
+     "class": "SOFT",
+     "subtype": "t",
+     "expected": "hard",
+     "truth_status": "auto",
+     "class_status": "trusted",
+     "heard": "hard",
+     "fraction": 1.0,
+     "all": {
+      "hard": 30
+     },
+     "mean_margins": {
+      "m": -7.75
+     },
+     "heard_different": false
+    }
+   ]
+  },
+  "beštie": {
+   "verdict": "not-detected",
+   "renders": 30,
+   "sites": [
+    {
+     "site": "SOFT:tie",
+     "class": "SOFT",
+     "subtype": "t",
+     "expected": "soft",
+     "truth_status": "hold-ear",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 0.93,
+     "all": {
+      "soft": 28,
+      "hard": 2
+     },
+     "mean_margins": {
+      "m": -2.96
+     },
+     "heard_different": false
+    },
+    {
+     "site": "HIATUS:ie",
+     "class": "HIATUS",
+     "subtype": "iV",
+     "expected": "hiatus",
+     "truth_status": "hold-ear",
+     "class_status": "cannot-hear",
+     "heard": null,
+     "fraction": null,
+     "all": {
+      "cannot-hear": 30
+     },
+     "mean_margins": {
+      "syl": 0.83,
+      "glide": -0.27
+     },
+     "heard_different": false
+    }
+   ]
+  },
+  "teurg": {
+   "verdict": "DETECTED",
+   "renders": 30,
+   "sites": [
+    {
+     "site": "SOFT:teu",
+     "class": "SOFT",
+     "subtype": "t",
+     "expected": "hard",
+     "truth_status": "auto",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 1.0,
+     "all": {
+      "soft": 30
+     },
+     "mean_margins": {
+      "m": -0.99
+     },
+     "heard_different": true
+    },
+    {
+     "site": "HIATUS:eu",
+     "class": "HIATUS",
+     "subtype": "eu",
+     "expected": "split",
+     "truth_status": "hold-ear",
+     "class_status": "cannot-hear",
+     "heard": null,
+     "fraction": null,
+     "all": {
+      "cannot-hear": 30
+     },
+     "mean_margins": {
+      "m": -6.92
+     },
+     "heard_different": false
+    },
+    {
+     "site": "VOICE:g",
+     "class": "VOICE",
+     "subtype": "k-ɡ",
+     "expected": "voiceless",
+     "truth_status": "hold-ear",
+     "class_status": "trusted",
+     "heard": "voiced",
+     "fraction": 0.57,
+     "all": {
+      "voiced": 17,
+      "voiceless": 13
+     },
+     "mean_margins": {
+      "m": 0.46
+     },
+     "heard_different": true
+    }
+   ]
+  },
+  "podíde": {
+   "verdict": "DETECTED",
+   "renders": 30,
+   "sites": [
+    {
+     "site": "SOFT:dí",
+     "class": "SOFT",
+     "subtype": "d",
+     "expected": "hard",
+     "truth_status": "auto",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 1.0,
+     "all": {
+      "soft": 30
+     },
+     "mean_margins": {
+      "m": 0.39
+     },
+     "heard_different": true
+    },
+    {
+     "site": "LENGTH:í",
+     "class": "LENGTH",
+     "subtype": "i",
+     "expected": "long",
+     "truth_status": "auto",
+     "class_status": "cannot-hear",
+     "heard": null,
+     "fraction": null,
+     "all": {
+      "cannot-hear": 30
+     },
+     "mean_margins": {
+      "m": -0.66
+     },
+     "heard_different": false
+    },
+    {
+     "site": "SOFT:de",
+     "class": "SOFT",
+     "subtype": "d",
+     "expected": "soft",
+     "truth_status": "hold-ear",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 1.0,
+     "all": {
+      "soft": 30
+     },
+     "mean_margins": {
+      "m": 0.41
+     },
+     "heard_different": false
+    }
+   ]
+  },
+  "odvtedy": {
+   "verdict": "needs-ear",
+   "renders": 30,
+   "sites": [
+    {
+     "site": "VOICE:d",
+     "class": "VOICE",
+     "subtype": "t-d",
+     "expected": "voiceless",
+     "truth_status": "conflict",
+     "class_status": "trusted",
+     "heard": "voiced",
+     "fraction": 1.0,
+     "all": {
+      "voiced": 30
+     },
+     "mean_margins": {
+      "m": 3.68
+     },
+     "heard_different": true
+    },
+    {
+     "site": "VOICE:v",
+     "class": "VOICE",
+     "subtype": "v/f",
+     "expected": "voiceless",
+     "truth_status": "hold-ear",
+     "class_status": "trusted",
+     "heard": "voiced",
+     "fraction": 0.63,
+     "all": {
+      "voiced": 19,
+      "voiceless": 11
+     },
+     "mean_margins": {
+      "m": 1.51,
+      "w": -6.73
+     },
+     "heard_different": true
+    },
+    {
+     "site": "SOFT:te",
+     "class": "SOFT",
+     "subtype": "t",
+     "expected": "soft",
+     "truth_status": "hold-ear",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 1.0,
+     "all": {
+      "soft": 30
+     },
+     "mean_margins": {
+      "m": -0.64
+     },
+     "heard_different": false
+    }
+   ]
+  },
+  "tunela": {
+   "verdict": "DETECTED",
+   "renders": 30,
+   "sites": [
+    {
+     "site": "SOFT:ne",
+     "class": "SOFT",
+     "subtype": "n",
+     "expected": "hard",
+     "truth_status": "auto",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 1.0,
+     "all": {
+      "soft": 30
+     },
+     "mean_margins": {
+      "m": 3.13
+     },
+     "heard_different": true
+    }
+   ]
+  },
+  "paniky": {
+   "verdict": "DETECTED",
+   "renders": 30,
+   "sites": [
+    {
+     "site": "SOFT:ni",
+     "class": "SOFT",
+     "subtype": "n",
+     "expected": "hard",
+     "truth_status": "auto",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 1.0,
+     "all": {
+      "soft": 30
+     },
+     "mean_margins": {
+      "m": 3.53
+     },
+     "heard_different": true
+    }
+   ]
+  },
+  "tunel": {
+   "verdict": "DETECTED",
+   "renders": 30,
+   "sites": [
+    {
+     "site": "SOFT:ne",
+     "class": "SOFT",
+     "subtype": "n",
+     "expected": "hard",
+     "truth_status": "auto",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 1.0,
+     "all": {
+      "soft": 30
+     },
+     "mean_margins": {
+      "m": 2.98
+     },
+     "heard_different": true
+    }
+   ]
+  },
+  "panike": {
+   "verdict": "DETECTED",
+   "renders": 30,
+   "sites": [
+    {
+     "site": "SOFT:ni",
+     "class": "SOFT",
+     "subtype": "n",
+     "expected": "hard",
+     "truth_status": "auto",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 1.0,
+     "all": {
+      "soft": 30
+     },
+     "mean_margins": {
+      "m": 3.59
+     },
+     "heard_different": true
+    }
+   ]
+  },
+  "kredencov": {
+   "verdict": "DETECTED",
+   "renders": 30,
+   "sites": [
+    {
+     "site": "SOFT:de",
+     "class": "SOFT",
+     "subtype": "d",
+     "expected": "hard",
+     "truth_status": "auto",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 1.0,
+     "all": {
+      "soft": 30
+     },
+     "mean_margins": {
+      "m": -0.07
+     },
+     "heard_different": true
+    },
+    {
+     "site": "VOICE:v",
+     "class": "VOICE",
+     "subtype": "v/f",
+     "expected": "w",
+     "truth_status": "hold-ear",
+     "class_status": "trusted",
+     "heard": null,
+     "fraction": null,
+     "all": {
+      "cannot-hear": 30
+     },
+     "mean_margins": {
+      "m": 2.06,
+      "w": 2.27
+     },
+     "heard_different": false
+    }
+   ]
+  },
+  "diaľnicu": {
+   "verdict": "needs-ear",
+   "renders": 30,
+   "sites": [
+    {
+     "site": "SOFT:dia",
+     "class": "SOFT",
+     "subtype": "d",
+     "expected": "hard",
+     "truth_status": "conflict",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 0.73,
+     "all": {
+      "soft": 22,
+      "hard": 8
+     },
+     "mean_margins": {
+      "m": -4.94
+     },
+     "heard_different": true
+    },
+    {
+     "site": "HIATUS:ia",
+     "class": "HIATUS",
+     "subtype": "iV",
+     "expected": "hiatus",
+     "truth_status": "conflict",
+     "class_status": "cannot-hear",
+     "heard": null,
+     "fraction": null,
+     "all": {
+      "cannot-hear": 30
+     },
+     "mean_margins": {
+      "syl": 3.08,
+      "glide": -1.27
+     },
+     "heard_different": false
+    },
+    {
+     "site": "SOFT:ni",
+     "class": "SOFT",
+     "subtype": "n",
+     "expected": "soft",
+     "truth_status": "auto",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 1.0,
+     "all": {
+      "soft": 30
+     },
+     "mean_margins": {
+      "m": 2.1
+     },
+     "heard_different": false
+    }
+   ]
+  },
+  "nekropoly": {
+   "verdict": "DETECTED",
+   "renders": 30,
+   "sites": [
+    {
+     "site": "SOFT:ne",
+     "class": "SOFT",
+     "subtype": "n",
+     "expected": "hard",
+     "truth_status": "auto",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 1.0,
+     "all": {
+      "soft": 30
+     },
+     "mean_margins": {
+      "m": 2.9
+     },
+     "heard_different": true
+    }
+   ]
+  },
+  "zvláštne": {
+   "verdict": "not-detected",
+   "renders": 30,
+   "sites": [
+    {
+     "site": "LENGTH:á",
+     "class": "LENGTH",
+     "subtype": "a",
+     "expected": "long",
+     "truth_status": "hold-ear",
+     "class_status": "cannot-hear",
+     "heard": null,
+     "fraction": null,
+     "all": {
+      "cannot-hear": 30
+     },
+     "mean_margins": {
+      "m": 1.22
+     },
+     "heard_different": false
+    },
+    {
+     "site": "SOFT:ne",
+     "class": "SOFT",
+     "subtype": "n",
+     "expected": "soft",
+     "truth_status": "hold-ear",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 1.0,
+     "all": {
+      "soft": 30
+     },
+     "mean_margins": {
+      "m": 3.12
+     },
+     "heard_different": false
+    }
+   ]
+  },
+  "audienciu": {
+   "verdict": "DETECTED",
+   "renders": 30,
+   "sites": [
+    {
+     "site": "HIATUS:au",
+     "class": "HIATUS",
+     "subtype": "eu",
+     "expected": "split",
+     "truth_status": "auto",
+     "class_status": "cannot-hear",
+     "heard": null,
+     "fraction": null,
+     "all": {
+      "cannot-hear": 30
+     },
+     "mean_margins": {
+      "m": 5.6
+     },
+     "heard_different": false
+    },
+    {
+     "site": "SOFT:die",
+     "class": "SOFT",
+     "subtype": "d",
+     "expected": "hard",
+     "truth_status": "auto",
+     "class_status": "trusted",
+     "heard": "soft",
+     "fraction": 0.77,
+     "all": {
+      "hard": 7,
+      "soft": 23
+     },
+     "mean_margins": {
+      "m": -4.67
+     },
+     "heard_different": true
+    },
+    {
+     "site": "HIATUS:ie",
+     "class": "HIATUS",
+     "subtype": "iV",
+     "expected": "hiatus",
+     "truth_status": "conflict",
+     "class_status": "cannot-hear",
+     "heard": null,
+     "fraction": null,
+     "all": {
+      "cannot-hear": 30
+     },
+     "mean_margins": {
+      "syl": 0.1,
+      "glide": -0.04
+     },
+     "heard_different": false
+    },
+    {
+     "site": "HIATUS:iu",
+     "class": "HIATUS",
+     "subtype": "iV",
+     "expected": "hiatus",
+     "truth_status": "conflict",
+     "class_status": "cannot-hear",
+     "heard": null,
+     "fraction": null,
+     "all": {
+      "cannot-hear": 30
+     },
+     "mean_margins": {
+      "syl": 2.55,
+      "glide": -1.23
+     },
+     "heard_different": false
+    }
+   ]
+  }
+ }
+}

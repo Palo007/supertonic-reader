@@ -1,0 +1,77 @@
+{
+ "url": "https://www.tomshardware.com/pc-components/dram/micron-projects-tightening-ram-shortages-through-2028-as-it-generates-record-profit-record-86-25-percent-gross-margin-drives-over-usd53-billion-in-quarterly-profit",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Micron says RAM and storage shortages will worsen",
+   "any": [
+    "shortages will worsen"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Micron posts record gross margin",
+   "any": [
+    "record gross margin"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Micron already sold most capacity for next year; customers pay more",
+   "any": [
+    "already sold most of its capacity for next year"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Makers prioritise HBM for AI data centers",
+   "any": [
+    "prioritizing HBM demand for AI data centers"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Record forecast of $61.5 billion quarterly revenue",
+   "any": [
+    "\\$61\\.5 billion"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Micron Taiwan workers threaten to strike over AI windfall",
+   "any": [
+    "threatening to strike"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Contradicts Acer CEO's prediction of falling PC prices",
+   "any": [
+    "Acer CEO.s prediction that PC prices will decline"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "New factories take years to produce chips",
+   "any": [
+    "going to take years before they can start producing chips"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}

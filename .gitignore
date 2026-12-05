@@ -1,0 +1,73 @@
+.venv/
+*.wav
+*.mp3
+*.m4b
+server.log
+hk.log
+summarize.log
+__pycache__/
+*.pyc
+jobs/
+out/
+.omo/
+*.tmp
+*.bak
+tests/bench_caps.py
+server.log.old
+server-prev.log
+window/neutralino-win_x64.exe
+# Neutralino shell runtime noise (0-byte log, regenerated on each window start) — never commit
+window/neutralinojs.log
+
+# Runtime user state — the app rewrites these while you use it. Seeds live in
+# *.default.json and are copied in on first run (see seed_runtime_files).
+clipboard.json
+mixes.json
+mixes.json.tmp
+profiles.json
+profiles.json.tmp
+pronunciation.json
+pronunciation.bak.json
+history.jsonl
+history.jsonl.pre-split
+# ...and the full texts the index points at
+history/
+CLAUDE.md
+# OmO-for-Cline runtime artifacts (plans/drafts/notepads/evidence) -- same policy as .omo/
+.cline/
+# OmO-for-Kilo runtime artifacts (plans/drafts/notepads/evidence) -- same policy as .omo/
+.kilo/
+
+
+# Packaging output: the payload and the installer EXE (installer/build.ps1)
+build/
+
+# Agent instructions and agent planning scratch. Kept on disk for the agents
+# that read them, never tracked: they are about how the work is done, not about
+# the app. The evidence that shipped code CITES lives in docs/evidence/.
+AGENTS.md
+
+# Raw corpora for tools/fetch_sk_nouns.py: 62 MB of treebank and dictionary
+# dump that build one 54 KB file. Re-fetchable by that tool, and
+# data/sources/SOURCES.json pins the sha256 of every one of them, so tracking
+# them would cost the repo 62 MB to prove what a hash already proves.
+data/sources/kaikki.org-dictionary-Slovak.jsonl
+data/sources/sk_snk-ud-*.conllu
+
+# Verdicts a listening sitting downloaded. `--serve` writes them into out/
+# (already ignored); this catches the copy a browser drops wherever it likes.
+ab_verdicts*.json
+verdicts.json
+
+# Saved third-party news articles used by scripts/bench_*.py; the URL lists (README*.txt) and *.facts.json are tracked
+tests/fixtures/tech_news*/*.txt
+!tests/fixtures/tech_news*/README*.txt
+
+# Google Cloud TTS: the cached voice list and THIS MONTH'S PAID-TIER COUNTER.
+# The counter is the app's own record of what it sent; never reset it by hand.
+google_voices.json
+google_voices.json.tmp
+cloud_usage.json
+cloud_usage.json.tmp
+gemini_usage.json
+gemini_usage.json.tmp

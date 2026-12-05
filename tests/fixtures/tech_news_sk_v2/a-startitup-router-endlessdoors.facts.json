@@ -1,0 +1,77 @@
+{
+ "url": "https://www.startitup.sk/mas-doma-tento-router-experti-varuju-pred-spionaznym-komponentom-zariadenia-odosielaju-tvoje-udaje-na-cudzie-servery/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "VulnCheck objavil zabudovany skodlivy komponent v routeroch viacerych znaciek",
+   "any": [
+    "zabudovaný škodlivý komponent"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Komponent je upravena verzia nastroja rctl na vzdialene ovladanie Linuxu",
+   "any": [
+    "upravenú verziu nástroja rctl"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Router bol takto dodany uz z vyroby, nejde o napadnutie",
+   "any": [
+    "dodaný už z výroby"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Rovnaky hardver predava vyrobca ako OEM ci ODM produkt inym znackam",
+   "any": [
+    "OEM či ODM"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Router sam nadvazuje odchadzajuce spojenie, takze NAT a firewall nepomoze",
+   "any": [
+    "samo nadväzuje odchádzajúce spojenie"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Pri spojeni neprebieha overovanie klienta ani servera",
+   "any": [
+    "neprebieha overovanie klienta ani servera"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Americka vlada zakazala dovoz novych modelov cinskych routerov",
+   "any": [
+    "zakázala dovoz a predaj nových modelov čínskych routerov"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Dotknute zariadenie je vhodne nahradit alebo oddelit od siete",
+   "any": [
+    "je vhodné ho nahradiť"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

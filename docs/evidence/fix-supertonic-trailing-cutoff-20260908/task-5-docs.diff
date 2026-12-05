@@ -1,0 +1,32 @@
+diff --git a/CLAUDE.md b/CLAUDE.md
+index 60d0d3f..2e9afb8 100644
+--- a/CLAUDE.md
++++ b/CLAUDE.md
+@@ -186,7 +186,7 @@ hook, so it still never imports `app`. A job is one voice, so it is one rate.
+ 
+ | Engine | Rate | Speed | Notes |
+ |---|---|---|---|
+-| `supertonic` | 44100 | own, to 1.5x | GPU (DirectML) with a CPU fallback |
++| `supertonic` | 44100 | own, to 1.5x (+ duration headroom at speed) | GPU (DirectML) with a CPU fallback |
+ | `piper` | 22050 per voice | **ffmpeg only** | CPU, RTF 0.05, exposes IPA phonemes |
+ | `kokoro` | 24000 | own, to 1.5x | CPU only ÔÇö DirectML crashes it |
+ 
+diff --git a/README.md b/README.md
+index 40452f4..945b746 100644
+--- a/README.md
++++ b/README.md
+@@ -882,6 +882,14 @@ alone ÔÇö no chipmunk voice. Re-measured with the fix: **98% to 101% of the
+ words at every speed from 1.5x to 3.0x**, clip length exactly right, and it
+ costs about 0.03 s per sentence.
+ 
++The measurements also showed a second, sneakier way to lose the last word:
++even at 1.5x the model's own length guess can under-run a short sentence, and
++whatever the guess leaves out, ffmpeg cannot stretch back in. So the router
++now renders with a measured margin of safety ÔÇö asking the model for a little
++less speed than the split above implies ÔÇö and ffmpeg finishes the speed-up,
++so the tail stays whole and the slider value stays exact (all ten voices
++measured: `.cline/evidence/fix-supertonic-trailing-cutoff-20260908/task-1-headroom-choice.md`).
++
+ Because the fast part no longer comes from the model, the slider goes to
+ **3.0x**.
+ 

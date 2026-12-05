@@ -1,0 +1,81 @@
+{
+ "url": "https://www.theverge.com/ai-artificial-intelligence/1003399/meta-openai-ai-agents-muse-dots-battle",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "OpenAI announces Dots agent powered by GPT-6 Astra at DevDay",
+   "any": [
+    "announced Dots",
+    "agent powered by GPT-6 Astra"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Dots limited to paid plan while Meta Muse is free",
+   "any": [
+    "Dots, by contrast, is restricted for now",
+    "Muse.s main selling point is making AI agent access free"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Altman: premium because it uses a lot of compute, mass market later",
+   "any": [
+    "starting out as a premium product",
+    "uses a lot of compute"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Specialist Dots coming; Microsoft Agent 365 integration",
+   "any": [
+    "Specialist. Dots",
+    "integrate them into its Agent 365"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "OpenAI reportedly raising $30B at $1.4T valuation",
+   "any": [
+    "\\$30 billion in funding at a \\$1\\.4 trillion"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f6",
+   "desc": "OpenAI Private Intelligence data privacy framework",
+   "any": [
+    "OpenAI Private Intelligence"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Muse criticised for taking over a user's Facebook Marketplace account",
+   "any": [
+    "taking over a user.s Facebook Marketplace account"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Voice demos failed at DevDay; texting feature still coming soon",
+   "any": [
+    "voice demos of Dots didn.t work"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}

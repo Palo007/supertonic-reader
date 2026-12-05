@@ -1,0 +1,77 @@
+{
+ "url": "https://www.bbc.co.uk/news/articles/ck4gjn1yzprno",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Winning entry in Nikon Small World In Motion re-evaluated after claims it was made with AI",
+   "any": [
+    "being re-evaluated following criticism"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Xu says AI not used to generate the movie, only to visualise features",
+   "any": [
+    "AI was not used to generate the experimental movie"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Critics say shapes and movements don't fit normal cells and cilia look too big",
+   "any": [
+    "too big"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Scientist says structures pop in and out of existence",
+   "any": [
+    "pop in and out of existence"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Student found a distinctive AI watermark in the source image",
+   "any": [
+    "distinctive watermark"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Two former judges also doubted the image was real",
+   "any": [
+    "two former competition judges said they also had concerns"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Nikon says it sees no rules violated, update soon",
+   "any": [
+    "don.t see that any rules were violated"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Prize is $3,000",
+   "any": [
+    "\\$3,000"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

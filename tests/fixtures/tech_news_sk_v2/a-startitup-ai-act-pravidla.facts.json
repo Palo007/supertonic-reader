@@ -1,0 +1,77 @@
+{
+ "url": "https://www.startitup.sk/velke-zmeny-pre-chatgpt-ci-gemini-nove-prisne-pravidla-zasiahnu-aj-schvalovanie-uverov-co-to-znamena-pre-slovakov/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "AI Act je prvy komplexny zakon na svete upravujuci pouzivanie AI",
+   "any": [
+    "prvý komplexný zákon na svete, ktorý upravuje používanie umelej inteligencie"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Najvacsie povinnosti maju poskytovatelia velkych AI modelov",
+   "any": [
+    "poskytovateľov veľkých AI modelov"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Pouzivatel ma vediet, ze nekomunikuje s clovekom",
+   "any": [
+    "nejde o človeka"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Deepfake obsah bude musiet byt oznaceny",
+   "any": [
+    "musieť byť primerane označené"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Banky pri schvalovani uverov a nemocnice pouzivaju vysoko rizikove systemy",
+   "any": [
+    "patria medzi tzv\\. vysoko rizikové"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Prevadzkovatelia musia dokazat bezpecnost a ludsky dohlad",
+   "any": [
+    "podlieha ľudskému dohľadu"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Zakazane su systemy socialneho skore",
+   "any": [
+    "systémov sociálneho skóre"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Bezni pouzivatelia mozu AI nastroje pouzivat rovnako ako doteraz",
+   "any": [
+    "používať rovnako ako doteraz"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

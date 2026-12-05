@@ -1,0 +1,84 @@
+{
+ "url": "https://arstechnica.com/google/2026/09/google-announces-gemini-4-argon-ai-model-but-you-cant-use-it-yet/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Google announces Gemini 4 Argon, its new frontier model",
+   "any": [
+    "gemini 4( argon)?",
+    "argon"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Model is not available to the public yet; limited trusted testers only",
+   "any": [
+    "trusted testers|limited testing|can.?t use|not (yet )?(available|public)|wait to|early access|restricted"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Scores 77.9 percent on DeepSWE, beating GPT-6 Astra, Fable 5.1 and Opus 5.5",
+   "any": [
+    "77\\.9",
+    "deepswe"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "API pricing $2 per million input and $10 per million output tokens",
+   "any": [
+    "\\$2 per million|\\$2/m|\\$2\\b.{0,60}\\$10\\b",
+    "\\$10 per million"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Output limit raised to 1 million tokens from 64,000",
+   "any": [
+    "1 million (output )?tokens|1m (output )?tokens|1,000,000",
+    "64,?000|64k"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Google engineers used it internally: saved 300 TiB memory, migrated C/C++ code to Rust",
+   "any": [
+    "300 ?tib",
+    "\\brust\\b"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Main focus is cyberdefense; Wiz used it to find a critical hospital-system vulnerability",
+   "any": [
+    "\\bwiz\\b",
+    "cyber ?defen[cs]e"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Eventual general availability starts with paid API users and Google AI Ultra subscribers; no timeline",
+   "any": [
+    "ultra",
+    "no (specific )?timeline|phased"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

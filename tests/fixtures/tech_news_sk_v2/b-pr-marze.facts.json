@@ -1,0 +1,77 @@
+{
+ "url": "https://www.pravda.sk/uzitocna/peniaze/clanok/2051037-zastropovanie-marzi-je-od-dnes-realitou-budu-paliva-konecne-lacnejsie-alebo-vodici-narazia-na-krutu-pravdu-pri-stojanoch",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Vláda prišla s reguláciou marží čerpacích staníc v čase vysokých cien palív",
+   "any": [
+    "prichádza vláda s reguláciou marží čerpacích staníc"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Regulácia neurčuje konečnú cenu paliva, takže stanice nemusia zlacniť",
+   "any": [
+    "Regulácia totiž neurčuje konečnú cenu paliva"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Opatrenie je skôr brzda rastu marží než nástroj plošného zlacnenia",
+   "any": [
+    "brzdu rastu marží"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f4",
+   "desc": "Najlacnejšia nafta bola v Maďarsku",
+   "any": [
+    "najlacnejšia nafta v Maďarsku"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Hlavným dôvodom rozdielov v cenách sú dane",
+   "any": [
+    "Hlavným dôvodom sú dane"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Susedné krajiny siahli po rôznych opatreniach, napríklad Poľsko znížilo DPH",
+   "any": [
+    "Poľsko prijalo jedno z najvýraznejších opatrení"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Zásoby v obchodnom centre Amsterdam-Rotterdam-Antverpy sú pod päťročným priemerom",
+   "any": [
+    "pod päťročným priemerom"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Nafta zdražela od januára z približne 1,40 eura",
+   "any": [
+    "začiatkom januára.{0,60}1,40 eura"
+   ],
+   "core": false,
+   "pos": "early"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "url": "https://www.theguardian.com/technology/2026/oct/02/anthropic-ai-opt-out-australia-copyright-abc-cannibalisation-of-news",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Anthropic urges conditional approval opt-out model for training on Australian works",
+   "any": [
+    "conditional approval",
+    "opt-out model"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "ABC demands AI firms face same copyright, defamation and privacy rules as media",
+   "any": [
+    "same copyright, defamation and privacy rules"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "ABC and SBS want AI firms included in the news bargaining incentive",
+   "any": [
+    "include AI companies in the news bargaining incentive",
+    "AI to be included in the news bargaining incentive"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Government ruled out a text and data mining exemption",
+   "any": [
+    "ruled out a so-called text and data mining exemption"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Anthropic suggests do-not-crawl signals via robots.txt",
+   "any": [
+    "do not crawl. signals"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "SBS says robots.txt mechanisms are routinely ignored or bypassed",
+   "any": [
+    "Robots\\.txt mechanisms are routinely ignored"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Hearings follow admission an AI agent accessed Services Australia data",
+   "any": [
+    "accessed Services Australia data"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Anthropic touts plans to invest billions in Australia including datacentres",
+   "any": [
+    "investing billions in Australia"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}

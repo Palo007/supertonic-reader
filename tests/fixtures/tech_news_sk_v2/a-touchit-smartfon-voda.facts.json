@@ -1,0 +1,77 @@
+{
+ "url": "https://touchit.sk/co-robit-ak-vam-smartfon-spadne-do-vody-na-toto-si-dajte-pozor/919002/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Tesnenia sa casom uvolnuju, takze IP certifikacia nie je uplne spolahliva",
+   "any": [
+    "tesnenia sa postupne uvoľňujú"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Voda z vodovodu, bazena ci mora obsahuje mineraly a soli, ktore zvysuju vodivost",
+   "any": [
+    "minerály, soli a ďalšie nečistoty"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Korozia sa niekedy objavi az po dnoch ci tyzdnoch",
+   "any": [
+    "koróziu, ktorá sa niekedy objaví až po dňoch či týždňoch"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Najviac ohrozeny je nabijaci konektor",
+   "any": [
+    "nabíjací konektor, ktorý je vode vystavený priamo"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Vyrobcovia nezahrnaju poskodenie vodou do standardnej zaruky ani pri IP68",
+   "any": [
+    "nezahŕňajú poškodenie spôsobené vodou do štandardnej záruky"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Susenie telefonu v mieske s ryzou je skor placebo",
+   "any": [
+    "skôr placebo"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Najdolezitejsie je okamzite vypnutie zariadenia",
+   "any": [
+    "okamžité vypnutie zariadenia"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Telefon sa nema susit fenom, radiatorom ani mikrovlnkou",
+   "any": [
+    "fénu, radiátora či mikrovlnky"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

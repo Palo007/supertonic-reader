@@ -1,0 +1,78 @@
+{
+ "url": "https://www.wired.com/story/exclusive-neurable-one-brain-scanning-headphones-want-to-fix-your-focus/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Neurable unveiled Neurable One brain-scanning headphones claiming better focus",
+   "any": [
+    "unveiled its very own pair of brain-scanning headphones"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Neurable decided to launch its own hardware first instead of licensing",
+   "any": [
+    "decided to launch its own hardware first",
+    "take the product in-house"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Headphones passively monitor the brain with no session start",
+   "any": [
+    "passively monitors your brain"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Pings you when distracted and recommends a break when burning out",
+   "any": [
+    "recommend a break"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "No new research for these headphones; relies on earlier Mayo Clinic study",
+   "any": [
+    "doesn.t have any new research or data"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Promises not to sell brain data; not for advertising",
+   "any": [
+    "promises not to sell any of the data"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Enterprise buyers not buying to monitor the workforce",
+   "any": [
+    "not buying the headsets to monitor the workforce"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Costs $499 and ships in October",
+   "any": [
+    "cost \\$499 and will be available in October"
+   ],
+   "core": false,
+   "pos": "early"
+  }
+ ]
+}

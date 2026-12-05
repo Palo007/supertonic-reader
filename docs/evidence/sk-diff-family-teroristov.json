@@ -1,0 +1,200 @@
+{
+ "word": "teroristov",
+ "sentence": null,
+ "date": "2026-11-17",
+ "stage": true,
+ "diagnosis": {
+  "verdict": "CANNOT_TELL",
+  "reason": "no-truth",
+  "stem": "terorist",
+  "lemmas": [
+   "terorista"
+  ],
+  "live_row": "teroristov",
+  "tracked": [
+   {
+    "class": "VOICE",
+    "letters": "v",
+    "pos": "ending",
+    "span": [
+     9,
+     10
+    ],
+    "verdict": "CANNOT_TELL",
+    "agreed": "w"
+   }
+  ]
+ },
+ "lever_from": "teroristov",
+ "borrowed_from": null,
+ "lever_kinds": {},
+ "group": {
+  "stem": "terorist",
+  "lemmas": [
+   "terorista"
+  ],
+  "excluded_other_truth": 4,
+  "truncated": 25
+ },
+ "members": [
+  {
+   "member": "teroristov",
+   "kind": "reported",
+   "site": "VOICE:v@ending+SOFT:te@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "terorista",
+   "kind": "inflected",
+   "site": "SOFT:te@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "teroristi",
+   "kind": "inflected",
+   "site": "SOFT:te@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "teroristami",
+   "kind": "inflected",
+   "site": "SOFT:te@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "teroristom",
+   "kind": "inflected",
+   "site": "SOFT:te@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "teroristu",
+   "kind": "inflected",
+   "site": "SOFT:te@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "teroristoch",
+   "kind": "inflected",
+   "site": "SOFT:te@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "teroristou",
+   "kind": "inflected",
+   "site": "SOFT:te@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "teroristmi",
+   "kind": "inflected",
+   "site": "SOFT:te@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "terorist",
+   "kind": "inflected",
+   "site": "SOFT:te@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "teroristický",
+   "kind": "derived",
+   "site": "SOFT:te@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "teroristické",
+   "kind": "derived",
+   "site": "SOFT:te@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  },
+  {
+   "member": "teroristickej",
+   "kind": "derived",
+   "site": "SOFT:te@stem-internal",
+   "live": "CANNOT_TELL(no-truth)",
+   "lever": "-",
+   "candidate": null,
+   "cand_verdict": "-",
+   "guard": "-",
+   "status": "no-truth",
+   "reasons": []
+  }
+ ],
+ "counts": {
+  "no-truth": 13
+ }
+}

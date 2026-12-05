@@ -1,0 +1,1144 @@
+{
+ "made": "2026-11-17 12:48",
+ "aligner": "phone listener CTC log-probs (probe.py), target = one long symbol",
+ "gate": {
+  "ratio": 1.5,
+  "gain": 0.25,
+  "words": 0.8,
+  "clean": 0.9,
+  "dip": 0.1,
+  "guard": 0.9
+ },
+ "dev_words": [
+  "pán",
+  "tráva",
+  "krásny",
+  "páči",
+  "dobrá",
+  "zvláštne",
+  "téma",
+  "šéf",
+  "dlhé",
+  "nové",
+  "víno",
+  "čítam",
+  "podíde",
+  "robím",
+  "hovorí",
+  "nízky",
+  "sníh",
+  "dobrý",
+  "býk",
+  "výhoda",
+  "dlhý",
+  "mýliť",
+  "múdry",
+  "súd",
+  "dúha",
+  "mladú",
+  "úsmev",
+  "tón",
+  "nóta",
+  "ozón"
+ ],
+ "held_words": [
+  "máme",
+  "láska",
+  "zelená",
+  "kráľ",
+  "dobré",
+  "sféra",
+  "téza",
+  "pekné",
+  "líška",
+  "vidím",
+  "malí",
+  "sýr",
+  "pekný",
+  "bývam",
+  "zrýchli",
+  "dúfam",
+  "skúška",
+  "múka",
+  "sóda",
+  "dóza"
+ ],
+ "dev_levers": {
+  "VV": {
+   "label": "VV",
+   "n_words": 30,
+   "align": {
+    "ratio_lever": 1.7062552831783586,
+    "ratio_plain": 1.1748826291079808,
+    "share_up": 1.0,
+    "median_shift": 0.5655154369440075,
+    "sign_p": 1.862645149230957e-09,
+    "pos": 30,
+    "neg": 0,
+    "share_words_ok": 0.8333333333333334,
+    "n_words": 30
+   },
+   "env": {
+    "ratio_lever": 1.6995657478015658,
+    "ratio_plain": 1.2070062924259077,
+    "share_up": 1.0,
+    "median_shift": 0.5114980595383375,
+    "sign_p": 1.862645149230957e-09,
+    "pos": 30,
+    "neg": 0,
+    "share_words_ok": 0.9,
+    "n_words": 30
+   },
+   "n_clips": 360,
+   "clean": 0.675,
+   "dip": 0.0,
+   "guard_pass": 0.0,
+   "guard_fidelity_ok": 0.9666666666666667,
+   "guard_intruder_cannot_judge": 1.0,
+   "flip": {
+    "checked": 4,
+    "flipped": [],
+    "detail": {
+     "téma": {
+      "phones": [
+       0.0,
+       0.0
+      ],
+      "probe": [
+       0.0,
+       0.0
+      ]
+     },
+     "podíde": {
+      "phones": [
+       1.0,
+       1.0
+      ],
+      "probe": [
+       1.0,
+       1.0
+      ]
+     },
+     "nízky": {
+      "phones": [
+       1.0,
+       1.0
+      ],
+      "probe": [
+       1.0,
+       1.0
+      ]
+     },
+     "sníh": {
+      "phones": [
+       1.0,
+       0.9166666666666666
+      ],
+      "probe": [
+       0.9166666666666666,
+       0.6666666666666666
+      ]
+     }
+    }
+   }
+  },
+  "VVV": {
+   "label": "VVV",
+   "n_words": 30,
+   "align": {
+    "ratio_lever": 2.4406188174570556,
+    "ratio_plain": 1.1748826291079808,
+    "share_up": 1.0,
+    "median_shift": 1.2968663204926938,
+    "sign_p": 1.862645149230957e-09,
+    "pos": 30,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 30
+   },
+   "env": {
+    "ratio_lever": 2.3432658476810824,
+    "ratio_plain": 1.2070062924259077,
+    "share_up": 1.0,
+    "median_shift": 1.1527413557289288,
+    "sign_p": 1.862645149230957e-09,
+    "pos": 30,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 30
+   },
+   "n_clips": 360,
+   "clean": 0.4444444444444444,
+   "dip": 0.005555555555555556,
+   "guard_pass": 0.0,
+   "guard_fidelity_ok": 0.9333333333333333,
+   "guard_intruder_cannot_judge": 1.0,
+   "flip": {
+    "checked": 4,
+    "flipped": [],
+    "detail": {
+     "téma": {
+      "phones": [
+       0.0,
+       0.0
+      ],
+      "probe": [
+       0.0,
+       0.0
+      ]
+     },
+     "podíde": {
+      "phones": [
+       1.0,
+       1.0
+      ],
+      "probe": [
+       1.0,
+       1.0
+      ]
+     },
+     "nízky": {
+      "phones": [
+       1.0,
+       1.0
+      ],
+      "probe": [
+       1.0,
+       1.0
+      ]
+     },
+     "sníh": {
+      "phones": [
+       1.0,
+       1.0
+      ],
+      "probe": [
+       0.9166666666666666,
+       0.6666666666666666
+      ]
+     }
+    }
+   }
+  },
+  "Vv": {
+   "label": "Vv",
+   "n_words": 30,
+   "align": {
+    "ratio_lever": 1.5227272727272716,
+    "ratio_plain": 1.1748826291079808,
+    "share_up": 1.0,
+    "median_shift": 0.3747024270163111,
+    "sign_p": 1.862645149230957e-09,
+    "pos": 30,
+    "neg": 0,
+    "share_words_ok": 0.5333333333333333,
+    "n_words": 30
+   },
+   "env": {
+    "ratio_lever": 1.5532419851097692,
+    "ratio_plain": 1.2070062924259077,
+    "share_up": 1.0,
+    "median_shift": 0.4063900362197337,
+    "sign_p": 1.862645149230957e-09,
+    "pos": 30,
+    "neg": 0,
+    "share_words_ok": 0.5666666666666667,
+    "n_words": 30
+   },
+   "n_clips": 360,
+   "clean": 0.7111111111111111,
+   "dip": 0.0,
+   "guard_pass": 0.0,
+   "guard_fidelity_ok": 0.9666666666666667,
+   "guard_intruder_cannot_judge": 1.0,
+   "flip": {
+    "checked": 4,
+    "flipped": [],
+    "detail": {
+     "téma": {
+      "phones": [
+       0.0,
+       0.0
+      ],
+      "probe": [
+       0.0,
+       0.0
+      ]
+     },
+     "podíde": {
+      "phones": [
+       1.0,
+       1.0
+      ],
+      "probe": [
+       1.0,
+       1.0
+      ]
+     },
+     "nízky": {
+      "phones": [
+       1.0,
+       1.0
+      ],
+      "probe": [
+       1.0,
+       0.75
+      ]
+     },
+     "sníh": {
+      "phones": [
+       1.0,
+       1.0
+      ],
+      "probe": [
+       0.9166666666666666,
+       0.75
+      ]
+     }
+    }
+   }
+  },
+  "vV": {
+   "label": "vV",
+   "n_words": 30,
+   "align": {
+    "ratio_lever": 1.5330336606227228,
+    "ratio_plain": 1.1748826291079808,
+    "share_up": 1.0,
+    "median_shift": 0.38334949364361104,
+    "sign_p": 1.862645149230957e-09,
+    "pos": 30,
+    "neg": 0,
+    "share_words_ok": 0.5333333333333333,
+    "n_words": 30
+   },
+   "env": {
+    "ratio_lever": 1.5198044634491787,
+    "ratio_plain": 1.2070062924259077,
+    "share_up": 1.0,
+    "median_shift": 0.35488187893990464,
+    "sign_p": 1.862645149230957e-09,
+    "pos": 30,
+    "neg": 0,
+    "share_words_ok": 0.5333333333333333,
+    "n_words": 30
+   },
+   "n_clips": 360,
+   "clean": 0.7361111111111112,
+   "dip": 0.0,
+   "guard_pass": 0.0,
+   "guard_fidelity_ok": 1.0,
+   "guard_intruder_cannot_judge": 1.0,
+   "flip": {
+    "checked": 4,
+    "flipped": [],
+    "detail": {
+     "téma": {
+      "phones": [
+       0.0,
+       0.3333333333333333
+      ],
+      "probe": [
+       0.0,
+       0.25
+      ]
+     },
+     "podíde": {
+      "phones": [
+       1.0,
+       1.0
+      ],
+      "probe": [
+       1.0,
+       0.6666666666666666
+      ]
+     },
+     "nízky": {
+      "phones": [
+       1.0,
+       1.0
+      ],
+      "probe": [
+       1.0,
+       0.8333333333333334
+      ]
+     },
+     "sníh": {
+      "phones": [
+       1.0,
+       1.0
+      ],
+      "probe": [
+       0.9166666666666666,
+       0.75
+      ]
+     }
+    }
+   }
+  }
+ },
+ "dev_plain_vs_short": {
+  "align": 1.1748826291079808,
+  "env": 1.2070062924259077
+ },
+ "dev_by_vowel": {
+  "á": {
+   "VV": {
+    "ratio_lever": 1.9123739006091958,
+    "ratio_plain": 1.2379679144385025,
+    "share_up": 1.0,
+    "median_shift": 0.6174362892009962,
+    "sign_p": 0.03125,
+    "pos": 6,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 6
+   },
+   "VVV": {
+    "ratio_lever": 2.733954451345756,
+    "ratio_plain": 1.2379679144385025,
+    "share_up": 1.0,
+    "median_shift": 1.4593200916730344,
+    "sign_p": 0.03125,
+    "pos": 6,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 6
+   },
+   "Vv": {
+    "ratio_lever": 1.5684341342170658,
+    "ratio_plain": 1.2379679144385025,
+    "share_up": 1.0,
+    "median_shift": 0.3155793226381465,
+    "sign_p": 0.03125,
+    "pos": 6,
+    "neg": 0,
+    "share_words_ok": 0.5,
+    "n_words": 6
+   },
+   "vV": {
+    "ratio_lever": 1.6928904428904428,
+    "ratio_plain": 1.2379679144385025,
+    "share_up": 1.0,
+    "median_shift": 0.3771354136060019,
+    "sign_p": 0.03125,
+    "pos": 6,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 6
+   }
+  },
+  "é": {
+   "VV": {
+    "ratio_lever": 1.800898140321217,
+    "ratio_plain": 1.2500000000000004,
+    "share_up": 1.0,
+    "median_shift": 0.5989750633981403,
+    "sign_p": 0.125,
+    "pos": 4,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 4
+   },
+   "VVV": {
+    "ratio_lever": 2.4829593483439654,
+    "ratio_plain": 1.2500000000000004,
+    "share_up": 1.0,
+    "median_shift": 1.2810362714208878,
+    "sign_p": 0.125,
+    "pos": 4,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 4
+   },
+   "Vv": {
+    "ratio_lever": 1.566628787878789,
+    "ratio_plain": 1.2500000000000004,
+    "share_up": 1.0,
+    "median_shift": 0.3479749417249418,
+    "sign_p": 0.125,
+    "pos": 4,
+    "neg": 0,
+    "share_words_ok": 0.5,
+    "n_words": 4
+   },
+   "vV": {
+    "ratio_lever": 1.5845167652859962,
+    "ratio_plain": 1.2500000000000004,
+    "share_up": 1.0,
+    "median_shift": 0.38259368836291974,
+    "sign_p": 0.125,
+    "pos": 4,
+    "neg": 0,
+    "share_words_ok": 0.5,
+    "n_words": 4
+   }
+  },
+  "í": {
+   "VV": {
+    "ratio_lever": 1.6160714285714295,
+    "ratio_plain": 1.1250000000000004,
+    "share_up": 1.0,
+    "median_shift": 0.48148148148148184,
+    "sign_p": 0.015625,
+    "pos": 7,
+    "neg": 0,
+    "share_words_ok": 0.5714285714285714,
+    "n_words": 7
+   },
+   "VVV": {
+    "ratio_lever": 2.2067901234567917,
+    "ratio_plain": 1.1250000000000004,
+    "share_up": 1.0,
+    "median_shift": 1.0027428571428554,
+    "sign_p": 0.015625,
+    "pos": 7,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 7
+   },
+   "Vv": {
+    "ratio_lever": 1.375,
+    "ratio_plain": 1.1250000000000004,
+    "share_up": 1.0,
+    "median_shift": 0.2947052947052937,
+    "sign_p": 0.015625,
+    "pos": 7,
+    "neg": 0,
+    "share_words_ok": 0.14285714285714285,
+    "n_words": 7
+   },
+   "vV": {
+    "ratio_lever": 1.3842592592592597,
+    "ratio_plain": 1.1250000000000004,
+    "share_up": 1.0,
+    "median_shift": 0.266875981161695,
+    "sign_p": 0.015625,
+    "pos": 7,
+    "neg": 0,
+    "share_words_ok": 0.14285714285714285,
+    "n_words": 7
+   }
+  },
+  "ý": {
+   "VV": {
+    "ratio_lever": 1.666666666666664,
+    "ratio_plain": 1.0999999999999988,
+    "share_up": 1.0,
+    "median_shift": 0.6737368024132735,
+    "sign_p": 0.0625,
+    "pos": 5,
+    "neg": 0,
+    "share_words_ok": 0.8,
+    "n_words": 5
+   },
+   "VVV": {
+    "ratio_lever": 2.446172699849172,
+    "ratio_plain": 1.0999999999999988,
+    "share_up": 1.0,
+    "median_shift": 1.354545454545451,
+    "sign_p": 0.0625,
+    "pos": 5,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 5
+   },
+   "Vv": {
+    "ratio_lever": 1.6323529411764712,
+    "ratio_plain": 1.0999999999999988,
+    "share_up": 1.0,
+    "median_shift": 0.4454545454545431,
+    "sign_p": 0.0625,
+    "pos": 5,
+    "neg": 0,
+    "share_words_ok": 0.8,
+    "n_words": 5
+   },
+   "vV": {
+    "ratio_lever": 1.65808823529412,
+    "ratio_plain": 1.0999999999999988,
+    "share_up": 1.0,
+    "median_shift": 0.5090870667793741,
+    "sign_p": 0.0625,
+    "pos": 5,
+    "neg": 0,
+    "share_words_ok": 0.6,
+    "n_words": 5
+   }
+  },
+  "ú": {
+   "VV": {
+    "ratio_lever": 1.7142857142857117,
+    "ratio_plain": 1.1159420289855053,
+    "share_up": 1.0,
+    "median_shift": 0.5846153846153845,
+    "sign_p": 0.0625,
+    "pos": 5,
+    "neg": 0,
+    "share_words_ok": 0.8,
+    "n_words": 5
+   },
+   "VVV": {
+    "ratio_lever": 2.405714285714284,
+    "ratio_plain": 1.1159420289855053,
+    "share_up": 1.0,
+    "median_shift": 1.299058084772371,
+    "sign_p": 0.0625,
+    "pos": 5,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 5
+   },
+   "Vv": {
+    "ratio_lever": 1.5942028985507237,
+    "ratio_plain": 1.1159420289855053,
+    "share_up": 1.0,
+    "median_shift": 0.4725274725274724,
+    "sign_p": 0.0625,
+    "pos": 5,
+    "neg": 0,
+    "share_words_ok": 0.8,
+    "n_words": 5
+   },
+   "vV": {
+    "ratio_lever": 1.497142857142855,
+    "ratio_plain": 1.1159420289855053,
+    "share_up": 1.0,
+    "median_shift": 0.36028257456828894,
+    "sign_p": 0.0625,
+    "pos": 5,
+    "neg": 0,
+    "share_words_ok": 0.4,
+    "n_words": 5
+   }
+  },
+  "ó": {
+   "VV": {
+    "ratio_lever": 1.6901408450704238,
+    "ratio_plain": 1.166666666666667,
+    "share_up": 1.0,
+    "median_shift": 0.4225352112676064,
+    "sign_p": 0.25,
+    "pos": 3,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 3
+   },
+   "VVV": {
+    "ratio_lever": 2.6659959758551337,
+    "ratio_plain": 1.166666666666667,
+    "share_up": 1.0,
+    "median_shift": 1.3983903420523163,
+    "sign_p": 0.25,
+    "pos": 3,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 3
+   },
+   "Vv": {
+    "ratio_lever": 1.629778672032194,
+    "ratio_plain": 1.166666666666667,
+    "share_up": 1.0,
+    "median_shift": 0.36217303822937663,
+    "sign_p": 0.25,
+    "pos": 3,
+    "neg": 0,
+    "share_words_ok": 0.6666666666666666,
+    "n_words": 3
+   },
+   "vV": {
+    "ratio_lever": 1.666666666666665,
+    "ratio_plain": 1.166666666666667,
+    "share_up": 1.0,
+    "median_shift": 0.499999999999998,
+    "sign_p": 0.25,
+    "pos": 3,
+    "neg": 0,
+    "share_words_ok": 0.6666666666666666,
+    "n_words": 3
+   }
+  }
+ },
+ "best_per_vowel": {
+  "á": {
+   "lever": "vV",
+   "ranking": [
+    [
+     "vV",
+     6,
+     0.207
+    ],
+    [
+     "VV",
+     5,
+     0.012
+    ],
+    [
+     "Vv",
+     5,
+     0.332
+    ],
+    [
+     "VVV",
+     5,
+     0.834
+    ]
+   ],
+   "criteria": {
+    "ratio>=1.5": true,
+    "gain>=0.25": true,
+    "words>=80%": true,
+    "clean>=90%": true,
+    "dip<=10%": true,
+    "guard>=90%": false,
+    "no_flip": true
+   }
+  },
+  "é": {
+   "lever": "VV",
+   "ranking": [
+    [
+     "VV",
+     5,
+     0.099
+    ],
+    [
+     "VVV",
+     5,
+     0.583
+    ],
+    [
+     "vV",
+     4,
+     0.315
+    ],
+    [
+     "Vv",
+     4,
+     0.333
+    ]
+   ],
+   "criteria": {
+    "ratio>=1.5": true,
+    "gain>=0.25": true,
+    "words>=80%": true,
+    "clean>=90%": false,
+    "dip<=10%": true,
+    "guard>=90%": false,
+    "no_flip": true
+   }
+  },
+  "í": {
+   "lever": "VVV",
+   "ranking": [
+    [
+     "VVV",
+     5,
+     0.307
+    ],
+    [
+     "VV",
+     4,
+     0.284
+    ],
+    [
+     "vV",
+     3,
+     0.516
+    ],
+    [
+     "Vv",
+     2,
+     0.525
+    ]
+   ],
+   "criteria": {
+    "ratio>=1.5": true,
+    "gain>=0.25": true,
+    "words>=80%": true,
+    "clean>=90%": false,
+    "dip<=10%": true,
+    "guard>=90%": false,
+    "no_flip": true
+   }
+  },
+  "ý": {
+   "lever": "VV",
+   "ranking": [
+    [
+     "VV",
+     5,
+     0.233
+    ],
+    [
+     "Vv",
+     5,
+     0.268
+    ],
+    [
+     "VVV",
+     5,
+     0.546
+    ],
+    [
+     "vV",
+     4,
+     0.242
+    ]
+   ],
+   "criteria": {
+    "ratio>=1.5": true,
+    "gain>=0.25": true,
+    "words>=80%": true,
+    "clean>=90%": false,
+    "dip<=10%": true,
+    "guard>=90%": false,
+    "no_flip": true
+   }
+  },
+  "ú": {
+   "lever": "VV",
+   "ranking": [
+    [
+     "VV",
+     5,
+     0.186
+    ],
+    [
+     "Vv",
+     5,
+     0.306
+    ],
+    [
+     "VVV",
+     5,
+     0.506
+    ],
+    [
+     "vV",
+     3,
+     0.403
+    ]
+   ],
+   "criteria": {
+    "ratio>=1.5": true,
+    "gain>=0.25": true,
+    "words>=80%": true,
+    "clean>=90%": false,
+    "dip<=10%": true,
+    "guard>=90%": false,
+    "no_flip": true
+   }
+  },
+  "ó": {
+   "lever": "VV",
+   "ranking": [
+    [
+     "VV",
+     5,
+     0.21
+    ],
+    [
+     "VVV",
+     5,
+     0.766
+    ],
+    [
+     "vV",
+     4,
+     0.233
+    ],
+    [
+     "Vv",
+     4,
+     0.27
+    ]
+   ],
+   "criteria": {
+    "ratio>=1.5": true,
+    "gain>=0.25": true,
+    "words>=80%": true,
+    "clean>=90%": false,
+    "dip<=10%": true,
+    "guard>=90%": false,
+    "no_flip": true
+   }
+  }
+ },
+ "held_pooled": {
+  "words": 20,
+  "median_ratio_lever": 1.8390269151138732,
+  "median_ratio_plain": 1.2066758241758244,
+  "share_words_ok": 1.0,
+  "clean": 0.7208333333333333,
+  "dip": 0.0,
+  "guard_pass": 0.0,
+  "guard_fidelity_ok": 1.0,
+  "flip_checked": 3,
+  "flipped": [],
+  "WORKING": false,
+  "WORKING_if_guard_is_fidelity_only": false
+ },
+ "held_by_vowel": {
+  "á": {
+   "lever": "vV",
+   "label": "vV",
+   "n_words": 4,
+   "align": {
+    "ratio_lever": 1.6296428571428572,
+    "ratio_plain": 1.26602564102564,
+    "share_up": 1.0,
+    "median_shift": 0.3937937062937066,
+    "sign_p": 0.125,
+    "pos": 4,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 4
+   },
+   "env": {
+    "ratio_lever": 1.446875174497702,
+    "ratio_plain": 1.1120262251045157,
+    "share_up": 1.0,
+    "median_shift": 0.33569398422126484,
+    "sign_p": 0.125,
+    "pos": 4,
+    "neg": 0,
+    "share_words_ok": 0.5,
+    "n_words": 4
+   },
+   "n_clips": 48,
+   "clean": 0.8958333333333334,
+   "dip": 0.0,
+   "guard_pass": 0.0,
+   "guard_fidelity_ok": 1.0,
+   "guard_intruder_cannot_judge": 1.0,
+   "flip": {
+    "checked": 0,
+    "flipped": [],
+    "detail": {}
+   }
+  },
+  "é": {
+   "lever": "VV",
+   "label": "VV",
+   "n_words": 4,
+   "align": {
+    "ratio_lever": 1.8782051282051295,
+    "ratio_plain": 1.2323232323232336,
+    "share_up": 1.0,
+    "median_shift": 0.5766123757195181,
+    "sign_p": 0.125,
+    "pos": 4,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 4
+   },
+   "env": {
+    "ratio_lever": 1.7779292330454841,
+    "ratio_plain": 1.2597669474712845,
+    "share_up": 1.0,
+    "median_shift": 0.5445758650892263,
+    "sign_p": 0.125,
+    "pos": 4,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 4
+   },
+   "n_clips": 48,
+   "clean": 0.8333333333333334,
+   "dip": 0.0,
+   "guard_pass": 0.0,
+   "guard_fidelity_ok": 1.0,
+   "guard_intruder_cannot_judge": 1.0,
+   "flip": {
+    "checked": 2,
+    "flipped": [],
+    "detail": {
+     "téza": {
+      "phones": [
+       0.0,
+       0.0
+      ],
+      "probe": [
+       0.0,
+       0.0
+      ]
+     },
+     "pekné": {
+      "phones": [
+       0.0,
+       0.0
+      ],
+      "probe": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   }
+  },
+  "í": {
+   "lever": "VVV",
+   "label": "VVV",
+   "n_words": 3,
+   "align": {
+    "ratio_lever": 2.380952380952383,
+    "ratio_plain": 1.0931677018633534,
+    "share_up": 1.0,
+    "median_shift": 1.380952380952381,
+    "sign_p": 0.25,
+    "pos": 3,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 3
+   },
+   "env": {
+    "ratio_lever": 2.3877938249376833,
+    "ratio_plain": 1.1602489024399183,
+    "share_up": 1.0,
+    "median_shift": 1.227544922497765,
+    "sign_p": 0.25,
+    "pos": 3,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 3
+   },
+   "n_clips": 36,
+   "clean": 0.8333333333333334,
+   "dip": 0.0,
+   "guard_pass": 0.0,
+   "guard_fidelity_ok": 1.0,
+   "guard_intruder_cannot_judge": 1.0,
+   "flip": {
+    "checked": 1,
+    "flipped": [],
+    "detail": {
+     "vidím": {
+      "phones": [
+       1.0,
+       1.0
+      ],
+      "probe": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   }
+  },
+  "ý": {
+   "lever": "VV",
+   "label": "VV",
+   "n_words": 4,
+   "align": {
+    "ratio_lever": 1.6886465386465368,
+    "ratio_plain": 1.1626899335232659,
+    "share_up": 1.0,
+    "median_shift": 0.5062229437229441,
+    "sign_p": 0.125,
+    "pos": 4,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 4
+   },
+   "env": {
+    "ratio_lever": 1.7511309996394813,
+    "ratio_plain": 1.2332960147443635,
+    "share_up": 1.0,
+    "median_shift": 0.5178349848951179,
+    "sign_p": 0.125,
+    "pos": 4,
+    "neg": 0,
+    "share_words_ok": 0.75,
+    "n_words": 4
+   },
+   "n_clips": 48,
+   "clean": 0.7708333333333334,
+   "dip": 0.0,
+   "guard_pass": 0.0,
+   "guard_fidelity_ok": 1.0,
+   "guard_intruder_cannot_judge": 1.0,
+   "flip": {
+    "checked": 0,
+    "flipped": [],
+    "detail": {}
+   }
+  },
+  "ú": {
+   "lever": "VV",
+   "label": "VV",
+   "n_words": 3,
+   "align": {
+    "ratio_lever": 1.8447204968944106,
+    "ratio_plain": 1.194805194805196,
+    "share_up": 1.0,
+    "median_shift": 0.6521739130434794,
+    "sign_p": 0.25,
+    "pos": 3,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 3
+   },
+   "env": {
+    "ratio_lever": 2.5680234764693144,
+    "ratio_plain": 1.3244859525465575,
+    "share_up": 1.0,
+    "median_shift": 1.2435375239227568,
+    "sign_p": 0.25,
+    "pos": 3,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 3
+   },
+   "n_clips": 36,
+   "clean": 0.6111111111111112,
+   "dip": 0.0,
+   "guard_pass": 0.0,
+   "guard_fidelity_ok": 1.0,
+   "guard_intruder_cannot_judge": 1.0,
+   "flip": {
+    "checked": 0,
+    "flipped": [],
+    "detail": {}
+   }
+  },
+  "ó": {
+   "lever": "VV",
+   "label": "VV",
+   "n_words": 2,
+   "align": {
+    "ratio_lever": 2.0095799262465945,
+    "ratio_plain": 1.2738896905563577,
+    "share_up": 1.0,
+    "median_shift": 0.7356902356902366,
+    "sign_p": 0.5,
+    "pos": 2,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 2
+   },
+   "env": {
+    "ratio_lever": 2.1547674432761426,
+    "ratio_plain": 1.3376975629077745,
+    "share_up": 1.0,
+    "median_shift": 0.8170698803683679,
+    "sign_p": 0.5,
+    "pos": 2,
+    "neg": 0,
+    "share_words_ok": 1.0,
+    "n_words": 2
+   },
+   "n_clips": 24,
+   "clean": 0.041666666666666664,
+   "dip": 0.0,
+   "guard_pass": 0.0,
+   "guard_fidelity_ok": 1.0,
+   "guard_intruder_cannot_judge": 1.0,
+   "flip": {
+    "checked": 0,
+    "flipped": [],
+    "detail": {}
+   }
+  }
+ }
+}

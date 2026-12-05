@@ -1,0 +1,77 @@
+{
+ "url": "https://fontech.startitup.sk/cinske-automobilky-elektromobily-servis-dongfeng/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Pri vybere auta rozhoduje aj to, co sa stane po jeho kupe",
+   "any": [
+    "otázka, čo sa stane po jeho kúpe"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Cinske znacky na Slovensku rozsiruju servisnu siet",
+   "any": [
+    "rozširujú servisnú sieť"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Slabym miestom bola dostupnost servisov, nahradnych dielov a vyskolenych mechanikov",
+   "any": [
+    "dostupnosť autorizovaných servisov, náhradných dielov a vyškolených mechanikov"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Pri lacnejsich autach zakaznik zvazuje, ci sa uspora nevrati v komplikovanom servise",
+   "any": [
+    "úspora pri kúpe neskôr nevráti"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Servis potrebuje technikov vyskolenych na vysokonapatove sustavy a baterie",
+   "any": [
+    "vysokonapäťovými sústavami"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Forthing sa odcleni od Dongfengu do samostatnej predajnej siete",
+   "any": [
+    "odčleneniu a vytvoreniu samostatnej predajnej siete"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Hongqi v Trnave ma vlastnu lakovnu a rychlonabijaciu stanicu",
+   "any": [
+    "vlastnú lakovňu aj rýchlonabíjaciu stanicu"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Skutocna vyhoda nastane, ak siet zabezpeci dostupne diely a prijatelne cakacie lehoty",
+   "any": [
+    "dostupné diely, prijateľné čakacie lehoty"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

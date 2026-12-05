@@ -1,0 +1,8 @@
+{
+  "requests": [
+    {
+      "lang": "auto",
+      "text": "# Golden baseline\nSome **bold** text with `code`.\n\n- first item\n- second item\n\nAhoj, ako sa máš dnes?\n\nSee [docs](https://example.com/x) for more.\n"
+    }
+  ]
+}

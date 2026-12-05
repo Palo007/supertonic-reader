@@ -1,0 +1,990 @@
+{
+ "words": [
+  {
+   "input": "tunika",
+   "mode": "word",
+   "spell": null,
+   "takes": 3,
+   "voices": [
+    "F1",
+    "M1"
+   ],
+   "selftest": {
+    "ok": true,
+    "match": {
+     "phones": 1.0,
+     "letters": 1.0
+    },
+    "n": 40,
+    "why": []
+   },
+   "words": [
+    {
+     "word": "tunika",
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "unchecked": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "ni",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "reason": "listeners-disagree",
+       "listeners": {
+        "phones": {
+         "right_fraction": 1.0,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.0,
+         "n": 18
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "no_sites": [],
+   "exit": 2
+  },
+  {
+   "input": "tunike",
+   "mode": "word",
+   "spell": null,
+   "takes": 3,
+   "voices": [
+    "F1",
+    "M1"
+   ],
+   "selftest": {
+    "ok": true,
+    "match": {
+     "phones": 1.0,
+     "letters": 1.0
+    },
+    "n": 40,
+    "why": []
+   },
+   "words": [
+    {
+     "word": "tunike",
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "unchecked": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "ni",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "reason": "listeners-disagree",
+       "listeners": {
+        "phones": {
+         "right_fraction": 0.944,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.0,
+         "n": 18
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "no_sites": [],
+   "exit": 2
+  },
+  {
+   "input": "vtedy",
+   "mode": "word",
+   "spell": null,
+   "takes": 3,
+   "voices": [
+    "F1",
+    "M1"
+   ],
+   "selftest": {
+    "ok": true,
+    "match": {
+     "phones": 1.0,
+     "letters": 1.0
+    },
+    "n": 40,
+    "why": []
+   },
+   "words": [
+    {
+     "word": "vtedy",
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "unchecked": [],
+     "sites": [
+      {
+       "class": "VOICE",
+       "letters": "v",
+       "occ": 0,
+       "status": "auto",
+       "expected": "voiceless",
+       "verdict": "CANNOT_TELL",
+       "reason": "unstable",
+       "listeners": {
+        "phones": {
+         "right_fraction": 1.0,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.389,
+         "n": 18
+        }
+       }
+      },
+      {
+       "class": "SOFT",
+       "letters": "te",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "reason": "listeners-disagree",
+       "listeners": {
+        "phones": {
+         "right_fraction": 1.0,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.0,
+         "n": 18
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "no_sites": [],
+   "exit": 2
+  },
+  {
+   "input": "beštie",
+   "mode": "word",
+   "spell": null,
+   "takes": 3,
+   "voices": [
+    "F1",
+    "M1"
+   ],
+   "selftest": {
+    "ok": true,
+    "match": {
+     "phones": 1.0,
+     "letters": 1.0
+    },
+    "n": 40,
+    "why": []
+   },
+   "words": [
+    {
+     "word": "beštie",
+     "verdict": "WRONG",
+     "reason": null,
+     "unchecked": [
+      "HIATUS:ie"
+     ],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "tie",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "verdict": "WRONG",
+       "reason": null,
+       "listeners": {
+        "phones": {
+         "right_fraction": 0.111,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.0,
+         "n": 18
+        }
+       }
+      },
+      {
+       "class": "HIATUS",
+       "letters": "ie",
+       "occ": 0,
+       "status": "auto",
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "reason": "class-untrusted",
+       "listeners": {}
+      }
+     ]
+    }
+   ],
+   "no_sites": [],
+   "exit": 1
+  },
+  {
+   "input": "teurg",
+   "mode": "word",
+   "spell": null,
+   "takes": 3,
+   "voices": [
+    "F1",
+    "M1"
+   ],
+   "selftest": {
+    "ok": true,
+    "match": {
+     "phones": 1.0,
+     "letters": 1.0
+    },
+    "n": 40,
+    "why": []
+   },
+   "words": [
+    {
+     "word": "teurg",
+     "verdict": "CANNOT_TELL",
+     "reason": "no-truth",
+     "unchecked": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "teu",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "reason": "listeners-disagree",
+       "listeners": {
+        "phones": {
+         "right_fraction": 1.0,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.0,
+         "n": 18
+        }
+       }
+      },
+      {
+       "class": "HIATUS",
+       "letters": "eu",
+       "occ": 0,
+       "status": "hold-ear",
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "reason": "no-truth",
+       "listeners": {}
+      },
+      {
+       "class": "VOICE",
+       "letters": "g",
+       "occ": 0,
+       "status": "hold-ear",
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "reason": "no-truth",
+       "listeners": {}
+      }
+     ]
+    }
+   ],
+   "no_sites": [],
+   "exit": 2
+  },
+  {
+   "input": "podíde",
+   "mode": "word",
+   "spell": null,
+   "takes": 3,
+   "voices": [
+    "F1",
+    "M1"
+   ],
+   "selftest": {
+    "ok": true,
+    "match": {
+     "phones": 1.0,
+     "letters": 1.0
+    },
+    "n": 40,
+    "why": []
+   },
+   "words": [
+    {
+     "word": "podíde",
+     "verdict": "WRONG",
+     "reason": null,
+     "unchecked": [
+      "LENGTH:í"
+     ],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "dí",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "verdict": "WRONG",
+       "reason": null,
+       "listeners": {
+        "phones": {
+         "right_fraction": 0.0,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.0,
+         "n": 18
+        }
+       }
+      },
+      {
+       "class": "LENGTH",
+       "letters": "í",
+       "occ": 0,
+       "status": "auto",
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "reason": "class-untrusted",
+       "listeners": {}
+      },
+      {
+       "class": "SOFT",
+       "letters": "de",
+       "occ": 0,
+       "status": "hold-ear",
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "reason": "no-truth",
+       "listeners": {}
+      }
+     ]
+    }
+   ],
+   "no_sites": [],
+   "exit": 1
+  },
+  {
+   "input": "odvtedy",
+   "mode": "word",
+   "spell": null,
+   "takes": 3,
+   "voices": [
+    "F1",
+    "M1"
+   ],
+   "selftest": {
+    "ok": true,
+    "match": {
+     "phones": 1.0,
+     "letters": 1.0
+    },
+    "n": 40,
+    "why": []
+   },
+   "words": [
+    {
+     "word": "odvtedy",
+     "verdict": "WRONG",
+     "reason": null,
+     "unchecked": [],
+     "sites": [
+      {
+       "class": "VOICE",
+       "letters": "d",
+       "occ": 0,
+       "status": "auto",
+       "expected": "voiceless",
+       "verdict": "CANNOT_TELL",
+       "reason": "unstable",
+       "listeners": {
+        "phones": {
+         "right_fraction": 0.0,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.667,
+         "n": 18
+        }
+       }
+      },
+      {
+       "class": "VOICE",
+       "letters": "v",
+       "occ": 0,
+       "status": "auto",
+       "expected": "voiceless",
+       "verdict": "CANNOT_TELL",
+       "reason": "unstable",
+       "listeners": {
+        "phones": {
+         "right_fraction": 0.389,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.0,
+         "n": 18
+        }
+       }
+      },
+      {
+       "class": "SOFT",
+       "letters": "te",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "verdict": "WRONG",
+       "reason": null,
+       "listeners": {
+        "phones": {
+         "right_fraction": 0.0,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.0,
+         "n": 18
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "no_sites": [],
+   "exit": 1
+  },
+  {
+   "input": "tunela",
+   "mode": "word",
+   "spell": null,
+   "takes": 3,
+   "voices": [
+    "F1",
+    "M1"
+   ],
+   "selftest": {
+    "ok": true,
+    "match": {
+     "phones": 1.0,
+     "letters": 1.0
+    },
+    "n": 40,
+    "why": []
+   },
+   "words": [
+    {
+     "word": "tunela",
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "unchecked": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "ne",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "reason": "listeners-disagree",
+       "listeners": {
+        "phones": {
+         "right_fraction": 1.0,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.0,
+         "n": 18
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "no_sites": [],
+   "exit": 2
+  },
+  {
+   "input": "paniky",
+   "mode": "word",
+   "spell": null,
+   "takes": 3,
+   "voices": [
+    "F1",
+    "M1"
+   ],
+   "selftest": {
+    "ok": true,
+    "match": {
+     "phones": 1.0,
+     "letters": 1.0
+    },
+    "n": 40,
+    "why": []
+   },
+   "words": [
+    {
+     "word": "paniky",
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "unchecked": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "ni",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "reason": "listeners-disagree",
+       "listeners": {
+        "phones": {
+         "right_fraction": 0.889,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.0,
+         "n": 18
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "no_sites": [],
+   "exit": 2
+  },
+  {
+   "input": "tunel",
+   "mode": "word",
+   "spell": null,
+   "takes": 3,
+   "voices": [
+    "F1",
+    "M1"
+   ],
+   "selftest": {
+    "ok": true,
+    "match": {
+     "phones": 1.0,
+     "letters": 1.0
+    },
+    "n": 40,
+    "why": []
+   },
+   "words": [
+    {
+     "word": "tunel",
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "unchecked": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "ne",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "reason": "listeners-disagree",
+       "listeners": {
+        "phones": {
+         "right_fraction": 1.0,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.0,
+         "n": 18
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "no_sites": [],
+   "exit": 2
+  },
+  {
+   "input": "panike",
+   "mode": "word",
+   "spell": null,
+   "takes": 3,
+   "voices": [
+    "F1",
+    "M1"
+   ],
+   "selftest": {
+    "ok": true,
+    "match": {
+     "phones": 1.0,
+     "letters": 1.0
+    },
+    "n": 40,
+    "why": []
+   },
+   "words": [
+    {
+     "word": "panike",
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "unchecked": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "ni",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "reason": "listeners-disagree",
+       "listeners": {
+        "phones": {
+         "right_fraction": 1.0,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.0,
+         "n": 18
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "no_sites": [],
+   "exit": 2
+  },
+  {
+   "input": "kredencov",
+   "mode": "word",
+   "spell": null,
+   "takes": 3,
+   "voices": [
+    "F1",
+    "M1"
+   ],
+   "selftest": {
+    "ok": true,
+    "match": {
+     "phones": 1.0,
+     "letters": 1.0
+    },
+    "n": 40,
+    "why": []
+   },
+   "words": [
+    {
+     "word": "kredencov",
+     "verdict": "CANNOT_TELL",
+     "reason": "no-truth",
+     "unchecked": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "de",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "reason": "listeners-disagree",
+       "listeners": {
+        "phones": {
+         "right_fraction": 1.0,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.0,
+         "n": 18
+        }
+       }
+      },
+      {
+       "class": "VOICE",
+       "letters": "v",
+       "occ": 0,
+       "status": "hold-ear",
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "reason": "no-truth",
+       "listeners": {}
+      }
+     ]
+    }
+   ],
+   "no_sites": [],
+   "exit": 2
+  },
+  {
+   "input": "diaľnicu",
+   "mode": "word",
+   "spell": null,
+   "takes": 3,
+   "voices": [
+    "F1",
+    "M1"
+   ],
+   "selftest": {
+    "ok": true,
+    "match": {
+     "phones": 1.0,
+     "letters": 1.0
+    },
+    "n": 40,
+    "why": []
+   },
+   "words": [
+    {
+     "word": "diaľnicu",
+     "verdict": "RIGHT",
+     "reason": null,
+     "unchecked": [
+      "HIATUS:ia"
+     ],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "dia",
+       "occ": 0,
+       "status": "auto",
+       "expected": "soft",
+       "verdict": "RIGHT",
+       "reason": null,
+       "listeners": {
+        "phones": {
+         "right_fraction": 0.889,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 1.0,
+         "n": 18
+        }
+       }
+      },
+      {
+       "class": "HIATUS",
+       "letters": "ia",
+       "occ": 0,
+       "status": "auto",
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "reason": "class-untrusted",
+       "listeners": {}
+      },
+      {
+       "class": "SOFT",
+       "letters": "ni",
+       "occ": 0,
+       "status": "auto",
+       "expected": "soft",
+       "verdict": "RIGHT",
+       "reason": null,
+       "listeners": {
+        "phones": {
+         "right_fraction": 1.0,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 1.0,
+         "n": 18
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "no_sites": [],
+   "exit": 0
+  },
+  {
+   "input": "nekropoly",
+   "mode": "word",
+   "spell": null,
+   "takes": 3,
+   "voices": [
+    "F1",
+    "M1"
+   ],
+   "selftest": {
+    "ok": true,
+    "match": {
+     "phones": 1.0,
+     "letters": 1.0
+    },
+    "n": 40,
+    "why": []
+   },
+   "words": [
+    {
+     "word": "nekropoly",
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "unchecked": [],
+     "sites": [
+      {
+       "class": "SOFT",
+       "letters": "ne",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "reason": "listeners-disagree",
+       "listeners": {
+        "phones": {
+         "right_fraction": 1.0,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.0,
+         "n": 18
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "no_sites": [],
+   "exit": 2
+  },
+  {
+   "input": "zvláštne",
+   "mode": "word",
+   "spell": null,
+   "takes": 3,
+   "voices": [
+    "F1",
+    "M1"
+   ],
+   "selftest": {
+    "ok": true,
+    "match": {
+     "phones": 1.0,
+     "letters": 1.0
+    },
+    "n": 40,
+    "why": []
+   },
+   "words": [
+    {
+     "word": "zvláštne",
+     "verdict": "CANNOT_TELL",
+     "reason": "no-truth",
+     "unchecked": [],
+     "sites": [
+      {
+       "class": "LENGTH",
+       "letters": "á",
+       "occ": 0,
+       "status": "hold-ear",
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "reason": "no-truth",
+       "listeners": {}
+      },
+      {
+       "class": "SOFT",
+       "letters": "ne",
+       "occ": 0,
+       "status": "hold-ear",
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "reason": "no-truth",
+       "listeners": {}
+      }
+     ]
+    }
+   ],
+   "no_sites": [],
+   "exit": 2
+  },
+  {
+   "input": "audienciu",
+   "mode": "word",
+   "spell": null,
+   "takes": 3,
+   "voices": [
+    "F1",
+    "M1"
+   ],
+   "selftest": {
+    "ok": true,
+    "match": {
+     "phones": 1.0,
+     "letters": 1.0
+    },
+    "n": 40,
+    "why": []
+   },
+   "words": [
+    {
+     "word": "audienciu",
+     "verdict": "CANNOT_TELL",
+     "reason": "no-truth",
+     "unchecked": [
+      "HIATUS:au",
+      "HIATUS:iu"
+     ],
+     "sites": [
+      {
+       "class": "HIATUS",
+       "letters": "au",
+       "occ": 0,
+       "status": "auto",
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "reason": "class-untrusted",
+       "listeners": {}
+      },
+      {
+       "class": "SOFT",
+       "letters": "die",
+       "occ": 0,
+       "status": "auto",
+       "expected": "hard",
+       "verdict": "CANNOT_TELL",
+       "reason": "listeners-disagree",
+       "listeners": {
+        "phones": {
+         "right_fraction": 0.944,
+         "n": 18
+        },
+        "letters": {
+         "right_fraction": 0.0,
+         "n": 18
+        }
+       }
+      },
+      {
+       "class": "HIATUS",
+       "letters": "ie",
+       "occ": 0,
+       "status": "conflict",
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "reason": "no-truth",
+       "listeners": {}
+      },
+      {
+       "class": "HIATUS",
+       "letters": "iu",
+       "occ": 0,
+       "status": "auto",
+       "expected": null,
+       "verdict": "CANNOT_TELL",
+       "reason": "class-untrusted",
+       "listeners": {}
+      }
+     ]
+    }
+   ],
+   "no_sites": [],
+   "exit": 2
+  }
+ ]
+}

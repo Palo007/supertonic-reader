@@ -1,0 +1,10 @@
+{
+ "lang": "sk",
+ "must_match": [
+  "ponechala|nechala|udržala|zachovala|na úrovni 2,0"
+ ],
+ "must_not_match": [
+  "znížila (kľúčovú )?úrokovú sadzbu",
+  "zvýšila (kľúčovú )?úrokovú sadzbu"
+ ]
+}

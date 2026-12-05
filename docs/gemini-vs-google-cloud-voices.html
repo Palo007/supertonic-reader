@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gemini vs Google Cloud Voices</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--fg:#16181d;--muted:#6b7280;--line:#e3e6ea;--accent:#3b5bfd;--good:#15803d;--bad:#b91c1c;--warn-bg:#fdf3e3;--warn-line:#edc689;--ok-bg:#e8f5ec;--ok-line:#9fd3b0}
+@media (prefers-color-scheme:dark){:root{--bg:#101216;--card:#181b21;--fg:#e8eaee;--muted:#9aa1ad;--line:#2a2f39;--accent:#6b83ff;--good:#4ade80;--bad:#f87171;--warn-bg:#2a2210;--warn-line:#574620;--ok-bg:#10261a;--ok-line:#24553a}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 system-ui,Segoe UI,sans-serif}
+main{max-width:920px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:26px;margin:0 0 4px}
+h2{font-size:20px;margin:38px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px}
+h3{font-size:16px;margin:22px 0 6px}
+.meta{color:var(--muted);margin-bottom:18px}
+.note{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:8px;padding:10px 14px;margin:10px 0}
+.box{background:var(--ok-bg);border:1px solid var(--ok-line);border-radius:8px;padding:10px 14px;margin:10px 0}
+table{width:100%;border-collapse:collapse;background:var(--card);margin:8px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--bg)}
+.wrap{overflow-x:auto}
+code,pre{background:var(--line);border-radius:4px;font-size:13px}
+code{padding:0 4px;overflow-wrap:anywhere}
+pre{padding:8px 10px;overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+ol li,ul li{margin:4px 0}
+</style>
+</head>
+<body><main>
+
+<h1>Gemini vs Google Cloud Voices</h1>
+<div class="meta">Two Google voice services in this app: what is different, which one to use, and how the app keeps each one free · updated 2026-11-08 (Voices tab, one key)</div>
+
+<div class="box"><strong>Short answer.</strong> Use <strong>Google Cloud</strong> voices for everyday reading: they are fast and work everywhere. Use <strong>Gemini free</strong> voices for long recordings (audiobooks), where a reading style matters and speed does not.</div>
+
+<h2>How to tell them apart in the app</h2>
+<div class="wrap"><table>
+<tr><th></th><th>Google Cloud</th><th>Gemini free</th></tr>
+<tr><td>Group name in the Voice box</td><td><code>Google Cloud (billing account)</code></td><td><code>Gemini (free tier, long text only)</code></td></tr>
+<tr><td>Voice name ends with</td><td><code>· cloud</code>, for example <code>Kore (chirp3-hd, sk-SK) · cloud</code></td><td><code>· free</code>, for example <code>Kore (firm) · free</code></td></tr>
+<tr><td>Voice id</td><td><code>google:sk-SK-Chirp3-HD-Kore</code></td><td><code>gemini:Kore</code></td></tr>
+<tr><td>Shows in</td><td>Quick tab and Long text</td><td>Long text only</td></tr>
+<tr><td>Limit line</td><td>Under the Quick tab Voice box (characters this month)</td><td>Under the Long text Voice box (requests today). It shows only while a Gemini voice is picked.</td></tr>
+<tr><td>Show or hide voices</td><td>Voices tab, like every voice</td><td>Voices tab, like every voice. All 30 start hidden.</td></tr>
+<tr><td>Key</td><td>Settings › <em>Google Cloud TTS key</em></td><td>Settings › <em>Gemini API key (Summary and Gemini voices)</em>. One key for both.</td></tr>
+<tr><td>Model, fallback, reading style</td><td>—</td><td>Long text, under the Voice box, only while a Gemini voice is picked</td></tr>
+</table></div>
+
+<h2>The differences</h2>
+<div class="wrap"><table>
+<tr><th></th><th>Google Cloud (Chirp 3 HD and older types)</th><th>Gemini free</th></tr>
+<tr><td>Service</td><td>Cloud Text-to-Speech, <code>texttospeech.googleapis.com</code></td><td>Gemini API, <code>generativelanguage.googleapis.com</code></td></tr>
+<tr><td>Key</td><td>A key from a Google Cloud project</td><td>An AI Studio key. It is the same key that Summary uses: the app has one entry, <em>Gemini API key (Summary and Gemini voices)</em>.</td></tr>
+<tr><td>Billing</td><td>You must turn billing on, also for the free part</td><td>Not needed for the free tier</td></tr>
+<tr><td>Free limit</td><td>1,000,000 characters a month (Chirp 3 HD). Standard: 4,000,000. The app stops at 90 %.</td><td>About 10 requests a day for each model, 3 a minute. One request is up to 7000 characters (about 7.5 min of audio).</td></tr>
+<tr><td>Free audio</td><td>About 16 hours a month (Chirp 3 HD, at the 90 % stop), any amount on one day</td><td>About 75 min a day for each model, about 150 min with both models</td></tr>
+<tr><td>Limit resets</td><td>On the 1st of the month (Pacific time)</td><td>Every day at midnight Pacific time = 9:00 in Slovakia</td></tr>
+<tr><td>Speed</td><td>Seconds</td><td>About 1 minute for each request, plus 21 s between requests</td></tr>
+<tr><td>Voices</td><td>30 Chirp 3 HD names × 53 languages (1568), plus about 400 older voices. You pick the language version.</td><td>The same 30 names. Each one speaks every language; the language comes from the text.</td></tr>
+<tr><td>Reading style</td><td>Always the same way</td><td>Follows a style text, for example "calm, warm narrator"</td></tr>
+<tr><td>Same text two times</td><td>Almost the same sound</td><td>Can sound a little different, also from one part to the next. A part can stop too early; the app tries it once more.</td></tr>
+<tr><td>Over the limit</td><td>Google charges money. The app stops before that.</td><td>A free key: Google refuses. A key with billing: Google charges. The app stops at 10 a day for each model in both cases.</td></tr>
+</table></div>
+
+<div class="note"><strong>Same name, different model.</strong> <em>Kore</em> on Google Cloud and <em>Kore</em> on Gemini do not sound exactly the same. Gemini is a language model that speaks; Chirp 3 HD is a speech model.</div>
+
+<h2>How a Gemini recording runs</h2>
+<ol>
+<li>Show the voices you want: Voices tab › <em>Gemini (free tier, long text only)</em>. All 30 start hidden. Click a voice to show it, or use "Show all". "Use this voice" on a Gemini card opens Long text with that voice.</li>
+<li>In Long text, pick a voice that ends with <code>· free</code>. A Gemini box appears under the Voice box: requests used today, requests left, how many requests this text needs, the model, the fallback, and the reading style.</li>
+<li>The app cuts the text into parts of up to 7000 characters (other voices: 1500), and sends one part at a time.</li>
+<li>Each request is counted <strong>before</strong> it is sent, in <code>gemini_usage.json</code>. A failed request still counts.</li>
+<li>When the first model is used up for the day, the app changes to the other model (if <em>Gemini model fallback</em> is on).</li>
+<li>When both are used up, the recording <strong>pauses</strong>. The finished parts stay. Press <strong>Resume</strong> after 9:00 (Slovak time).</li>
+</ol>
+
+<h2>What Gemini voices are not for</h2>
+<ul>
+<li>"Play sample" in the Voices tab. A Gemini card has no sample button.</li>
+<li>The Quick tab, the clipboard hotkey and the browser extension. Each read would use one of the ~10 daily requests, and wait about a minute. The app refuses these with the message "Gemini voices are for long recordings only".</li>
+<li>Automatic voice changes. A paid or limited voice is never picked by the app on its own.</li>
+</ul>
+
+<h2>Things that are not verified</h2>
+<ul>
+<li>The 10-a-day and 3-a-minute numbers come from the code of the source tool, <code>C:\Backup\CoDiNG\GeminiTTS-automatizer\tts_engine.py</code>. They are not checked against Google's pages, and Google can change them. When Google refuses earlier, the app trusts Google and marks that model as used up for the day.</li>
+<li>The model names <code>gemini-3.8-flash-lite-tts</code> and <code>gemini-3.8-flash-tts</code> also come from that tool.</li>
+</ul>
+
+<h2>For an AI helper: where the code is</h2>
+<div class="wrap"><table>
+<tr><th>What</th><th>Where</th></tr>
+<tr><td>Gemini engine (voices, request, retries, live-read refusal)</td><td><code>engines/gemini_tts.py</code></td></tr>
+<tr><td>Google Cloud engine</td><td><code>engines/google_tts.py</code></td></tr>
+<tr><td>Daily request counter / monthly character counter</td><td><code>cloud_quota.py</code>: <code>DailyRequests</code>, <code>MonthlyQuota</code></td></tr>
+<tr><td>Part size and one-lane rule for long recordings</td><td><code>jobs.py</code> (<code>max_chars</code>, <code>one_lane_for</code>, <code>pause_job</code>); <code>app.py</code> <code>_segment_chars_for</code>, <code>_one_lane_for</code></td></tr>
+<tr><td>Settings keys</td><td><code>google_api_key</code> (the one key), <code>gemini_tts_model</code>, <code>gemini_tts_fallback</code>, <code>gemini_tts_style</code>, <code>hidden_voices</code>. Older files: <code>app._seed_gemini_hidden</code> hides the voices once and moves an old <code>gemini_tts_api_key</code>; <code>gemini_voices_seeded</code> marks it done.</td></tr>
+<tr><td>Endpoints</td><td><code>GET /api/gemini-tts/usage</code></td></tr>
+<tr><td>Page</td><td><code>static/index.html</code>: <code>#gemLongBox</code>, <code>gemQuotaText</code>, <code>showGeminiQuotaLine</code>, <code>useVoice</code></td></tr>
+<tr><td>Tests</td><td><code>tests/test_gemini_tts.py</code>, <code>tests/test_gemini_app_wiring.py</code>, <code>tests/test_gemini_quota_line.py</code></td></tr>
+<tr><td>Google Cloud setup (billing, kill switch)</td><td><code>docs/google-tts-setup.html</code></td></tr>
+</table></div>
+
+</main></body>
+</html>

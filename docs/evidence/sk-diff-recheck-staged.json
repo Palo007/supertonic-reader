@@ -1,0 +1,50 @@
+{
+ "date": "2026-11-17",
+ "staged_file": "sk_fixes.supertonic.diff.staged.json",
+ "written": false,
+ "checked": 4,
+ "kept": 4,
+ "dropped": [],
+ "table": [
+  {
+   "word": "techniky",
+   "spelling": "technyky",
+   "before": "CANNOT_TELL",
+   "after": "CANNOT_TELL",
+   "guard": "pass",
+   "decision": "keep",
+   "reasons": [],
+   "mode": "ear"
+  },
+  {
+   "word": "satelity",
+   "spelling": "satèlyty",
+   "before": "CANNOT_TELL",
+   "after": "CANNOT_TELL",
+   "guard": "pass",
+   "decision": "keep",
+   "reasons": [],
+   "mode": "ear"
+  },
+  {
+   "word": "konštelácie",
+   "spelling": "konštèlácie",
+   "before": "CANNOT_TELL",
+   "after": "CANNOT_TELL",
+   "guard": "pass",
+   "decision": "keep",
+   "reasons": [],
+   "mode": "ear"
+  },
+  {
+   "word": "notebooky",
+   "spelling": "noTebooky",
+   "before": "CANNOT_TELL",
+   "after": "CANNOT_TELL",
+   "guard": "pass",
+   "decision": "keep",
+   "reasons": [],
+   "mode": "ear"
+  }
+ ]
+}

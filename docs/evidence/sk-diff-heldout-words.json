@@ -1,0 +1,8924 @@
+{
+ "date": "2026-11-17",
+ "frozen": "thresholds, probe weights, trust table, canary untouched",
+ "voices": [
+  "F3",
+  "M3",
+  "F2"
+ ],
+ "takes": 2,
+ "carriers": [
+  "{W} je slovo, ktoré dnes čítam.",
+  "Dnes čítam slovo {w} veľmi pomaly.",
+  "Posledné slovo dnes je {w}."
+ ],
+ "n_records": 224,
+ "items_counts": {
+  "soft_e": 30,
+  "hard_e": 30,
+  "soft_i": 30,
+  "hard_y": 30,
+  "loan_hard": 49,
+  "voice_voiced": 21,
+  "voice_voiceless": 30
+ },
+ "voice_g2p": {
+  "g2p": {
+   "agree": 196,
+   "disagree": 96,
+   "unaligned": 54
+  },
+  "g2p_error": null,
+  "pool": 346,
+  "per_pole_kept": {
+   "voiceless": 166,
+   "voiced": 30
+  }
+ },
+ "live_rows_not_loan_hard": [
+  "teurg",
+  "tunely",
+  "tuneli",
+  "tunelov",
+  "tuneloch",
+  "tunelom",
+  "tunelu",
+  "tunelmi",
+  "tunele",
+  "kredenc",
+  "kredenci",
+  "kredenca",
+  "kredencom",
+  "kredencu",
+  "kredence",
+  "odvtedy",
+  "beštie",
+  "teroristov",
+  "teroristami",
+  "teroristu"
+ ],
+ "gate": {
+  "accuracy": 0.9,
+  "wilson_low": 0.8,
+  "coverage": 0.6,
+  "min_words": 25,
+  "min_words_voice": 20
+ },
+ "verdict_py_consistency": {
+  "checked": 197,
+  "mismatch": 0,
+  "examples": []
+ },
+ "cells": {
+  "hard_e/raw": {
+   "n_words": 27,
+   "n_words_total": 27,
+   "excluded_context_varies": 0,
+   "both_agree_word": {
+    "right": 20,
+    "wrong": 1,
+    "cannot_tell": 6,
+    "answered": 21,
+    "accuracy": 0.952,
+    "wilson": [
+     0.773,
+     0.992
+    ],
+    "coverage": 0.778,
+    "cannot_tell_reasons": {
+     "unstable": 6
+    }
+   },
+   "gate_pass": false,
+   "single_listener_word": {
+    "phones": {
+     "k": 24,
+     "n": 27,
+     "acc": 0.889,
+     "wilson": [
+      0.719,
+      0.961
+     ],
+     "coverage": 1.0
+    },
+    "probe": {
+     "k": 24,
+     "n": 26,
+     "acc": 0.923,
+     "wilson": [
+      0.759,
+      0.979
+     ],
+     "coverage": 0.963
+    }
+   },
+   "clip_level": {
+    "clips": 486,
+    "both_answered_and_agree": 444,
+    "split": 42,
+    "silent": 0,
+    "accuracy_of_agreeing": 0.917,
+    "wilson": [
+     0.887,
+     0.939
+    ],
+    "coverage": 0.914
+   },
+   "per_voice": {
+    "F2": {
+     "right": 22,
+     "wrong": 1,
+     "answered_share": 0.852,
+     "acc": 0.957
+    },
+    "F3": {
+     "right": 20,
+     "wrong": 0,
+     "answered_share": 0.741,
+     "acc": 1.0
+    },
+    "M3": {
+     "right": 20,
+     "wrong": 2,
+     "answered_share": 0.815,
+     "acc": 0.909
+    }
+   },
+   "errors": 0
+  },
+  "hard_y/raw": {
+   "n_words": 27,
+   "n_words_total": 27,
+   "excluded_context_varies": 0,
+   "both_agree_word": {
+    "right": 17,
+    "wrong": 0,
+    "cannot_tell": 10,
+    "answered": 17,
+    "accuracy": 1.0,
+    "wilson": [
+     0.816,
+     1.0
+    ],
+    "coverage": 0.63,
+    "cannot_tell_reasons": {
+     "unstable": 10
+    }
+   },
+   "gate_pass": true,
+   "single_listener_word": {
+    "phones": {
+     "k": 24,
+     "n": 26,
+     "acc": 0.923,
+     "wilson": [
+      0.759,
+      0.979
+     ],
+     "coverage": 0.963
+    },
+    "probe": {
+     "k": 25,
+     "n": 26,
+     "acc": 0.962,
+     "wilson": [
+      0.811,
+      0.993
+     ],
+     "coverage": 0.963
+    }
+   },
+   "clip_level": {
+    "clips": 486,
+    "both_answered_and_agree": 360,
+    "split": 126,
+    "silent": 0,
+    "accuracy_of_agreeing": 0.922,
+    "wilson": [
+     0.89,
+     0.946
+    ],
+    "coverage": 0.741
+   },
+   "per_voice": {
+    "F2": {
+     "right": 13,
+     "wrong": 0,
+     "answered_share": 0.481,
+     "acc": 1.0
+    },
+    "F3": {
+     "right": 20,
+     "wrong": 0,
+     "answered_share": 0.741,
+     "acc": 1.0
+    },
+    "M3": {
+     "right": 8,
+     "wrong": 0,
+     "answered_share": 0.296,
+     "acc": 1.0
+    }
+   },
+   "errors": 0
+  },
+  "loan_hard/fixed": {
+   "n_words": 19,
+   "n_words_total": 19,
+   "excluded_context_varies": 0,
+   "both_agree_word": {
+    "right": 17,
+    "wrong": 0,
+    "cannot_tell": 2,
+    "answered": 17,
+    "accuracy": 1.0,
+    "wilson": [
+     0.816,
+     1.0
+    ],
+    "coverage": 0.895,
+    "cannot_tell_reasons": {
+     "unstable": 2
+    }
+   },
+   "gate_pass": false,
+   "single_listener_word": {
+    "phones": {
+     "k": 19,
+     "n": 19,
+     "acc": 1.0,
+     "wilson": [
+      0.832,
+      1.0
+     ],
+     "coverage": 1.0
+    },
+    "probe": {
+     "k": 18,
+     "n": 18,
+     "acc": 1.0,
+     "wilson": [
+      0.824,
+      1.0
+     ],
+     "coverage": 0.947
+    }
+   },
+   "clip_level": {
+    "clips": 342,
+    "both_answered_and_agree": 305,
+    "split": 37,
+    "silent": 0,
+    "accuracy_of_agreeing": 0.997,
+    "wilson": [
+     0.982,
+     0.999
+    ],
+    "coverage": 0.892
+   },
+   "per_voice": {
+    "F2": {
+     "right": 16,
+     "wrong": 0,
+     "answered_share": 0.842,
+     "acc": 1.0
+    },
+    "F3": {
+     "right": 17,
+     "wrong": 0,
+     "answered_share": 0.895,
+     "acc": 1.0
+    },
+    "M3": {
+     "right": 16,
+     "wrong": 0,
+     "answered_share": 0.842,
+     "acc": 1.0
+    }
+   },
+   "errors": 0
+  },
+  "loan_hard/live": {
+   "n_words": 30,
+   "n_words_total": 30,
+   "excluded_context_varies": 0,
+   "both_agree_word": {
+    "right": 17,
+    "wrong": 2,
+    "cannot_tell": 11,
+    "answered": 19,
+    "accuracy": 0.895,
+    "wilson": [
+     0.686,
+     0.971
+    ],
+    "coverage": 0.633,
+    "cannot_tell_reasons": {
+     "unstable": 9,
+     "listeners-disagree": 2
+    }
+   },
+   "gate_pass": false,
+   "single_listener_word": {
+    "phones": {
+     "k": 23,
+     "n": 27,
+     "acc": 0.852,
+     "wilson": [
+      0.675,
+      0.941
+     ],
+     "coverage": 0.9
+    },
+    "probe": {
+     "k": 23,
+     "n": 28,
+     "acc": 0.821,
+     "wilson": [
+      0.644,
+      0.921
+     ],
+     "coverage": 0.933
+    }
+   },
+   "clip_level": {
+    "clips": 540,
+    "both_answered_and_agree": 427,
+    "split": 77,
+    "silent": 36,
+    "accuracy_of_agreeing": 0.836,
+    "wilson": [
+     0.798,
+     0.868
+    ],
+    "coverage": 0.791
+   },
+   "per_voice": {
+    "F2": {
+     "right": 18,
+     "wrong": 2,
+     "answered_share": 0.667,
+     "acc": 0.9
+    },
+    "F3": {
+     "right": 20,
+     "wrong": 2,
+     "answered_share": 0.733,
+     "acc": 0.909
+    },
+    "M3": {
+     "right": 14,
+     "wrong": 3,
+     "answered_share": 0.567,
+     "acc": 0.824
+    }
+   },
+   "errors": 0
+  },
+  "loan_hard/unfixed": {
+   "n_words": 19,
+   "n_words_total": 19,
+   "excluded_context_varies": 0,
+   "both_agree_word": {
+    "right": 0,
+    "wrong": 7,
+    "cannot_tell": 12,
+    "answered": 7,
+    "accuracy": 0.0,
+    "wilson": [
+     0.0,
+     0.354
+    ],
+    "coverage": 0.368,
+    "cannot_tell_reasons": {
+     "unstable": 12
+    }
+   },
+   "gate_pass": false,
+   "single_listener_word": {
+    "phones": {
+     "k": 0,
+     "n": 19,
+     "acc": 0.0,
+     "wilson": [
+      0.0,
+      0.168
+     ],
+     "coverage": 1.0
+    },
+    "probe": {
+     "k": 3,
+     "n": 18,
+     "acc": 0.167,
+     "wilson": [
+      0.058,
+      0.392
+     ],
+     "coverage": 0.947
+    }
+   },
+   "clip_level": {
+    "clips": 342,
+    "both_answered_and_agree": 240,
+    "split": 102,
+    "silent": 0,
+    "accuracy_of_agreeing": 0.0,
+    "wilson": [
+     0.0,
+     0.016
+    ],
+    "coverage": 0.702
+   },
+   "per_voice": {
+    "F2": {
+     "right": 0,
+     "wrong": 9,
+     "answered_share": 0.474,
+     "acc": 0.0
+    },
+    "F3": {
+     "right": 0,
+     "wrong": 5,
+     "answered_share": 0.263,
+     "acc": 0.0
+    },
+    "M3": {
+     "right": 0,
+     "wrong": 19,
+     "answered_share": 1.0,
+     "acc": 0.0
+    }
+   },
+   "errors": 0
+  },
+  "soft_e/raw": {
+   "n_words": 27,
+   "n_words_total": 27,
+   "excluded_context_varies": 0,
+   "both_agree_word": {
+    "right": 17,
+    "wrong": 3,
+    "cannot_tell": 7,
+    "answered": 20,
+    "accuracy": 0.85,
+    "wilson": [
+     0.64,
+     0.948
+    ],
+    "coverage": 0.741,
+    "cannot_tell_reasons": {
+     "unstable": 7
+    }
+   },
+   "gate_pass": false,
+   "single_listener_word": {
+    "phones": {
+     "k": 23,
+     "n": 27,
+     "acc": 0.852,
+     "wilson": [
+      0.675,
+      0.941
+     ],
+     "coverage": 1.0
+    },
+    "probe": {
+     "k": 22,
+     "n": 25,
+     "acc": 0.88,
+     "wilson": [
+      0.7,
+      0.958
+     ],
+     "coverage": 0.926
+    }
+   },
+   "clip_level": {
+    "clips": 486,
+    "both_answered_and_agree": 412,
+    "split": 74,
+    "silent": 0,
+    "accuracy_of_agreeing": 0.864,
+    "wilson": [
+     0.828,
+     0.894
+    ],
+    "coverage": 0.848
+   },
+   "per_voice": {
+    "F2": {
+     "right": 16,
+     "wrong": 2,
+     "answered_share": 0.667,
+     "acc": 0.889
+    },
+    "F3": {
+     "right": 13,
+     "wrong": 3,
+     "answered_share": 0.593,
+     "acc": 0.812
+    },
+    "M3": {
+     "right": 21,
+     "wrong": 2,
+     "answered_share": 0.852,
+     "acc": 0.913
+    }
+   },
+   "errors": 0
+  },
+  "soft_i/raw": {
+   "n_words": 27,
+   "n_words_total": 27,
+   "excluded_context_varies": 0,
+   "both_agree_word": {
+    "right": 18,
+    "wrong": 0,
+    "cannot_tell": 9,
+    "answered": 18,
+    "accuracy": 1.0,
+    "wilson": [
+     0.824,
+     1.0
+    ],
+    "coverage": 0.667,
+    "cannot_tell_reasons": {
+     "unstable": 9
+    }
+   },
+   "gate_pass": true,
+   "single_listener_word": {
+    "phones": {
+     "k": 25,
+     "n": 27,
+     "acc": 0.926,
+     "wilson": [
+      0.766,
+      0.979
+     ],
+     "coverage": 1.0
+    },
+    "probe": {
+     "k": 25,
+     "n": 27,
+     "acc": 0.926,
+     "wilson": [
+      0.766,
+      0.979
+     ],
+     "coverage": 1.0
+    }
+   },
+   "clip_level": {
+    "clips": 486,
+    "both_answered_and_agree": 400,
+    "split": 86,
+    "silent": 0,
+    "accuracy_of_agreeing": 0.97,
+    "wilson": [
+     0.948,
+     0.983
+    ],
+    "coverage": 0.823
+   },
+   "per_voice": {
+    "F2": {
+     "right": 17,
+     "wrong": 0,
+     "answered_share": 0.63,
+     "acc": 1.0
+    },
+    "F3": {
+     "right": 13,
+     "wrong": 0,
+     "answered_share": 0.481,
+     "acc": 1.0
+    },
+    "M3": {
+     "right": 23,
+     "wrong": 0,
+     "answered_share": 0.852,
+     "acc": 1.0
+    }
+   },
+   "errors": 0
+  },
+  "voice_voiced/raw": {
+   "n_words": 21,
+   "n_words_total": 21,
+   "excluded_context_varies": 0,
+   "both_agree_word": {
+    "right": 0,
+    "wrong": 2,
+    "cannot_tell": 19,
+    "answered": 2,
+    "accuracy": 0.0,
+    "wilson": [
+     0.0,
+     0.658
+    ],
+    "coverage": 0.095,
+    "cannot_tell_reasons": {
+     "listeners-disagree": 15,
+     "unstable": 4
+    }
+   },
+   "gate_pass": false,
+   "single_listener_word": {
+    "phones": {
+     "k": 18,
+     "n": 20,
+     "acc": 0.9,
+     "wilson": [
+      0.699,
+      0.972
+     ],
+     "coverage": 0.952
+    },
+    "letters": {
+     "k": 1,
+     "n": 18,
+     "acc": 0.056,
+     "wilson": [
+      0.01,
+      0.258
+     ],
+     "coverage": 0.857
+    }
+   },
+   "clip_level": {
+    "clips": 378,
+    "both_answered_and_agree": 88,
+    "split": 272,
+    "silent": 18,
+    "accuracy_of_agreeing": 0.591,
+    "wilson": [
+     0.486,
+     0.688
+    ],
+    "coverage": 0.233
+   },
+   "per_voice": {
+    "F2": {
+     "right": 1,
+     "wrong": 2,
+     "answered_share": 0.143,
+     "acc": 0.333
+    },
+    "F3": {
+     "right": 0,
+     "wrong": 2,
+     "answered_share": 0.095,
+     "acc": 0.0
+    },
+    "M3": {
+     "right": 0,
+     "wrong": 2,
+     "answered_share": 0.095,
+     "acc": 0.0
+    }
+   },
+   "errors": 0
+  },
+  "voice_voiceless/raw": {
+   "n_words": 27,
+   "n_words_total": 27,
+   "excluded_context_varies": 0,
+   "both_agree_word": {
+    "right": 12,
+    "wrong": 0,
+    "cannot_tell": 15,
+    "answered": 12,
+    "accuracy": 1.0,
+    "wilson": [
+     0.757,
+     1.0
+    ],
+    "coverage": 0.444,
+    "cannot_tell_reasons": {
+     "unstable": 14,
+     "listeners-disagree": 1
+    }
+   },
+   "gate_pass": false,
+   "single_listener_word": {
+    "phones": {
+     "k": 15,
+     "n": 27,
+     "acc": 0.556,
+     "wilson": [
+      0.373,
+      0.724
+     ],
+     "coverage": 1.0
+    },
+    "letters": {
+     "k": 24,
+     "n": 27,
+     "acc": 0.889,
+     "wilson": [
+      0.719,
+      0.961
+     ],
+     "coverage": 1.0
+    }
+   },
+   "clip_level": {
+    "clips": 486,
+    "both_answered_and_agree": 325,
+    "split": 161,
+    "silent": 0,
+    "accuracy_of_agreeing": 0.905,
+    "wilson": [
+     0.868,
+     0.932
+    ],
+    "coverage": 0.669
+   },
+   "per_voice": {
+    "F2": {
+     "right": 14,
+     "wrong": 0,
+     "answered_share": 0.519,
+     "acc": 1.0
+    },
+    "F3": {
+     "right": 12,
+     "wrong": 1,
+     "answered_share": 0.481,
+     "acc": 0.923
+    },
+    "M3": {
+     "right": 12,
+     "wrong": 0,
+     "answered_share": 0.444,
+     "acc": 1.0
+    }
+   },
+   "errors": 0
+  },
+  "loan_hard/app_now": {
+   "n_words": 49,
+   "n_words_total": 49,
+   "excluded_context_varies": 0,
+   "both_agree_word": {
+    "right": 34,
+    "wrong": 2,
+    "cannot_tell": 13,
+    "answered": 36,
+    "accuracy": 0.944,
+    "wilson": [
+     0.819,
+     0.985
+    ],
+    "coverage": 0.735,
+    "cannot_tell_reasons": {
+     "unstable": 11,
+     "listeners-disagree": 2
+    }
+   },
+   "gate_pass": true,
+   "single_listener_word": {
+    "phones": {
+     "k": 42,
+     "n": 46,
+     "acc": 0.913,
+     "wilson": [
+      0.797,
+      0.966
+     ],
+     "coverage": 0.939
+    },
+    "probe": {
+     "k": 41,
+     "n": 46,
+     "acc": 0.891,
+     "wilson": [
+      0.77,
+      0.953
+     ],
+     "coverage": 0.939
+    }
+   },
+   "clip_level": {
+    "clips": 882,
+    "both_answered_and_agree": 732,
+    "split": 114,
+    "silent": 36,
+    "accuracy_of_agreeing": 0.903,
+    "wilson": [
+     0.879,
+     0.922
+    ],
+    "coverage": 0.83
+   },
+   "per_voice": {
+    "F2": {
+     "right": 34,
+     "wrong": 2,
+     "answered_share": 0.735,
+     "acc": 0.944
+    },
+    "F3": {
+     "right": 37,
+     "wrong": 2,
+     "answered_share": 0.796,
+     "acc": 0.949
+    },
+    "M3": {
+     "right": 30,
+     "wrong": 3,
+     "answered_share": 0.673,
+     "acc": 0.909
+    }
+   }
+  }
+ },
+ "proposal": {
+  "SOFT": {
+   "held_out": {
+    "words_per_cell": {
+     "soft_e": {
+      "n_words": 27,
+      "accuracy": 0.85,
+      "wilson_low": 0.64,
+      "coverage": 0.741,
+      "gate_pass": false,
+      "right": 17,
+      "wrong": 3,
+      "cannot_tell": 7
+     },
+     "hard_e": {
+      "n_words": 27,
+      "accuracy": 0.952,
+      "wilson_low": 0.773,
+      "coverage": 0.778,
+      "gate_pass": false,
+      "right": 20,
+      "wrong": 1,
+      "cannot_tell": 6
+     },
+     "soft_i": {
+      "n_words": 27,
+      "accuracy": 1.0,
+      "wilson_low": 0.824,
+      "coverage": 0.667,
+      "gate_pass": true,
+      "right": 18,
+      "wrong": 0,
+      "cannot_tell": 9
+     },
+     "hard_y": {
+      "n_words": 27,
+      "accuracy": 1.0,
+      "wilson_low": 0.816,
+      "coverage": 0.63,
+      "gate_pass": true,
+      "right": 17,
+      "wrong": 0,
+      "cannot_tell": 10
+     },
+     "loan_hard_app_now": {
+      "n_words": 49,
+      "accuracy": 0.944,
+      "wilson_low": 0.819,
+      "coverage": 0.735,
+      "gate_pass": true,
+      "right": 34,
+      "wrong": 2,
+      "cannot_tell": 13
+     },
+     "loan_hard_fixed_only": {
+      "n_words": 19,
+      "accuracy": 1.0,
+      "wilson_low": 0.816,
+      "coverage": 0.895,
+      "gate_pass": false,
+      "right": 17,
+      "wrong": 0,
+      "cannot_tell": 2
+     },
+     "loan_hard_unfixed": {
+      "n_words": 19,
+      "accuracy": 0.0,
+      "wilson_low": 0.0,
+      "coverage": 0.368,
+      "gate_pass": false,
+      "right": 0,
+      "wrong": 7,
+      "cannot_tell": 12
+     }
+    },
+    "voices": [
+     "F3",
+     "M3",
+     "F2"
+    ],
+    "takes": 2,
+    "gate": {
+     "accuracy": 0.9,
+     "wilson_low": 0.8,
+     "coverage": 0.6
+    }
+   },
+   "rule": "both-agree restricted to cells that pass: soft_i, hard_y, loan_hard_app_now; CANNOT_TELL for: soft_e, hard_e",
+   "cells_pass": {
+    "soft_e": false,
+    "hard_e": false,
+    "soft_i": true,
+    "hard_y": true,
+    "loan_hard_app_now": true
+   }
+  },
+  "VOICE": {
+   "held_out": {
+    "words_per_pole": {
+     "voice_voiced": {
+      "n_words": 21,
+      "accuracy": 0.0,
+      "wilson_low": 0.0,
+      "coverage": 0.095,
+      "gate_pass": false,
+      "right": 0,
+      "wrong": 2,
+      "cannot_tell": 19
+     },
+     "voice_voiceless": {
+      "n_words": 27,
+      "accuracy": 1.0,
+      "wilson_low": 0.757,
+      "coverage": 0.444,
+      "gate_pass": false,
+      "right": 12,
+      "wrong": 0,
+      "cannot_tell": 15
+     }
+    },
+    "voices": [
+     "F3",
+     "M3",
+     "F2"
+    ],
+    "takes": 2
+   },
+   "rule": "both-agree restricted to poles that pass: ; CANNOT_TELL for: voice_voiced, voice_voiceless",
+   "cells_pass": {
+    "voice_voiced": false,
+    "voice_voiceless": false
+   }
+  },
+  "applied": false
+ },
+ "words": {
+  "hard_e/raw": [
+   {
+    "word": "tejto",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "ten",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.944,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "prezidenta",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.944,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "miestneho",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.278,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.5,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.278,
+      "probe": 0.5
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": null
+     }
+    }
+   },
+   {
+    "word": "teóriu",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.667,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.667
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "bezpečné",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.944,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "doterajšie",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "planét",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "septembri",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "tentoraz",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "teológov",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.611,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.611
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "vtedajší",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "absolútnej",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "agresívneho",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "aténského",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.444,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.389,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.444,
+      "probe": 0.389
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "bohatého",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.944,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "dvadsiateho",
+    "verdict_py": {
+     "verdict": "WRONG",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.111,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.111,
+      "probe": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "WRONG",
+     "reason": null,
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "epidémie",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.667,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.667
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "feudálneho",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "generácii",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "hriešnej",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "hypotéza",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "ideám",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.778,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.556,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.778,
+      "probe": 0.556
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "iracionálnej",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "kultúrneho",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "literárna",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.778,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.778
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "majster",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   }
+  ],
+  "hard_y/raw": [
+   {
+    "word": "strany",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "hlavný",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.889,
+      "probe": 0.778
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "mladý",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.667,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "slnečný",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "dôležitý",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.944,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "posledný",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.944,
+      "probe": 0.778
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "vlastný",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.944,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "zlatý",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "zvolený",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "bezdetný",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.944,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "bezfarebný",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.944,
+      "probe": 0.778
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "brány",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "dnešný",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.778,
+      "probe": 0.833
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "dvojitý",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "federálny",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "štyri",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.944,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "dýchať",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.722,
+      "probe": 0.667
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "vždycky",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.167,
+      "probe": 0.722
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "pekných",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.667,
+      "probe": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "dymu",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.5,
+      "probe": 0.5
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": null,
+      "probe": null
+     }
+    }
+   },
+   {
+    "word": "dýka",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.444,
+      "probe": 0.778
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "svätyňa",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.667,
+      "probe": 0.222
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "dymom",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.667,
+      "probe": 0.833
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "jedných",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.833,
+      "probe": 0.778
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "týfus",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.833
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "dyme",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.611,
+      "probe": 0.556
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "motýlí",
+    "verdict_py": null,
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.667
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   }
+  ],
+  "loan_hard/fixed": [
+   {
+    "word": "tunika",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "tunike",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.833,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.833,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "tunel",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "tunela",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "paniky",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.944,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.944,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "panike",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "nekropoly",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "kredencov",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.944,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.944,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "tuniku",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.944,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.944,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "tuniky",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.944,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.944,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "tunikách",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.778,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.778,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "paniku",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.889,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.889,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "panika",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "audienciu",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.889,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.5,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.889,
+      "probe": 0.5
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": null
+     }
+    }
+   },
+   {
+    "word": "kliniku",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.944,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "klinike",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.889,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.889,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.889,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "klinika",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.889,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.722,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.889,
+      "probe": 0.722
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "kliniky",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.889,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.889,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "manikúru",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.944,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   }
+  ],
+  "loan_hard/live": [
+   {
+    "word": "politika",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "organizácie",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "kritika",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.944,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "automaticky",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "aktivizmu",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.889,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "antickej",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.722,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.722
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "antihmotou",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": null,
+       "n": 0
+      },
+      "probe": {
+       "right_fraction": null,
+       "n": 0
+      }
+     }
+    },
+    "decision": {
+     "expected": null,
+     "expected_set": [],
+     "fractions": {
+      "phones": null,
+      "probe": null
+     },
+     "n": {
+      "phones": 0,
+      "probe": 0
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": null,
+      "probe": null
+     }
+    }
+   },
+   {
+    "word": "antiky",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "antisemitsky",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "asketizme",
+    "verdict_py": {
+     "verdict": "WRONG",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.056,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.056,
+      "probe": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "WRONG",
+     "reason": null,
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "astronauti",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "axiomaticky",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "biodiverzity",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.722,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.722
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "botanike",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.556,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.889,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.556,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "diktatúru",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.5,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.667,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.5,
+      "probe": 0.667
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": null,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "diplomacia",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.722,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.222,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.722,
+      "probe": 0.222
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "encyklopedistu",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.778,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.833,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.778,
+      "probe": 0.833
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "exkomunikácia",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.944,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "informatiky",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.944,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "inkognito",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.056,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.444,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.056,
+      "probe": 0.444
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "kolonizácie",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "komunikácia",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.889,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "mechaniky",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.556,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.556
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "metodike",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.722,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.889,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.722,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "motivácií",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": null,
+       "n": 0
+      },
+      "probe": {
+       "right_fraction": null,
+       "n": 0
+      }
+     }
+    },
+    "decision": {
+     "expected": null,
+     "expected_set": [],
+     "fractions": {
+      "phones": null,
+      "probe": null
+     },
+     "n": {
+      "phones": 0,
+      "probe": 0
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": null,
+      "probe": null
+     }
+    }
+   },
+   {
+    "word": "optické",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "optimizmu",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.944,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "participácia",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "periodiku",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.667,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.389,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.667,
+      "probe": 0.389
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "pietizmu",
+    "verdict_py": {
+     "verdict": "WRONG",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "WRONG",
+     "reason": null,
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   }
+  ],
+  "loan_hard/unfixed": [
+   {
+    "word": "tunika",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.278,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.278
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "tunike",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.444,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.444
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "tunel",
+    "verdict_py": {
+     "verdict": "WRONG",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.056,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.056
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "WRONG",
+     "reason": null,
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "tunela",
+    "verdict_py": {
+     "verdict": "WRONG",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "WRONG",
+     "reason": null,
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "paniky",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.611,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.611
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "panike",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.611,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.611
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "nekropoly",
+    "verdict_py": {
+     "verdict": "WRONG",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.056,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.056
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "WRONG",
+     "reason": null,
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "kredencov",
+    "verdict_py": {
+     "verdict": "WRONG",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "WRONG",
+     "reason": null,
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "tuniku",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.333,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.333
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "tuniky",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.611,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.611
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "tunikách",
+    "verdict_py": {
+     "verdict": "WRONG",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.222,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.222
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "WRONG",
+     "reason": null,
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "paniku",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.444,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.444
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "panika",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.333,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.333
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "audienciu",
+    "verdict_py": {
+     "verdict": "WRONG",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "WRONG",
+     "reason": null,
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "kliniku",
+    "verdict_py": {
+     "verdict": "WRONG",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.167,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.167
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "WRONG",
+     "reason": null,
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "klinike",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.278,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.278
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "klinika",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.278,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.278
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "kliniky",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.444,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.444
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "manikúru",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.5,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "hard",
+     "expected_set": [
+      "hard"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.5
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": null
+     }
+    }
+   }
+  ],
+  "soft_e/raw": [
+   {
+    "word": "kde",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "nej",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.944,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.667,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 0.944,
+      "probe": 0.667
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "vrátane",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "ide",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "vláde",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "deň",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "obyvateľov",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "nebol",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.722,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.722
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "nechcel",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.833,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.833
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "nemeckej",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.889,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "veliteľ",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.833,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 0.833,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "dnešná",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.611,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.611
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "dodnes",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.5,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.5
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": null
+     }
+    }
+   },
+   {
+    "word": "kmene",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "krajine",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "menej",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "nechal",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.833,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.833
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "neskoršie",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.889,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "piesne",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.833,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.833
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "slnečný",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.5,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.5
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": null
+     }
+    }
+   },
+   {
+    "word": "spisovateľov",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "telies",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.167,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.556,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 0.167,
+      "probe": 0.556
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "vedeckej",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.667,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.667
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "fyzikálne",
+    "verdict_py": {
+     "verdict": "WRONG",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.111,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 0.111,
+      "probe": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "WRONG",
+     "reason": null,
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "guinessovej",
+    "verdict_py": {
+     "verdict": "WRONG",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "probe": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "WRONG",
+     "reason": null,
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "kódexu",
+    "verdict_py": {
+     "verdict": "WRONG",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.222,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 0.222,
+      "probe": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "WRONG",
+     "reason": null,
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "nedostatočná",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.889,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   }
+  ],
+  "soft_i/raw": [
+   {
+    "word": "narodil",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "rodiny",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "dní",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.944,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.778,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 0.944,
+      "probe": 0.778
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "nijako",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.944,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "tajomníkom",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "janičiari",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.833,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.833
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "kniha",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.667,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.667
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "knihách",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.611,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.611
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "zabrániť",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.667,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.667
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "bratislavského",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.611,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.889,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 0.611,
+      "probe": 0.889
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "básni",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.944,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.667,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 0.944,
+      "probe": 0.667
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "divočiny",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.278,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.444,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 0.278,
+      "probe": 0.444
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "dôstojníkov",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "gréčtinu",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "hranice",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.611,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.611
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "hrdinovia",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "jediným",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "knihe",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.833,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.389,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 0.833,
+      "probe": 0.389
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "probe": false
+     }
+    }
+   },
+   {
+    "word": "letiska",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "mních",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.778,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.778
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "ničí",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.833,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 0.833
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "nízku",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "nízkym",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "obsadil",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "odsúdil",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.444,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 0.944,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 0.444,
+      "probe": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "opustiť",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.778,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 0.778,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   },
+   {
+    "word": "platiť",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "probe": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "soft",
+     "expected_set": [
+      "soft"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "probe": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "probe": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "probe": true
+     }
+    }
+   }
+  ],
+  "voice_voiced/raw": [
+   {
+    "word": "basketbal",
+    "verdict_py": {
+     "verdict": "WRONG",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 0.0,
+      "letters": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "WRONG",
+     "reason": null,
+     "majority_right": {
+      "phones": false,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "kde",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.167,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.167
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": true,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "futbalista",
+    "verdict_py": {
+     "verdict": "WRONG",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.056,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.056,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 0.056,
+      "letters": 0.056
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "WRONG",
+     "reason": null,
+     "majority_right": {
+      "phones": false,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "thajského",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.556,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.556
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "lesbický",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.056,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.056
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": true,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "basketbal",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.056,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.056
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": true,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "fosgén",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.889,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 0.889,
+      "letters": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": true,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "afganistan",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": null,
+       "n": 0
+      },
+      "letters": {
+       "right_fraction": null,
+       "n": 0
+      }
+     }
+    },
+    "decision": {
+     "expected": null,
+     "expected_set": [],
+     "fractions": {
+      "phones": null,
+      "letters": null
+     },
+     "n": {
+      "phones": 0,
+      "letters": 0
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": null,
+      "letters": null
+     }
+    }
+   },
+   {
+    "word": "futbalista",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.111,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.111
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": true,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "štokholme",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": true,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "lesbický",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.389,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.389
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "apartheid",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.111,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.111
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": true,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "anekdota",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": true,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "káthmandu",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.5,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.5
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "letters": null
+     }
+    }
+   },
+   {
+    "word": "desaťboj",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": true,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "mečbal",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.111,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.111
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": true,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "fosgén",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": true,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "esbéeska",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.5,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.5
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "letters": null
+     }
+    }
+   },
+   {
+    "word": "esbjerg",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": true,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "štrasburg",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.167,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.167
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": true,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "rádžasthán",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.167,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiced",
+     "expected_set": [
+      "voiced"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.167
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": true,
+      "letters": false
+     }
+    }
+   }
+  ],
+  "voice_voiceless/raw": [
+   {
+    "word": "keď",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.389,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.556,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 0.389,
+      "letters": 0.556
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "podporu",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "pod",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.333,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 0.333,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "predsedom",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "nad",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.333,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 0.333,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "bezpečnosti",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "bez",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.333,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 0.333,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "otázky",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "pápež",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.389,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 0.389,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "občas",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "napríklad",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.278,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.056,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 0.278,
+      "letters": 0.056
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "podpísal",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.667,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 0.667,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "pôvod",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.333,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.667,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 0.333,
+      "letters": 0.667
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "vzťahy",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.944,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 0.944,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "bezpečnosti",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 0.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "listeners-disagree",
+     "majority_right": {
+      "phones": true,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "nízku",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "vôd",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.278,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.944,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 0.278,
+      "letters": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "nízkym",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "med",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.667,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 0.667,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": true,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "obchodnej",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "muž",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.389,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.278,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 0.389,
+      "letters": 0.278
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "letters": false
+     }
+    }
+   },
+   {
+    "word": "obsadil",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "západ",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.278,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 0.278,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "občianska",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 1.0,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 1.0,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "kríž",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.333,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 0.944,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 0.333,
+      "letters": 0.944
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "odpor",
+    "verdict_py": {
+     "verdict": "RIGHT",
+     "reason": null,
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.944,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 0.944,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "RIGHT",
+     "reason": null,
+     "majority_right": {
+      "phones": true,
+      "letters": true
+     }
+    }
+   },
+   {
+    "word": "kód",
+    "verdict_py": {
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "listeners": {
+      "phones": {
+       "right_fraction": 0.278,
+       "n": 18
+      },
+      "letters": {
+       "right_fraction": 1.0,
+       "n": 18
+      }
+     }
+    },
+    "decision": {
+     "expected": "voiceless",
+     "expected_set": [
+      "voiceless"
+     ],
+     "fractions": {
+      "phones": 0.278,
+      "letters": 1.0
+     },
+     "n": {
+      "phones": 18,
+      "letters": 18
+     },
+     "verdict": "CANNOT_TELL",
+     "reason": "unstable",
+     "majority_right": {
+      "phones": false,
+      "letters": true
+     }
+    }
+   }
+  ],
+  "loan_hard/app_now": []
+ }
+}

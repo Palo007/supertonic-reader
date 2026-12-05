@@ -1,0 +1,20 @@
+{
+ "thresholds": {
+  "t": -5.0055,
+  "d": -6.094,
+  "n": -2.3565,
+  "l": -9.858
+ },
+ "agreement": [
+  533,
+  576
+ ],
+ "voices": [
+  "F1",
+  "M1",
+  "F3",
+  "M3"
+ ],
+ "renders": 2,
+ "note": "written by tools/sk_loop/calibrate.py - do not hand-edit"
+}

@@ -1,0 +1,77 @@
+{
+ "url": "https://zive.aktuality.sk/clanok/OWizEBr/velky-uspech-slovenskych-studentov-naucili-ai-pocut-poziar-skor-nez-ho-vidiet-dostali-sa-do-top5-vo-svete-a-caka-ich-finale/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "System FireSonics pomocou AI analyzuje zvuky z okolia a rozpoznava poziar",
+   "any": [
+    "analyzuje zvuky z okolia"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Projekt michalovskych studentov sa dostal medzi piatku najlepsich na svete",
+   "any": [
+    "medzi päť najlepších projektov"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Poziar prezradi aj charakteristicky zvuk, nielen dym a plamene",
+   "any": [
+    "nemusí prezradiť iba dym, plamene"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Zvukova detekcia nie je odkazana na priamu viditelnost poziaru",
+   "any": [
+    "nie je odkázaná na priamu viditeľnosť"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "FireSonics je zatial iba teoretickym konceptom",
+   "any": [
+    "teoretickým konceptom"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Studenti ziskali moznost mentoringu z MIT",
+   "any": [
+    "mentoringu z najprestížnejšej IT univerzity"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Predseda FIRST Global: nevznikol ako skolske cvicenie, riesi problem hasicov",
+   "any": [
+    "problém, s ktorým zápasia hasiči"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Maly ohen sa moze rychlo rozsirit na velke uzemie",
+   "any": [
+    "rýchlo rozšíriť na veľké územie"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}

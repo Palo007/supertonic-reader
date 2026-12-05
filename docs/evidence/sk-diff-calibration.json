@@ -1,0 +1,3684 @@
+{
+ "date": "2026-11-16",
+ "renders": {
+  "renders": 800,
+  "failed": 0,
+  "seconds": 1407,
+  "obs": 4528,
+  "skipped": 0
+ },
+ "voices": {
+  "fit": [
+   "F1",
+   "M1"
+  ],
+  "heldout": [
+   "F3",
+   "M3"
+  ]
+ },
+ "takes": 2,
+ "frames": [
+  "{a}, {b}, {c}, to sú slová.",
+  "Čítam slová: {a}, {b}, {c}."
+ ],
+ "n_words": {
+  "HIATUS": {
+   "diph": 40,
+   "hiatus": 40
+  },
+  "LENGTH": {
+   "long": 40,
+   "short": 40
+  },
+  "VOICE": {
+   "assim": 40,
+   "plain": 40
+  },
+  "SOFT": {
+   "soft": 20,
+   "hard": 20
+  }
+ },
+ "thresholds": {
+  "HIATUS": {
+   "status": "cannot-hear",
+   "kinds": {
+    "iV": {
+     "thr": 3.299,
+     "dir": 1,
+     "margin": "syl",
+     "bal_acc_fit": 0.7111
+    }
+   },
+   "weak_pole": "diph,hiatus"
+  },
+  "LENGTH": {
+   "status": "cannot-hear",
+   "kinds": {},
+   "line": {
+    "thr": -3.9322,
+    "dir": 1,
+    "margin": "m",
+    "bal_acc_fit": 0.6644
+   },
+   "weak_pole": "short"
+  },
+  "VOICE": {
+   "status": "trusted",
+   "kinds": {},
+   "line": {
+    "thr": 1.0607,
+    "dir": 1,
+    "margin": "m",
+    "bal_acc_fit": 0.9092
+   },
+   "weak_pole": "assim"
+  },
+  "SOFT": {
+   "status": "trusted",
+   "kinds": {},
+   "line": {
+    "thr": -5.5007,
+    "dir": 1,
+    "margin": "m",
+    "bal_acc_fit": 0.9656
+   },
+   "basis": "this run 0.95 held-out (n=40 words) + prior calibration data/sk_judge_thresholds.json agreement 533/576"
+  }
+ },
+ "classes": {
+  "HIATUS": {
+   "fit": {
+    "n_words": {
+     "hiatus": 40,
+     "diph": 40
+    },
+    "agree": {
+     "hiatus": 0.75,
+     "diph": 0.675
+    },
+    "overall": 0.713,
+    "ci95": [
+     0.605,
+     0.8
+    ],
+    "n": 80,
+    "obs_agree": 0.711,
+    "disagreements": [
+     {
+      "word": "baktérie",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.31,
+      "n": 16
+     },
+     {
+      "word": "cieľ",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "daniela",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "diamant",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "diana",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "hovoria",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "india",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "kalifornia",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "musieť",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "myslieť",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "napriek",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "premiér",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "premiéra",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "priateľ",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "priateľka",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "robia",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "rádiu",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "teritórium",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "viac",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "vianoce",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "vziať",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "ľudia",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "žiadny",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.12,
+      "n": 8
+     }
+    ]
+   },
+   "heldout": {
+    "n_words": {
+     "hiatus": 40,
+     "diph": 40
+    },
+    "agree": {
+     "hiatus": 0.725,
+     "diph": 0.65
+    },
+    "overall": 0.688,
+    "ci95": [
+     0.579,
+     0.778
+    ],
+    "n": 80,
+    "obs_agree": 0.664,
+    "disagreements": [
+     {
+      "word": "baktérie",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.12,
+      "n": 16
+     },
+     {
+      "word": "chcieť",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "cieľ",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "daniela",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "diamant",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "diana",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "hovoria",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "india",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "kalifornia",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "miesto",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "miriam",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "napriek",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "nerozumiem",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "premiér",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "premiéra",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "priateľ",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "priateľka",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "robia",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "rádia",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "rádiu",
+      "pole": "hiatus",
+      "kind": "iV",
+      "truth": "hiatus",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "viac",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "vianoce",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "vziať",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "ľudia",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "žiadny",
+      "pole": "diph",
+      "kind": "iV",
+      "truth": "diph",
+      "agree": 0.25,
+      "n": 8
+     }
+    ]
+   },
+   "margins_compared": {
+    "syl": {
+     "entry": {
+      "thr": 3.299,
+      "dir": 1,
+      "margin": "syl",
+      "bal_acc_fit": 0.7111
+     },
+     "heldout": {
+      "n_words": {
+       "hiatus": 40,
+       "diph": 40
+      },
+      "agree": {
+       "hiatus": 0.725,
+       "diph": 0.65
+      },
+      "overall": 0.688,
+      "ci95": [
+       0.579,
+       0.778
+      ],
+      "n": 80,
+      "obs_agree": 0.664,
+      "disagreements": [
+       {
+        "word": "baktérie",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.12,
+        "n": 16
+       },
+       {
+        "word": "chcieť",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.5,
+        "n": 8
+       },
+       {
+        "word": "cieľ",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.25,
+        "n": 8
+       },
+       {
+        "word": "daniela",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.0,
+        "n": 8
+       },
+       {
+        "word": "diamant",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.25,
+        "n": 8
+       },
+       {
+        "word": "diana",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.5,
+        "n": 8
+       },
+       {
+        "word": "hovoria",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.5,
+        "n": 8
+       },
+       {
+        "word": "india",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.25,
+        "n": 8
+       },
+       {
+        "word": "kalifornia",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "miesto",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "miriam",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "napriek",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.25,
+        "n": 8
+       },
+       {
+        "word": "nerozumiem",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.5,
+        "n": 8
+       },
+       {
+        "word": "premiér",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "premiéra",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.12,
+        "n": 8
+       },
+       {
+        "word": "priateľ",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.0,
+        "n": 8
+       },
+       {
+        "word": "priateľka",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "robia",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.12,
+        "n": 8
+       },
+       {
+        "word": "rádia",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "rádiu",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "viac",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "vianoce",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "vziať",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.12,
+        "n": 8
+       },
+       {
+        "word": "ľudia",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.0,
+        "n": 8
+       },
+       {
+        "word": "žiadny",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.25,
+        "n": 8
+       }
+      ]
+     }
+    },
+    "glide": {
+     "entry": {
+      "thr": -1.9819,
+      "dir": -1,
+      "margin": "glide",
+      "bal_acc_fit": 0.6911
+     },
+     "heldout": {
+      "n_words": {
+       "hiatus": 40,
+       "diph": 40
+      },
+      "agree": {
+       "hiatus": 0.675,
+       "diph": 0.65
+      },
+      "overall": 0.662,
+      "ci95": [
+       0.554,
+       0.757
+      ],
+      "n": 80,
+      "obs_agree": 0.622,
+      "disagreements": [
+       {
+        "word": "baktérie",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.06,
+        "n": 16
+       },
+       {
+        "word": "batéria",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "chcieť",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "daniela",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.0,
+        "n": 8
+       },
+       {
+        "word": "diamant",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.25,
+        "n": 8
+       },
+       {
+        "word": "diana",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.25,
+        "n": 8
+       },
+       {
+        "word": "hovoria",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.5,
+        "n": 8
+       },
+       {
+        "word": "miesto",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "mária",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "napriek",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.5,
+        "n": 8
+       },
+       {
+        "word": "nerozumiem",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "piano",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.5,
+        "n": 8
+       },
+       {
+        "word": "premiér",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.5,
+        "n": 8
+       },
+       {
+        "word": "premiéra",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "priateľ",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.5,
+        "n": 8
+       },
+       {
+        "word": "robia",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.12,
+        "n": 8
+       },
+       {
+        "word": "rádia",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.5,
+        "n": 8
+       },
+       {
+        "word": "rádio",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.5,
+        "n": 8
+       },
+       {
+        "word": "rádiu",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "sofia",
+        "pole": "hiatus",
+        "kind": "iV",
+        "truth": "hiatus",
+        "agree": 0.5,
+        "n": 8
+       },
+       {
+        "word": "stretnutie",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.5,
+        "n": 8
+       },
+       {
+        "word": "tiež",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.5,
+        "n": 8
+       },
+       {
+        "word": "viac",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.25,
+        "n": 8
+       },
+       {
+        "word": "vianoce",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "zatiaľ",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.38,
+        "n": 8
+       },
+       {
+        "word": "ľudia",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.0,
+        "n": 8
+       },
+       {
+        "word": "žiadny",
+        "pole": "diph",
+        "kind": "iV",
+        "truth": "diph",
+        "agree": 0.38,
+        "n": 8
+       }
+      ]
+     }
+    }
+   },
+   "status": "cannot-hear",
+   "weak_pole": [
+    "diph",
+    "hiatus"
+   ]
+  },
+  "LENGTH": {
+   "fit": {
+    "n_words": {
+     "long": 40,
+     "short": 40
+    },
+    "agree": {
+     "long": 0.85,
+     "short": 0.45
+    },
+    "overall": 0.65,
+    "ci95": [
+     0.541,
+     0.745
+    ],
+    "n": 80,
+    "obs_agree": 0.667,
+    "disagreements": [
+     {
+      "word": "bude",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "budeš",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "celé",
+      "pole": "long",
+      "kind": "e",
+      "truth": "long",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "dieťa",
+      "pole": "short",
+      "kind": "a",
+      "truth": "short",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "dobré",
+      "pole": "long",
+      "kind": "e",
+      "truth": "long",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "idiot",
+      "pole": "short",
+      "kind": "i",
+      "truth": "short",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "india",
+      "pole": "short",
+      "kind": "i",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "išiel",
+      "pole": "short",
+      "kind": "i",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "lucia",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "milión",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "musieť",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "myslieť",
+      "pole": "short",
+      "kind": "i",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "najviac",
+      "pole": "short",
+      "kind": "a",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "napriek",
+      "pole": "short",
+      "kind": "a",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "nerozumiem",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "nervózny",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "niečo",
+      "pole": "short",
+      "kind": "o",
+      "truth": "short",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "polícia",
+      "pole": "long",
+      "kind": "i",
+      "truth": "long",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "prišiel",
+      "pole": "short",
+      "kind": "i",
+      "truth": "short",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "stretnutie",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "vedieť",
+      "pole": "short",
+      "kind": "e",
+      "truth": "short",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "vianoce",
+      "pole": "short",
+      "kind": "e",
+      "truth": "short",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "vidieť",
+      "pole": "short",
+      "kind": "i",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "ďakujem",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "ľudia",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "šampión",
+      "pole": "long",
+      "kind": "o",
+      "truth": "long",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "žiaden",
+      "pole": "short",
+      "kind": "e",
+      "truth": "short",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "žiadny",
+      "pole": "short",
+      "kind": "i",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     }
+    ]
+   },
+   "heldout": {
+    "n_words": {
+     "long": 40,
+     "short": 40
+    },
+    "agree": {
+     "long": 1.0,
+     "short": 0.2
+    },
+    "overall": 0.6,
+    "ci95": [
+     0.49,
+     0.7
+    ],
+    "n": 80,
+    "obs_agree": 0.611,
+    "disagreements": [
+     {
+      "word": "bude",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "budeš",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "dievča",
+      "pole": "short",
+      "kind": "a",
+      "truth": "short",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "dieťa",
+      "pole": "short",
+      "kind": "a",
+      "truth": "short",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "idiot",
+      "pole": "short",
+      "kind": "i",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "india",
+      "pole": "short",
+      "kind": "i",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "išiel",
+      "pole": "short",
+      "kind": "i",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "kalifornia",
+      "pole": "short",
+      "kind": "i",
+      "truth": "short",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "koniec",
+      "pole": "short",
+      "kind": "o",
+      "truth": "short",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "lucia",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "mesiac",
+      "pole": "short",
+      "kind": "e",
+      "truth": "short",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "miesto",
+      "pole": "short",
+      "kind": "o",
+      "truth": "short",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "musieť",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "myslieť",
+      "pole": "short",
+      "kind": "i",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "najviac",
+      "pole": "short",
+      "kind": "a",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "napriek",
+      "pole": "short",
+      "kind": "a",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "nerozumiem",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.12,
+      "n": 8
+     },
+     {
+      "word": "niečo",
+      "pole": "short",
+      "kind": "o",
+      "truth": "short",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "prišiel",
+      "pole": "short",
+      "kind": "i",
+      "truth": "short",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "robia",
+      "pole": "short",
+      "kind": "o",
+      "truth": "short",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "sedieť",
+      "pole": "short",
+      "kind": "e",
+      "truth": "short",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "stretnutie",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "vedieť",
+      "pole": "short",
+      "kind": "e",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "vianoce",
+      "pole": "short",
+      "kind": "e",
+      "truth": "short",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "vidieť",
+      "pole": "short",
+      "kind": "i",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "zatiaľ",
+      "pole": "short",
+      "kind": "a",
+      "truth": "short",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "zomrieť",
+      "pole": "short",
+      "kind": "o",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "ďakujem",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "ľudia",
+      "pole": "short",
+      "kind": "u",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "šťastie",
+      "pole": "short",
+      "kind": "a",
+      "truth": "short",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "žiaden",
+      "pole": "short",
+      "kind": "e",
+      "truth": "short",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "žiadny",
+      "pole": "short",
+      "kind": "i",
+      "truth": "short",
+      "agree": 0.0,
+      "n": 8
+     }
+    ]
+   },
+   "status": "cannot-hear",
+   "weak_pole": [
+    "short"
+   ]
+  },
+  "VOICE": {
+   "fit": {
+    "n_words": {
+     "assim": 40,
+     "plain": 40
+    },
+    "agree": {
+     "assim": 0.875,
+     "plain": 1.0
+    },
+    "overall": 0.938,
+    "ci95": [
+     0.862,
+     0.973
+    ],
+    "n": 80,
+    "obs_agree": 0.927,
+    "disagreements": [
+     {
+      "word": "dofrasa",
+      "pole": "assim",
+      "kind": "f-v",
+      "truth": "voiced",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "dážď",
+      "pole": "assim",
+      "kind": "ʃ-ʒ",
+      "truth": "voiceless",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "futbal",
+      "pole": "assim",
+      "kind": "t-d",
+      "truth": "voiced",
+      "agree": 0.25,
+      "n": 8
+     },
+     {
+      "word": "kufrík",
+      "pole": "assim",
+      "kind": "f-v",
+      "truth": "voiced",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "mozog",
+      "pole": "assim",
+      "kind": "k-ɡ",
+      "truth": "voiceless",
+      "agree": 0.5,
+      "n": 8
+     }
+    ]
+   },
+   "heldout": {
+    "n_words": {
+     "assim": 40,
+     "plain": 40
+    },
+    "agree": {
+     "assim": 0.825,
+     "plain": 1.0
+    },
+    "overall": 0.912,
+    "ci95": [
+     0.83,
+     0.957
+    ],
+    "n": 80,
+    "obs_agree": 0.918,
+    "disagreements": [
+     {
+      "word": "blog",
+      "pole": "assim",
+      "kind": "k-ɡ",
+      "truth": "voiceless",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "dofrasa",
+      "pole": "assim",
+      "kind": "f-v",
+      "truth": "voiced",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "dážď",
+      "pole": "assim",
+      "kind": "ʃ-ʒ",
+      "truth": "voiceless",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "futbal",
+      "pole": "assim",
+      "kind": "t-d",
+      "truth": "voiced",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "kufrík",
+      "pole": "assim",
+      "kind": "f-v",
+      "truth": "voiced",
+      "agree": 0.0,
+      "n": 8
+     },
+     {
+      "word": "mozog",
+      "pole": "assim",
+      "kind": "k-ɡ",
+      "truth": "voiceless",
+      "agree": 0.38,
+      "n": 8
+     },
+     {
+      "word": "takže",
+      "pole": "assim",
+      "kind": "k-ɡ",
+      "truth": "voiced",
+      "agree": 0.5,
+      "n": 8
+     }
+    ]
+   },
+   "status": "trusted",
+   "weak_pole": [
+    "assim"
+   ]
+  },
+  "SOFT": {
+   "fit": {
+    "n_words": {
+     "hard": 20,
+     "soft": 20
+    },
+    "agree": {
+     "hard": 1.0,
+     "soft": 0.95
+    },
+    "overall": 0.975,
+    "ci95": [
+     0.871,
+     0.996
+    ],
+    "n": 40,
+    "obs_agree": 0.966,
+    "disagreements": [
+     {
+      "word": "šťastia",
+      "pole": "soft",
+      "kind": "t",
+      "truth": "soft",
+      "agree": 0.38,
+      "n": 8
+     }
+    ]
+   },
+   "heldout": {
+    "n_words": {
+     "hard": 20,
+     "soft": 20
+    },
+    "agree": {
+     "hard": 0.95,
+     "soft": 0.95
+    },
+    "overall": 0.95,
+    "ci95": [
+     0.835,
+     0.986
+    ],
+    "n": 40,
+    "obs_agree": 0.963,
+    "disagreements": [
+     {
+      "word": "šťastia",
+      "pole": "soft",
+      "kind": "t",
+      "truth": "soft",
+      "agree": 0.5,
+      "n": 8
+     },
+     {
+      "word": "žiadny",
+      "pole": "hard",
+      "kind": "n",
+      "truth": "hard",
+      "agree": 0.5,
+      "n": 8
+     }
+    ]
+   },
+   "status": "trusted",
+   "weak_pole": []
+  }
+ },
+ "controls": {
+  "HIATUS": {
+   "diph": [
+    {
+     "word": "niečo",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "ɲ j e tʃ o"
+    },
+    {
+     "word": "viac",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "v j a ts"
+    },
+    {
+     "word": "niekto",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "ɲ j e k t o"
+    },
+    {
+     "word": "tiež",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "c j e ʃ"
+    },
+    {
+     "word": "ľudia",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "ʎ u ɟ j a"
+    },
+    {
+     "word": "vedieť",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "v e ɟ j e c"
+    },
+    {
+     "word": "miesto",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "m j e s t o"
+    },
+    {
+     "word": "vidieť",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "v i ɟ j e c"
+    },
+    {
+     "word": "prišiel",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "p r i ʃ j e l"
+    },
+    {
+     "word": "peniaze",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "p e ɲ j a z e"
+    },
+    {
+     "word": "dieťa",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "ɟ j e c a"
+    },
+    {
+     "word": "dievča",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "ɟ j e v tʃ a"
+    },
+    {
+     "word": "musieť",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "m u s j e c"
+    },
+    {
+     "word": "žiadny",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "ʒ j a d n i"
+    },
+    {
+     "word": "koniec",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "k o ɲ j e ts"
+    },
+    {
+     "word": "zatiaľ",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "z a c j a ʎ"
+    },
+    {
+     "word": "priateľ",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "p r j a c e ʎ"
+    },
+    {
+     "word": "vziať",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "v z j a c"
+    },
+    {
+     "word": "šťastie",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "ʃ c a s c j e"
+    },
+    {
+     "word": "išiel",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "i ʃ j e l"
+    },
+    {
+     "word": "niekoľko",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "ɲ j e k o ʎ k o"
+    },
+    {
+     "word": "robia",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "r o b j a"
+    },
+    {
+     "word": "dievčatá",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "ɟ j e v tʃ a t aː"
+    },
+    {
+     "word": "chcieť",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "x ts j e c"
+    },
+    {
+     "word": "myslieť",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "m i s ʎ j e c"
+    },
+    {
+     "word": "šiel",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "ʃ j e l"
+    },
+    {
+     "word": "žiaden",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "ʒ j a d e n"
+    },
+    {
+     "word": "hovoria",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "h o v o r j a"
+    },
+    {
+     "word": "zomrieť",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "z o m r j e c"
+    },
+    {
+     "word": "mesiac",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "m e s j a ts"
+    },
+    {
+     "word": "šťastia",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "ʃ c a s c j a"
+    },
+    {
+     "word": "stretnutie",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "s t r e t n u c j e"
+    },
+    {
+     "word": "nerozumiem",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "ɲ e r o z u m j e m"
+    },
+    {
+     "word": "najviac",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "n a j v j a ts"
+    },
+    {
+     "word": "napriek",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "n a p r j e k"
+    },
+    {
+     "word": "priateľka",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "p r j a c e ʎ k a"
+    },
+    {
+     "word": "vianoce",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "v j a n o ts e"
+    },
+    {
+     "word": "sedieť",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "s e ɟ j e c"
+    },
+    {
+     "word": "cieľ",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "ts j e ʎ"
+    },
+    {
+     "word": "lietadlo",
+     "kind": "iV",
+     "truth": "diph",
+     "phones": "l j e t a d l o"
+    }
+   ],
+   "hiatus": [
+    {
+     "word": "polícia",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "p o l iː ts i a"
+    },
+    {
+     "word": "idiot",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "i ɟ i o t"
+    },
+    {
+     "word": "situácia",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "s i t u aː ts i a"
+    },
+    {
+     "word": "situáciu",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "s i t u aː ts i u"
+    },
+    {
+     "word": "génius",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "ɡ eː n i u s"
+    },
+    {
+     "word": "rádio",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "r aː d i j o"
+    },
+    {
+     "word": "mária",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "m aː r i a"
+    },
+    {
+     "word": "teória",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "t e oː r i a"
+    },
+    {
+     "word": "akcia",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "a k ts i a"
+    },
+    {
+     "word": "história",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "h i s t oː r i a"
+    },
+    {
+     "word": "rádiu",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "r aː d i u"
+    },
+    {
+     "word": "diana",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "d i a n a"
+    },
+    {
+     "word": "informácia",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "i n f o r m aː ts i a"
+    },
+    {
+     "word": "seriál",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "s e r i aː l"
+    },
+    {
+     "word": "diamant",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "d i a m a n t"
+    },
+    {
+     "word": "júlia",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "j uː l i a"
+    },
+    {
+     "word": "daniela",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "d a ɲ i e l a"
+    },
+    {
+     "word": "galaxie",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "ɡ a l a k s i e"
+    },
+    {
+     "word": "lekcia",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "l e k ts i a"
+    },
+    {
+     "word": "premiér",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "p r e m i eː r"
+    },
+    {
+     "word": "india",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "i n d i a"
+    },
+    {
+     "word": "sofia",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "s o f i a"
+    },
+    {
+     "word": "generácia",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "ɡ e n e r aː ts i a"
+    },
+    {
+     "word": "rádia",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "r aː d i a"
+    },
+    {
+     "word": "revolúcia",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "r e v o l uː ts i a"
+    },
+    {
+     "word": "fotografia",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "f o t o ɡ r a f i a"
+    },
+    {
+     "word": "kalifornia",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "k a l i f o r n i a"
+    },
+    {
+     "word": "televízia",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "t e l e v iː z i a"
+    },
+    {
+     "word": "gravitácia",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "ɡ r a v i t aː ts i a"
+    },
+    {
+     "word": "baktérie",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "b a k t eː r i e"
+    },
+    {
+     "word": "premiéra",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "p r e m i eː r a"
+    },
+    {
+     "word": "revolúciu",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "r e v o l uː ts i u"
+    },
+    {
+     "word": "priorita",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "p r i o r i t a"
+    },
+    {
+     "word": "demokracia",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "d e m o k r a ts i a"
+    },
+    {
+     "word": "batéria",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "b a t eː r i a"
+    },
+    {
+     "word": "gabriela",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "ɡ a b r i e l a"
+    },
+    {
+     "word": "lucia",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "l u ts i a"
+    },
+    {
+     "word": "teritórium",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "t e r i t oː r i u m"
+    },
+    {
+     "word": "miriam",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "m i r i a m"
+    },
+    {
+     "word": "piano",
+     "kind": "iV",
+     "truth": "hiatus",
+     "phones": "p i a n o"
+    }
+   ]
+  },
+  "LENGTH": {
+   "long": [
+    {
+     "word": "dievčatá",
+     "kind": "a",
+     "truth": "long",
+     "phones": "ɟ j e v tʃ a t aː"
+    },
+    {
+     "word": "génius",
+     "kind": "e",
+     "truth": "long",
+     "phones": "ɡ eː n i u s"
+    },
+    {
+     "word": "polícia",
+     "kind": "i",
+     "truth": "long",
+     "phones": "p o l iː ts i a"
+    },
+    {
+     "word": "teória",
+     "kind": "o",
+     "truth": "long",
+     "phones": "t e oː r i a"
+    },
+    {
+     "word": "júlia",
+     "kind": "u",
+     "truth": "long",
+     "phones": "j uː l i a"
+    },
+    {
+     "word": "rádio",
+     "kind": "a",
+     "truth": "long",
+     "phones": "r aː d i j o"
+    },
+    {
+     "word": "baktérie",
+     "kind": "e",
+     "truth": "long",
+     "phones": "b a k t eː r i e"
+    },
+    {
+     "word": "prosím",
+     "kind": "i",
+     "truth": "long",
+     "phones": "p r o s iː m"
+    },
+    {
+     "word": "história",
+     "kind": "o",
+     "truth": "long",
+     "phones": "h i s t oː r i a"
+    },
+    {
+     "word": "revolúcia",
+     "kind": "u",
+     "truth": "long",
+     "phones": "r e v o l uː ts i a"
+    },
+    {
+     "word": "mária",
+     "kind": "a",
+     "truth": "long",
+     "phones": "m aː r i a"
+    },
+    {
+     "word": "batéria",
+     "kind": "e",
+     "truth": "long",
+     "phones": "b a t eː r i a"
+    },
+    {
+     "word": "ktorý",
+     "kind": "i",
+     "truth": "long",
+     "phones": "k t o r iː"
+    },
+    {
+     "word": "teritórium",
+     "kind": "o",
+     "truth": "long",
+     "phones": "t e r i t oː r i u m"
+    },
+    {
+     "word": "revolúciu",
+     "kind": "u",
+     "truth": "long",
+     "phones": "r e v o l uː ts i u"
+    },
+    {
+     "word": "rádiu",
+     "kind": "a",
+     "truth": "long",
+     "phones": "r aː d i u"
+    },
+    {
+     "word": "dobré",
+     "kind": "e",
+     "truth": "long",
+     "phones": "d o b r eː"
+    },
+    {
+     "word": "dobrý",
+     "kind": "i",
+     "truth": "long",
+     "phones": "d o b r iː"
+    },
+    {
+     "word": "nervózny",
+     "kind": "o",
+     "truth": "long",
+     "phones": "n e r v oː z n i"
+    },
+    {
+     "word": "majú",
+     "kind": "u",
+     "truth": "long",
+     "phones": "m a j uː"
+    },
+    {
+     "word": "rádia",
+     "kind": "a",
+     "truth": "long",
+     "phones": "r aː d i a"
+    },
+    {
+     "word": "problém",
+     "kind": "e",
+     "truth": "long",
+     "phones": "p r o b l eː m"
+    },
+    {
+     "word": "ľudí",
+     "kind": "i",
+     "truth": "long",
+     "phones": "ʎ u ɟ iː"
+    },
+    {
+     "word": "milión",
+     "kind": "o",
+     "truth": "long",
+     "phones": "m i ʎ i oː n"
+    },
+    {
+     "word": "budú",
+     "kind": "u",
+     "truth": "long",
+     "phones": "b u d uː"
+    },
+    {
+     "word": "stále",
+     "kind": "a",
+     "truth": "long",
+     "phones": "s t aː ʎ e"
+    },
+    {
+     "word": "celé",
+     "kind": "e",
+     "truth": "long",
+     "phones": "ts e l eː"
+    },
+    {
+     "word": "robíš",
+     "kind": "i",
+     "truth": "long",
+     "phones": "r o b iː ʃ"
+    },
+    {
+     "word": "európe",
+     "kind": "o",
+     "truth": "long",
+     "phones": "e w r oː p e"
+    },
+    {
+     "word": "celú",
+     "kind": "u",
+     "truth": "long",
+     "phones": "ts e l uː"
+    },
+    {
+     "word": "máme",
+     "kind": "a",
+     "truth": "long",
+     "phones": "m aː m e"
+    },
+    {
+     "word": "jedného",
+     "kind": "e",
+     "truth": "long",
+     "phones": "j e d n eː h o"
+    },
+    {
+     "word": "každý",
+     "kind": "i",
+     "truth": "long",
+     "phones": "k a ʒ d iː"
+    },
+    {
+     "word": "šampión",
+     "kind": "o",
+     "truth": "long",
+     "phones": "ʃ a m p i oː n"
+    },
+    {
+     "word": "dobrú",
+     "kind": "u",
+     "truth": "long",
+     "phones": "d o b r uː"
+    },
+    {
+     "word": "práve",
+     "kind": "a",
+     "truth": "long",
+     "phones": "p r aː v e"
+    },
+    {
+     "word": "pekné",
+     "kind": "e",
+     "truth": "long",
+     "phones": "p e k n eː"
+    },
+    {
+     "word": "celý",
+     "kind": "i",
+     "truth": "long",
+     "phones": "ts e l iː"
+    },
+    {
+     "word": "európy",
+     "kind": "o",
+     "truth": "long",
+     "phones": "e u r oː p i"
+    },
+    {
+     "word": "chcú",
+     "kind": "u",
+     "truth": "long",
+     "phones": "x ts uː"
+    }
+   ],
+   "short": [
+    {
+     "word": "dieťa",
+     "kind": "a",
+     "truth": "short",
+     "phones": "ɟ j e c a"
+    },
+    {
+     "word": "vedieť",
+     "kind": "e",
+     "truth": "short",
+     "phones": "v e ɟ j e c"
+    },
+    {
+     "word": "vidieť",
+     "kind": "i",
+     "truth": "short",
+     "phones": "v i ɟ j e c"
+    },
+    {
+     "word": "niečo",
+     "kind": "o",
+     "truth": "short",
+     "phones": "ɲ j e tʃ o"
+    },
+    {
+     "word": "ľudia",
+     "kind": "u",
+     "truth": "short",
+     "phones": "ʎ u ɟ j a"
+    },
+    {
+     "word": "dievča",
+     "kind": "a",
+     "truth": "short",
+     "phones": "ɟ j e v tʃ a"
+    },
+    {
+     "word": "peniaze",
+     "kind": "e",
+     "truth": "short",
+     "phones": "p e ɲ j a z e"
+    },
+    {
+     "word": "prišiel",
+     "kind": "i",
+     "truth": "short",
+     "phones": "p r i ʃ j e l"
+    },
+    {
+     "word": "niekto",
+     "kind": "o",
+     "truth": "short",
+     "phones": "ɲ j e k t o"
+    },
+    {
+     "word": "musieť",
+     "kind": "u",
+     "truth": "short",
+     "phones": "m u s j e c"
+    },
+    {
+     "word": "zatiaľ",
+     "kind": "a",
+     "truth": "short",
+     "phones": "z a c j a ʎ"
+    },
+    {
+     "word": "priateľ",
+     "kind": "e",
+     "truth": "short",
+     "phones": "p r j a c e ʎ"
+    },
+    {
+     "word": "žiadny",
+     "kind": "i",
+     "truth": "short",
+     "phones": "ʒ j a d n i"
+    },
+    {
+     "word": "miesto",
+     "kind": "o",
+     "truth": "short",
+     "phones": "m j e s t o"
+    },
+    {
+     "word": "stretnutie",
+     "kind": "u",
+     "truth": "short",
+     "phones": "s t r e t n u c j e"
+    },
+    {
+     "word": "šťastie",
+     "kind": "a",
+     "truth": "short",
+     "phones": "ʃ c a s c j e"
+    },
+    {
+     "word": "žiaden",
+     "kind": "e",
+     "truth": "short",
+     "phones": "ʒ j a d e n"
+    },
+    {
+     "word": "išiel",
+     "kind": "i",
+     "truth": "short",
+     "phones": "i ʃ j e l"
+    },
+    {
+     "word": "koniec",
+     "kind": "o",
+     "truth": "short",
+     "phones": "k o ɲ j e ts"
+    },
+    {
+     "word": "nerozumiem",
+     "kind": "u",
+     "truth": "short",
+     "phones": "ɲ e r o z u m j e m"
+    },
+    {
+     "word": "šťastia",
+     "kind": "a",
+     "truth": "short",
+     "phones": "ʃ c a s c j a"
+    },
+    {
+     "word": "mesiac",
+     "kind": "e",
+     "truth": "short",
+     "phones": "m e s j a ts"
+    },
+    {
+     "word": "myslieť",
+     "kind": "i",
+     "truth": "short",
+     "phones": "m i s ʎ j e c"
+    },
+    {
+     "word": "niekoľko",
+     "kind": "o",
+     "truth": "short",
+     "phones": "ɲ j e k o ʎ k o"
+    },
+    {
+     "word": "lucia",
+     "kind": "u",
+     "truth": "short",
+     "phones": "l u ts i a"
+    },
+    {
+     "word": "najviac",
+     "kind": "a",
+     "truth": "short",
+     "phones": "n a j v j a ts"
+    },
+    {
+     "word": "priateľka",
+     "kind": "e",
+     "truth": "short",
+     "phones": "p r j a c e ʎ k a"
+    },
+    {
+     "word": "idiot",
+     "kind": "i",
+     "truth": "short",
+     "phones": "i ɟ i o t"
+    },
+    {
+     "word": "robia",
+     "kind": "o",
+     "truth": "short",
+     "phones": "r o b j a"
+    },
+    {
+     "word": "bude",
+     "kind": "u",
+     "truth": "short",
+     "phones": "b u ɟ e"
+    },
+    {
+     "word": "napriek",
+     "kind": "a",
+     "truth": "short",
+     "phones": "n a p r j e k"
+    },
+    {
+     "word": "vianoce",
+     "kind": "e",
+     "truth": "short",
+     "phones": "v j a n o ts e"
+    },
+    {
+     "word": "india",
+     "kind": "i",
+     "truth": "short",
+     "phones": "i n d i a"
+    },
+    {
+     "word": "hovoria",
+     "kind": "o",
+     "truth": "short",
+     "phones": "h o v o r j a"
+    },
+    {
+     "word": "ďakujem",
+     "kind": "u",
+     "truth": "short",
+     "phones": "ɟ a k u j e m"
+    },
+    {
+     "word": "lietadlo",
+     "kind": "a",
+     "truth": "short",
+     "phones": "l j e t a d l o"
+    },
+    {
+     "word": "sedieť",
+     "kind": "e",
+     "truth": "short",
+     "phones": "s e ɟ j e c"
+    },
+    {
+     "word": "kalifornia",
+     "kind": "i",
+     "truth": "short",
+     "phones": "k a l i f o r n i a"
+    },
+    {
+     "word": "zomrieť",
+     "kind": "o",
+     "truth": "short",
+     "phones": "z o m r j e c"
+    },
+    {
+     "word": "budeš",
+     "kind": "u",
+     "truth": "short",
+     "phones": "b u ɟ e ʃ"
+    }
+   ]
+  },
+  "VOICE": {
+   "assim": [
+    {
+     "word": "dofrasa",
+     "kind": "f-v",
+     "truth": "voiced",
+     "phones": "d o v r a s a"
+    },
+    {
+     "word": "takže",
+     "kind": "k-ɡ",
+     "truth": "voiced",
+     "phones": "t a ɡ ʒ e"
+    },
+    {
+     "word": "spôsob",
+     "kind": "p-b",
+     "truth": "voiceless",
+     "phones": "s p w o s o p"
+    },
+    {
+     "word": "teraz",
+     "kind": "s-z",
+     "truth": "voiceless",
+     "phones": "t e r a s"
+    },
+    {
+     "word": "predsa",
+     "kind": "t-d",
+     "truth": "voiceless",
+     "phones": "p r e t s a"
+    },
+    {
+     "word": "všetci",
+     "kind": "v/f",
+     "truth": "voiceless",
+     "phones": "f ʃ e t ts i"
+    },
+    {
+     "word": "vrah",
+     "kind": "x-h",
+     "truth": "voiceless",
+     "phones": "v r a x"
+    },
+    {
+     "word": "tiež",
+     "kind": "ʃ-ʒ",
+     "truth": "voiceless",
+     "phones": "c j e ʃ"
+    },
+    {
+     "word": "kufrík",
+     "kind": "f-v",
+     "truth": "voiced",
+     "phones": "k u v r iː k"
+    },
+    {
+     "word": "mozog",
+     "kind": "k-ɡ",
+     "truth": "voiceless",
+     "phones": "m o z o k"
+    },
+    {
+     "word": "obchod",
+     "kind": "p-b",
+     "truth": "voiceless",
+     "phones": "o p x o t"
+    },
+    {
+     "word": "otázka",
+     "kind": "s-z",
+     "truth": "voiceless",
+     "phones": "o t aː s k a"
+    },
+    {
+     "word": "odpoveď",
+     "kind": "t-d",
+     "truth": "voiceless",
+     "phones": "o t p o v e c"
+    },
+    {
+     "word": "včera",
+     "kind": "v/f",
+     "truth": "voiceless",
+     "phones": "f tʃ e r a"
+    },
+    {
+     "word": "vzťah",
+     "kind": "x-h",
+     "truth": "voiceless",
+     "phones": "f s c a x"
+    },
+    {
+     "word": "taktiež",
+     "kind": "ʃ-ʒ",
+     "truth": "voiceless",
+     "phones": "t a k c j e ʃ"
+    },
+    {
+     "word": "blog",
+     "kind": "k-ɡ",
+     "truth": "voiceless",
+     "phones": "b l o k"
+    },
+    {
+     "word": "sľub",
+     "kind": "p-b",
+     "truth": "voiceless",
+     "phones": "s ʎ u p"
+    },
+    {
+     "word": "doteraz",
+     "kind": "s-z",
+     "truth": "voiceless",
+     "phones": "d o t e r a s"
+    },
+    {
+     "word": "futbal",
+     "kind": "t-d",
+     "truth": "voiced",
+     "phones": "f u d b a l"
+    },
+    {
+     "word": "všade",
+     "kind": "v/f",
+     "truth": "voiceless",
+     "phones": "f ʃ a ɟ e"
+    },
+    {
+     "word": "návrh",
+     "kind": "x-h",
+     "truth": "voiceless",
+     "phones": "n aː v r x"
+    },
+    {
+     "word": "ťažký",
+     "kind": "ʃ-ʒ",
+     "truth": "voiceless",
+     "phones": "c a ʃ k iː"
+    },
+    {
+     "word": "chlieb",
+     "kind": "p-b",
+     "truth": "voiceless",
+     "phones": "x ʎ j e p"
+    },
+    {
+     "word": "obraz",
+     "kind": "s-z",
+     "truth": "voiceless",
+     "phones": "o b r a s"
+    },
+    {
+     "word": "dedko",
+     "kind": "t-d",
+     "truth": "voiceless",
+     "phones": "ɟ e t k o"
+    },
+    {
+     "word": "vtip",
+     "kind": "v/f",
+     "truth": "voiceless",
+     "phones": "f c i p"
+    },
+    {
+     "word": "kníh",
+     "kind": "x-h",
+     "truth": "voiceless",
+     "phones": "k ɲ iː x"
+    },
+    {
+     "word": "súťaž",
+     "kind": "ʃ-ʒ",
+     "truth": "voiceless",
+     "phones": "s uː c a ʃ"
+    },
+    {
+     "word": "chrbte",
+     "kind": "p-b",
+     "truth": "voiceless",
+     "phones": "x r p c e"
+    },
+    {
+     "word": "bezpečnosť",
+     "kind": "s-z",
+     "truth": "voiceless",
+     "phones": "b e s p e tʃ n o s c"
+    },
+    {
+     "word": "nadšený",
+     "kind": "t-d",
+     "truth": "voiceless",
+     "phones": "n a t ʃ e n iː"
+    },
+    {
+     "word": "avšak",
+     "kind": "v/f",
+     "truth": "voiceless",
+     "phones": "a f ʃ a k"
+    },
+    {
+     "word": "sneh",
+     "kind": "x-h",
+     "truth": "voiceless",
+     "phones": "s ɲ e x"
+    },
+    {
+     "word": "dážď",
+     "kind": "ʃ-ʒ",
+     "truth": "voiceless",
+     "phones": "d aː ʃ c"
+    },
+    {
+     "word": "hrob",
+     "kind": "p-b",
+     "truth": "voiceless",
+     "phones": "h r o p"
+    },
+    {
+     "word": "vzťahu",
+     "kind": "s-z",
+     "truth": "voiceless",
+     "phones": "f s c a h u"
+    },
+    {
+     "word": "sladký",
+     "kind": "t-d",
+     "truth": "voiceless",
+     "phones": "s l a t k iː"
+    },
+    {
+     "word": "všetok",
+     "kind": "v/f",
+     "truth": "voiceless",
+     "phones": "f ʃ e t o k"
+    },
+    {
+     "word": "výťah",
+     "kind": "x-h",
+     "truth": "voiceless",
+     "phones": "v iː c a x"
+    }
+   ],
+   "plain": [
+    {
+     "word": "sofia",
+     "kind": "f-v",
+     "truth": "voiceless",
+     "phones": "s o f i a"
+    },
+    {
+     "word": "ďakujem",
+     "kind": "k-ɡ",
+     "truth": "voiceless",
+     "phones": "ɟ a k u j e m"
+    },
+    {
+     "word": "bude",
+     "kind": "p-b",
+     "truth": "voiced",
+     "phones": "b u ɟ e"
+    },
+    {
+     "word": "prosím",
+     "kind": "s-z",
+     "truth": "voiceless",
+     "phones": "p r o s iː m"
+    },
+    {
+     "word": "stále",
+     "kind": "t-d",
+     "truth": "voiceless",
+     "phones": "s t aː ʎ e"
+    },
+    {
+     "word": "viac",
+     "kind": "v/f",
+     "truth": "voiced",
+     "phones": "v j a ts"
+    },
+    {
+     "word": "jedného",
+     "kind": "x-h",
+     "truth": "voiced",
+     "phones": "j e d n eː h o"
+    },
+    {
+     "word": "budeš",
+     "kind": "ʃ-ʒ",
+     "truth": "voiceless",
+     "phones": "b u ɟ e ʃ"
+    },
+    {
+     "word": "fotografia",
+     "kind": "f-v",
+     "truth": "voiceless",
+     "phones": "f o t o ɡ r a f i a"
+    },
+    {
+     "word": "ktorý",
+     "kind": "k-ɡ",
+     "truth": "voiceless",
+     "phones": "k t o r iː"
+    },
+    {
+     "word": "práve",
+     "kind": "p-b",
+     "truth": "voiceless",
+     "phones": "p r aː v e"
+    },
+    {
+     "word": "miesto",
+     "kind": "s-z",
+     "truth": "voiceless",
+     "phones": "m j e s t o"
+    },
+    {
+     "word": "niekto",
+     "kind": "t-d",
+     "truth": "voiceless",
+     "phones": "ɲ j e k t o"
+    },
+    {
+     "word": "vedieť",
+     "kind": "v/f",
+     "truth": "voiced",
+     "phones": "v e ɟ j e c"
+    },
+    {
+     "word": "chcú",
+     "kind": "x-h",
+     "truth": "voiceless",
+     "phones": "x ts uː"
+    },
+    {
+     "word": "robíš",
+     "kind": "ʃ-ʒ",
+     "truth": "voiceless",
+     "phones": "r o b iː ʃ"
+    },
+    {
+     "word": "každý",
+     "kind": "k-ɡ",
+     "truth": "voiceless",
+     "phones": "k a ʒ d iː"
+    },
+    {
+     "word": "dobrý",
+     "kind": "p-b",
+     "truth": "voiced",
+     "phones": "d o b r iː"
+    },
+    {
+     "word": "peniaze",
+     "kind": "s-z",
+     "truth": "voiced",
+     "phones": "p e ɲ j a z e"
+    },
+    {
+     "word": "dobré",
+     "kind": "t-d",
+     "truth": "voiced",
+     "phones": "d o b r eː"
+    },
+    {
+     "word": "vidieť",
+     "kind": "v/f",
+     "truth": "voiced",
+     "phones": "v i ɟ j e c"
+    },
+    {
+     "word": "chcieť",
+     "kind": "x-h",
+     "truth": "voiceless",
+     "phones": "x ts j e c"
+    },
+    {
+     "word": "prišiel",
+     "kind": "ʃ-ʒ",
+     "truth": "voiceless",
+     "phones": "p r i ʃ j e l"
+    },
+    {
+     "word": "problém",
+     "kind": "p-b",
+     "truth": "voiceless",
+     "phones": "p r o b l eː m"
+    },
+    {
+     "word": "musieť",
+     "kind": "s-z",
+     "truth": "voiceless",
+     "phones": "m u s j e c"
+    },
+    {
+     "word": "budú",
+     "kind": "t-d",
+     "truth": "voiced",
+     "phones": "b u d uː"
+    },
+    {
+     "word": "dievča",
+     "kind": "v/f",
+     "truth": "voiced",
+     "phones": "ɟ j e v tʃ a"
+    },
+    {
+     "word": "hovoria",
+     "kind": "x-h",
+     "truth": "voiced",
+     "phones": "h o v o r j a"
+    },
+    {
+     "word": "žiadny",
+     "kind": "ʃ-ʒ",
+     "truth": "voiced",
+     "phones": "ʒ j a d n i"
+    },
+    {
+     "word": "dobrú",
+     "kind": "p-b",
+     "truth": "voiced",
+     "phones": "d o b r uː"
+    },
+    {
+     "word": "zatiaľ",
+     "kind": "s-z",
+     "truth": "voiced",
+     "phones": "z a c j a ʎ"
+    },
+    {
+     "word": "dievčatá",
+     "kind": "t-d",
+     "truth": "voiceless",
+     "phones": "ɟ j e v tʃ a t aː"
+    },
+    {
+     "word": "vziať",
+     "kind": "v/f",
+     "truth": "voiced",
+     "phones": "v z j a c"
+    },
+    {
+     "word": "história",
+     "kind": "x-h",
+     "truth": "voiced",
+     "phones": "h i s t oː r i a"
+    },
+    {
+     "word": "šťastie",
+     "kind": "ʃ-ʒ",
+     "truth": "voiceless",
+     "phones": "ʃ c a s c j e"
+    },
+    {
+     "word": "priateľ",
+     "kind": "p-b",
+     "truth": "voiceless",
+     "phones": "p r j a c e ʎ"
+    },
+    {
+     "word": "myslieť",
+     "kind": "s-z",
+     "truth": "voiceless",
+     "phones": "m i s ʎ j e c"
+    },
+    {
+     "word": "stretnutie",
+     "kind": "t-d",
+     "truth": "voiceless",
+     "phones": "s t r e t n u c j e"
+    },
+    {
+     "word": "najviac",
+     "kind": "v/f",
+     "truth": "voiced",
+     "phones": "n a j v j a ts"
+    },
+    {
+     "word": "toho",
+     "kind": "x-h",
+     "truth": "voiced",
+     "phones": "t o h o"
+    }
+   ]
+  },
+  "SOFT": {
+   "soft": [
+    {
+     "word": "bude",
+     "kind": "d",
+     "truth": "soft",
+     "phones": "b u ɟ e"
+    },
+    {
+     "word": "niečo",
+     "kind": "n",
+     "truth": "soft",
+     "phones": "ɲ j e tʃ o"
+    },
+    {
+     "word": "tiež",
+     "kind": "t",
+     "truth": "soft",
+     "phones": "c j e ʃ"
+    },
+    {
+     "word": "ľudia",
+     "kind": "d",
+     "truth": "soft",
+     "phones": "ʎ u ɟ j a"
+    },
+    {
+     "word": "niekto",
+     "kind": "n",
+     "truth": "soft",
+     "phones": "ɲ j e k t o"
+    },
+    {
+     "word": "zatiaľ",
+     "kind": "t",
+     "truth": "soft",
+     "phones": "z a c j a ʎ"
+    },
+    {
+     "word": "budeš",
+     "kind": "d",
+     "truth": "soft",
+     "phones": "b u ɟ e ʃ"
+    },
+    {
+     "word": "peniaze",
+     "kind": "n",
+     "truth": "soft",
+     "phones": "p e ɲ j a z e"
+    },
+    {
+     "word": "priateľ",
+     "kind": "t",
+     "truth": "soft",
+     "phones": "p r j a c e ʎ"
+    },
+    {
+     "word": "ľudí",
+     "kind": "d",
+     "truth": "soft",
+     "phones": "ʎ u ɟ iː"
+    },
+    {
+     "word": "koniec",
+     "kind": "n",
+     "truth": "soft",
+     "phones": "k o ɲ j e ts"
+    },
+    {
+     "word": "šťastie",
+     "kind": "t",
+     "truth": "soft",
+     "phones": "ʃ c a s c j e"
+    },
+    {
+     "word": "vedieť",
+     "kind": "d",
+     "truth": "soft",
+     "phones": "v e ɟ j e c"
+    },
+    {
+     "word": "niekoľko",
+     "kind": "n",
+     "truth": "soft",
+     "phones": "ɲ j e k o ʎ k o"
+    },
+    {
+     "word": "šťastia",
+     "kind": "t",
+     "truth": "soft",
+     "phones": "ʃ c a s c j a"
+    },
+    {
+     "word": "vidieť",
+     "kind": "d",
+     "truth": "soft",
+     "phones": "v i ɟ j e c"
+    },
+    {
+     "word": "nerozumiem",
+     "kind": "n",
+     "truth": "soft",
+     "phones": "ɲ e r o z u m j e m"
+    },
+    {
+     "word": "stretnutie",
+     "kind": "t",
+     "truth": "soft",
+     "phones": "s t r e t n u c j e"
+    },
+    {
+     "word": "dieťa",
+     "kind": "d",
+     "truth": "soft",
+     "phones": "ɟ j e c a"
+    },
+    {
+     "word": "kníh",
+     "kind": "n",
+     "truth": "soft",
+     "phones": "k ɲ iː x"
+    }
+   ],
+   "hard": [
+    {
+     "word": "dobrý",
+     "kind": "d",
+     "truth": "hard",
+     "phones": "d o b r iː"
+    },
+    {
+     "word": "žiadny",
+     "kind": "n",
+     "truth": "hard",
+     "phones": "ʒ j a d n i"
+    },
+    {
+     "word": "takže",
+     "kind": "t",
+     "truth": "hard",
+     "phones": "t a ɡ ʒ e"
+    },
+    {
+     "word": "dobré",
+     "kind": "d",
+     "truth": "hard",
+     "phones": "d o b r eː"
+    },
+    {
+     "word": "najviac",
+     "kind": "n",
+     "truth": "hard",
+     "phones": "n a j v j a ts"
+    },
+    {
+     "word": "toho",
+     "kind": "t",
+     "truth": "hard",
+     "phones": "t o h o"
+    },
+    {
+     "word": "každý",
+     "kind": "d",
+     "truth": "hard",
+     "phones": "k a ʒ d iː"
+    },
+    {
+     "word": "napriek",
+     "kind": "n",
+     "truth": "hard",
+     "phones": "n a p r j e k"
+    },
+    {
+     "word": "stále",
+     "kind": "t",
+     "truth": "hard",
+     "phones": "s t aː ʎ e"
+    },
+    {
+     "word": "budú",
+     "kind": "d",
+     "truth": "hard",
+     "phones": "b u d uː"
+    },
+    {
+     "word": "vianoce",
+     "kind": "n",
+     "truth": "hard",
+     "phones": "v j a n o ts e"
+    },
+    {
+     "word": "ktorý",
+     "kind": "t",
+     "truth": "hard",
+     "phones": "k t o r iː"
+    },
+    {
+     "word": "dobrú",
+     "kind": "d",
+     "truth": "hard",
+     "phones": "d o b r uː"
+    },
+    {
+     "word": "bezpečnosť",
+     "kind": "n",
+     "truth": "hard",
+     "phones": "b e s p e tʃ n o s c"
+    },
+    {
+     "word": "miesto",
+     "kind": "t",
+     "truth": "hard",
+     "phones": "m j e s t o"
+    },
+    {
+     "word": "doteraz",
+     "kind": "d",
+     "truth": "hard",
+     "phones": "d o t e r a s"
+    },
+    {
+     "word": "nervózny",
+     "kind": "n",
+     "truth": "hard",
+     "phones": "n e r v oː z n i"
+    },
+    {
+     "word": "dievčatá",
+     "kind": "t",
+     "truth": "hard",
+     "phones": "ɟ j e v tʃ a t aː"
+    },
+    {
+     "word": "dofrasa",
+     "kind": "d",
+     "truth": "hard",
+     "phones": "d o v r a s a"
+    },
+    {
+     "word": "návrh",
+     "kind": "n",
+     "truth": "hard",
+     "phones": "n aː v r x"
+    }
+   ]
+  }
+ },
+ "false_alarms": {
+  "n_words": 200,
+  "voices": [
+   "F1",
+   "M1"
+  ],
+  "takes": 2,
+  "renders": {
+   "renders": 268,
+   "failed": 0,
+   "seconds": 2
+  },
+  "trusted_classes": [
+   "SOFT",
+   "VOICE"
+  ],
+  "words": [
+   "dobre",
+   "prečo",
+   "bolo",
+   "bola",
+   "ešte",
+   "alebo",
+   "jeho",
+   "veľmi",
+   "možno",
+   "chcem",
+   "naozaj",
+   "teba",
+   "pretože",
+   "chceš",
+   "povedať",
+   "ahoj",
+   "boli",
+   "moja",
+   "dnes",
+   "pane",
+   "mali",
+   "veľa",
+   "mala",
+   "máte",
+   "tvoj",
+   "bože",
+   "otec",
+   "tento",
+   "jeden",
+   "chcel",
+   "robiť",
+   "mnou",
+   "život",
+   "dosť",
+   "preto",
+   "späť",
+   "urobiť",
+   "deje",
+   "vďaka",
+   "budeme",
+   "nikto",
+   "kvôli",
+   "lebo",
+   "domov",
+   "teda",
+   "pravdu",
+   "kedy",
+   "rokov",
+   "videl",
+   "chce",
+   "preč",
+   "idem",
+   "chcete",
+   "dostať",
+   "hovoriť",
+   "kurva",
+   "mama",
+   "nich",
+   "určite",
+   "seba",
+   "pomôcť",
+   "večer",
+   "deti",
+   "pravda",
+   "taký",
+   "istý",
+   "znamená",
+   "koľko",
+   "medzi",
+   "chcela",
+   "neho",
+   "meno",
+   "ideme",
+   "svoj",
+   "podľa",
+   "žena",
+   "nájsť",
+   "pani",
+   "vaše",
+   "budete",
+   "zajtra",
+   "hovorí",
+   "prácu",
+   "jedno",
+   "jedna",
+   "pomoc",
+   "robí",
+   "skôr",
+   "človek",
+   "doktor",
+   "nami",
+   "skoro",
+   "nemá",
+   "proti",
+   "neskôr",
+   "jednu",
+   "hovorím",
+   "zabiť",
+   "hovoril",
+   "prvý",
+   "vami",
+   "počul",
+   "dobrá",
+   "doma",
+   "znova",
+   "hovoríš",
+   "fakt",
+   "dvere",
+   "zlatko",
+   "sebe",
+   "chlap",
+   "okolo",
+   "riti",
+   "matka",
+   "mŕtvy",
+   "dvaja",
+   "príde",
+   "veľký",
+   "času",
+   "prišli",
+   "ideš",
+   "číslo",
+   "čokoľvek",
+   "práca",
+   "vrátiť",
+   "otca",
+   "svet",
+   "vonku",
+   "spraviť",
+   "prišla",
+   "svete",
+   "zlato",
+   "malý",
+   "pekne",
+   "ruky",
+   "práce",
+   "volá",
+   "odísť",
+   "prísť",
+   "ceste",
+   "znovu",
+   "dajte",
+   "páni",
+   "chlapec",
+   "roky",
+   "istá",
+   "ďalší",
+   "týždeň",
+   "brat",
+   "nový",
+   "robíte",
+   "robím",
+   "pôjdem",
+   "ženy",
+   "nimi",
+   "okrem",
+   "chceli",
+   "telo",
+   "domu",
+   "človeče",
+   "počas",
+   "jediný",
+   "zdravím",
+   "slovo",
+   "smrť",
+   "nové",
+   "krát",
+   "robil",
+   "srdce",
+   "hlavu",
+   "choďte",
+   "prípad",
+   "mimo",
+   "isté",
+   "hrať",
+   "rodina",
+   "ženu",
+   "smrti",
+   "dome",
+   "sestra",
+   "starý",
+   "malé",
+   "dvoch",
+   "potrebovať",
+   "jedlo",
+   "zostať",
+   "rokmi",
+   "malo",
+   "čoskoro",
+   "treba",
+   "jediná",
+   "pracovať",
+   "madam",
+   "oveľa",
+   "časť",
+   "ruku",
+   "počuť",
+   "zastaviť",
+   "najlepší",
+   "takmer"
+  ],
+  "per_class": {
+   "HIATUS": {
+    "n_flagged": 0,
+    "of": 200,
+    "words_with_auto_site": 0,
+    "flagged": []
+   },
+   "LENGTH": {
+    "n_flagged": 0,
+    "of": 200,
+    "words_with_auto_site": 0,
+    "flagged": []
+   },
+   "VOICE": {
+    "n_flagged": 1,
+    "of": 200,
+    "words_with_auto_site": 2,
+    "flagged": [
+     {
+      "word": "prípad",
+      "site": "d",
+      "heard_different_fraction": 0.75,
+      "renders": 4
+     }
+    ]
+   },
+   "SOFT": {
+    "n_flagged": 0,
+    "of": 200,
+    "words_with_auto_site": 44,
+    "flagged": []
+   }
+  }
+ },
+ "sha256_first_fit": "e9e1e2d547111bfb8e7fd6e9e97c9be0c651e3ad0c284a6c0241576c7aa49572",
+ "thresholds_sha256_numeric": "bc563fccef100e0ab2f9760332aeb7198ad774a7c5e9464c3ca7241822dfe385",
+ "status_rule_version": 2
+}

@@ -1,0 +1,262 @@
+{
+  "enabled": true,
+  "version": 1,
+  "entries": [
+    {
+      "id": "sk-atd-dot",
+      "word": "atd.",
+      "replacement": "a tak ďalej",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "sk-atd",
+      "word": "atd",
+      "replacement": "a tak ďalej",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "sk-tzv",
+      "word": "tzv.",
+      "replacement": "takzvané",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "sk-napr",
+      "word": "napr.",
+      "replacement": "napríklad",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "sk-cislo",
+      "word": "č.",
+      "replacement": "číslo",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "sk-tj",
+      "word": "tj.",
+      "replacement": "to je",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "sk-tzn",
+      "word": "tzn.",
+      "replacement": "to znamená",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "sk-macka-demo",
+      "word": "macka",
+      "replacement": "mačka",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": false
+    },
+    {
+      "id": "e8",
+      "word": "Aug",
+      "replacement": "August",
+      "case_sensitive": false,
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "e9",
+      "word": "4.",
+      "replacement": "štvrtého",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": false
+    },
+    {
+      "id": "e10",
+      "word": "9.",
+      "replacement": "deviaty",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": false
+    },
+    {
+      "id": "e11",
+      "word": "bln",
+      "replacement": "billion",
+      "case_sensitive": false,
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "e12",
+      "word": "tím",
+      "replacement": "tým",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "e13",
+      "word": "teplote",
+      "replacement": "ťeplote",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "e14",
+      "word": "°C",
+      "replacement": "stupňov celzia",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "e15",
+      "word": "1.",
+      "replacement": "prvého",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "e16",
+      "word": "2.",
+      "replacement": "druhého",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "e17",
+      "word": "3.",
+      "replacement": "tretieho",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "e18",
+      "word": "5.",
+      "replacement": "piateho",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "e19",
+      "word": "6.",
+      "replacement": "šiesteho",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "e20",
+      "word": "7.",
+      "replacement": "siedmeho",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "e21",
+      "word": "8.",
+      "replacement": "ôsmeho",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": false
+    },
+    {
+      "id": "e22",
+      "word": "kognitívny",
+      "replacement": "kognytývny",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": false
+    },
+    {
+      "id": "e23",
+      "word": ", live",
+      "replacement": ", lyve",
+      "case_sensitive": false,
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "e24",
+      "word": "ms",
+      "replacement": "millisecond",
+      "case_sensitive": false,
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "e25",
+      "word": "medit",
+      "replacement": "medyt",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "e26",
+      "word": "Lone Wolf",
+      "replacement": "Looouun Woolf",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "e27",
+      "word": "kondície",
+      "replacement": "kondýcie",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "e28",
+      "word": "t. j.",
+      "replacement": "to jest",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "e29",
+      "word": "kondícia",
+      "replacement": "kondýcie",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "e30",
+      "word": "Lone Wolfa",
+      "replacement": "Looouun Woolfa",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    },
+    {
+      "id": "e31",
+      "word": "—",
+      "replacement": ",    ,    ,,,,,,,...",
+      "case_sensitive": false,
+      "lang": "sk",
+      "enabled": true
+    }
+  ]
+}

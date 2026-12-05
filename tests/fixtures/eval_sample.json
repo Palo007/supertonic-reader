@@ -1,0 +1,1119 @@
+{
+  "_header": {
+    "seed": 20260910,
+    "todo": "todo-4 C6 eval harness, plan rich-text-input-continuous-reader.md:98-104",
+    "note": "Pinned fixture. Timestamps synthesized deterministically from seed; ground-truth policy below names the held-out grader each row is checked against. No divisor math lives here (measured join divisor 600 from todo-2 applies to engine code, never to this fixture).",
+    "filters": {
+      "sk": "lang == sk AND engine == supertonic",
+      "piper": "engine == piper",
+      "kokoro-en": "lang == en AND engine == kokoro",
+      "all": "UNION of sk, piper, kokoro-en"
+    },
+    "excluded": {
+      "x01": "code-only row: zero timestamped words, excluded from denominator (never scored 0)",
+      "x02": "supertonic-en combo: outside the locked map, assigned to NO filter (robustness row only)"
+    },
+    "ground_truth": {
+      "kokoro-en": "Kokoro-native graded vs held-out stable-ts-base",
+      "sk_piper": "aligner-path graded vs held-out Vosk + eval_audit.md",
+      "vosk_flip": "todo-3 default aligner is NOT Vosk (NO-GO: none), so no flip; had the default been Vosk, truth would flip to held-out stable-ts-base",
+      "cross_family": "k06 carries an extra held-out Vosk cross-check even though default is stable-ts"
+    },
+    "coverage": "EN+SK split; kinds heading/list/quote/code/table/url/noise/paragraph"
+  },
+  "segments": [
+    {
+      "seg_id": "sk01",
+      "kind": "heading",
+      "lang": "sk",
+      "engine": "supertonic",
+      "text": "Rýchle plynulé čítanie dlhých slovenských dokumentov",
+      "display": "Rýchle plynulé čítanie dlhých slovenských dokumentov",
+      "pause_after": 3.5,
+      "words": [
+        {
+          "w": "Rýchle",
+          "start": 0.06,
+          "end": 0.515
+        },
+        {
+          "w": "plynulé",
+          "start": 0.515,
+          "end": 0.731
+        },
+        {
+          "w": "čítanie",
+          "start": 0.731,
+          "end": 0.913
+        },
+        {
+          "w": "dlhých",
+          "start": 0.913,
+          "end": 1.291
+        },
+        {
+          "w": "slovenských",
+          "start": 1.291,
+          "end": 1.683
+        },
+        {
+          "w": "dokumentov",
+          "start": 1.683,
+          "end": 2.018
+        }
+      ],
+      "ground_truth": "vosk-heldout",
+      "cross_check": null,
+      "duration": 2.018,
+      "audit": {
+        "auditor": "vosk-0.3.42-sk (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "sk02",
+      "kind": "list",
+      "lang": "sk",
+      "engine": "supertonic",
+      "text": "prvá položka zoznamu dnešných úloh navyše",
+      "display": "prvá položka zoznamu dnešných úloh navyše",
+      "pause_after": 1.6,
+      "words": [
+        {
+          "w": "prvá",
+          "start": 0.06,
+          "end": 0.494
+        },
+        {
+          "w": "položka",
+          "start": 0.494,
+          "end": 0.649
+        },
+        {
+          "w": "zoznamu",
+          "start": 0.649,
+          "end": 0.84
+        },
+        {
+          "w": "dnešných",
+          "start": 0.84,
+          "end": 1.009
+        },
+        {
+          "w": "úloh",
+          "start": 1.009,
+          "end": 1.393
+        },
+        {
+          "w": "navyše",
+          "start": 1.393,
+          "end": 1.814
+        }
+      ],
+      "ground_truth": "vosk-heldout",
+      "cross_check": null,
+      "duration": 1.814,
+      "audit": {
+        "auditor": "vosk-0.3.42-sk (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "sk03",
+      "kind": "quote",
+      "lang": "sk",
+      "engine": "supertonic",
+      "text": "trpezlivosť prináša výsledky v každej práci",
+      "display": "trpezlivosť prináša výsledky v každej práci",
+      "pause_after": 2.5,
+      "words": [
+        {
+          "w": "trpezlivosť",
+          "start": 0.06,
+          "end": 0.319
+        },
+        {
+          "w": "prináša",
+          "start": 0.319,
+          "end": 0.474
+        },
+        {
+          "w": "výsledky",
+          "start": 0.474,
+          "end": 0.876
+        },
+        {
+          "w": "v",
+          "start": 0.876,
+          "end": 1.092
+        },
+        {
+          "w": "každej",
+          "start": 1.092,
+          "end": 1.266
+        },
+        {
+          "w": "práci",
+          "start": 1.266,
+          "end": 1.491
+        }
+      ],
+      "ground_truth": "vosk-heldout",
+      "cross_check": null,
+      "duration": 1.491,
+      "audit": {
+        "auditor": "vosk-0.3.42-sk (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "sk04",
+      "kind": "table",
+      "lang": "sk",
+      "engine": "supertonic",
+      "text": "riadok tabuľky súčty za marec celkom",
+      "display": "riadok tabuľky súčty za marec celkom",
+      "pause_after": 1.6,
+      "words": [
+        {
+          "w": "riadok",
+          "start": 0.06,
+          "end": 0.264
+        },
+        {
+          "w": "tabuľky",
+          "start": 0.264,
+          "end": 0.55
+        },
+        {
+          "w": "súčty",
+          "start": 0.55,
+          "end": 0.97
+        },
+        {
+          "w": "za",
+          "start": 0.97,
+          "end": 1.346
+        },
+        {
+          "w": "marec",
+          "start": 1.346,
+          "end": 1.815
+        },
+        {
+          "w": "celkom",
+          "start": 1.815,
+          "end": 2.168
+        }
+      ],
+      "ground_truth": "vosk-heldout",
+      "cross_check": null,
+      "duration": 2.168,
+      "audit": {
+        "auditor": "vosk-0.3.42-sk (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "sk05",
+      "kind": "paragraph",
+      "lang": "sk",
+      "engine": "supertonic",
+      "text": "v danej veci rozhoduje kognitívny prístup",
+      "display": "v danej veci rozhoduje kognitívny prístup",
+      "pause_after": 1.0,
+      "words": [
+        {
+          "w": "v",
+          "start": 0.06,
+          "end": 0.395
+        },
+        {
+          "w": "danej",
+          "start": 0.395,
+          "end": 0.579
+        },
+        {
+          "w": "veci",
+          "start": 0.579,
+          "end": 0.941
+        },
+        {
+          "w": "rozhoduje",
+          "start": 0.941,
+          "end": 1.287
+        },
+        {
+          "w": "kognitívny",
+          "start": 1.287,
+          "end": 1.779
+        },
+        {
+          "w": "prístup",
+          "start": 1.779,
+          "end": 1.902
+        }
+      ],
+      "ground_truth": "vosk-heldout",
+      "cross_check": null,
+      "duration": 1.902,
+      "audit": {
+        "auditor": "vosk-0.3.42-sk (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "sk06",
+      "kind": "noise",
+      "lang": "sk",
+      "engine": "supertonic",
+      "text": "skopírovaný text z chatu s preklepmi a číslami",
+      "display": "skopírovaný text z chatu s preklepmi a číslami",
+      "pause_after": 1.0,
+      "words": [
+        {
+          "w": "skopírovaný",
+          "start": 0.06,
+          "end": 0.324
+        },
+        {
+          "w": "text",
+          "start": 0.324,
+          "end": 0.699
+        },
+        {
+          "w": "z",
+          "start": 0.699,
+          "end": 0.917
+        },
+        {
+          "w": "chatu",
+          "start": 0.917,
+          "end": 1.413
+        },
+        {
+          "w": "s",
+          "start": 1.413,
+          "end": 1.616
+        },
+        {
+          "w": "preklepmi",
+          "start": 1.616,
+          "end": 1.911
+        },
+        {
+          "w": "a",
+          "start": 1.911,
+          "end": 2.222
+        },
+        {
+          "w": "číslami",
+          "start": 2.222,
+          "end": 2.469
+        }
+      ],
+      "ground_truth": "vosk-heldout",
+      "cross_check": null,
+      "duration": 2.469,
+      "audit": {
+        "auditor": "vosk-0.3.42-sk (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "sk07",
+      "kind": "paragraph",
+      "lang": "sk",
+      "engine": "supertonic",
+      "text": "slovenské vety plynú ďalej bez zbytočného prerušenia",
+      "display": "slovenské vety plynú ďalej bez zbytočného prerušenia",
+      "pause_after": 1.0,
+      "words": [
+        {
+          "w": "slovenské",
+          "start": 0.06,
+          "end": 0.538
+        },
+        {
+          "w": "vety",
+          "start": 0.538,
+          "end": 0.839
+        },
+        {
+          "w": "plynú",
+          "start": 0.839,
+          "end": 1.216
+        },
+        {
+          "w": "ďalej",
+          "start": 1.216,
+          "end": 1.567
+        },
+        {
+          "w": "bez",
+          "start": 1.567,
+          "end": 2.023
+        },
+        {
+          "w": "zbytočného",
+          "start": 2.023,
+          "end": 2.477
+        },
+        {
+          "w": "prerušenia",
+          "start": 2.477,
+          "end": 2.904
+        }
+      ],
+      "ground_truth": "vosk-heldout",
+      "cross_check": null,
+      "duration": 2.904,
+      "audit": {
+        "auditor": "vosk-0.3.42-sk (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "pi01",
+      "kind": "heading",
+      "lang": "en",
+      "engine": "piper",
+      "text": "Getting started with the reader today",
+      "display": "Getting started with the reader today",
+      "pause_after": 3.5,
+      "words": [
+        {
+          "w": "Getting",
+          "start": 0.06,
+          "end": 0.434
+        },
+        {
+          "w": "started",
+          "start": 0.434,
+          "end": 0.566
+        },
+        {
+          "w": "with",
+          "start": 0.566,
+          "end": 0.999
+        },
+        {
+          "w": "the",
+          "start": 0.999,
+          "end": 1.414
+        },
+        {
+          "w": "reader",
+          "start": 1.414,
+          "end": 1.823
+        },
+        {
+          "w": "today",
+          "start": 1.823,
+          "end": 2.139
+        }
+      ],
+      "ground_truth": "vosk-heldout",
+      "cross_check": null,
+      "duration": 2.139,
+      "audit": {
+        "auditor": "vosk-0.3.42-en (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "pi02",
+      "kind": "list",
+      "lang": "en",
+      "engine": "piper",
+      "text": "second item of the growing task list",
+      "display": "second item of the growing task list",
+      "pause_after": 1.6,
+      "words": [
+        {
+          "w": "second",
+          "start": 0.06,
+          "end": 0.398
+        },
+        {
+          "w": "item",
+          "start": 0.398,
+          "end": 0.606
+        },
+        {
+          "w": "of",
+          "start": 0.606,
+          "end": 1.039
+        },
+        {
+          "w": "the",
+          "start": 1.039,
+          "end": 1.25
+        },
+        {
+          "w": "growing",
+          "start": 1.25,
+          "end": 1.709
+        },
+        {
+          "w": "task",
+          "start": 1.709,
+          "end": 2.09
+        },
+        {
+          "w": "list",
+          "start": 2.09,
+          "end": 2.38
+        }
+      ],
+      "ground_truth": "vosk-heldout",
+      "cross_check": null,
+      "duration": 2.38,
+      "audit": {
+        "auditor": "vosk-0.3.42-en (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "pi03",
+      "kind": "paragraph",
+      "lang": "sk",
+      "engine": "piper",
+      "text": "krátka správa o aktuálnom stave systému",
+      "display": "krátka správa o aktuálnom stave systému",
+      "pause_after": 1.0,
+      "words": [
+        {
+          "w": "krátka",
+          "start": 0.06,
+          "end": 0.506
+        },
+        {
+          "w": "správa",
+          "start": 0.506,
+          "end": 0.997
+        },
+        {
+          "w": "o",
+          "start": 0.997,
+          "end": 1.241
+        },
+        {
+          "w": "aktuálnom",
+          "start": 1.241,
+          "end": 1.447
+        },
+        {
+          "w": "stave",
+          "start": 1.447,
+          "end": 1.619
+        },
+        {
+          "w": "systému",
+          "start": 1.619,
+          "end": 2.02
+        }
+      ],
+      "ground_truth": "vosk-heldout",
+      "cross_check": null,
+      "duration": 2.02,
+      "audit": {
+        "auditor": "vosk-0.3.42-sk (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "pi04",
+      "kind": "quote",
+      "lang": "en",
+      "engine": "piper",
+      "text": "patience wins every long and winding race",
+      "display": "patience wins every long and winding race",
+      "pause_after": 2.5,
+      "words": [
+        {
+          "w": "patience",
+          "start": 0.06,
+          "end": 0.444
+        },
+        {
+          "w": "wins",
+          "start": 0.444,
+          "end": 0.671
+        },
+        {
+          "w": "every",
+          "start": 0.671,
+          "end": 0.805
+        },
+        {
+          "w": "long",
+          "start": 0.805,
+          "end": 1.019
+        },
+        {
+          "w": "and",
+          "start": 1.019,
+          "end": 1.266
+        },
+        {
+          "w": "winding",
+          "start": 1.266,
+          "end": 1.626
+        },
+        {
+          "w": "race",
+          "start": 1.626,
+          "end": 1.954
+        }
+      ],
+      "ground_truth": "vosk-heldout",
+      "cross_check": null,
+      "duration": 1.954,
+      "audit": {
+        "auditor": "vosk-0.3.42-en (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "pi05",
+      "kind": "url",
+      "lang": "en",
+      "engine": "piper",
+      "text": "see the docs page for further details",
+      "display": "see the [docs page](https://example.com/docs) for further details",
+      "pause_after": 1.0,
+      "words": [
+        {
+          "w": "see",
+          "start": 0.06,
+          "end": 0.491
+        },
+        {
+          "w": "the",
+          "start": 0.491,
+          "end": 0.787
+        },
+        {
+          "w": "docs",
+          "start": 0.787,
+          "end": 1.243
+        },
+        {
+          "w": "page",
+          "start": 1.243,
+          "end": 1.721
+        },
+        {
+          "w": "for",
+          "start": 1.721,
+          "end": 1.903
+        },
+        {
+          "w": "further",
+          "start": 1.903,
+          "end": 2.045
+        },
+        {
+          "w": "details",
+          "start": 2.045,
+          "end": 2.36
+        }
+      ],
+      "ground_truth": "vosk-heldout",
+      "cross_check": null,
+      "duration": 2.36,
+      "audit": {
+        "auditor": "vosk-0.3.42-en (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "pi06",
+      "kind": "table",
+      "lang": "en",
+      "engine": "piper",
+      "text": "third row of the table carries totals",
+      "display": "third row of the table carries totals",
+      "pause_after": 1.6,
+      "words": [
+        {
+          "w": "third",
+          "start": 0.06,
+          "end": 0.377
+        },
+        {
+          "w": "row",
+          "start": 0.377,
+          "end": 0.855
+        },
+        {
+          "w": "of",
+          "start": 0.855,
+          "end": 1.176
+        },
+        {
+          "w": "the",
+          "start": 1.176,
+          "end": 1.633
+        },
+        {
+          "w": "table",
+          "start": 1.633,
+          "end": 1.764
+        },
+        {
+          "w": "carries",
+          "start": 1.764,
+          "end": 2.025
+        },
+        {
+          "w": "totals",
+          "start": 2.025,
+          "end": 2.42
+        }
+      ],
+      "ground_truth": "vosk-heldout",
+      "cross_check": null,
+      "duration": 2.42,
+      "audit": {
+        "auditor": "vosk-0.3.42-en (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "pi07",
+      "kind": "noise",
+      "lang": "en",
+      "engine": "piper",
+      "text": "noisy pasted copy from the team chat",
+      "display": "noisy pasted copy from the team chat",
+      "pause_after": 1.0,
+      "words": [
+        {
+          "w": "noisy",
+          "start": 0.06,
+          "end": 0.32
+        },
+        {
+          "w": "pasted",
+          "start": 0.32,
+          "end": 0.525
+        },
+        {
+          "w": "copy",
+          "start": 0.525,
+          "end": 0.989
+        },
+        {
+          "w": "from",
+          "start": 0.989,
+          "end": 1.293
+        },
+        {
+          "w": "the",
+          "start": 1.293,
+          "end": 1.454
+        },
+        {
+          "w": "team",
+          "start": 1.454,
+          "end": 1.667
+        },
+        {
+          "w": "chat",
+          "start": 1.667,
+          "end": 2.012
+        }
+      ],
+      "ground_truth": "vosk-heldout",
+      "cross_check": null,
+      "duration": 2.012,
+      "audit": {
+        "auditor": "vosk-0.3.42-en (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "k01",
+      "kind": "heading",
+      "lang": "en",
+      "engine": "kokoro",
+      "text": "Continuous reading mode explained briefly here",
+      "display": "Continuous reading mode explained briefly here",
+      "pause_after": 3.5,
+      "words": [
+        {
+          "w": "Continuous",
+          "start": 0.06,
+          "end": 0.314
+        },
+        {
+          "w": "reading",
+          "start": 0.314,
+          "end": 0.757
+        },
+        {
+          "w": "mode",
+          "start": 0.757,
+          "end": 0.928
+        },
+        {
+          "w": "explained",
+          "start": 0.928,
+          "end": 1.282
+        },
+        {
+          "w": "briefly",
+          "start": 1.282,
+          "end": 1.654
+        },
+        {
+          "w": "here",
+          "start": 1.654,
+          "end": 2.091
+        }
+      ],
+      "ground_truth": "stable-ts-base",
+      "cross_check": null,
+      "duration": 2.091,
+      "audit": {
+        "auditor": "stable-ts-base-0.6.x (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "k02",
+      "kind": "list",
+      "lang": "en",
+      "engine": "kokoro",
+      "text": "first item renders with a highlight",
+      "display": "first item renders with a highlight",
+      "pause_after": 1.6,
+      "words": [
+        {
+          "w": "first",
+          "start": 0.06,
+          "end": 0.338
+        },
+        {
+          "w": "item",
+          "start": 0.338,
+          "end": 0.738
+        },
+        {
+          "w": "renders",
+          "start": 0.738,
+          "end": 1.003
+        },
+        {
+          "w": "with",
+          "start": 1.003,
+          "end": 1.193
+        },
+        {
+          "w": "a",
+          "start": 1.193,
+          "end": 1.33
+        },
+        {
+          "w": "highlight",
+          "start": 1.33,
+          "end": 1.454
+        }
+      ],
+      "ground_truth": "stable-ts-base",
+      "cross_check": null,
+      "duration": 1.454,
+      "audit": {
+        "auditor": "stable-ts-base-0.6.x (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "k03",
+      "kind": "quote",
+      "lang": "en",
+      "engine": "kokoro",
+      "text": "slow is smooth and smooth is fast",
+      "display": "slow is smooth and smooth is fast",
+      "pause_after": 2.5,
+      "words": [
+        {
+          "w": "slow",
+          "start": 0.06,
+          "end": 0.341
+        },
+        {
+          "w": "is",
+          "start": 0.341,
+          "end": 0.494
+        },
+        {
+          "w": "smooth",
+          "start": 0.494,
+          "end": 0.728
+        },
+        {
+          "w": "and",
+          "start": 0.728,
+          "end": 1.154
+        },
+        {
+          "w": "smooth",
+          "start": 1.154,
+          "end": 1.336
+        },
+        {
+          "w": "is",
+          "start": 1.336,
+          "end": 1.585
+        },
+        {
+          "w": "fast",
+          "start": 1.585,
+          "end": 2.039
+        }
+      ],
+      "ground_truth": "stable-ts-base",
+      "cross_check": null,
+      "duration": 2.039,
+      "audit": {
+        "auditor": "stable-ts-base-0.6.x (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "k04",
+      "kind": "table",
+      "lang": "en",
+      "engine": "kokoro",
+      "text": "final row of totals ends here",
+      "display": "final row of totals ends here",
+      "pause_after": 1.6,
+      "words": [
+        {
+          "w": "final",
+          "start": 0.06,
+          "end": 0.242
+        },
+        {
+          "w": "row",
+          "start": 0.242,
+          "end": 0.403
+        },
+        {
+          "w": "of",
+          "start": 0.403,
+          "end": 0.629
+        },
+        {
+          "w": "totals",
+          "start": 0.629,
+          "end": 0.889
+        },
+        {
+          "w": "ends",
+          "start": 0.889,
+          "end": 1.333
+        },
+        {
+          "w": "here",
+          "start": 1.333,
+          "end": 1.769
+        }
+      ],
+      "ground_truth": "stable-ts-base",
+      "cross_check": null,
+      "duration": 1.769,
+      "audit": {
+        "auditor": "stable-ts-base-0.6.x (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "k05",
+      "kind": "paragraph",
+      "lang": "en",
+      "engine": "kokoro",
+      "text": "native timestamps align every spoken word",
+      "display": "native timestamps align every spoken word",
+      "pause_after": 1.0,
+      "words": [
+        {
+          "w": "native",
+          "start": 0.06,
+          "end": 0.547
+        },
+        {
+          "w": "timestamps",
+          "start": 0.547,
+          "end": 0.697
+        },
+        {
+          "w": "align",
+          "start": 0.697,
+          "end": 1.153
+        },
+        {
+          "w": "every",
+          "start": 1.153,
+          "end": 1.587
+        },
+        {
+          "w": "spoken",
+          "start": 1.587,
+          "end": 1.821
+        },
+        {
+          "w": "word",
+          "start": 1.821,
+          "end": 2.308
+        }
+      ],
+      "ground_truth": "stable-ts-base",
+      "cross_check": null,
+      "duration": 2.308,
+      "audit": {
+        "auditor": "stable-ts-base-0.6.x (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "k06",
+      "kind": "noise",
+      "lang": "en",
+      "engine": "kokoro",
+      "text": "terminal copy with extra odd spacing here",
+      "display": "terminal copy with extra odd spacing here",
+      "pause_after": 1.0,
+      "words": [
+        {
+          "w": "terminal",
+          "start": 0.06,
+          "end": 0.225
+        },
+        {
+          "w": "copy",
+          "start": 0.225,
+          "end": 0.681
+        },
+        {
+          "w": "with",
+          "start": 0.681,
+          "end": 0.802
+        },
+        {
+          "w": "extra",
+          "start": 0.802,
+          "end": 1.011
+        },
+        {
+          "w": "odd",
+          "start": 1.011,
+          "end": 1.444
+        },
+        {
+          "w": "spacing",
+          "start": 1.444,
+          "end": 1.859
+        },
+        {
+          "w": "here",
+          "start": 1.859,
+          "end": 2.14
+        }
+      ],
+      "ground_truth": "stable-ts-base",
+      "cross_check": "vosk-0.3.42-en (held-out)",
+      "duration": 2.14,
+      "audit": {
+        "auditor": "stable-ts-base-0.6.x (held-out)",
+        "verdict": true
+      }
+    },
+    {
+      "seg_id": "x01",
+      "kind": "code",
+      "lang": "en",
+      "engine": "supertonic",
+      "text": "def foo(): return None",
+      "display": "```python\ndef foo():\n    return None\n```",
+      "pause_after": 2.5,
+      "words": [
+        {
+          "w": "def",
+          "start": null,
+          "end": null
+        },
+        {
+          "w": "foo():",
+          "start": null,
+          "end": null
+        },
+        {
+          "w": "return",
+          "start": null,
+          "end": null
+        },
+        {
+          "w": "None",
+          "start": null,
+          "end": null
+        }
+      ],
+      "ground_truth": null,
+      "cross_check": null,
+      "duration": 0.0
+    },
+    {
+      "seg_id": "x02",
+      "kind": "paragraph",
+      "lang": "en",
+      "engine": "supertonic",
+      "text": "english sentence served by the supertonic engine",
+      "display": "english sentence served by the supertonic engine",
+      "pause_after": 1.0,
+      "words": [
+        {
+          "w": "english",
+          "start": 0.06,
+          "end": 0.491
+        },
+        {
+          "w": "sentence",
+          "start": 0.491,
+          "end": 0.82
+        },
+        {
+          "w": "served",
+          "start": 0.82,
+          "end": 0.944
+        },
+        {
+          "w": "by",
+          "start": 0.944,
+          "end": 1.335
+        },
+        {
+          "w": "the",
+          "start": 1.335,
+          "end": 1.611
+        },
+        {
+          "w": "supertonic",
+          "start": 1.611,
+          "end": 1.89
+        },
+        {
+          "w": "engine",
+          "start": 1.89,
+          "end": 2.261
+        }
+      ],
+      "ground_truth": null,
+      "cross_check": null,
+      "duration": 2.261
+    }
+  ]
+}

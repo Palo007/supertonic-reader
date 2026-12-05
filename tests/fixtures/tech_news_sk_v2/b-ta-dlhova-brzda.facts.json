@@ -1,0 +1,77 @@
+{
+ "url": "https://www.ta3.com/clanok/1074505/opozicia-spochybnuje-vladny-recept-na-dlhovu-brzdu-spor-o-vyrovnany-rozpocet-ma-vyriesit-ustavny-sud",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Opozícia podáva podnet na Ústavný súd, či vláda musí napriek úníkovej klauzule predložiť vyrovnaný rozpočet",
+   "any": [
+    "podávajú podnet na Ústavný súd"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Vláda schválila dokument, podľa ktorého minister financií pripraví deficitný rozpočet",
+   "any": [
+    "pripraviť deficitný rozpočet"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Úniková klauzula platí, ak výdavky z medzinárodných zmlúv presiahnu tri percentá HDP",
+   "any": [
+    "únikovú klauzulu, ak výdavky"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Opozícia kritizuje započítanie celkových výdavkov na obranu",
+   "any": [
+    "zahrnutie celkových výdavkov na obranu"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Viskupič sa pýta, či by výdavky boli nulové, keby Slovensko nebolo v NATO",
+   "any": [
+    "nepatrilo do NATO"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Kišš vyčíta vláde, že k žiadosti o dôveru nepredložila plán ozdravenia financií a vyzval ju na demisiu",
+   "any": [
+    "nepredložila k tomu plán ozdravenia"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Parlament nemusí vyrovnaný rozpočet schváliť, môže ho zmeniť na deficitný",
+   "any": [
+    "Parlament ho však nemusí schváliť"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Štátny rozpočet mal ku koncu septembra schodok 4,087 miliardy eur",
+   "any": [
+    "4,087 miliardy"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

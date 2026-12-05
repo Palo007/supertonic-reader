@@ -1,0 +1,77 @@
+{
+ "url": "https://www.wired.com/story/2-driverless-cars-crashed-going-155-mph-that-could-be-a-good-thing/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Two driverless race cars collided at Imola in A2RL final",
+   "any": [
+    "driverless race car ?, produced by the company PoliMove, slammed into Unimore"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Unimore car made safety stop after losing lidar and radar data",
+   "any": [
+    "initiated a safety stop after losing all data from its lidar and radar sensors"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f3",
+   "desc": "PoliMove says collision was physically impossible to avoid",
+   "any": [
+    "a collision was physically impossible to avoid"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Only two of five cars completed the race",
+   "any": [
+    "Only two of the five cars in the final completed the race"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "TUM car retired with a stuck rear brake",
+   "any": [
+    "rear-left brake became stuck"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f6",
+   "desc": "Autonomous racing pitched as a laboratory with guardrails",
+   "any": [
+    "laboratory with guardrails"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f7",
+   "desc": "Teams not required to share precise data",
+   "any": [
+    "aren.t required to share the precise data"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Organizers consider restricting GPS access to make it harder",
+   "any": [
+    "restricting access to GPS"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

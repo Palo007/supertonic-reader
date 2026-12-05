@@ -1,0 +1,78 @@
+{
+ "url": "https://www.theguardian.com/technology/2026/sep/30/legal-objections-palantir-nhs-platform-handling-data",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Tens of thousands filed legal objections to Palantir-powered NHS platform handling data",
+   "any": [
+    "filed legal objections to their health data",
+    "formally demanded NHS England blocks"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "NHS must stop using data unless it gives a compelling reason",
+   "any": [
+    "unless it can provide a .compelling reason."
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Seven-year GBP330m deal with Palantir",
+   "any": [
+    "330m deal with Palantir"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Select committees urge using the break clause",
+   "any": [
+    "exercise a break clause"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f5",
+   "desc": "Amnesty van stunt outside Palantir London HQ",
+   "any": [
+    "shot-up Palestinian ambulance outside Palantir"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "NHS England chief concedes benefits may be overstated",
+   "any": [
+    "may not be as significant as has been claimed"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Palantir exec accuses critics of derangement syndrome",
+   "any": [
+    "Palantir derangement syndrome"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "NHS says suppliers cannot access data for own purposes",
+   "any": [
+    "suppliers unable to access it for their own purposes"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

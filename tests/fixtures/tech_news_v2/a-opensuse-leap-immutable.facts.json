@@ -1,0 +1,77 @@
+{
+ "url": "https://www.zdnet.com/tech/opensuse-leap-immutable-mode-security/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Leap 16.1 is first Leap with an Immutable Mode",
+   "any": [
+    "first Leap release to offer an Immutable Mode"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Immutable mode uses a read-only root filesystem",
+   "any": [
+    "read-only root filesystem"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Immutable mode is a toggle at install time",
+   "any": [
+    "toggle during the installation"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Malicious script cannot alter immutable directories",
+   "any": [
+    "unable to alter anything in those immutable directories"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "openSUSE switched from AppArmor to SELinux",
+   "any": [
+    "made the switch to SELinux"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "firewalld provides dynamic firewall management",
+   "any": [
+    "firewalld as its dynamic firewall management system"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Btrfs snapshots allow rolling back a system",
+   "any": [
+    "roll back a system to a working point"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Leap Immutable is fully immutable, not 'immutable light'",
+   "any": [
+    "fully immutable distribution"
+   ],
+   "core": false,
+   "pos": "early"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "words": [
+    "deti",
+    "sa",
+    "hraju",
+    "vonku",
+    "dnes",
+    "dobre",
+    "mama",
+    "otec",
+    "sestra",
+    "brat"
+  ],
+  "voice": "sk_SK-lili-medium",
+  "lang": "sk",
+  "sample_rate": 22050,
+  "gap_s": 0.15,
+  "strip_floor": 0.08,
+  "strip_keep_s": 0.03,
+  "known_start_s": [
+    0.0,
+    0.4964,
+    0.7797,
+    1.2457,
+    1.6584,
+    2.0798,
+    2.4904,
+    2.9492,
+    3.4909,
+    4.07
+  ],
+  "clip_s": 4.3481
+}

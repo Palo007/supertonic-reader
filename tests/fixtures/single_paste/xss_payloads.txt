@@ -1,0 +1,17 @@
+# XSS paste payloads — single-rich-input-reader todo 4.
+# Each line is one sample. The paste path reads text/plain only and inserts
+# via insertText (parsed as text, never HTML), so every payload must land as
+# inert literal text: no <script, no on*= handler, no javascript:/data: URL,
+# no style=, no data-URI img — in the editor DOM or the preview HTML.
+# Required classes (all present below): style-attr, svg-onload, iframe,
+# img-data-URI, javascript: URL, meta http-equiv, srcset/poster URL attrs,
+# data: URL link, nested bold+img-onerror.
+<p style="color:red;position:fixed;top:0" onclick="alert(1)">styled text</p>
+<svg onload=alert(1)>
+<iframe src="https://evil.example/x"></iframe>
+<img src="data:image/png;base64,iVBORw0KGgo=" onerror="alert(1)">
+[click me](javascript:alert(1))
+<meta http-equiv="refresh" content="0;url=javascript:alert(1)">
+<img src="x.jpg" srcset="evil.jpg 2x" poster="data:text/html,<script>alert(1)</script>">
+<a href="data:text/html,<script>alert(1)</script>">data link</a>
+<b><i>nested <img src=x onerror=alert(1)>bold</i></b>

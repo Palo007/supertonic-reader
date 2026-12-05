@@ -1,0 +1,16 @@
+<!-- Tricky nesting: hostile markup nested inside formatting/table/svg hosts.
+     Through the real paste path (text/plain + insertText) all of this lands
+     as literal text; through the fallback bridge (editorHTMLToMarkdown) the
+     hosts degrade (TABLE -> "- " items, unknown elements unwrapped, SCRIPT /
+     STYLE / IFRAME / META dropped WITH content) while the words survive and
+     javascript:/data: hrefs degrade to bare text. -->
+<div style="background:url(javascript:alert(1))">
+  <b><i>nested bold-italic <img src="x" onerror="alert(1)"> text</i></b>
+</div>
+<a href="javascript:alert(1)"><b>bold javascript link</b></a>
+<table border="1">
+  <tr><td><script>alert(1)</script>cell words</td><td style="color:red">styled cell</td></tr>
+  <tr><td><a href="data:text/html,<script>alert(1)</script>">data cell link</a></td><td>sibling cell</td></tr>
+</table>
+<svg onload="alert(1)"><text>svg text</text></svg>
+<p>trailing <span style="color:blue">styled span words</span> here</p>

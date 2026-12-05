@@ -1,0 +1,77 @@
+{
+ "url": "https://www.aktuality.sk/clanok/m5aQQlY/kam-sa-tento-rok-v-lete-vyberali-slovaci-vedu-tatry-ale-rastie-aj-zaujem-o-viacdnove-prechody/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Slováci podľa dát z aplikácie Mapy.com trávia leto čoraz aktívnejšie v prírode",
+   "any": [
+    "trávia leto čoraz aktívnejšie v prírode"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Najväčšiu pozornosť získali lokality vo Vysokých Tatrách",
+   "any": [
+    "lokality vo Vysokých Tatrách"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f3",
+   "desc": "Viac než polovica pešich trás nepresiahla tri kilometre",
+   "any": [
+    "nepresiahla tri kilometre"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Rastie obľuba viacdňovej turistiky a diaľkových prechodov",
+   "any": [
+    "rastúcu obľubu viacdňovej turistiky"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Cez pracovné dni dominujú automobilové trasy, cez víkend cyklistika a turistika",
+   "any": [
+    "dominujú automobilové trasy"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Cez víkend ľudia využívajú mobilnú aplikáciu priamo v teréne",
+   "any": [
+    "využívajú predovšetkým mobilnú aplikáciu"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Funkciu Tip na výlet využili desaťtisíce používateľov",
+   "any": [
+    "Tip na výlet"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Offline mapy si Slováci sťahujú najmä na domáce regióny",
+   "any": [
+    "offline mapy si najčastejšie sťahujú na objavovanie domácich regiónov"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

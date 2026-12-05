@@ -1,0 +1,38 @@
+[
+ {
+  "id": "probe-000",
+  "word": "mám telefón",
+  "kind": "probe",
+  "a": "[[ mˈaːm tʲˈeʎefoːn ]]",
+  "b": "[[ mˈaːm tˈelefoːn ]]",
+  "voice": "piper:sk_SK-lili-medium",
+  "verdict": "b"
+ },
+ {
+  "id": "probe-001",
+  "word": "mám dve deti",
+  "kind": "probe",
+  "a": "[[ mˈaːm dvˈe dʲˈetʲi ]]",
+  "b": "[[ mˈaːm dvˈe dˈeti ]]",
+  "voice": "piper:sk_SK-lili-medium",
+  "verdict": "a"
+ },
+ {
+  "id": "probe-002",
+  "word": "v hnedej košeli",
+  "kind": "probe",
+  "a": "[[ v hɲˈedʲej kˈoʃeli ]]",
+  "b": "[[ v hɲˈedej kˈoʃeli ]]",
+  "voice": "piper:sk_SK-lili-medium",
+  "verdict": "b"
+ },
+ {
+  "id": "probe-003",
+  "word": "to bol zlodej",
+  "kind": "probe",
+  "a": "[[ tˈo bol zlˈodʲej ]]",
+  "b": "[[ tˈo bol zlˈodej ]]",
+  "voice": "piper:sk_SK-lili-medium",
+  "verdict": "same"
+ }
+]

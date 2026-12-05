@@ -1,0 +1,77 @@
+{
+ "url": "https://www.aktuality.sk/clanok/h4LKcSn/kotolne-bez-dlhodobych-zmluv-celia-problemu-plyn-je-prilis-drahy/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Kotolne bez dlhodobých zmlúv nevedia nájsť dodávateľa zemného plynu na budúci rok",
+   "any": [
+    "nedokážu nájsť dodávateľa zemného plynu"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Bez podpísanej zmluvy je veľmi ťažké dosiahnuť maximálnu cenu stanovenú ÚRSO",
+   "any": [
+    "veľký problém dosiahnuť maximálnu sumu"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f3",
+   "desc": "Regulátor tvrdí, že žiadna kotolňa nezostala na budúci rok bez zmluvy na plyn",
+   "any": [
+    "neexistuje prípad, kedy by niektorá z kotolní"
+   ],
+   "core": false,
+   "pos": "early"
+  },
+  {
+   "id": "f4",
+   "desc": "Energetici žiadali zmenu vyhlášky, aby sa regulovala len cena tepla pre spotrebiteľov",
+   "any": [
+    "zmenil vyhlášku"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Cenový strop vychádza z priemernej burzovej ceny za obdobie od októbra 2025 do júna 2026",
+   "any": [
+    "vychádzal z priemernej ceny"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Výrobcovia tepla nemajú kupovať plyn za viac ako 42,5 eura za megawatthodinu",
+   "any": [
+    "viac ako 42,5 eura"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f7",
+   "desc": "Tlak na rast cien energií spôsobuje vojna v okolí Hormuzského prielivu",
+   "any": [
+    "Hormuzského prielivu"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Jediným riešením je dlhodobejší kontrakt s cenou z burzového priemeru",
+   "any": [
+    "dlhodobejšiemu kontraktu"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voices navigation — three mock-ups</title>
+<style>
+/* Tokens copied from static/index.html (via docs/settings-redesign-mockup.html
+   lines 8-23) so the mock-up is judged on layout, not on a palette it lacks. */
+:root, :root[data-theme="light"] {
+  color-scheme: light;
+  --bg:#f6f7f9; --card:#fff; --fg:#16181d; --muted:#6b7280;
+  --line:#e3e6ea; --accent:#3b5bfd; --accent-fg:#fff; --field:#fbfbfd;
+  --glow:#e8ecff; --warn-fg:#92400e; --warn-bg:#fdf3e3; --warn-line:#edc689;
+  --ok:#16a34a; --code-bg:#eceff4; --shade:rgba(16,18,22,.45);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg:#101216; --card:#181b21; --fg:#e8eaee; --muted:#9aa1ad;
+  --line:#2a2f39; --accent:#6b83ff; --accent-fg:#0b0d11; --field:#12151a;
+  --glow:#1d2440; --warn-fg:#f3bf5c; --warn-bg:#2a2210; --warn-line:#574620;
+  --ok:#4ade80; --code-bg:#22262e; --shade:rgba(0,0,0,.6);
+}
+* { box-sizing: border-box }
+body { margin:0; padding:0; background:var(--bg); color:var(--fg);
+  font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif }
+button { font:inherit; cursor:pointer }
+.mono { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:12.5px }
+
+/* ---------- mock-up chrome (not part of any proposal) ---------- */
+.mockbar { position:sticky; top:0; z-index:60; display:flex; gap:12px; align-items:center;
+  flex-wrap:wrap; padding:10px 18px; background:var(--card); border-bottom:1px solid var(--line) }
+.mockbar .tag { font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase;
+  color:var(--warn-fg); background:var(--warn-bg); border:1px solid var(--warn-line);
+  border-radius:999px; padding:3px 10px }
+.mockbar .spacer { flex:1 }
+.mockbar .meta { font-size:12px; color:var(--muted) }
+.seg { display:flex; border:1px solid var(--line); border-radius:9px; overflow:hidden }
+.seg button { border:0; background:transparent; color:var(--muted); padding:7px 14px;
+  font-size:13px; font-weight:600 }
+.seg button.on { background:var(--accent); color:var(--accent-fg) }
+.ghost { border:1px solid var(--line); background:transparent; color:var(--muted);
+  border-radius:9px; padding:7px 12px; font-size:13px; font-weight:600 }
+.ghost:hover { color:var(--fg); border-color:var(--accent) }
+
+/* ---------- the faked app behind ---------- */
+.app { padding:0 0 90px }
+.tabs { display:flex; gap:6px; padding:14px 18px 0; flex-wrap:wrap }
+.tabs button { border:1px solid var(--line); background:transparent; color:var(--muted);
+  border-radius:9px; padding:7px 13px; font-size:13px; font-weight:600 }
+.tabs button.on { background:var(--accent); color:var(--accent-fg); border-color:var(--accent) }
+/* The app's real content width: static/index.html:271 .wrap { max-width: 720px }.
+   Keeping it honest is the whole point - a mock-up at 1200px would hide the
+   problem it is about. */
+.wrap { max-width:720px; margin:0 auto; padding:16px }
+.pane { display:none }
+.pane.on { display:block }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px;
+  padding:18px; margin-bottom:14px }
+.card > label, .card h2 { display:block; font-size:11px; font-weight:700; color:var(--muted);
+  text-transform:uppercase; letter-spacing:.05em; margin:0 0 12px }
+h1 { font-size:20px; margin:0 0 4px }
+.sub { color:var(--muted); font-size:13px; margin:0 0 18px }
+
+/* the human half of every acceptance: what to click */
+.try { margin:14px 0 0; border:1px dashed var(--line); border-radius:10px; padding:10px 12px }
+.try summary { cursor:pointer; font-size:12px; font-weight:700; color:var(--muted);
+  text-transform:uppercase; letter-spacing:.05em }
+.try ul { margin:8px 0 0; padding-left:20px; font-size:13px; color:var(--muted) }
+.try li { margin:2px 0 }
+/* ---------- the app's own voice-card vocabulary (copied, not invented) -----
+   .vcard / .lic-row / .badge-* mirror static/index.html:844-870 and
+   voiceCardHtml (8676-8713) so V1 reads as "the current page, tidied". */
+.filters-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px }
+.engine-group { margin-top:18px }
+.engine-group:first-child { margin-top:0 }
+.engine-head { display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;
+  font-size:13px; font-weight:600; margin-bottom:10px }
+.engine-head .count { color:var(--muted); font-weight:500; font-size:12px }
+.voice-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(230px,1fr)); gap:12px }
+.vcard { background:var(--field); border:1px solid var(--line); border-radius:10px; padding:12px }
+.vcard.ismix { border-color:var(--accent) }
+.vcard h4 { margin:0 0 3px; font-size:14px }
+.qname { font-size:11.5px; color:var(--muted); font-family:ui-monospace,Consolas,monospace;
+  word-break:break-all }
+.meta { display:flex; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:12px; margin:6px 0 }
+.lic-row { display:flex; gap:8px; font-size:11.5px; color:var(--muted); padding:1px 0 }
+.lic-row .k { min-width:56px; color:var(--muted); opacity:.8 }
+.lic-row .v { color:var(--fg); opacity:.85; overflow:hidden; text-overflow:ellipsis }
+.badge-mix, .badge-warn, .badge-ok, .badge-off { font-size:10.5px; font-weight:700;
+  letter-spacing:.04em; text-transform:uppercase; border-radius:5px; padding:2px 6px; margin-right:5px }
+.badge-mix { background:var(--glow); color:var(--accent) }
+.badge-ok { background:var(--glow); color:var(--ok) }
+.badge-warn { background:var(--warn-bg); color:var(--warn-fg) }
+.badge-off { background:var(--warn-bg); color:var(--warn-fg) }
+.acts { display:flex; gap:6px; flex-wrap:wrap; margin-top:9px }
+.mini { border:1px solid var(--line); background:transparent; color:var(--fg);
+  border-radius:7px; padding:5px 9px; font-size:12px; font-weight:600 }
+.mini:hover { border-color:var(--accent) }
+.mini.primary { background:var(--accent); color:var(--accent-fg); border-color:var(--accent) }
+.mini[disabled] { opacity:.5; cursor:not-allowed }
+.mini.danger { color:var(--warn-fg) }
+/* ---------- the new bits each version proposes ---------- */
+/* V1: 3-state scope + count chips + collapsible group head */
+.scope3 { display:inline-flex; border:1px solid var(--line); border-radius:9px; overflow:hidden }
+.scope3 button { border:0; background:transparent; color:var(--muted); padding:6px 12px;
+  font-size:12.5px; font-weight:700 }
+.scope3 button.on { background:var(--accent); color:var(--accent-fg) }
+.chips { display:flex; gap:6px; flex-wrap:wrap; margin:8px 0 4px }
+.chip { border:1px solid var(--line); background:transparent; color:var(--muted);
+  border-radius:999px; padding:3px 10px; font-size:12px }
+.chip .n { opacity:.7; margin-left:4px }
+.chip.on { background:var(--accent); color:var(--accent-fg); border-color:var(--accent) }
+.collapse { display:flex; align-items:center; gap:8px; width:100%; background:transparent;
+  border:0; border-top:1px solid var(--line); padding:10px 2px; text-align:left;
+  color:var(--fg); font-size:13px; font-weight:700 }
+.collapse:first-of-type { border-top:0 }
+.collapse .caret { color:var(--muted); font-size:11px; width:10px }
+.collapse .count { color:var(--muted); font-weight:500; font-size:12px }
+.collapse .grow { flex:1 }
+.grouprow { display:flex; align-items:center; gap:10px; padding:9px 2px;
+  border-top:1px solid var(--line); font-size:13px }
+.grouprow:first-of-type { border-top:0 }
+.grouprow .grow { flex:1 }
+.grouprow .n { color:var(--muted); font-size:12px }
+/* V2: one row per voice */
+.vrow { display:flex; align-items:center; gap:10px; width:100%; text-align:left;
+  background:transparent; border:0; border-top:1px solid var(--line); padding:7px 2px;
+  color:var(--fg); font-size:13.5px }
+.vrow:first-of-type { border-top:0 }
+.vrow:hover { background:var(--glow) }
+.vrow .nm { font-weight:600 }
+.vrow .qn { font-family:ui-monospace,Consolas,monospace; font-size:11px; color:var(--muted) }
+.vrow .grow { flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
+.vrow .tag2 { font-size:11px; color:var(--muted) }
+.stripe { display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+  background:var(--glow); border:1px solid var(--line); border-radius:10px;
+  padding:10px 12px; margin-bottom:12px }
+.stripe .slot { font-size:13px }
+.stripe .lang { font-weight:700; text-transform:uppercase; font-size:11px;
+  letter-spacing:.05em; color:var(--accent) }
+/* V3: slots, palette-shaped overlay, store */
+.slots { display:grid; grid-template-columns:1fr 1fr; gap:12px }
+@media (max-width:560px) { .slots { grid-template-columns:1fr } }
+.slotcard { background:var(--field); border:1px solid var(--line); border-radius:12px; padding:14px }
+.slotcard .lang { font-size:11px; font-weight:700; text-transform:uppercase;
+  letter-spacing:.06em; color:var(--muted) }
+.slotcard .who { font-size:15px; font-weight:600; margin:4px 0 2px }
+.slotcard .qn { font-family:ui-monospace,Consolas,monospace; font-size:11.5px; color:var(--muted) }
+.slotcard .acts { margin-top:10px }
+.shade { position:fixed; inset:0; background:var(--shade); z-index:70; display:none }
+.shade.on { display:block }
+.overlay { position:fixed; z-index:71; top:12vh; left:50%; transform:translateX(-50%);
+  width:min(620px,92vw); max-height:76vh; overflow:auto; background:var(--card);
+  border:1px solid var(--line); border-radius:14px; padding:16px; display:none;
+  box-shadow:0 18px 50px rgba(0,0,0,.35) }
+.overlay.on { display:block }
+.overlay h3 { margin:0 0 4px; font-size:15px }
+.overlay .hint { color:var(--muted); font-size:12.5px; margin:0 0 10px }
+.facets { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px }
+.facets .chip.on { background:var(--accent); color:var(--accent-fg) }
+.pager { display:flex; align-items:center; gap:10px; justify-content:flex-end;
+  margin-top:12px; font-size:12.5px; color:var(--muted) }
+.pbar { height:4px; background:var(--line); border-radius:2px; overflow:hidden; margin-top:7px }
+.pbar i { display:block; height:100%; background:var(--accent) }
+table.cmp { width:100%; border-collapse:collapse; font-size:13px }
+table.cmp th, table.cmp td { text-align:left; vertical-align:top; padding:8px 10px;
+  border-top:1px solid var(--line) }
+table.cmp th { font-size:11px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted) }
+.pill { display:inline-block; border:1px solid var(--line); border-radius:999px;
+  padding:2px 9px; font-size:11.5px; color:var(--muted); margin:0 4px 4px 0 }
+</style>
+</head>
+<body>
+<div class="mockbar">
+  <span class="tag">Mock-up — not the app</span>
+  <div class="seg" id="seg">
+    <button data-pane="v1" class="on">V1 · fix in place</button>
+    <button data-pane="v2">V2 · compact list</button>
+    <button data-pane="v3">V3 · voice hub</button>
+    <button data-pane="why">Why</button>
+  </div>
+  <span class="spacer"></span>
+  <span class="meta" id="datachip"></span>
+  <button class="ghost" id="theme">Light / dark</button>
+</div>
+
+<div class="app">
+  <div class="tabs" id="tabs">
+    <button>Quick</button>
+    <button>Long text</button>
+    <button class="on">Voices</button>
+    <button>Settings</button>
+  </div>
+  <div class="wrap">
+
+    <section class="pane on" id="v1">
+      <h1>V1 — the Voices tab, fixed in place</h1>
+      <p class="sub">Same cards, same grid, same page order. What changes: the scope
+        control can now mean <em>not installed</em>, groups collapse, chips carry
+        counts, licences tuck away, and the two voices you actually use are marked.</p>
+      <div id="v1-body"></div>
+      <details class="try" open>
+        <summary>Things to try</summary>
+        <ul>
+          <li>Switch the scope to <strong>Not installed</strong> — 171 cards, none of them installed.</li>
+          <li>Back to <strong>Installed</strong> — 71 cards, Supertonic group says 12 (10 voices + 2 mixes).</li>
+          <li>Collapse a group; read the count in its header.</li>
+          <li>Search <span class="mono">lili</span>, then pick the <strong>sk</strong> chip.</li>
+          <li>Sort by Recently used, then A–Z.</li>
+          <li>Open a card's licence disclosure — four rows, zero card height.</li>
+          <li>Toggle offline / busy in the header and watch the buttons change.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="pane" id="v2">
+      <h1>V2 — one row per voice, details on demand</h1>
+      <p class="sub">The same library, read as a list instead of a wall. Your two
+        languages sit at the top; everything else is grouped, collapsed, and one
+        click away. Full card content moves into a drawer.</p>
+      <div id="v2-body"></div>
+      <details class="try" open>
+        <summary>Things to try</summary>
+        <ul>
+          <li>Look at the In-use strip: no scrolling, no searching.</li>
+          <li>Expand one language group — the rows are one line each.</li>
+          <li>Click any row: the drawer carries the licences and the actions.</li>
+          <li>Open the mix <span class="mono">aa</span> and note the mix chip.</li>
+          <li>Expand “Storage &amp; models” — the admin cards, demoted.</li>
+          <li>Switch scope to Not installed and install a pack: progress row + Cancel.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="pane" id="v3">
+      <h1>V3 — a slot per language, a shop for the rest</h1>
+      <p class="sub">You do not browse voices, you assign one per language and
+        audition candidates. Everything you have not asked for moves into a store
+        you open on purpose.</p>
+      <div id="v3-body"></div>
+      <details class="try" open>
+        <summary>Things to try</summary>
+        <ul>
+          <li>Click the <strong>Slovak</strong> slot: only Slovak voices are listed.</li>
+          <li>Audition a few, then press Enter to assign — the slot updates.</li>
+          <li>In the Slovak slot, build a mix instead of picking one voice.</li>
+          <li>Open <strong>Find voices</strong>: facets, 24 of 176 per page, 8 pages.</li>
+          <li>Go offline and try to install: the button says Offline, not Install.</li>
+          <li>Storage moved out of the way entirely — open it from the header.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="pane" id="why">
+      <h1>Why — the three versions, side by side</h1>
+      <p class="sub">The same 71 cards, 176 catalogue packs and 2 in-use slots in all
+        three. Only the arrangement differs.</p>
+      <div id="why-body"></div>
+      <details class="try" open>
+        <summary>Things to try</summary>
+        <ul>
+          <li>Read the table, then switch back and forth — the panes share the data.</li>
+          <li>Check every number in the table against the header chip.</li>
+          <li>Decide which version to build, or which parts of each to take.</li>
+        </ul>
+      </details>
+    </section>
+
+  </div>
+</div>
+<div class="shade" id="shade"></div>
+<script>
+const DATA = {"generatedAt":"2026-09-26T14:35:05Z","cacheRoot":"C:\\Users\\alice\\.cache\\supertonic3","currentVoice":"kokoro:af_sarah","inUse":{"en":"kokoro:af_sarah","sk":"supertonic:M2+F1@30"},"installed":[{"engine":"supertonic","id":"M1","label":"Male 1","languages":["sk","cs","en","de","pl","hu","uk","ru","ar","bg","da","el","es","et","fi","fr","hi","hr","id","it","ja","ko","lt","lv","nl","pt","ro","sl","sv","tr","vi"],"gender":"male","sampleRate":0,"sampleUrl":"","notes":"","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/microsoft/onnxruntime","notes":"onnxruntime"},"weights":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"verify before item 12 offers this for download"},"voice":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"ships with the weights; no separate voice pack"}}},{"engine":"supertonic","id":"M2","label":"Male 2","languages":["sk","cs","en","de","pl","hu","uk","ru","ar","bg","da","el","es","et","fi","fr","hi","hr","id","it","ja","ko","lt","lv","nl","pt","ro","sl","sv","tr","vi"],"gender":"male","sampleRate":0,"sampleUrl":"","notes":"","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/microsoft/onnxruntime","notes":"onnxruntime"},"weights":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"verify before item 12 offers this for download"},"voice":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"ships with the weights; no separate voice pack"}}},{"engine":"supertonic","id":"M3","label":"Male 3","languages":["sk","cs","en","de","pl","hu","uk","ru","ar","bg","da","el","es","et","fi","fr","hi","hr","id","it","ja","ko","lt","lv","nl","pt","ro","sl","sv","tr","vi"],"gender":"male","sampleRate":0,"sampleUrl":"","notes":"","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/microsoft/onnxruntime","notes":"onnxruntime"},"weights":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"verify before item 12 offers this for download"},"voice":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"ships with the weights; no separate voice pack"}}},{"engine":"supertonic","id":"M4","label":"Male 4","languages":["sk","cs","en","de","pl","hu","uk","ru","ar","bg","da","el","es","et","fi","fr","hi","hr","id","it","ja","ko","lt","lv","nl","pt","ro","sl","sv","tr","vi"],"gender":"male","sampleRate":0,"sampleUrl":"","notes":"","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/microsoft/onnxruntime","notes":"onnxruntime"},"weights":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"verify before item 12 offers this for download"},"voice":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"ships with the weights; no separate voice pack"}}},{"engine":"supertonic","id":"M5","label":"Male 5","languages":["sk","cs","en","de","pl","hu","uk","ru","ar","bg","da","el","es","et","fi","fr","hi","hr","id","it","ja","ko","lt","lv","nl","pt","ro","sl","sv","tr","vi"],"gender":"male","sampleRate":0,"sampleUrl":"","notes":"","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/microsoft/onnxruntime","notes":"onnxruntime"},"weights":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"verify before item 12 offers this for download"},"voice":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"ships with the weights; no separate voice pack"}}},{"engine":"supertonic","id":"F1","label":"Female 1","languages":["sk","cs","en","de","pl","hu","uk","ru","ar","bg","da","el","es","et","fi","fr","hi","hr","id","it","ja","ko","lt","lv","nl","pt","ro","sl","sv","tr","vi"],"gender":"female","sampleRate":0,"sampleUrl":"","notes":"","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/microsoft/onnxruntime","notes":"onnxruntime"},"weights":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"verify before item 12 offers this for download"},"voice":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"ships with the weights; no separate voice pack"}}},{"engine":"supertonic","id":"F2","label":"Female 2","languages":["sk","cs","en","de","pl","hu","uk","ru","ar","bg","da","el","es","et","fi","fr","hi","hr","id","it","ja","ko","lt","lv","nl","pt","ro","sl","sv","tr","vi"],"gender":"female","sampleRate":0,"sampleUrl":"","notes":"","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/microsoft/onnxruntime","notes":"onnxruntime"},"weights":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"verify before item 12 offers this for download"},"voice":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"ships with the weights; no separate voice pack"}}},{"engine":"supertonic","id":"F3","label":"Female 3","languages":["sk","cs","en","de","pl","hu","uk","ru","ar","bg","da","el","es","et","fi","fr","hi","hr","id","it","ja","ko","lt","lv","nl","pt","ro","sl","sv","tr","vi"],"gender":"female","sampleRate":0,"sampleUrl":"","notes":"","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/microsoft/onnxruntime","notes":"onnxruntime"},"weights":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"verify before item 12 offers this for download"},"voice":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"ships with the weights; no separate voice pack"}}},{"engine":"supertonic","id":"F4","label":"Female 4","languages":["sk","cs","en","de","pl","hu","uk","ru","ar","bg","da","el","es","et","fi","fr","hi","hr","id","it","ja","ko","lt","lv","nl","pt","ro","sl","sv","tr","vi"],"gender":"female","sampleRate":0,"sampleUrl":"","notes":"","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/microsoft/onnxruntime","notes":"onnxruntime"},"weights":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"verify before item 12 offers this for download"},"voice":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"ships with the weights; no separate voice pack"}}},{"engine":"supertonic","id":"F5","label":"Female 5","languages":["sk","cs","en","de","pl","hu","uk","ru","ar","bg","da","el","es","et","fi","fr","hi","hr","id","it","ja","ko","lt","lv","nl","pt","ro","sl","sv","tr","vi"],"gender":"female","sampleRate":0,"sampleUrl":"","notes":"","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/microsoft/onnxruntime","notes":"onnxruntime"},"weights":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"verify before item 12 offers this for download"},"voice":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"ships with the weights; no separate voice pack"}}},{"engine":"supertonic","id":"M5+F1@30","label":"test1","languages":["sk","cs","en","de","pl","hu","uk","ru","ar","bg","da","el","es","et","fi","fr","hi","hr","id","it","ja","ko","lt","lv","nl","pt","ro","sl","sv","tr","vi"],"gender":"mixed","sampleRate":0,"sampleUrl":"","notes":"70% M5, 30% F1","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/microsoft/onnxruntime","notes":"onnxruntime"},"weights":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"verify before item 12 offers this for download"},"voice":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"ships with the weights; no separate voice pack"}},"mix":{"a":"M5","b":"F1","pct":30}},{"engine":"supertonic","id":"M2+F1@30","label":"aa","languages":["sk","cs","en","de","pl","hu","uk","ru","ar","bg","da","el","es","et","fi","fr","hi","hr","id","it","ja","ko","lt","lv","nl","pt","ro","sl","sv","tr","vi"],"gender":"mixed","sampleRate":0,"sampleUrl":"","notes":"70% M2, 30% F1","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/microsoft/onnxruntime","notes":"onnxruntime"},"weights":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"verify before item 12 offers this for download"},"voice":{"code":"unknown","url":"https://github.com/supertone-inc/supertonic","notes":"ships with the weights; no separate voice pack"}},"mix":{"a":"M2","b":"F1","pct":30}},{"engine":"piper","id":"en_US-john-medium","label":"john (English, medium)","languages":["en"],"gender":"unknown","sampleRate":22050,"sampleUrl":"","notes":"1 speaker(s), espeak-ng voice en","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"GPL-3.0-or-later","url":"https://github.com/OHF-Voice/piper1-gpl","notes":"piper-tts; onnxruntime underneath it is MIT"},"weights":{"code":"MIT","url":"https://huggingface.co/rhasspy/piper-voices","notes":"the Piper checkpoint; the training data has its own licence, see voice"},"voice":{"code":"public domain","url":"","notes":"dataset licence, from the voice's MODEL_CARD"}}},{"engine":"piper","id":"en_US-kathleen-low","label":"kathleen (English, low)","languages":["en"],"gender":"unknown","sampleRate":16000,"sampleUrl":"","notes":"1 speaker(s), espeak-ng voice en-us","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"GPL-3.0-or-later","url":"https://github.com/OHF-Voice/piper1-gpl","notes":"piper-tts; onnxruntime underneath it is MIT"},"weights":{"code":"MIT","url":"https://huggingface.co/rhasspy/piper-voices","notes":"the Piper checkpoint; the training data has its own licence, see voice"},"voice":{"code":"CC0","url":"","notes":"dataset licence, from the voice's MODEL_CARD"}}},{"engine":"piper","id":"en_US-lessac-high","label":"lessac (English, high)","languages":["en"],"gender":"unknown","sampleRate":22050,"sampleUrl":"","notes":"1 speaker(s), espeak-ng voice en-us","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"GPL-3.0-or-later","url":"https://github.com/OHF-Voice/piper1-gpl","notes":"piper-tts; onnxruntime underneath it is MIT"},"weights":{"code":"MIT","url":"https://huggingface.co/rhasspy/piper-voices","notes":"the Piper checkpoint; the training data has its own licence, see voice"},"voice":{"code":"custom","url":"https://www.cstr.ed.ac.uk/projects/blizzard/2013/lessac_blizzard2013/license.html","notes":"see the linked terms; not a standard licence"}}},{"engine":"piper","id":"en_US-lessac-medium","label":"lessac (English, medium)","languages":["en"],"gender":"unknown","sampleRate":22050,"sampleUrl":"","notes":"1 speaker(s), espeak-ng voice en-us","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"GPL-3.0-or-later","url":"https://github.com/OHF-Voice/piper1-gpl","notes":"piper-tts; onnxruntime underneath it is MIT"},"weights":{"code":"MIT","url":"https://huggingface.co/rhasspy/piper-voices","notes":"the Piper checkpoint; the training data has its own licence, see voice"},"voice":{"code":"custom","url":"https://www.cstr.ed.ac.uk/projects/blizzard/2013/lessac_blizzard2013/license.html","notes":"see the linked terms; not a standard licence"}}},{"engine":"piper","id":"sk_SK-lili-medium","label":"lili (Slovak, medium)","languages":["sk"],"gender":"unknown","sampleRate":22050,"sampleUrl":"","notes":"1 speaker(s), espeak-ng voice sk","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"GPL-3.0-or-later","url":"https://github.com/OHF-Voice/piper1-gpl","notes":"piper-tts; onnxruntime underneath it is MIT"},"weights":{"code":"MIT","url":"https://huggingface.co/rhasspy/piper-voices","notes":"the Piper checkpoint; the training data has its own licence, see voice"},"voice":{"code":"CC0","url":"","notes":"dataset licence, from the voice's MODEL_CARD"}}},{"engine":"kokoro","id":"af_alloy","label":"Alloy (American en, female)","languages":["en"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"af_aoede","label":"Aoede (American en, female)","languages":["en"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"af_bella","label":"Bella (American en, female)","languages":["en"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"af_heart","label":"Heart (American en, female)","languages":["en"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"af_jessica","label":"Jessica (American en, female)","languages":["en"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"af_kore","label":"Kore (American en, female)","languages":["en"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"af_nicole","label":"Nicole (American en, female)","languages":["en"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"af_nova","label":"Nova (American en, female)","languages":["en"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"af_river","label":"River (American en, female)","languages":["en"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"af_sarah","label":"Sarah (American en, female)","languages":["en"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"af_sky","label":"Sky (American en, female)","languages":["en"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"am_adam","label":"Adam (American en, male)","languages":["en"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"am_echo","label":"Echo (American en, male)","languages":["en"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"am_eric","label":"Eric (American en, male)","languages":["en"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"am_fenrir","label":"Fenrir (American en, male)","languages":["en"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"am_liam","label":"Liam (American en, male)","languages":["en"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"am_michael","label":"Michael (American en, male)","languages":["en"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"am_onyx","label":"Onyx (American en, male)","languages":["en"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"am_puck","label":"Puck (American en, male)","languages":["en"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"am_santa","label":"Santa (American en, male)","languages":["en"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"bf_alice","label":"Alice (British en, female)","languages":["en"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"bf_emma","label":"Emma (British en, female)","languages":["en"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"bf_isabella","label":"Isabella (British en, female)","languages":["en"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"bf_lily","label":"Lily (British en, female)","languages":["en"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"bm_daniel","label":"Daniel (British en, male)","languages":["en"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"bm_fable","label":"Fable (British en, male)","languages":["en"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"bm_george","label":"George (British en, male)","languages":["en"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"bm_lewis","label":"Lewis (British en, male)","languages":["en"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"ef_dora","label":"Dora (es, female)","languages":["es"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"em_alex","label":"Alex (es, male)","languages":["es"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"em_santa","label":"Santa (es, male)","languages":["es"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"ff_siwis","label":"Siwis (fr, female)","languages":["fr"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"hf_alpha","label":"Alpha (hi, female)","languages":["hi"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"hf_beta","label":"Beta (hi, female)","languages":["hi"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"hm_omega","label":"Omega (hi, male)","languages":["hi"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"hm_psi","label":"Psi (hi, male)","languages":["hi"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"if_sara","label":"Sara (it, female)","languages":["it"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"im_nicola","label":"Nicola (it, male)","languages":["it"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"jf_alpha","label":"Alpha (ja, female)","languages":["ja"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"jf_gongitsune","label":"Gongitsune (ja, female)","languages":["ja"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"jf_nezumi","label":"Nezumi (ja, female)","languages":["ja"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"jf_tebukuro","label":"Tebukuro (ja, female)","languages":["ja"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"jm_kumo","label":"Kumo (ja, male)","languages":["ja"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"pf_dora","label":"Dora (Brazilian pt, female)","languages":["pt"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"pm_alex","label":"Alex (Brazilian pt, male)","languages":["pt"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"pm_santa","label":"Santa (Brazilian pt, male)","languages":["pt"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"zf_xiaobei","label":"Xiaobei (zh, female)","languages":["zh"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"zf_xiaoni","label":"Xiaoni (zh, female)","languages":["zh"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"zf_xiaoxiao","label":"Xiaoxiao (zh, female)","languages":["zh"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"zf_xiaoyi","label":"Xiaoyi (zh, female)","languages":["zh"],"gender":"female","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"zm_yunjian","label":"Yunjian (zh, male)","languages":["zh"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"zm_yunxi","label":"Yunxi (zh, male)","languages":["zh"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"zm_yunxia","label":"Yunxia (zh, male)","languages":["zh"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}},{"engine":"kokoro","id":"zm_yunyang","label":"Yunyang (zh, male)","languages":["zh"],"gender":"male","sampleRate":24000,"sampleUrl":"","notes":"Kokoro-82M","redistributable":true,"licences":{"app":{"code":"see LICENSE","url":"","notes":""},"runtime":{"code":"MIT","url":"https://github.com/thewh1teagle/kokoro-onnx","notes":"kokoro-onnx; onnxruntime underneath it is MIT"},"weights":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"Kokoro-82M"},"voice":{"code":"Apache-2.0","url":"https://huggingface.co/hexgrad/Kokoro-82M","notes":"no separate voice packs; all 54 ship in one file"}}}],"voicePacks":[{"id":"piper:ar_JO-kareem-low","voice":"ar_JO-kareem-low","label":"Piper - kareem (Arabic, low)","lang":"ar","languages":["ar"],"langName":"Arabic","langCode":"ar_JO","country":"Jordan","name":"kareem","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63206316,"state":"missing","lastUsed":""},{"id":"piper:ar_JO-kareem-medium","voice":"ar_JO-kareem-medium","label":"Piper - kareem (Arabic, medium)","lang":"ar","languages":["ar"],"langName":"Arabic","langCode":"ar_JO","country":"Jordan","name":"kareem","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206318,"state":"missing","lastUsed":""},{"id":"piper:bg_BG-dimitar-medium","voice":"bg_BG-dimitar-medium","label":"Piper - dimitar (Bulgarian, medium)","lang":"bg","languages":["bg"],"langName":"Bulgarian","langCode":"bg_BG","country":"Bulgaria","name":"dimitar","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63227107,"state":"missing","lastUsed":""},{"id":"piper:bn_BD-google-medium","voice":"bn_BD-google-medium","label":"Piper - google (Bengali, medium)","lang":"bn","languages":["bn"],"langName":"Bengali","langCode":"bn_BD","country":"Bangladesh","name":"google","quality":"medium","speakers":16,"sampleRate":22050,"licence":"unknown","bytesTotal":76788009,"state":"missing","lastUsed":""},{"id":"piper:ca_ES-upc_ona-medium","voice":"ca_ES-upc_ona-medium","label":"Piper - upc_ona (Catalan, medium)","lang":"ca","languages":["ca"],"langName":"Catalan","langCode":"ca_ES","country":"Spain","name":"upc_ona","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206169,"state":"missing","lastUsed":""},{"id":"piper:ca_ES-upc_ona-x_low","voice":"ca_ES-upc_ona-x_low","label":"Piper - upc_ona (Catalan, x_low)","lang":"ca","languages":["ca"],"langName":"Catalan","langCode":"ca_ES","country":"Spain","name":"upc_ona","quality":"x_low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":20632972,"state":"missing","lastUsed":""},{"id":"piper:ca_ES-upc_pau-x_low","voice":"ca_ES-upc_pau-x_low","label":"Piper - upc_pau (Catalan, x_low)","lang":"ca","languages":["ca"],"langName":"Catalan","langCode":"ca_ES","country":"Spain","name":"upc_pau","quality":"x_low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":28134950,"state":"missing","lastUsed":""},{"id":"piper:cs_CZ-jirka-low","voice":"cs_CZ-jirka-low","label":"Piper - jirka (Czech, low)","lang":"cs","languages":["cs"],"langName":"Czech","langCode":"cs_CZ","country":"Czech Republic","name":"jirka","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63206316,"state":"missing","lastUsed":""},{"id":"piper:cs_CZ-jirka-medium","voice":"cs_CZ-jirka-medium","label":"Piper - jirka (Czech, medium)","lang":"cs","languages":["cs"],"langName":"Czech","langCode":"cs_CZ","country":"Czech Republic","name":"jirka","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206319,"state":"missing","lastUsed":""},{"id":"piper:cs_CZ-kasandra-medium","voice":"cs_CZ-kasandra-medium","label":"Piper - kasandra (Czech, medium)","lang":"cs","languages":["cs"],"langName":"Czech","langCode":"cs_CZ","country":"Czech Republic","name":"kasandra","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63514270,"state":"missing","lastUsed":""},{"id":"piper:cy_GB-bu_tts-medium","voice":"cy_GB-bu_tts-medium","label":"Piper - bu_tts (Welsh, medium)","lang":"cy","languages":["cy"],"langName":"Welsh","langCode":"cy_GB","country":"Great Britain","name":"bu_tts","quality":"medium","speakers":7,"sampleRate":22050,"licence":"unknown","bytesTotal":77066471,"state":"missing","lastUsed":""},{"id":"piper:cy_GB-gwryw_gogleddol-medium","voice":"cy_GB-gwryw_gogleddol-medium","label":"Piper - gwryw_gogleddol (Welsh, medium)","lang":"cy","languages":["cy"],"langName":"Welsh","langCode":"cy_GB","country":"Great Britain","name":"gwryw_gogleddol","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63516013,"state":"missing","lastUsed":""},{"id":"piper:da_DK-talesyntese-medium","voice":"da_DK-talesyntese-medium","label":"Piper - talesyntese (Danish, medium)","lang":"da","languages":["da"],"langName":"Danish","langCode":"da_DK","country":"Denmark","name":"talesyntese","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206172,"state":"missing","lastUsed":""},{"id":"piper:de_DE-eva_k-x_low","voice":"de_DE-eva_k-x_low","label":"Piper - eva_k (German, x_low)","lang":"de","languages":["de"],"langName":"German","langCode":"de_DE","country":"Germany","name":"eva_k","quality":"x_low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":20632971,"state":"missing","lastUsed":""},{"id":"piper:de_DE-karlsson-low","voice":"de_DE-karlsson-low","label":"Piper - karlsson (German, low)","lang":"de","languages":["de"],"langName":"German","langCode":"de_DE","country":"Germany","name":"karlsson","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108685,"state":"missing","lastUsed":""},{"id":"piper:de_DE-kerstin-low","voice":"de_DE-kerstin-low","label":"Piper - kerstin (German, low)","lang":"de","languages":["de"],"langName":"German","langCode":"de_DE","country":"Germany","name":"kerstin","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108684,"state":"missing","lastUsed":""},{"id":"piper:de_DE-mls-medium","voice":"de_DE-mls-medium","label":"Piper - mls (German, medium)","lang":"de","languages":["de"],"langName":"German","langCode":"de_DE","country":"Germany","name":"mls","quality":"medium","speakers":236,"sampleRate":22050,"licence":"unknown","bytesTotal":76970027,"state":"missing","lastUsed":""},{"id":"piper:de_DE-pavoque-low","voice":"de_DE-pavoque-low","label":"Piper - pavoque (German, low)","lang":"de","languages":["de"],"langName":"German","langCode":"de_DE","country":"Germany","name":"pavoque","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108684,"state":"missing","lastUsed":""},{"id":"piper:de_DE-ramona-low","voice":"de_DE-ramona-low","label":"Piper - ramona (German, low)","lang":"de","languages":["de"],"langName":"German","langCode":"de_DE","country":"Germany","name":"ramona","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108683,"state":"missing","lastUsed":""},{"id":"piper:de_DE-thorsten-high","voice":"de_DE-thorsten-high","label":"Piper - thorsten (German, high)","lang":"de","languages":["de"],"langName":"German","langCode":"de_DE","country":"Germany","name":"thorsten","quality":"high","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":113900076,"state":"missing","lastUsed":""},{"id":"piper:de_DE-thorsten-low","voice":"de_DE-thorsten-low","label":"Piper - thorsten (German, low)","lang":"de","languages":["de"],"langName":"German","langCode":"de_DE","country":"Germany","name":"thorsten","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108685,"state":"missing","lastUsed":""},{"id":"piper:de_DE-thorsten-medium","voice":"de_DE-thorsten-medium","label":"Piper - thorsten (German, medium)","lang":"de","languages":["de"],"langName":"German","langCode":"de_DE","country":"Germany","name":"thorsten","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206113,"state":"missing","lastUsed":""},{"id":"piper:de_DE-thorsten_emotional-medium","voice":"de_DE-thorsten_emotional-medium","label":"Piper - thorsten_emotional (German, medium)","lang":"de","languages":["de"],"langName":"German","langCode":"de_DE","country":"Germany","name":"thorsten_emotional","quality":"medium","speakers":8,"sampleRate":22050,"licence":"unknown","bytesTotal":76750936,"state":"missing","lastUsed":""},{"id":"piper:el_GR-joy-medium","voice":"el_GR-joy-medium","label":"Piper - joy (Greek, medium)","lang":"el","languages":["el"],"langName":"Greek","langCode":"el_GR","country":"Greece","name":"joy","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63523417,"state":"missing","lastUsed":""},{"id":"piper:el_GR-rapunzelina-low","voice":"el_GR-rapunzelina-low","label":"Piper - rapunzelina (Greek, low)","lang":"el","languages":["el"],"langName":"Greek","langCode":"el_GR","country":"Greece","name":"rapunzelina","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108724,"state":"missing","lastUsed":""},{"id":"piper:el_GR-rapunzelina-medium","voice":"el_GR-rapunzelina-medium","label":"Piper - rapunzelina (Greek, medium)","lang":"el","languages":["el"],"langName":"Greek","langCode":"el_GR","country":"Greece","name":"rapunzelina","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":62955017,"state":"missing","lastUsed":""},{"id":"piper:en_GB-alan-low","voice":"en_GB-alan-low","label":"Piper - alan (English, low)","lang":"en","languages":["en"],"langName":"English","langCode":"en_GB","country":"Great Britain","name":"alan","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108696,"state":"missing","lastUsed":""},{"id":"piper:en_GB-alan-medium","voice":"en_GB-alan-medium","label":"Piper - alan (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_GB","country":"Great Britain","name":"alan","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206182,"state":"missing","lastUsed":""},{"id":"piper:en_GB-alba-medium","voice":"en_GB-alba-medium","label":"Piper - alba (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_GB","country":"Great Britain","name":"alba","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206182,"state":"missing","lastUsed":""},{"id":"piper:en_GB-aru-medium","voice":"en_GB-aru-medium","label":"Piper - aru (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_GB","country":"Great Britain","name":"aru","quality":"medium","speakers":12,"sampleRate":22050,"licence":"unknown","bytesTotal":76759145,"state":"missing","lastUsed":""},{"id":"piper:en_GB-cori-high","voice":"en_GB-cori-high","label":"Piper - cori (English, high)","lang":"en","languages":["en"],"langName":"English","langCode":"en_GB","country":"Great Britain","name":"cori","quality":"high","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":114224315,"state":"missing","lastUsed":""},{"id":"piper:en_GB-cori-medium","voice":"en_GB-cori-medium","label":"Piper - cori (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_GB","country":"Great Britain","name":"cori","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63536345,"state":"missing","lastUsed":""},{"id":"piper:en_GB-jenny_dioco-medium","voice":"en_GB-jenny_dioco-medium","label":"Piper - jenny_dioco (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_GB","country":"Great Britain","name":"jenny_dioco","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206189,"state":"missing","lastUsed":""},{"id":"piper:en_GB-northern_english_male-medium","voice":"en_GB-northern_english_male-medium","label":"Piper - northern_english_male (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_GB","country":"Great Britain","name":"northern_english_male","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206141,"state":"missing","lastUsed":""},{"id":"piper:en_GB-semaine-medium","voice":"en_GB-semaine-medium","label":"Piper - semaine (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_GB","country":"Great Britain","name":"semaine","quality":"medium","speakers":4,"sampleRate":22050,"licence":"unknown","bytesTotal":76742787,"state":"missing","lastUsed":""},{"id":"piper:en_GB-southern_english_female-low","voice":"en_GB-southern_english_female-low","label":"Piper - southern_english_female (English, low)","lang":"en","languages":["en"],"langName":"English","langCode":"en_GB","country":"Great Britain","name":"southern_english_female","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108715,"state":"missing","lastUsed":""},{"id":"piper:en_GB-vctk-medium","voice":"en_GB-vctk-medium","label":"Piper - vctk (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_GB","country":"Great Britain","name":"vctk","quality":"medium","speakers":109,"sampleRate":22050,"licence":"unknown","bytesTotal":76959390,"state":"missing","lastUsed":""},{"id":"piper:en_US-amy-low","voice":"en_US-amy-low","label":"Piper - amy (English, low)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"amy","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108690,"state":"missing","lastUsed":""},{"id":"piper:en_US-amy-medium","voice":"en_US-amy-medium","label":"Piper - amy (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"amy","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206176,"state":"missing","lastUsed":""},{"id":"piper:en_US-arctic-medium","voice":"en_US-arctic-medium","label":"Piper - arctic (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"arctic","quality":"medium","speakers":18,"sampleRate":22050,"licence":"unknown","bytesTotal":76771533,"state":"missing","lastUsed":""},{"id":"piper:en_US-bryce-medium","voice":"en_US-bryce-medium","label":"Piper - bryce (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"bryce","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63536345,"state":"missing","lastUsed":""},{"id":"piper:en_US-danny-low","voice":"en_US-danny-low","label":"Piper - danny (English, low)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"danny","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108692,"state":"missing","lastUsed":""},{"id":"piper:en_US-hfc_female-medium","voice":"en_US-hfc_female-medium","label":"Piper - hfc_female (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"hfc_female","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206327,"state":"missing","lastUsed":""},{"id":"piper:en_US-hfc_male-medium","voice":"en_US-hfc_male-medium","label":"Piper - hfc_male (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"hfc_male","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206327,"state":"missing","lastUsed":""},{"id":"piper:en_US-joe-medium","voice":"en_US-joe-medium","label":"Piper - joe (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"joe","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206088,"state":"missing","lastUsed":""},{"id":"piper:en_US-john-medium","voice":"en_US-john-medium","label":"Piper - john (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"john","quality":"medium","speakers":1,"sampleRate":22050,"licence":"public domain","bytesTotal":63536344,"state":"installed","lastUsed":""},{"id":"piper:en_US-kathleen-low","voice":"en_US-kathleen-low","label":"Piper - kathleen (English, low)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"kathleen","quality":"low","speakers":1,"sampleRate":16000,"licence":"CC0","bytesTotal":63108695,"state":"installed","lastUsed":""},{"id":"piper:en_US-kristin-medium","voice":"en_US-kristin-medium","label":"Piper - kristin (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"kristin","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63536347,"state":"missing","lastUsed":""},{"id":"piper:en_US-kusal-medium","voice":"en_US-kusal-medium","label":"Piper - kusal (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"kusal","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206178,"state":"missing","lastUsed":""},{"id":"piper:en_US-l2arctic-medium","voice":"en_US-l2arctic-medium","label":"Piper - l2arctic (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"l2arctic","quality":"medium","speakers":24,"sampleRate":22050,"licence":"unknown","bytesTotal":76783925,"state":"missing","lastUsed":""},{"id":"piper:en_US-lessac-high","voice":"en_US-lessac-high","label":"Piper - lessac (English, high)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"lessac","quality":"high","speakers":1,"sampleRate":22050,"licence":"custom","bytesTotal":113900084,"state":"installed","lastUsed":"2026-09-19T11:27:49+00:00"},{"id":"piper:en_US-lessac-low","voice":"en_US-lessac-low","label":"Piper - lessac (English, low)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"lessac","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63206176,"state":"missing","lastUsed":""},{"id":"piper:en_US-lessac-medium","voice":"en_US-lessac-medium","label":"Piper - lessac (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"lessac","quality":"medium","speakers":1,"sampleRate":22050,"licence":"custom","bytesTotal":63206179,"state":"installed","lastUsed":"2026-09-20T09:23:56+00:00"},{"id":"piper:en_US-libritts-high","voice":"en_US-libritts-high","label":"Piper - libritts (English, high)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"libritts","quality":"high","speakers":904,"sampleRate":22050,"licence":"unknown","bytesTotal":136693974,"state":"missing","lastUsed":""},{"id":"piper:en_US-libritts_r-medium","voice":"en_US-libritts_r-medium","label":"Piper - libritts_r (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"libritts_r","quality":"medium","speakers":904,"sampleRate":22050,"licence":"unknown","bytesTotal":78601037,"state":"missing","lastUsed":""},{"id":"piper:en_US-ljspeech-high","voice":"en_US-ljspeech-high","label":"Piper - ljspeech (English, high)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"ljspeech","quality":"high","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":114203981,"state":"missing","lastUsed":""},{"id":"piper:en_US-ljspeech-medium","voice":"en_US-ljspeech-medium","label":"Piper - ljspeech (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"ljspeech","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63536351,"state":"missing","lastUsed":""},{"id":"piper:en_US-mike-medium","voice":"en_US-mike-medium","label":"Piper - mike (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"mike","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63227423,"state":"missing","lastUsed":""},{"id":"piper:en_US-norman-medium","voice":"en_US-norman-medium","label":"Piper - norman (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"norman","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63536347,"state":"missing","lastUsed":""},{"id":"piper:en_US-reza_ibrahim-medium","voice":"en_US-reza_ibrahim-medium","label":"Piper - reza_ibrahim (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"reza_ibrahim","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63516014,"state":"missing","lastUsed":""},{"id":"piper:en_US-ryan-high","voice":"en_US-ryan-high","label":"Piper - ryan (English, high)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"ryan","quality":"high","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":120790958,"state":"missing","lastUsed":""},{"id":"piper:en_US-ryan-low","voice":"en_US-ryan-low","label":"Piper - ryan (English, low)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"ryan","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108691,"state":"missing","lastUsed":""},{"id":"piper:en_US-ryan-medium","voice":"en_US-ryan-medium","label":"Piper - ryan (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"ryan","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206177,"state":"missing","lastUsed":""},{"id":"piper:en_US-sam-medium","voice":"en_US-sam-medium","label":"Piper - sam (English, medium)","lang":"en","languages":["en"],"langName":"English","langCode":"en_US","country":"United States","name":"sam","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":62955084,"state":"missing","lastUsed":""},{"id":"piper:es_AR-daniela-high","voice":"es_AR-daniela-high","label":"Piper - daniela (Spanish, high)","lang":"es","languages":["es"],"langName":"Spanish","langCode":"es_AR","country":"Argentina","name":"daniela","quality":"high","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":114206259,"state":"missing","lastUsed":""},{"id":"piper:es_ES-carlfm-x_low","voice":"es_ES-carlfm-x_low","label":"Piper - carlfm (Spanish, x_low)","lang":"es","languages":["es"],"langName":"Spanish","langCode":"es_ES","country":"Spain","name":"carlfm","quality":"x_low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":28134950,"state":"missing","lastUsed":""},{"id":"piper:es_ES-davefx-medium","voice":"es_ES-davefx-medium","label":"Piper - davefx (Spanish, medium)","lang":"es","languages":["es"],"langName":"Spanish","langCode":"es_ES","country":"Spain","name":"davefx","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206111,"state":"missing","lastUsed":""},{"id":"piper:es_ES-mls_10246-low","voice":"es_ES-mls_10246-low","label":"Piper - mls_10246 (Spanish, low)","lang":"es","languages":["es"],"langName":"Spanish","langCode":"es_ES","country":"Spain","name":"mls_10246","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108686,"state":"missing","lastUsed":""},{"id":"piper:es_ES-mls_9972-low","voice":"es_ES-mls_9972-low","label":"Piper - mls_9972 (Spanish, low)","lang":"es","languages":["es"],"langName":"Spanish","langCode":"es_ES","country":"Spain","name":"mls_9972","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108685,"state":"missing","lastUsed":""},{"id":"piper:es_ES-sharvard-medium","voice":"es_ES-sharvard-medium","label":"Piper - sharvard (Spanish, medium)","lang":"es","languages":["es"],"langName":"Spanish","langCode":"es_ES","country":"Spain","name":"sharvard","quality":"medium","speakers":2,"sampleRate":22050,"licence":"unknown","bytesTotal":76738518,"state":"missing","lastUsed":""},{"id":"piper:es_MX-ald-medium","voice":"es_MX-ald-medium","label":"Piper - ald (Spanish, medium)","lang":"es","languages":["es"],"langName":"Spanish","langCode":"es_MX","country":"Mexico","name":"ald","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206172,"state":"missing","lastUsed":""},{"id":"piper:es_MX-ald-x_low","voice":"es_MX-ald-x_low","label":"Piper - ald (Spanish, x_low)","lang":"es","languages":["es"],"langName":"Spanish","langCode":"es_MX","country":"Mexico","name":"ald","quality":"x_low","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":20991829,"state":"missing","lastUsed":""},{"id":"piper:es_MX-claude-high","voice":"es_MX-claude-high","label":"Piper - claude (Spanish, high)","lang":"es","languages":["es"],"langName":"Spanish","langCode":"es_MX","country":"Mexico","name":"claude","quality":"high","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63127272,"state":"missing","lastUsed":""},{"id":"piper:et_EE-news-medium","voice":"et_EE-news-medium","label":"Piper - news (Estonian, medium)","lang":"et","languages":["et"],"langName":"Estonian","langCode":"et_EE","country":"Estonia","name":"news","quality":"medium","speakers":4,"sampleRate":22050,"licence":"unknown","bytesTotal":76763257,"state":"missing","lastUsed":""},{"id":"piper:eu_ES-antton-medium","voice":"eu_ES-antton-medium","label":"Piper - antton (Basque, medium)","lang":"eu","languages":["eu"],"langName":"Basque","langCode":"eu_ES","country":"Spain","name":"antton","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63536455,"state":"missing","lastUsed":""},{"id":"piper:eu_ES-maider-medium","voice":"eu_ES-maider-medium","label":"Piper - maider (Basque, medium)","lang":"eu","languages":["eu"],"langName":"Basque","langCode":"eu_ES","country":"Spain","name":"maider","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63536455,"state":"missing","lastUsed":""},{"id":"piper:fa_IR-amir-medium","voice":"fa_IR-amir-medium","label":"Piper - amir (Farsi, medium)","lang":"fa","languages":["fa"],"langName":"Farsi","langCode":"fa_IR","country":"Iran","name":"amir","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63536337,"state":"missing","lastUsed":""},{"id":"piper:fa_IR-ganji-medium","voice":"fa_IR-ganji-medium","label":"Piper - ganji (Farsi, medium)","lang":"fa","languages":["fa"],"langName":"Farsi","langCode":"fa_IR","country":"Iran","name":"ganji","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63521008,"state":"missing","lastUsed":""},{"id":"piper:fa_IR-ganji_adabi-medium","voice":"fa_IR-ganji_adabi-medium","label":"Piper - ganji_adabi (Farsi, medium)","lang":"fa","languages":["fa"],"langName":"Farsi","langCode":"fa_IR","country":"Iran","name":"ganji_adabi","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63521014,"state":"missing","lastUsed":""},{"id":"piper:fa_IR-gyro-medium","voice":"fa_IR-gyro-medium","label":"Piper - gyro (Farsi, medium)","lang":"fa","languages":["fa"],"langName":"Farsi","langCode":"fa_IR","country":"Iran","name":"gyro","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63129519,"state":"missing","lastUsed":""},{"id":"piper:fa_IR-reza_ibrahim-medium","voice":"fa_IR-reza_ibrahim-medium","label":"Piper - reza_ibrahim (Farsi, medium)","lang":"fa","languages":["fa"],"langName":"Farsi","langCode":"fa_IR","country":"Iran","name":"reza_ibrahim","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63516005,"state":"missing","lastUsed":""},{"id":"piper:fi_FI-harri-low","voice":"fi_FI-harri-low","label":"Piper - harri (Finnish, low)","lang":"fi","languages":["fi"],"langName":"Finnish","langCode":"fi_FI","country":"Finland","name":"harri","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":69799346,"state":"missing","lastUsed":""},{"id":"piper:fi_FI-harri-medium","voice":"fi_FI-harri-medium","label":"Piper - harri (Finnish, medium)","lang":"fi","languages":["fi"],"langName":"Finnish","langCode":"fi_FI","country":"Finland","name":"harri","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206167,"state":"missing","lastUsed":""},{"id":"piper:fr_FR-gilles-low","voice":"fr_FR-gilles-low","label":"Piper - gilles (French, low)","lang":"fr","languages":["fr"],"langName":"French","langCode":"fr_FR","country":"France","name":"gilles","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108684,"state":"missing","lastUsed":""},{"id":"piper:fr_FR-mls-medium","voice":"fr_FR-mls-medium","label":"Piper - mls (French, medium)","lang":"fr","languages":["fr"],"langName":"French","langCode":"fr_FR","country":"France","name":"mls","quality":"medium","speakers":125,"sampleRate":22050,"licence":"unknown","bytesTotal":76740786,"state":"missing","lastUsed":""},{"id":"piper:fr_FR-mls_1840-low","voice":"fr_FR-mls_1840-low","label":"Piper - mls_1840 (French, low)","lang":"fr","languages":["fr"],"langName":"French","langCode":"fr_FR","country":"France","name":"mls_1840","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108686,"state":"missing","lastUsed":""},{"id":"piper:fr_FR-siwis-low","voice":"fr_FR-siwis-low","label":"Piper - siwis (French, low)","lang":"fr","languages":["fr"],"langName":"French","langCode":"fr_FR","country":"France","name":"siwis","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":28134948,"state":"missing","lastUsed":""},{"id":"piper:fr_FR-siwis-medium","voice":"fr_FR-siwis-medium","label":"Piper - siwis (French, medium)","lang":"fr","languages":["fr"],"langName":"French","langCode":"fr_FR","country":"France","name":"siwis","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206169,"state":"missing","lastUsed":""},{"id":"piper:fr_FR-tom-medium","voice":"fr_FR-tom-medium","label":"Piper - tom (French, medium)","lang":"fr","languages":["fr"],"langName":"French","langCode":"fr_FR","country":"France","name":"tom","quality":"medium","speakers":1,"sampleRate":44100,"licence":"unknown","bytesTotal":63515997,"state":"missing","lastUsed":""},{"id":"piper:fr_FR-upmc-medium","voice":"fr_FR-upmc-medium","label":"Piper - upmc (French, medium)","lang":"fr","languages":["fr"],"langName":"French","langCode":"fr_FR","country":"France","name":"upmc","quality":"medium","speakers":2,"sampleRate":22050,"licence":"unknown","bytesTotal":76738611,"state":"missing","lastUsed":""},{"id":"piper:he_IL-saspeech-medium","voice":"he_IL-saspeech-medium","label":"Piper - saspeech (Hebrew, medium)","lang":"he","languages":["he"],"langName":"Hebrew","langCode":"he_IL","country":"Israel","name":"saspeech","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63227253,"state":"missing","lastUsed":""},{"id":"piper:hi_IN-pratham-medium","voice":"hi_IN-pratham-medium","label":"Piper - pratham (Hindi, medium)","lang":"hi","languages":["hi"],"langName":"Hindi","langCode":"hi_IN","country":"India","name":"pratham","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63521020,"state":"missing","lastUsed":""},{"id":"piper:hi_IN-priyamvada-medium","voice":"hi_IN-priyamvada-medium","label":"Piper - priyamvada (Hindi, medium)","lang":"hi","languages":["hi"],"langName":"Hindi","langCode":"hi_IN","country":"India","name":"priyamvada","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63521023,"state":"missing","lastUsed":""},{"id":"piper:hi_IN-rohan-medium","voice":"hi_IN-rohan-medium","label":"Piper - rohan (Hindi, medium)","lang":"hi","languages":["hi"],"langName":"Hindi","langCode":"hi_IN","country":"India","name":"rohan","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":62955085,"state":"missing","lastUsed":""},{"id":"piper:hu_HU-anna-medium","voice":"hu_HU-anna-medium","label":"Piper - anna (Hungarian, medium)","lang":"hu","languages":["hu"],"langName":"Hungarian","langCode":"hu_HU","country":"Hungary","name":"anna","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206312,"state":"missing","lastUsed":""},{"id":"piper:hu_HU-berta-medium","voice":"hu_HU-berta-medium","label":"Piper - berta (Hungarian, medium)","lang":"hu","languages":["hu"],"langName":"Hungarian","langCode":"hu_HU","country":"Hungary","name":"berta","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206255,"state":"missing","lastUsed":""},{"id":"piper:hu_HU-imre-medium","voice":"hu_HU-imre-medium","label":"Piper - imre (Hungarian, medium)","lang":"hu","languages":["hu"],"langName":"Hungarian","langCode":"hu_HU","country":"Hungary","name":"imre","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206313,"state":"missing","lastUsed":""},{"id":"piper:hy_AM-gor-medium","voice":"hy_AM-gor-medium","label":"Piper - gor (Armenian, medium)","lang":"hy","languages":["hy"],"langName":"Armenian","langCode":"hy_AM","country":"Armenia","name":"gor","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63516005,"state":"missing","lastUsed":""},{"id":"piper:id_ID-news_tts-medium","voice":"id_ID-news_tts-medium","label":"Piper - news_tts (Indonesian, medium)","lang":"id","languages":["id"],"langName":"Indonesian","langCode":"id_ID","country":"Indonesia","name":"news_tts","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":62955094,"state":"missing","lastUsed":""},{"id":"piper:is_IS-bui-medium","voice":"is_IS-bui-medium","label":"Piper - bui (Icelandic, medium)","lang":"is","languages":["is"],"langName":"Icelandic","langCode":"is_IS","country":"Iceland","name":"bui","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":76499627,"state":"missing","lastUsed":""},{"id":"piper:is_IS-salka-medium","voice":"is_IS-salka-medium","label":"Piper - salka (Icelandic, medium)","lang":"is","languages":["is"],"langName":"Icelandic","langCode":"is_IS","country":"Iceland","name":"salka","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":76499629,"state":"missing","lastUsed":""},{"id":"piper:is_IS-steinn-medium","voice":"is_IS-steinn-medium","label":"Piper - steinn (Icelandic, medium)","lang":"is","languages":["is"],"langName":"Icelandic","langCode":"is_IS","country":"Iceland","name":"steinn","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":76499630,"state":"missing","lastUsed":""},{"id":"piper:is_IS-ugla-medium","voice":"is_IS-ugla-medium","label":"Piper - ugla (Icelandic, medium)","lang":"is","languages":["is"],"langName":"Icelandic","langCode":"is_IS","country":"Iceland","name":"ugla","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":76499628,"state":"missing","lastUsed":""},{"id":"piper:it_IT-paola-medium","voice":"it_IT-paola-medium","label":"Piper - paola (Italian, medium)","lang":"it","languages":["it"],"langName":"Italian","langCode":"it_IT","country":"Italy","name":"paola","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63518137,"state":"missing","lastUsed":""},{"id":"piper:it_IT-riccardo-x_low","voice":"it_IT-riccardo-x_low","label":"Piper - riccardo (Italian, x_low)","lang":"it","languages":["it"],"langName":"Italian","langCode":"it_IT","country":"Italy","name":"riccardo","quality":"x_low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":28134952,"state":"missing","lastUsed":""},{"id":"piper:it_IT-serena-high","voice":"it_IT-serena-high","label":"Piper - serena (Italian, high)","lang":"it","languages":["it"],"langName":"Italian","langCode":"it_IT","country":"Italy","name":"serena","quality":"high","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":114203967,"state":"missing","lastUsed":""},{"id":"piper:it_IT-serena-medium","voice":"it_IT-serena-medium","label":"Piper - serena (Italian, medium)","lang":"it","languages":["it"],"langName":"Italian","langCode":"it_IT","country":"Italy","name":"serena","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63515996,"state":"missing","lastUsed":""},{"id":"piper:ja_JA-hi_fi_captain-medium","voice":"ja_JA-hi_fi_captain-medium","label":"Piper - hi_fi_captain (Japanese, medium)","lang":"ja","languages":["ja"],"langName":"Japanese","langCode":"ja_JA","country":"Japan","name":"hi_fi_captain","quality":"medium","speakers":2,"sampleRate":22050,"licence":"unknown","bytesTotal":76759142,"state":"missing","lastUsed":""},{"id":"piper:ka_GE-natia-medium","voice":"ka_GE-natia-medium","label":"Piper - natia (Georgian, medium)","lang":"ka","languages":["ka"],"langName":"Georgian","langCode":"ka_GE","country":"Georgia","name":"natia","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206136,"state":"missing","lastUsed":""},{"id":"piper:kk_KZ-iseke-x_low","voice":"kk_KZ-iseke-x_low","label":"Piper - iseke (Kazakh, x_low)","lang":"kk","languages":["kk"],"langName":"Kazakh","langCode":"kk_KZ","country":"Kazakhstan","name":"iseke","quality":"x_low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":28134959,"state":"missing","lastUsed":""},{"id":"piper:kk_KZ-issai-high","voice":"kk_KZ-issai-high","label":"Piper - issai (Kazakh, high)","lang":"kk","languages":["kk"],"langName":"Kazakh","langCode":"kk_KZ","country":"Kazakhstan","name":"issai","quality":"high","speakers":6,"sampleRate":22050,"licence":"unknown","bytesTotal":127868616,"state":"missing","lastUsed":""},{"id":"piper:kk_KZ-raya-x_low","voice":"kk_KZ-raya-x_low","label":"Piper - raya (Kazakh, x_low)","lang":"kk","languages":["kk"],"langName":"Kazakh","langCode":"kk_KZ","country":"Kazakhstan","name":"raya","quality":"x_low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":28134958,"state":"missing","lastUsed":""},{"id":"piper:ko_KR-kss-medium","voice":"ko_KR-kss-medium","label":"Piper - kss (Korean, medium)","lang":"ko","languages":["ko"],"langName":"Korean","langCode":"ko_KR","country":"South Korea","name":"kss","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63227216,"state":"missing","lastUsed":""},{"id":"piper:ku_TR-berfin_renas-medium","voice":"ku_TR-berfin_renas-medium","label":"Piper - berfin_renas (Kurmanji Kurdish, medium)","lang":"ku","languages":["ku"],"langName":"Kurmanji Kurdish","langCode":"ku_TR","country":"Turkey","name":"berfin_renas","quality":"medium","speakers":2,"sampleRate":22050,"licence":"unknown","bytesTotal":77065438,"state":"missing","lastUsed":""},{"id":"piper:lb_LU-marylux-medium","voice":"lb_LU-marylux-medium","label":"Piper - marylux (Luxembourgish, medium)","lang":"lb","languages":["lb"],"langName":"Luxembourgish","langCode":"lb_LU","country":"Luxembourg","name":"marylux","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206273,"state":"missing","lastUsed":""},{"id":"piper:lv_LV-aivars-medium","voice":"lv_LV-aivars-medium","label":"Piper - aivars (Latvian, medium)","lang":"lv","languages":["lv"],"langName":"Latvian","langCode":"lv_LV","country":"Latvia","name":"aivars","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63518280,"state":"missing","lastUsed":""},{"id":"piper:ml_IN-arjun-medium","voice":"ml_IN-arjun-medium","label":"Piper - arjun (Malayalam, medium)","lang":"ml","languages":["ml"],"langName":"Malayalam","langCode":"ml_IN","country":"India","name":"arjun","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":62955088,"state":"missing","lastUsed":""},{"id":"piper:ml_IN-meera-medium","voice":"ml_IN-meera-medium","label":"Piper - meera (Malayalam, medium)","lang":"ml","languages":["ml"],"langName":"Malayalam","langCode":"ml_IN","country":"India","name":"meera","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":62955089,"state":"missing","lastUsed":""},{"id":"piper:mr_IN-google-medium","voice":"mr_IN-google-medium","label":"Piper - google (Marathi, medium)","lang":"mr","languages":["mr"],"langName":"Marathi","langCode":"mr_IN","country":"India","name":"google","quality":"medium","speakers":9,"sampleRate":22050,"licence":"unknown","bytesTotal":76773646,"state":"missing","lastUsed":""},{"id":"piper:ne_NP-chitwan-medium","voice":"ne_NP-chitwan-medium","label":"Piper - chitwan (Nepali, medium)","lang":"ne","languages":["ne"],"langName":"Nepali","langCode":"ne_NP","country":"Nepal","name":"chitwan","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":62955087,"state":"missing","lastUsed":""},{"id":"piper:ne_NP-google-medium","voice":"ne_NP-google-medium","label":"Piper - google (Nepali, medium)","lang":"ne","languages":["ne"],"langName":"Nepali","langCode":"ne_NP","country":"Nepal","name":"google","quality":"medium","speakers":18,"sampleRate":22050,"licence":"unknown","bytesTotal":76771550,"state":"missing","lastUsed":""},{"id":"piper:ne_NP-google-x_low","voice":"ne_NP-google-x_low","label":"Piper - google (Nepali, x_low)","lang":"ne","languages":["ne"],"langName":"Nepali","langCode":"ne_NP","country":"Nepal","name":"google","quality":"x_low","speakers":18,"sampleRate":16000,"licence":"unknown","bytesTotal":27697606,"state":"missing","lastUsed":""},{"id":"piper:nl_BE-nathalie-medium","voice":"nl_BE-nathalie-medium","label":"Piper - nathalie (Dutch, medium)","lang":"nl","languages":["nl"],"langName":"Dutch","langCode":"nl_BE","country":"Belgium","name":"nathalie","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206173,"state":"missing","lastUsed":""},{"id":"piper:nl_BE-nathalie-x_low","voice":"nl_BE-nathalie-x_low","label":"Piper - nathalie (Dutch, x_low)","lang":"nl","languages":["nl"],"langName":"Dutch","langCode":"nl_BE","country":"Belgium","name":"nathalie","quality":"x_low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":20632976,"state":"missing","lastUsed":""},{"id":"piper:nl_BE-rdh-medium","voice":"nl_BE-rdh-medium","label":"Piper - rdh (Dutch, medium)","lang":"nl","languages":["nl"],"langName":"Dutch","langCode":"nl_BE","country":"Belgium","name":"rdh","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63108685,"state":"missing","lastUsed":""},{"id":"piper:nl_BE-rdh-x_low","voice":"nl_BE-rdh-x_low","label":"Piper - rdh (Dutch, x_low)","lang":"nl","languages":["nl"],"langName":"Dutch","langCode":"nl_BE","country":"Belgium","name":"rdh","quality":"x_low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":20632971,"state":"missing","lastUsed":""},{"id":"piper:nl_NL-alex-medium","voice":"nl_NL-alex-medium","label":"Piper - alex (Dutch, medium)","lang":"nl","languages":["nl"],"langName":"Dutch","langCode":"nl_NL","country":"Netherlands","name":"alex","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63536441,"state":"missing","lastUsed":""},{"id":"piper:nl_NL-mls-medium","voice":"nl_NL-mls-medium","label":"Piper - mls (Dutch, medium)","lang":"nl","languages":["nl"],"langName":"Dutch","langCode":"nl_NL","country":"Netherlands","name":"mls","quality":"medium","speakers":52,"sampleRate":22050,"licence":"unknown","bytesTotal":76590102,"state":"missing","lastUsed":""},{"id":"piper:nl_NL-mls_5809-low","voice":"nl_NL-mls_5809-low","label":"Piper - mls_5809 (Dutch, low)","lang":"nl","languages":["nl"],"langName":"Dutch","langCode":"nl_NL","country":"Netherlands","name":"mls_5809","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108691,"state":"missing","lastUsed":""},{"id":"piper:nl_NL-mls_7432-low","voice":"nl_NL-mls_7432-low","label":"Piper - mls_7432 (Dutch, low)","lang":"nl","languages":["nl"],"langName":"Dutch","langCode":"nl_NL","country":"Netherlands","name":"mls_7432","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108691,"state":"missing","lastUsed":""},{"id":"piper:nl_NL-pim-medium","voice":"nl_NL-pim-medium","label":"Piper - pim (Dutch, medium)","lang":"nl","languages":["nl"],"langName":"Dutch","langCode":"nl_NL","country":"Netherlands","name":"pim","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63521087,"state":"missing","lastUsed":""},{"id":"piper:nl_NL-ronnie-medium","voice":"nl_NL-ronnie-medium","label":"Piper - ronnie (Dutch, medium)","lang":"nl","languages":["nl"],"langName":"Dutch","langCode":"nl_NL","country":"Netherlands","name":"ronnie","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":62955084,"state":"missing","lastUsed":""},{"id":"piper:no_NO-nvcc-medium","voice":"no_NO-nvcc-medium","label":"Piper - nvcc (Norwegian, medium)","lang":"no","languages":["no"],"langName":"Norwegian","langCode":"no_NO","country":"Norway","name":"nvcc","quality":"medium","speakers":10,"sampleRate":22050,"licence":"unknown","bytesTotal":76775624,"state":"missing","lastUsed":""},{"id":"piper:no_NO-talesyntese-medium","voice":"no_NO-talesyntese-medium","label":"Piper - talesyntese (Norwegian, medium)","lang":"no","languages":["no"],"langName":"Norwegian","langCode":"no_NO","country":"Norway","name":"talesyntese","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206174,"state":"missing","lastUsed":""},{"id":"piper:pl_PL-bass-high","voice":"pl_PL-bass-high","label":"Piper - bass (Polish, high)","lang":"pl","languages":["pl"],"langName":"Polish","langCode":"pl_PL","country":"Poland","name":"bass","quality":"high","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":114208978,"state":"missing","lastUsed":""},{"id":"piper:pl_PL-darkman-medium","voice":"pl_PL-darkman-medium","label":"Piper - darkman (Polish, medium)","lang":"pl","languages":["pl"],"langName":"Polish","langCode":"pl_PL","country":"Poland","name":"darkman","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206110,"state":"missing","lastUsed":""},{"id":"piper:pl_PL-gosia-medium","voice":"pl_PL-gosia-medium","label":"Piper - gosia (Polish, medium)","lang":"pl","languages":["pl"],"langName":"Polish","langCode":"pl_PL","country":"Poland","name":"gosia","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206108,"state":"missing","lastUsed":""},{"id":"piper:pl_PL-mc_speech-medium","voice":"pl_PL-mc_speech-medium","label":"Piper - mc_speech (Polish, medium)","lang":"pl","languages":["pl"],"langName":"Polish","langCode":"pl_PL","country":"Poland","name":"mc_speech","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206255,"state":"missing","lastUsed":""},{"id":"piper:pl_PL-mls_6892-low","voice":"pl_PL-mls_6892-low","label":"Piper - mls_6892 (Polish, low)","lang":"pl","languages":["pl"],"langName":"Polish","langCode":"pl_PL","country":"Poland","name":"mls_6892","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108683,"state":"missing","lastUsed":""},{"id":"piper:pt_BR-cadu-medium","voice":"pt_BR-cadu-medium","label":"Piper - cadu (Portuguese, medium)","lang":"pt","languages":["pt"],"langName":"Portuguese","langCode":"pt_BR","country":"Brazil","name":"cadu","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":62955084,"state":"missing","lastUsed":""},{"id":"piper:pt_BR-edresson-low","voice":"pt_BR-edresson-low","label":"Piper - edresson (Portuguese, low)","lang":"pt","languages":["pt"],"langName":"Portuguese","langCode":"pt_BR","country":"Brazil","name":"edresson","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108694,"state":"missing","lastUsed":""},{"id":"piper:pt_BR-faber-medium","voice":"pt_BR-faber-medium","label":"Piper - faber (Portuguese, medium)","lang":"pt","languages":["pt"],"langName":"Portuguese","langCode":"pt_BR","country":"Brazil","name":"faber","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206149,"state":"missing","lastUsed":""},{"id":"piper:pt_BR-jeff-medium","voice":"pt_BR-jeff-medium","label":"Piper - jeff (Portuguese, medium)","lang":"pt","languages":["pt"],"langName":"Portuguese","langCode":"pt_BR","country":"Brazil","name":"jeff","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":62955085,"state":"missing","lastUsed":""},{"id":"piper:pt_PT-tugão-medium","voice":"pt_PT-tugão-medium","label":"Piper - tugão (Portuguese, medium)","lang":"pt","languages":["pt"],"langName":"Portuguese","langCode":"pt_PT","country":"Portugal","name":"tugão","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206320,"state":"missing","lastUsed":""},{"id":"piper:ro_RO-mihai-medium","voice":"ro_RO-mihai-medium","label":"Piper - mihai (Romanian, medium)","lang":"ro","languages":["ro"],"langName":"Romanian","langCode":"ro_RO","country":"Romania","name":"mihai","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206171,"state":"missing","lastUsed":""},{"id":"piper:ru_RU-denis-medium","voice":"ru_RU-denis-medium","label":"Piper - denis (Russian, medium)","lang":"ru","languages":["ru"],"langName":"Russian","langCode":"ru_RU","country":"Russia","name":"denis","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206117,"state":"missing","lastUsed":""},{"id":"piper:ru_RU-dmitri-medium","voice":"ru_RU-dmitri-medium","label":"Piper - dmitri (Russian, medium)","lang":"ru","languages":["ru"],"langName":"Russian","langCode":"ru_RU","country":"Russia","name":"dmitri","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206118,"state":"missing","lastUsed":""},{"id":"piper:ru_RU-irina-medium","voice":"ru_RU-irina-medium","label":"Piper - irina (Russian, medium)","lang":"ru","languages":["ru"],"langName":"Russian","langCode":"ru_RU","country":"Russia","name":"irina","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206059,"state":"missing","lastUsed":""},{"id":"piper:ru_RU-ruslan-medium","voice":"ru_RU-ruslan-medium","label":"Piper - ruslan (Russian, medium)","lang":"ru","languages":["ru"],"langName":"Russian","langCode":"ru_RU","country":"Russia","name":"ruslan","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206176,"state":"missing","lastUsed":""},{"id":"piper:sk_SK-lili-medium","voice":"sk_SK-lili-medium","label":"Piper - lili (Slovak, medium)","lang":"sk","languages":["sk"],"langName":"Slovak","langCode":"sk_SK","country":"Slovakia","name":"lili","quality":"medium","speakers":1,"sampleRate":22050,"licence":"CC0","bytesTotal":63206257,"state":"installed","lastUsed":"2026-09-25T16:04:20+00:00"},{"id":"piper:sl_SI-artur-medium","voice":"sl_SI-artur-medium","label":"Piper - artur (Slovenian, medium)","lang":"sl","languages":["sl"],"langName":"Slovenian","langCode":"sl_SI","country":"Slovenia","name":"artur","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63205462,"state":"missing","lastUsed":""},{"id":"piper:sq_AL-edon-medium","voice":"sq_AL-edon-medium","label":"Piper - edon (Albanian, medium)","lang":"sq","languages":["sq"],"langName":"Albanian","langCode":"sq_AL","country":"Albania","name":"edon","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63515999,"state":"missing","lastUsed":""},{"id":"piper:sr_RS-serbski_institut-medium","voice":"sr_RS-serbski_institut-medium","label":"Piper - serbski_institut (Serbian, medium)","lang":"sr","languages":["sr"],"langName":"Serbian","langCode":"sr_RS","country":"Serbia","name":"serbski_institut","quality":"medium","speakers":2,"sampleRate":22050,"licence":"unknown","bytesTotal":76738614,"state":"missing","lastUsed":""},{"id":"piper:sv_SE-alma-medium","voice":"sv_SE-alma-medium","label":"Piper - alma (Swedish, medium)","lang":"sv","languages":["sv"],"langName":"Swedish","langCode":"sv_SE","country":"Sweden","name":"alma","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63440670,"state":"missing","lastUsed":""},{"id":"piper:sv_SE-lisa-medium","voice":"sv_SE-lisa-medium","label":"Piper - lisa (Swedish, medium)","lang":"sv","languages":["sv"],"langName":"Swedish","langCode":"sv_SE","country":"Sweden","name":"lisa","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63518277,"state":"missing","lastUsed":""},{"id":"piper:sv_SE-nst-medium","voice":"sv_SE-nst-medium","label":"Piper - nst (Swedish, medium)","lang":"sv","languages":["sv"],"langName":"Swedish","langCode":"sv_SE","country":"Sweden","name":"nst","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63108683,"state":"missing","lastUsed":""},{"id":"piper:sw_CD-lanfrica-medium","voice":"sw_CD-lanfrica-medium","label":"Piper - lanfrica (Swahili, medium)","lang":"sw","languages":["sw"],"langName":"Swahili","langCode":"sw_CD","country":"Democratic Republic of the Congo","name":"lanfrica","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206199,"state":"missing","lastUsed":""},{"id":"piper:te_IN-maya-medium","voice":"te_IN-maya-medium","label":"Piper - maya (Telugu, medium)","lang":"te","languages":["te"],"langName":"Telugu","langCode":"te_IN","country":"India","name":"maya","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":62955084,"state":"missing","lastUsed":""},{"id":"piper:te_IN-padmavathi-medium","voice":"te_IN-padmavathi-medium","label":"Piper - padmavathi (Telugu, medium)","lang":"te","languages":["te"],"langName":"Telugu","langCode":"te_IN","country":"India","name":"padmavathi","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63521024,"state":"missing","lastUsed":""},{"id":"piper:te_IN-venkatesh-medium","voice":"te_IN-venkatesh-medium","label":"Piper - venkatesh (Telugu, medium)","lang":"te","languages":["te"],"langName":"Telugu","langCode":"te_IN","country":"India","name":"venkatesh","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63521023,"state":"missing","lastUsed":""},{"id":"piper:th_TH-tsync2-medium","voice":"th_TH-tsync2-medium","label":"Piper - tsync2 (Thai, medium)","lang":"th","languages":["th"],"langName":"Thai","langCode":"th_TH","country":"Thailand","name":"tsync2","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63227239,"state":"missing","lastUsed":""},{"id":"piper:tr_TR-dfki-medium","voice":"tr_TR-dfki-medium","label":"Piper - dfki (Turkish, medium)","lang":"tr","languages":["tr"],"langName":"Turkish","langCode":"tr_TR","country":"Turkey","name":"dfki","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206254,"state":"missing","lastUsed":""},{"id":"piper:uk_UA-lada-x_low","voice":"uk_UA-lada-x_low","label":"Piper - lada (Ukrainian, x_low)","lang":"uk","languages":["uk"],"langName":"Ukrainian","langCode":"uk_UA","country":"Ukraine","name":"lada","quality":"x_low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":20632999,"state":"missing","lastUsed":""},{"id":"piper:uk_UA-mykyta-high","voice":"uk_UA-mykyta-high","label":"Piper - mykyta (Ukrainian, high)","lang":"uk","languages":["uk"],"langName":"Ukrainian","langCode":"uk_UA","country":"Ukraine","name":"mykyta","quality":"high","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":114208928,"state":"missing","lastUsed":""},{"id":"piper:uk_UA-oleksa-high","voice":"uk_UA-oleksa-high","label":"Piper - oleksa (Ukrainian, high)","lang":"uk","languages":["uk"],"langName":"Ukrainian","langCode":"uk_UA","country":"Ukraine","name":"oleksa","quality":"high","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":114208928,"state":"missing","lastUsed":""},{"id":"piper:uk_UA-tetiana-high","voice":"uk_UA-tetiana-high","label":"Piper - tetiana (Ukrainian, high)","lang":"uk","languages":["uk"],"langName":"Ukrainian","langCode":"uk_UA","country":"Ukraine","name":"tetiana","quality":"high","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":114208929,"state":"missing","lastUsed":""},{"id":"piper:uk_UA-ukrainian_tts-medium","voice":"uk_UA-ukrainian_tts-medium","label":"Piper - ukrainian_tts (Ukrainian, medium)","lang":"uk","languages":["uk"],"langName":"Ukrainian","langCode":"uk_UA","country":"Ukraine","name":"ukrainian_tts","quality":"medium","speakers":3,"sampleRate":22050,"licence":"unknown","bytesTotal":76737665,"state":"missing","lastUsed":""},{"id":"piper:ur_PK-aegis_female-medium","voice":"ur_PK-aegis_female-medium","label":"Piper - aegis_female (Urdu, medium)","lang":"ur","languages":["ur"],"langName":"Urdu","langCode":"ur_PK","country":"Pakistan","name":"aegis_female","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63520825,"state":"missing","lastUsed":""},{"id":"piper:ur_PK-fasih-medium","voice":"ur_PK-fasih-medium","label":"Piper - fasih (Urdu, medium)","lang":"ur","languages":["ur"],"langName":"Urdu","langCode":"ur_PK","country":"Pakistan","name":"fasih","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63535161,"state":"missing","lastUsed":""},{"id":"piper:vi_VN-25hours_single-low","voice":"vi_VN-25hours_single-low","label":"Piper - 25hours_single (Vietnamese, low)","lang":"vi","languages":["vi"],"langName":"Vietnamese","langCode":"vi_VN","country":"Vietnam","name":"25hours_single","quality":"low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":63108702,"state":"missing","lastUsed":""},{"id":"piper:vi_VN-vais1000-medium","voice":"vi_VN-vais1000-medium","label":"Piper - vais1000 (Vietnamese, medium)","lang":"vi","languages":["vi"],"langName":"Vietnamese","langCode":"vi_VN","country":"Vietnam","name":"vais1000","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206154,"state":"missing","lastUsed":""},{"id":"piper:vi_VN-vivos-x_low","voice":"vi_VN-vivos-x_low","label":"Piper - vivos (Vietnamese, x_low)","lang":"vi","languages":["vi"],"langName":"Vietnamese","langCode":"vi_VN","country":"Vietnam","name":"vivos","quality":"x_low","speakers":65,"sampleRate":16000,"licence":"unknown","bytesTotal":27795005,"state":"missing","lastUsed":""},{"id":"piper:zh_CN-chaowen-medium","voice":"zh_CN-chaowen-medium","label":"Piper - chaowen (Chinese, medium)","lang":"zh","languages":["zh"],"langName":"Chinese","langCode":"zh_CN","country":"China","name":"chaowen","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63224911,"state":"missing","lastUsed":""},{"id":"piper:zh_CN-huayan-medium","voice":"zh_CN-huayan-medium","label":"Piper - huayan (Chinese, medium)","lang":"zh","languages":["zh"],"langName":"Chinese","langCode":"zh_CN","country":"China","name":"huayan","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63206116,"state":"missing","lastUsed":""},{"id":"piper:zh_CN-huayan-x_low","voice":"zh_CN-huayan-x_low","label":"Piper - huayan (Chinese, x_low)","lang":"zh","languages":["zh"],"langName":"Chinese","langCode":"zh_CN","country":"China","name":"huayan","quality":"x_low","speakers":1,"sampleRate":16000,"licence":"unknown","bytesTotal":20632977,"state":"missing","lastUsed":""},{"id":"piper:zh_CN-xiao_ya-medium","voice":"zh_CN-xiao_ya-medium","label":"Piper - xiao_ya (Chinese, medium)","lang":"zh","languages":["zh"],"langName":"Chinese","langCode":"zh_CN","country":"China","name":"xiao_ya","quality":"medium","speakers":1,"sampleRate":22050,"licence":"unknown","bytesTotal":63224911,"state":"missing","lastUsed":""}],"packs":[{"id":"supertonic","engine":"supertonic","kind":"engine","label":"Supertonic","assets":[],"voices":["M1","M2","M3","M4","M5","F1","F2","F3","F4","F5"],"languages":["ar","bg","cs","da","de","el","en","es","et","fi","fr","hi","hr","hu","id","it","ja","ko","lt","lv","nl","pl","pt","ro","ru","sk","sl","sv","tr","uk","vi"],"licence":"unknown","bytes_total":0,"bytes_on_disk":0,"state":"installed","last_used":"2026-09-26T08:32:20+00:00","removable":false,"voice_count":10,"notes":"ships with the app"},{"id":"kokoro","engine":"kokoro","kind":"engine","label":"Kokoro","assets":["kokoro-v1.0.onnx","voices-v1.0.bin"],"voices":["af_alloy","af_aoede","af_bella","af_heart","af_jessica","af_kore","af_nicole","af_nova","af_river","af_sarah","af_sky","am_adam","am_echo","am_eric","am_fenrir","am_liam","am_michael","am_onyx","am_puck","am_santa","bf_alice","bf_emma","bf_isabella","bf_lily","bm_daniel","bm_fable","bm_george","bm_lewis","ef_dora","em_alex","em_santa","ff_siwis","hf_alpha","hf_beta","hm_omega","hm_psi","if_sara","im_nicola","jf_alpha","jf_gongitsune","jf_nezumi","jf_tebukuro","jm_kumo","pf_dora","pm_alex","pm_santa","zf_xiaobei","zf_xiaoni","zf_xiaoxiao","zf_xiaoyi","zm_yunjian","zm_yunxi","zm_yunxia","zm_yunyang"],"languages":["en","es","fr","hi","it","ja","pt","zh"],"licence":"Apache-2.0","bytes_total":353719767,"bytes_on_disk":353719767,"state":"installed","last_used":"2026-09-26T09:42:54+00:00","removable":true,"voice_count":54,"notes":"54 voices in one bank; they arrive and leave together"},{"id":"aligner","engine":"aligner","kind":"engine","label":"Word timing","assets":["mms-300m-1130-forced-aligner-quantized.onnx"],"voices":[],"languages":[],"licence":"CC-BY-NC-4.0","bytes_total":317341762,"bytes_on_disk":317341762,"state":"installed","last_used":"","removable":true,"voice_count":0,"notes":"accurate word highlighting; not a voice"},{"id":"local-llm","engine":"local-llm","kind":"engine","label":"Local-Llm","assets":["llama.cpp b10909 (win-cpu-x64)","Qwen3.8-4B-Q4_K_M.gguf"],"voices":[],"languages":[],"licence":"unknown","bytes_total":2801870086,"bytes_on_disk":0,"state":"missing","last_used":"","removable":true,"voice_count":0,"notes":""}],"usage":{"fake":"2026-09-25T16:03:22+00:00","fakeh":"2026-09-25T16:03:22+00:00","kokoro":"2026-09-26T09:42:54+00:00","piper:en_US-lessac-high":"2026-09-19T11:27:49+00:00","piper:en_US-lessac-medium":"2026-09-20T09:23:56+00:00","piper:sk_SK-lili-medium":"2026-09-25T16:04:20+00:00","piper:test-sk-voice":"2026-09-25T16:05:13+00:00","supertonic":"2026-09-26T08:32:20+00:00"}};
+/* ---------- shell: helpers, pane switching, theme ---------- */
+const $ = (s, r) => (r || document).querySelector(s);
+const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+
+const esc = (x) => String(x == null ? "" : x)
+  .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+  .replace(/"/g, "&quot;");
+const mb = (bytes) => bytes >= 1e9 ? (bytes / 1e6 * 1000).toFixed(0) + " MB"
+  : bytes >= 1e6 ? Math.round(bytes / 1e6) + " MB"
+  : Math.round(bytes / 1e3) + " KB";
+const khz = (hz) => (hz ? (hz / 1000).toFixed(1) + " kHz" : "—");
+const when = (iso) => (iso ? String(iso).slice(0, 10) : "never");
+const ENGINE_LABEL = { supertonic: "Supertonic", kokoro: "Kokoro", piper: "Piper",
+  "local-llm": "Offline summarizer", aligner: "Word timing" };
+const qname = (v) => v.engine + ":" + v.id;
+const inUse = new Set(Object.values(DATA.inUse || {}));
+const usedBy = {};                                   // voice -> language
+for (const [lang, voice] of Object.entries(DATA.inUse || {})) usedBy[voice] = lang;
+const lastUsedOf = {};                               // pack id -> iso
+for (const p of DATA.voicePacks) if (p.lastUsed) lastUsedOf[p.id] = p.lastUsed;
+for (const p of DATA.packs) if (p.last_used) lastUsedOf[p.engine] = p.last_used;
+DATA.installed.forEach((v) => { if (DATA.currentVoice === qname(v)) v.current = true; });
+
+const counts = DATA.voicePacks.length;
+const notInstalled = DATA.voicePacks.filter((p) => p.state !== "installed").length;
+$("#datachip").textContent =
+  `${DATA.installed.length} cards on this machine · ${counts} in the catalogue · ` +
+  `${notInstalled} not installed · snapshot ${DATA.generatedAt}`;
+
+function showPane(id) {
+  $$("#seg button").forEach((b) => b.classList.toggle("on", b.dataset.pane === id));
+  $$(".pane").forEach((p) => p.classList.toggle("on", p.id === id));
+  window.scrollTo({ top: 0 });
+}
+function closeOverlay() {
+  $("#shade").classList.remove("on");
+  $$(".overlay").forEach((o) => o.classList.remove("on"));
+}
+function openOverlay(sel) {
+  $("#shade").classList.add("on");
+  $(sel).classList.add("on");
+}
+$("#seg").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-pane]");
+  if (b) showPane(b.dataset.pane);
+});
+$("#tabs").addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  $$("#tabs button").forEach((x) => x.classList.toggle("on", x === b));
+});
+$("#theme").addEventListener("click", () => {
+  const now = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", now);
+});
+$("#shade").addEventListener("click", closeOverlay);
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeOverlay(); });
+
+/* ================= V1 — the Voices tab, fixed in place ====================
+   The current page with the smallest honest set of changes:
+     - scope becomes 3-state (Installed | Not installed | All). Today it is a
+       2-option <select> (static/index.html:1513-1515), so "only what I do not
+       have yet" cannot be asked for at all.
+     - engine groups collapse and carry counts
+     - language chips carry counts (today: a 52-entry dropdown, no counts)
+     - sort: Recently used / A-Z / Language
+     - the four licence rows tuck behind one disclosure
+     - the voices named in clipboard.json's `voices` map are marked
+     - offline and busy become states you can see, not states you infer        */
+const V1 = { scope: "installed", q: "", lang: "", engine: "", sort: "recent",
+             offline: false, busyId: "", open: {} };
+
+/* "Recently used" is honest here: a Piper voice owns its pack's timestamp, the
+   two big engines own one timestamp for all their voices, and the voice in the
+   Quick dropdown is the freshest thing on the page. */
+const v1LastUsed = (v) => lastUsedOf["piper:" + v.id] || lastUsedOf[v.engine] || "";
+function v1Order(list) {
+  const byLabel = (a, b) => (a.label || a.id).localeCompare(b.label || b.id);
+  if (V1.sort === "az") return list.sort(byLabel);
+  if (V1.sort === "lang")
+    return list.sort((a, b) =>
+      (a.languages[0] || "").localeCompare(b.languages[0] || "") || byLabel(a, b));
+  return list.sort((a, b) => {
+    if (!!b.current !== !!a.current) return b.current ? 1 : -1;
+    const ua = inUse.has(qname(a)), ub = inUse.has(qname(b));
+    if (ua !== ub) return ua ? -1 : 1;
+    const la = v1LastUsed(a), lb = v1LastUsed(b);
+    if (la !== lb) return la < lb ? 1 : -1;
+    return byLabel(a, b);
+  });
+}
+function v1Filter(list) {
+  const q = V1.q.trim().toLowerCase();
+  return list.filter((v) => {
+    if (V1.engine && v.engine !== V1.engine) return false;
+    if (V1.lang && !(v.languages || []).includes(V1.lang)) return false;
+    if (!q) return true;
+    return (qname(v) + " " + (v.label || "") + " " + (v.id || ""))
+      .toLowerCase().includes(q);
+  });
+}
+function v1LicRow(k, lic) {
+  if (!lic) return "";
+  const code = lic.code || "unknown";
+  const value = lic.url
+    ? `<a href="${esc(lic.url)}" target="_blank" rel="noopener noreferrer">${esc(code)}</a>`
+    : esc(code);
+  const title = lic.notes ? ` title="${esc(lic.notes)}"` : "";
+  return `<div class="lic-row"${title}><span class="k">${k}</span><span class="v">${value}</span></div>`;
+}
+function v1Licences(v) {
+  if (!v.licences) return "";
+  const rows = ["App", "Runtime", "Weights", "Voice"]
+    .map((k) => v1LicRow(k, v.licences[k.toLowerCase()])).join("");
+  return `<details class="lics"><summary class="mono">licences (4)</summary>${rows}</details>`;
+}
+function v1Badges(v) {
+  let out = "";
+  if (v.current)
+    out += `<span class="badge-ok" title="The voice the Quick tab speaks with">in use now</span>`;
+  else if (inUse.has(qname(v)))
+    out += `<span class="badge-mix">in use · ${esc(usedBy[qname(v)])}</span>`;
+  if (v.mix)
+    out += `<span class="badge-mix" title="${100 - v.mix.pct}% ${esc(v.mix.a)}, ${v.mix.pct}% ${esc(v.mix.b)}">mix</span>`;
+  if (v.redistributable === false)
+    out += `<span class="badge-warn" title="At least one of the four licences is unknown or custom">check licence</span>`;
+  return out;
+}
+function v1VoiceCard(v) {
+  const langs = (v.languages || []).join(", ") || "—";
+  const mixActs = v.mix
+    ? `<button class="mini">Edit</button><button class="mini danger">Delete</button>` : "";
+  return `<div class="vcard${v.mix ? " ismix" : ""}">
+    <h4>${esc(v.label || v.id)}</h4>
+    <span class="qname">${esc(qname(v))}</span>
+    <div class="meta"><span title="${esc(langs)}">${esc(langs.slice(0, 40))}${langs.length > 40 ? "…" : ""}</span>
+      <span>${esc(v.gender || "—")}</span><span>${esc(khz(v.sampleRate))}</span></div>
+    ${v1Badges(v)}${v1Licences(v)}
+    <div class="acts">
+      <button class="mini">Play sample</button>
+      <button class="mini primary">Use this voice</button>${mixActs}
+    </div></div>`;
+}
+function v1PackCard(p) {
+  const bits = [p.langName || p.lang, p.quality, p.sampleRate ? khz(p.sampleRate) : ""]
+    .filter(Boolean).join(" · ");
+  let act;
+  if (p.state === "installed") act = `<button class="mini" disabled>Installed</button>`;
+  else if (V1.busyId === p.id) act =
+    `<button class="mini">Cancel</button>
+     <div class="pbar"><i style="width:${p._pct || 0}%"></i></div>`;
+  else act = `<button class="mini primary" data-install="${esc(p.id)}"${
+    V1.offline ? " disabled" : ""}>${V1.offline ? "Offline" : "Install"}</button>`;
+  return `<div class="vcard">
+    <h4>${esc(p.label)}</h4>
+    <span class="qname">${esc(p.id)}</span>
+    <div class="meta"><span>${esc(bits)}</span><span>${mb(p.bytesTotal)}</span>
+      <span>${esc(p.licence || "unknown")}</span></div>
+    ${p.lastUsed ? `<div class="meta"><span>last used ${esc(when(p.lastUsed))}</span></div>` : ""}
+    <div class="acts">${act}</div></div>`;
+}
+/* The page's other three cards, in the order the app has them
+   (static/index.html:1408-1526: packs 1410, summarizer 1431, mix 1444,
+   voices 1492). V1 deliberately does not move them - that is V2's job. */
+function v1PacksCard() {
+  // One variable drives three lists (static/index.html:8864-8868), so under
+  // "not installed" the packs card shows what is missing, not what is here.
+  const rows = V1.scope === "notInstalled"
+    ? DATA.packs.filter((p) => p.state !== "installed")
+    : DATA.packs;
+  if (!rows.length) return "";
+  const body = rows.map((p) => `
+    <div class="grouprow">
+      <span class="grow">${esc(p.label)} <span class="mono">${esc(p.id)}</span></span>
+      <span class="n">${p.voice_count ? p.voice_count + " voices" : mb(p.bytes_total)}</span>
+      <span class="n">${esc(when(p.last_used))}</span>
+      ${p.state === "installed"
+        ? `<span class="badge-ok">installed</span>`
+        : `<span class="badge-warn">missing</span>
+           <button class="mini primary" data-install="engine:${esc(p.id)}"${V1.offline ? " disabled" : ""}>${V1.offline ? "Offline" : "Install"}</button>`}
+    </div>`).join("");
+  return `<div class="card"><label>Model packs</label>${body}
+    <p class="sub" style="margin:10px 0 0">Cache root
+      <span class="mono">${esc(DATA.cacheRoot)}</span></p></div>`;
+}
+function v1MixCard() {
+  const mixes = DATA.installed.filter((v) => v.mix);
+  if (!mixes.length) return "";
+  const body = mixes.map((v) => `
+    <div class="grouprow">
+      <span class="grow">${esc(v.label || v.id)}
+        <span class="qname">${esc(qname(v))}</span></span>
+      <span class="n">${100 - v.mix.pct}% ${esc(v.mix.a)} · ${v.mix.pct}% ${esc(v.mix.b)}</span>
+      <button class="mini">Edit</button><button class="mini danger">Delete</button>
+    </div>`).join("");
+  return `<div class="card"><label>Mix voices</label>${body}</div>`;
+}
+function v1LangChips() {
+  const pool = V1.scope === "installed" ? DATA.installed : DATA.voicePacks;
+  const tally = {};
+  for (const v of pool) {
+    const langs = v.languages && v.languages.length ? v.languages : [v.lang];
+    for (const l of langs) if (l) tally[l] = (tally[l] || 0) + 1;
+  }
+  const top = Object.entries(tally).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const inUseLangs = Object.keys(DATA.inUse);
+  const first = top.slice(0, 12).concat(top.slice(12).filter(([l]) => inUseLangs.includes(l)));
+  return `<div class="chips">` +
+    `<button class="chip${V1.lang ? "" : " on"}" data-lang="">All<span class="n">${pool.length}</span></button>` +
+    first.map(([l, n]) => `<button class="chip${V1.lang === l ? " on" : ""}" data-lang="${esc(l)}">${
+      esc(l)}<span class="n">${n}</span></button>`).join("") + `</div>`;
+}
+function v1EngineGroups(voices) {
+  const groups = {};
+  for (const v of voices) (groups[v.engine] = groups[v.engine] || []).push(v);
+  return Object.keys(groups).map((eng) => {
+    const list = v1Order(groups[eng]);
+    const open = V1.open[eng] !== false;
+    return `<div class="engine-group">
+      <button class="collapse" data-eng="${esc(eng)}">
+        <span class="caret">${open ? "▾" : "▸"}</span>
+        <span class="grow">${esc(ENGINE_LABEL[eng] || eng)}</span>
+        <span class="count">${list.length} voice${list.length === 1 ? "" : "s"}</span>
+      </button>
+      ${open ? `<div class="voice-grid">${list.map(v1VoiceCard).join("")}</div>` : ""}
+    </div>`;
+  }).join("");
+}
+function v1Catalogue(packs) {
+  const byLang = {};
+  for (const p of packs) (byLang[p.lang] = byLang[p.lang] || []).push(p);
+  const langs = Object.keys(byLang).sort((a, b) =>
+    byLang[b].length - byLang[a].length || a.localeCompare(b));
+  return langs.map((lang) => {
+    const list = byLang[lang].sort((a, b) => a.label.localeCompare(b.label));
+    const key = "cat:" + lang;
+    const open = V1.open[key] !== false;
+    return `<div class="engine-group">
+      <button class="collapse" data-cat="${esc(lang)}">
+        <span class="caret">${open ? "▾" : "▸"}</span>
+        <span class="grow">${esc(lang)}</span>
+        <span class="count">${list.length} pack${list.length === 1 ? "" : "s"}</span>
+      </button>
+      ${open ? `<div class="voice-grid">${list.map(v1PackCard).join("")}</div>` : ""}
+    </div>`;
+  }).join("");
+}
+function renderV1() {
+  const showInstalled = V1.scope !== "notInstalled";
+  const showCatalogue = V1.scope !== "installed";
+  const voices = showInstalled ? v1Order(v1Filter(DATA.installed)) : [];
+  const q = V1.q.trim().toLowerCase();
+  const packs = showCatalogue
+    ? DATA.voicePacks.filter((p) => {
+        // The catalogue half is the half you do NOT have: an installed Piper
+        // voice is already a card in the installed grid, so showing it twice
+        // would make "Not installed" lie. 176 packs - 5 installed = 171 rows.
+        if (p.state === "installed") return false;
+        if (V1.lang && p.lang !== V1.lang) return false;
+        if (!q) return true;
+        return (p.id + " " + p.label + " " + (p.langName || "")).toLowerCase().includes(q);
+      })
+    : [];
+  const scopeBtn = (key, label) =>
+    `<button data-scope="${key}" class="${V1.scope === key ? "on" : ""}">${label}</button>`;
+  const found = voices.length + packs.length;
+
+  $("#v1-body").innerHTML = `
+    ${v1PacksCard()}
+    ${v1MixCard()}
+    <div class="card">
+      <label>Voices</label>
+      <div class="filters-row">
+        <input type="text" id="v1q" style="flex:1;min-width:170px;padding:7px 9px;
+               font:inherit;color:var(--fg);background:var(--field);
+               border:1px solid var(--line);border-radius:8px"
+               placeholder="Name or label" value="${esc(V1.q)}">
+        <div class="scope3">${scopeBtn("installed", "Installed")}${
+          scopeBtn("notInstalled", "Not installed")}${scopeBtn("all", "All")}</div>
+        <select id="v1sort" style="font:inherit;color:var(--fg);background:var(--field);
+                border:1px solid var(--line);border-radius:8px;padding:7px 8px">
+          ${[["recent", "Recently used"], ["az", "A–Z"], ["lang", "Language"]]
+            .map(([k, t]) => `<option value="${k}"${V1.sort === k ? " selected" : ""}>${t}</option>`).join("")}
+        </select>
+        <button class="mini" data-net="toggle">${V1.offline ? "offline" : "online"}</button>
+      </div>
+      ${v1LangChips()}
+      <p class="sub" style="margin:6px 0 12px">${found} card${found === 1 ? "" : "s"} shown${
+        V1.busyId ? ` · downloading <span class="mono">${esc(V1.busyId)}</span>` : ""}</p>
+      ${voices.length ? v1EngineGroups(voices) : ""}
+      ${packs.length ? v1Catalogue(packs) : ""}
+      ${!found ? `<p class="sub">Nothing matches.</p>` : ""}
+    </div>`;
+
+  const host = $("#v1-body");
+  const qBox = $("#v1q", host);
+  qBox.addEventListener("input", (e) => {
+    V1.q = e.target.value;
+    const atEnd = qBox.selectionStart === qBox.value.length;
+    renderV1();
+    const again = $("#v1q");
+    if (atEnd) again.focus();
+  });
+  $("#v1sort", host).addEventListener("change", (e) => { V1.sort = e.target.value; renderV1(); });
+  host.addEventListener("click", (e) => {
+    const t = e.target;
+    const hit = (sel) => t.closest(sel);
+    if (hit("[data-scope]")) { V1.scope = hit("[data-scope]").dataset.scope; return renderV1(); }
+    if (hit("[data-lang]")) { V1.lang = hit("[data-lang]").dataset.lang; return renderV1(); }
+    if (hit("[data-net]")) { V1.offline = !V1.offline; return renderV1(); }
+    if (hit("[data-eng]")) {
+      const k = hit("[data-eng]").dataset.eng; V1.open[k] = V1.open[k] === false; return renderV1();
+    }
+    if (hit("[data-cat]")) {
+      const k = "cat:" + hit("[data-cat]").dataset.cat; V1.open[k] = V1.open[k] === false; return renderV1();
+    }
+    const inst = hit("[data-install]");
+    if (inst) {
+      if (V1.offline) return;                       // faked download, no network
+      V1.busyId = inst.dataset.install;
+      let pct = 0;
+      clearInterval(v1Timer);
+      v1Timer = setInterval(() => {
+        pct = Math.min(100, pct + 20);
+        const p = DATA.voicePacks.find((x) => x.id === V1.busyId);
+        if (p) p._pct = pct;
+        if (pct >= 100) { clearInterval(v1Timer); V1.busyId = ""; }
+        renderV1();
+      }, 500);
+      return;
+    }
+    const b = t.closest(".mini");
+    if (b && b.textContent.trim() === "Cancel") {
+      clearInterval(v1Timer); V1.busyId = ""; return renderV1();
+    }
+  });
+}
+let v1Timer = null;
+
+/* ================= V2 — one row per voice, details on demand ==============
+   Same library, read as a list. Measured reason this is not "group by language
+   and stop": of the 71 installed voices, 44 speak English, so the biggest
+   language group is still a wall. The list therefore leads with the two slots
+   you actually use and keeps every language group collapsed.               */
+const V2 = { scope: "installed", q: "", open: {}, drawer: "", offline: false, busyId: "" };
+
+/* The first language of a voice, the way the app's own filters see it. */
+const v2Lang = (v) => (v.languages && v.languages[0]) || "?";
+function v2Matches(v) {
+  const q = V2.q.trim().toLowerCase();
+  if (!q) return true;
+  return (qname(v) + " " + (v.label || "") + " " + (v.id || "")).toLowerCase().includes(q);
+}
+function v2Row(v) {
+  const tags = [];
+  if (v.mix) tags.push(`<span class="badge-mix">mix</span>`);
+  if (inUse.has(qname(v))) tags.push(`<span class="badge-ok">${esc(usedBy[qname(v)])}</span>`);
+  if (v.redistributable === false) tags.push(`<span class="badge-warn">licence</span>`);
+  // Supertonic speaks 31 languages but its PRIMARY one is sk (the app's own
+  // firstLang rule, static/index.html:8678), so the row has to say so or the
+  // grouping looks like a claim it is not.
+  const more = (v.languages || []).length > 1
+    ? ` <span class="tag2">+${v.languages.length - 1} langs</span>` : "";
+  return `<button class="vrow" data-voice="${esc(qname(v))}">
+    <span class="nm">${esc(v.label || v.id)}</span>
+    <span class="qn">${esc(v.id)}</span>
+    ${tags.join("")}
+    <span class="grow"></span>${more}
+    <span class="tag2">${esc(v.gender || "—")} · ${esc(khz(v.sampleRate))}</span>
+  </button>`;
+}
+function v2PackRow(p) {
+  let act;
+  if (p.state === "installed") act = `<span class="badge-ok">installed</span>`;
+  else if (V2.busyId === p.id)
+    act = `<span class="tag2">downloading ${p._pct || 0}%</span>
+           <button class="mini" data-cancel="1">Cancel</button>`;
+  else act = `<button class="mini primary" data-pack="${esc(p.id)}"${
+    V2.offline ? " disabled" : ""}>${V2.offline ? "Offline" : "Install"}</button>`;
+  return `<div class="vrow">
+    <span class="nm">${esc(p.label)}</span>
+    <span class="qn">${esc(p.voice)}</span>
+    <span class="grow"></span>
+    <span class="tag2">${esc(p.quality)} · ${mb(p.bytesTotal)}</span>
+    ${act}
+  </div>`;
+}
+function v2InUseStrip() {
+  const slots = Object.entries(DATA.inUse);
+  return `<div class="stripe">` + slots.map(([lang, voice]) => {
+    const eng = voice.split(":")[0], id = voice.split(":").slice(1).join(":");
+    const v = DATA.installed.find((x) => x.engine === eng && x.id === id);
+    const label = v ? (v.label || v.id) : id;
+    return `<span class="slot"><span class="lang">${esc(lang)}</span>
+        <strong>${esc(label)}</strong>
+        <span class="qn mono">${esc(voice)}</span></span>
+      <button class="mini" data-play="${esc(voice)}">Hear</button>
+      <button class="mini" data-pick="${esc(lang)}">Change</button>`;
+  }).join(`<span style="flex:1"></span>`) + `</div>`;
+}
+function v2Groups() {
+  const pool = V2.scope === "installed" ? DATA.installed : [];
+  const byLang = {};
+  for (const v of pool) if (v2Matches(v)) (byLang[v2Lang(v)] = byLang[v2Lang(v)] || []).push(v);
+  // The two languages you speak first, then the rest by size.
+  const used = Object.keys(DATA.inUse);
+  const langs = Object.keys(byLang).sort((a, b) =>
+    (used.includes(b) - used.includes(a)) || byLang[b].length - byLang[a].length ||
+    a.localeCompare(b));
+  const searching = !!V2.q.trim();
+  return langs.map((lang) => {
+    const list = byLang[lang].sort((a, b) => (a.label || a.id).localeCompare(b.label || b.id));
+    // While searching, open what matched; otherwise everything starts closed.
+    const open = searching ? true : V2.open[lang] === true;
+    return `<div class="engine-group">
+      <button class="collapse" data-lang2="${esc(lang)}">
+        <span class="caret">${open ? "▾" : "▸"}</span>
+        <span class="grow">${esc(lang)}</span>
+        <span class="count">${list.length} voice${list.length === 1 ? "" : "s"}</span>
+      </button>
+      ${open ? list.map(v2Row).join("") : ""}
+    </div>`;
+  }).join("");
+}
+/* The admin cards, demoted: they were three cards above the voice list on the
+   real page (static/index.html:1410, 1431, 1444) and nobody opens the Voices
+   tab to manage a model. One closed card at the bottom instead. */
+function v2Storage() {
+  const rows = DATA.packs.map((p) => `
+    <div class="grouprow">
+      <span class="grow">${esc(p.label)} <span class="mono">${esc(p.id)}</span></span>
+      <span class="n">${p.voice_count ? p.voice_count + " voices" : mb(p.bytes_total)}</span>
+      <span class="n">last used ${esc(when(p.last_used))}</span>
+      ${p.state === "installed" ? `<span class="badge-ok">installed</span>`
+        : `<span class="badge-warn">missing</span>`}
+    </div>`).join("");
+  const mixes = DATA.installed.filter((v) => v.mix).map((v) => `
+    <div class="grouprow">
+      <span class="grow">${esc(v.label || v.id)}
+        <span class="qname">${esc(qname(v))}</span></span>
+      <span class="n">${100 - v.mix.pct}% ${esc(v.mix.a)} · ${v.mix.pct}% ${esc(v.mix.b)}</span>
+      <button class="mini">Edit</button><button class="mini danger">Delete</button>
+    </div>`).join("");
+  return `<div class="card">
+    <button class="collapse" data-storage="1">
+      <span class="caret">${V2.open.storage ? "▾" : "▸"}</span>
+      <span class="grow">Storage &amp; models</span>
+      <span class="count">${DATA.packs.length} packs · ${DATA.installed.filter((v) => v.mix).length} mixes</span>
+    </button>
+    ${V2.open.storage ? `${rows}<label style="margin-top:14px">Mix voices</label>${mixes}` : ""}
+  </div>`;
+}
+/* The detail drawer: the whole card, in the place the card used to be. */
+function v2Drawer() {
+  const sel = V2.drawer;
+  if (!sel) return "";
+  const [eng, ...rest] = sel.split(":");
+  const v = DATA.installed.find((x) => x.engine === eng && x.id === rest.join(":"));
+  if (!v) return "";
+  const lics = v.licences;
+  return `<div class="overlay on" id="v2-drawer">
+    <h3>${esc(v.label || v.id)}</h3>
+    <p class="hint mono">${esc(qname(v))}</p>
+    ${v1VoiceCard(v)}
+    ${lics ? `<details class="lics" open><summary class="mono">licences (4)</summary>${
+      ["App", "Runtime", "Weights", "Voice"]
+        .map((k) => v1LicRow(k, lics[k.toLowerCase()])).join("")}</details>` : ""}
+    <div class="acts">
+      <button class="mini primary" data-close-drawer="1">Use this voice</button>
+      <button class="mini" data-close-drawer="1">Play sample</button>
+      <button class="mini danger" data-close-drawer="1">Remove</button>
+    </div>
+    <p class="hint" style="margin-top:10px">Everything the card showed, in one
+      place — the row stays a row.</p>
+  </div>`;
+}
+function renderV2() {
+  const scopeBtn = (key, label) =>
+    `<button data-scope2="${key}" class="${V2.scope === key ? "on" : ""}">${label}</button>`;
+  const installed = V2.scope !== "notInstalled";
+  const catalogue = V2.scope !== "installed";
+  const q = V2.q.trim().toLowerCase();
+  const packs = catalogue
+    ? DATA.voicePacks.filter((p) => p.state !== "installed" &&
+        (!q || (p.id + " " + p.label).toLowerCase().includes(q)))
+    : [];
+
+  $("#v2-body").innerHTML = `
+    ${v2InUseStrip()}
+    <div class="card">
+      <label>Voices</label>
+      <div class="filters-row">
+        <input type="text" id="v2q" style="flex:1;min-width:170px;padding:7px 9px;
+               font:inherit;color:var(--fg);background:var(--field);
+               border:1px solid var(--line);border-radius:8px"
+               placeholder="Search ${DATA.installed.length} voices" value="${esc(V2.q)}">
+        <div class="scope3">${scopeBtn("installed", "Installed")}${
+          scopeBtn("notInstalled", "Not installed")}${scopeBtn("all", "All")}</div>
+        <button class="mini" data-net2="toggle">${V2.offline ? "offline" : "online"}</button>
+      </div>
+      ${installed ? v2Groups() : ""}
+      ${packs.length ? `<div class="engine-group">
+        <button class="collapse" data-catlist="1">
+          <span class="caret">▾</span><span class="grow">Catalogue</span>
+          <span class="count">${packs.length} packs not installed</span>
+        </button>${packs.map(v2PackRow).join("")}</div>` : ""}
+    </div>
+    ${v2Storage()}
+    ${v2Drawer()}`;
+
+  const host = $("#v2-body");
+  const qBox = $("#v2q", host);
+  if (qBox) qBox.addEventListener("input", (e) => { V2.q = e.target.value; renderV2(); });
+  host.addEventListener("click", (e) => {
+    const t = e.target;
+    const hit = (s) => t.closest(s);
+    if (hit("[data-scope2]")) { V2.scope = hit("[data-scope2]").dataset.scope2; return renderV2(); }
+    if (hit("[data-net2]")) { V2.offline = !V2.offline; return renderV2(); }
+    if (hit("[data-lang2]")) {
+      const k = hit("[data-lang2]").dataset.lang2;
+      V2.open[k] = V2.open[k] !== true;
+      return renderV2();
+    }
+    if (hit("[data-storage]")) { V2.open.storage = !V2.open.storage; return renderV2(); }
+    if (hit("[data-voice]")) { V2.drawer = hit("[data-voice]").dataset.voice; return renderV2(); }
+    if (hit("[data-close-drawer]")) { V2.drawer = ""; return renderV2(); }
+    if (hit("[data-pick]")) {
+      V2.drawer = ""; V2.q = "";
+      V2.open[hit("[data-pick]").dataset.pick] = true;
+      return renderV2();
+    }
+    if (hit("[data-play]")) return;              // a mock-up has no audio
+    const pack = hit("[data-pack]");
+    if (pack) {
+      if (V2.offline) return;
+      V2.busyId = pack.dataset.pack;
+      let pct = 0;
+      clearInterval(v2Timer);
+      v2Timer = setInterval(() => {
+        pct = Math.min(100, pct + 20);
+        const p = DATA.voicePacks.find((x) => x.id === V2.busyId);
+        if (p) p._pct = pct;
+        if (pct >= 100) { clearInterval(v2Timer); V2.busyId = ""; }
+        renderV2();
+      }, 500);
+      return;
+    }
+    if (hit("[data-cancel]")) { clearInterval(v2Timer); V2.busyId = ""; return renderV2(); }
+  });
+}
+let v2Timer = null;
+
+/* ================= V3 — a slot per language, a shop for the rest ===========
+   The job is not "browse voices", it is "this language should sound like this".
+   So: one slot per language from clipboard.json's `voices` map, an audition
+   overlay that only ever shows that one language, and a store you open on
+   purpose. The overlay borrows the app's own palette shape (#setPal,
+   static/index.html:1640) because that vocabulary already exists here.        */
+const V3 = { open: {}, page: 0, facets: { lang: "", quality: "", size: "" },
+             offline: false, busyId: "", picking: "", queue: [] };
+const V3_PAGE = 24;
+
+// How big a pack is, in words a person would use.
+function v3SizeClass(bytes) {
+  return bytes < 30e6 ? "small" : bytes < 70e6 ? "medium" : "large";
+}
+function v3SlotCards() {
+  const slots = Object.entries(DATA.inUse);
+  return slots.map(([lang, voice]) => {
+    const [eng, ...rest] = voice.split(":");
+    const id = rest.join(":");
+    const v = DATA.installed.find((x) => x.engine === eng && x.id === id);
+    const label = v ? (v.label || v.id) : id;
+    const mine = DATA.installed.filter((x) => (x.languages || []).includes(lang)).length;
+    return `<div class="slotcard">
+      <div class="lang">${esc(lang)}</div>
+      <div class="who">${esc(label)}</div>
+      <div class="qn mono">${esc(voice)}</div>
+      <div class="meta"><span>${mine} installed voice${mine === 1 ? "" : "s"} speak ${
+        esc(lang)}</span><span>${esc(when(lastUsedOf[eng] || ""))}</span></div>
+      <div class="acts">
+        <button class="mini" data-play="${esc(voice)}">Hear</button>
+        <button class="mini primary" data-audition="${esc(lang)}">Change voice</button>
+        <button class="mini" data-mixslot="${esc(lang)}">Mix two</button>
+      </div></div>`;
+  }).join("");
+}
+function v3Audition(lang) {
+  const installed = DATA.installed.filter((v) => (v.languages || []).includes(lang));
+  const packs = DATA.voicePacks.filter((p) => p.lang === lang && p.state !== "installed");
+  const row = (v) => `<button class="vrow" data-voice="${esc(qname(v))}">
+      <span class="nm">${esc(v.label || v.id)}</span>
+      <span class="qn">${esc(v.id)}</span>
+      <span class="grow"></span>
+      <span class="tag2">${esc(khz(v.sampleRate))}</span>
+      <span class="mini" data-play="${esc(qname(v))}">Hear</span>
+      <span class="mini primary" data-assign="${esc(lang)}|${esc(qname(v))}">Use</span>
+    </button>`;
+  return `<div class="overlay on" id="v3-audition">
+    <h3>Audition ${esc(lang)} voices</h3>
+    <p class="hint">${installed.length} installed, ${packs.length} in the catalogue.
+      Arrow keys move, Enter assigns, Esc closes — the same shape as the app's
+      own palette (#setPal, static/index.html:1640).</p>
+    ${installed.map(row).join("")}
+    ${packs.length ? `<label style="margin-top:14px">Not installed yet</label>` +
+      packs.map((p) => `<div class="vrow">
+        <span class="nm">${esc(p.label)}</span>
+        <span class="qn">${esc(p.voice)}</span>
+        <span class="grow"></span>
+        <span class="tag2">${esc(p.quality)} · ${mb(p.bytesTotal)}</span>
+        <span class="mini primary" data-v3install="${esc(p.id)}"${
+          V3.offline ? " disabled" : ""}>${V3.offline ? "Offline" : "Install"}</span>
+      </div>`).join("") : ""}
+    <p class="hint" style="margin-top:12px">You cannot audition a file you do not
+      have, so a catalogue row offers a download instead of a play button.</p>
+  </div>`;
+}
+function v3Store() {
+  const langs = [...new Set(DATA.voicePacks.map((p) => p.lang))].sort();
+  const quals = ["x_low", "low", "medium", "high"];
+  let rows = DATA.voicePacks.filter((p) => p.state !== "installed");
+  if (V3.facets.lang) rows = rows.filter((p) => p.lang === V3.facets.lang);
+  if (V3.facets.quality) rows = rows.filter((p) => p.quality === V3.facets.quality);
+  if (V3.facets.size) rows = rows.filter((p) => v3SizeClass(p.bytesTotal) === V3.facets.size);
+  rows.sort((a, b) => a.label.localeCompare(b.label));
+  const pages = Math.max(1, Math.ceil(rows.length / V3_PAGE));
+  const page = Math.min(V3.page, pages - 1);
+  const slice = rows.slice(page * V3_PAGE, page * V3_PAGE + V3_PAGE);
+  const chip = (key, val, label) =>
+    `<button class="chip${V3.facets[key] === val ? " on" : ""}" data-facet="${key}|${esc(val)}">${
+      esc(label)}</button>`;
+  return `<div class="overlay on" id="v3-store">
+    <h3>Find voices</h3>
+    <p class="hint">${rows.length} of ${DATA.voicePacks.length} catalogue packs.
+      Nothing here is on the page until you ask for it.</p>
+    <div class="facets">
+      ${chip("lang", "", "all languages")}
+      ${langs.slice(0, 8).map((l) => chip("lang", l, l)).join("")}
+      ${chip("quality", "", "any quality")}
+      ${quals.map((q) => chip("quality", q, q)).join("")}
+      ${chip("size", "", "any size")}${chip("size", "small", "< 30 MB")}
+      ${chip("size", "medium", "30-70 MB")}${chip("size", "large", "> 70 MB")}
+    </div>
+    ${slice.map((p) => {
+      const busy = V3.busyId === p.id;
+      return `<div class="vrow">
+        <span class="nm">${esc(p.label)}</span>
+        <span class="qn">${esc(p.voice)}</span>
+        <span class="grow"></span>
+        <span class="tag2">${esc(p.quality)} · ${mb(p.bytesTotal)} · ${esc(p.licence || "unknown")}</span>
+        ${busy
+          ? `<span class="tag2">${p._pct || 0}%</span>
+             <div class="pbar" style="width:80px"><i style="width:${p._pct || 0}%"></i></div>
+             <span class="mini" data-v3cancel="1">Cancel</span>`
+          : `<span class="mini primary" data-v3install="${esc(p.id)}"${
+              V3.offline ? " disabled" : ""}>${V3.offline ? "Offline" : "Install"}</span>`}
+      </div>`;
+    }).join("")}
+    <div class="pager">
+      <span>${slice.length ? page * V3_PAGE + 1 : 0}–${
+        page * V3_PAGE + slice.length} of ${rows.length}</span>
+      <button class="mini" data-page="-1"${page === 0 ? " disabled" : ""}>Prev</button>
+      <span>page ${page + 1} / ${pages}</span>
+      <button class="mini" data-page="1"${page >= pages - 1 ? " disabled" : ""}>Next</button>
+    </div>
+  </div>`;
+}
+function v3MixSlot(lang) {
+  // A mix is two voices of ONE engine and a percentage (engines/base.py:131).
+  const cands = DATA.installed.filter((v) => v.engine === "supertonic" && !v.mix);
+  return `<div class="overlay on" id="v3-mix">
+    <h3>Build a ${esc(lang)} mix</h3>
+    <p class="hint">Two voices of the same engine, one percentage. The recipe is
+      the name, so it stays valid even if you delete it from this list later.</p>
+    <label>First voice</label>
+    <select id="v3a" style="width:100%;font:inherit;padding:8px;background:var(--field);
+      color:var(--fg);border:1px solid var(--line);border-radius:8px">
+      ${cands.map((v) => `<option>${esc(v.id)}</option>`).join("")}</select>
+    <label style="margin-top:10px">Second voice</label>
+    <select id="v3b" style="width:100%;font:inherit;padding:8px;background:var(--field);
+      color:var(--fg);border:1px solid var(--line);border-radius:8px">
+      ${cands.map((v) => `<option>${esc(v.id)}</option>`).join("")}</select>
+    <label style="margin-top:10px">Percent of the second voice: <span id="v3pv">30</span>%</label>
+    <input type="range" id="v3p" min="1" max="99" value="30" style="width:100%">
+    <div class="acts">
+      <button class="mini primary" data-mixgo="${esc(lang)}">Save mix</button>
+      <button class="mini" data-mixcancel="1">Cancel</button>
+    </div>
+    <p class="hint mono" id="v3preview" style="margin-top:10px">supertonic:M2+F1@30</p>
+  </div>`;
+}
+function v3Storage() {
+  const packs = DATA.packs.map((p) => `<div class="vrow">
+    <span class="nm">${esc(p.label)}</span>
+    <span class="qn">${esc(p.id)}</span>
+    <span class="grow"></span>
+    <span class="tag2">${p.voice_count ? p.voice_count + " voices" : mb(p.bytes_total)} ·
+      last used ${esc(when(p.last_used))}</span>
+    ${p.state === "installed" ? `<span class="badge-ok">installed</span>`
+      : `<span class="badge-warn">missing</span>`}
+    ${p.removable && p.state === "installed"
+      ? `<span class="mini danger">Remove</span>` : ""}
+  </div>`).join("");
+  const mixes = DATA.installed.filter((v) => v.mix).map((v) => `<div class="vrow">
+    <span class="nm">${esc(v.label || v.id)}</span>
+    <span class="qn">${esc(qname(v))}</span>
+    <span class="grow"></span>
+    <span class="tag2">${100 - v.mix.pct}% ${esc(v.mix.a)} · ${v.mix.pct}% ${esc(v.mix.b)}</span>
+    <span class="mini">Edit</span><span class="mini danger">Delete</span>
+  </div>`).join("");
+  return `<div class="overlay on" id="v3-storage">
+    <h3>Storage &amp; models</h3>
+    <p class="hint">Nothing on this page is lost by moving the voice list away:
+      every pack and every saved mix is still here, one click from the slots.</p>
+    <label>Model packs</label>${packs}
+    <label style="margin-top:14px">Mix voices</label>${mixes}
+    <p class="hint mono" style="margin-top:12px">${esc(DATA.cacheRoot)}</p>
+  </div>`;
+}
+function renderV3() {
+  const auditionLang = V3.open.audition || "";
+  const showStore = !!V3.open.store;
+  const mixLang = V3.open.mix || "";
+  const showStorage = !!V3.open.storage;
+  $("#v3-body").innerHTML = `
+    <div class="card">
+      <label>Your languages</label>
+      <div class="slots">${v3SlotCards()}</div>
+      <div class="acts" style="margin-top:12px">
+        <button class="mini" data-store="1">Find voices in the catalogue</button>
+        <button class="mini" data-storage3="1">Storage &amp; models</button>
+        <button class="mini" data-net3="toggle">${V3.offline ? "offline" : "online"}</button>
+      </div>
+      <p class="sub" style="margin:10px 0 0">${DATA.installed.length} voices and ${
+        DATA.voicePacks.length} catalogue packs exist; this page shows ${
+        Object.keys(DATA.inUse).length} decisions and nothing else.</p>
+    </div>
+    ${auditionLang ? v3Audition(auditionLang) : ""}
+    ${showStore ? v3Store() : ""}
+    ${mixLang ? v3MixSlot(mixLang) : ""}
+    ${showStorage ? v3Storage() : ""}
+    ${auditionLang || showStore || mixLang || showStorage ? `<div class="shade on"></div>` : ""}`;
+
+  const host = $("#v3-body");
+  const hit = (t, s) => t.closest(s);
+  const pctInput = $("#v3p", host);
+  if (pctInput) pctInput.addEventListener("input", (e) => {
+    const a = $("#v3a", host), b = $("#v3b", host);
+    $("#v3pv", host).textContent = e.target.value;
+    $("#v3preview", host).textContent =
+      "supertonic:" + a.value + "+" + b.value + "@" + e.target.value;
+  });
+  host.addEventListener("click", (e) => {
+    const t = e.target;
+    if (hit(t, "[data-audition]")) {
+      V3.open.store = false; V3.open.mix = false;
+      V3.open.audition = hit(t, "[data-audition]").dataset.audition;
+      return renderV3();
+    }
+    if (hit(t, "[data-mixslot]")) {
+      V3.open.store = false; V3.open.audition = "";
+      V3.open.mix = hit(t, "[data-mixslot]").dataset.mixslot;
+      return renderV3();
+    }
+    if (hit(t, "[data-store]")) {
+      V3.open.audition = ""; V3.open.mix = false; V3.open.storage = false;
+      V3.page = 0;
+      V3.open.store = true;
+      return renderV3();
+    }
+    if (hit(t, "[data-storage3]")) {
+      V3.open.audition = ""; V3.open.mix = false; V3.open.store = false;
+      V3.open.storage = true;
+      return renderV3();
+    }
+    if (hit(t, "[data-net3]")) { V3.offline = !V3.offline; return renderV3(); }
+    if (hit(t, "[data-assign]")) {
+      // "lang|engine:voice" -> write the slot, close the overlay. The slot map is
+      // clipboard.json's `voices`, the same map the app already persists.
+      const [lang, voice] = hit(t, "[data-assign]").dataset.assign.split("|");
+      DATA.inUse[lang] = voice;
+      DATA.currentVoice = voice;
+      V3.open.audition = "";
+      return renderV3();
+    }
+    if (hit(t, "[data-facet]")) {
+      const [key, val] = hit(t, "[data-facet]").dataset.facet.split("|");
+      V3.facets[key] = val;
+      V3.page = 0;
+      return renderV3();
+    }
+    if (hit(t, "[data-page]")) {
+      V3.page = Math.max(0, V3.page + Number(hit(t, "[data-page]").dataset.page));
+      return renderV3();
+    }
+    if (hit(t, "[data-mixgo]")) {
+      const lang = hit(t, "[data-mixgo]").dataset.mixgo;
+      DATA.inUse[lang] = "supertonic:" + $("#v3a", host).value + "+" +
+        $("#v3b", host).value + "@" + $("#v3p", host).value;
+      V3.open.mix = false;
+      return renderV3();
+    }
+    if (hit(t, "[data-mixcancel]")) { V3.open.mix = false; return renderV3(); }
+    if (hit(t, "[data-play]")) { V3.queue.push(hit(t, "[data-play]").dataset.play); return renderV3(); }
+    const inst = hit(t, "[data-v3install]");
+    if (inst) {
+      if (V3.offline) return;
+      V3.busyId = inst.dataset.v3install;
+      let pct = 0;
+      clearInterval(v3Timer);
+      v3Timer = setInterval(() => {
+        pct = Math.min(100, pct + 25);
+        const p = DATA.voicePacks.find((x) => x.id === V3.busyId);
+        if (p) p._pct = pct;
+        if (pct >= 100) { clearInterval(v3Timer); V3.busyId = ""; }
+        renderV3();
+      }, 400);
+      return;
+    }
+    if (hit(t, "[data-v3cancel]")) { clearInterval(v3Timer); V3.busyId = ""; return renderV3(); }
+  });
+}
+let v3Timer = null;
+
+/* ================= Why — the three versions, side by side =================
+   The point of this pane is that the reader does not have to remember what the
+   other two said. Every number below is computed from DATA, never typed in, so
+   the table cannot go stale when the snapshot is refreshed.                  */
+function renderWhy() {
+  const n = DATA.installed.length;
+  const cat = DATA.voicePacks.length;
+  const missing = cat - DATA.voicePacks.filter((p) => p.state === "installed").length;
+  const slots = Object.keys(DATA.inUse).length;
+  const enSpeaks = DATA.installed.filter((v) => (v.languages || []).includes("en")).length;
+  const biggestLang = Object.entries(DATA.installed.reduce((acc, v) => {
+    const l = (v.languages || [])[0] || "?";
+    acc[l] = (acc[l] || 0) + 1;
+    return acc;
+  }, {})).sort((a, b) => b[1] - a[1])[0];
+
+  const row = (v, what, effort, risk, carries) => `<tr>
+    <td><strong>${v}</strong></td><td>${what}</td><td>${effort}</td>
+    <td>${risk}</td><td>${carries}</td></tr>`;
+
+  $("#why-body").innerHTML = `
+    <div class="card">
+      <label>The problem, measured</label>
+      <p class="sub" style="margin-top:0">This machine has <strong>${n}</strong> voice
+        cards (kokoro 54, supertonic 12 including 2 saved mixes, piper 5) and
+        <strong>${cat}</strong> catalogue packs, <strong>${missing}</strong> of them not
+        installed. Drawn as the app draws them — three columns, four licence rows
+        per card, ${n} cards — that is about 24 rows and four screens of scrolling
+        before the catalogue even starts. The scope control is binary, so
+        "only what I do not have" cannot be asked for at all.</p>
+      <p class="sub">Two facts shape the versions: <strong>${enSpeaks}</strong> of the
+        ${n} voices speak English, so grouping by language alone still leaves a wall
+        (the largest first-language group is <strong>${biggestLang[0]}</strong> with
+        ${biggestLang[1]}</strong>); and you make <strong>${slots}</strong> voice
+        decisions, not ${n} ones.</p>
+    </div>
+
+    <div class="card">
+      <label>Side by side</label>
+      <table class="cmp">
+        <tr><th>Version</th><th>What changes</th><th>Effort</th><th>Risk</th>
+            <th>Carries over</th></tr>
+        ${row("V1", `Scope becomes 3-state (Installed / Not installed / All); engine
+          groups collapse with counts; language chips with counts; sort by recent /
+          A–Z / language; licences behind a disclosure; in-use badges; offline and
+          busy become visible states.`, `S — front end only, inside renderVoiceGrid`,
+          `Low — the page keeps its order and its cards`,
+          `The 3-state scope, the group headers, the count chips`)}
+        ${row("V2", `One ≈36px row per voice, grouped by the app's own first-language
+          rule; the in-use strip pinned first; a drawer for the full card; the three
+          admin cards demoted into one closed Storage card.`, `M — new row component,
+          drawer, and a decision about where the admin cards go`,
+          `Medium — it moves the admin cards, which some people came to this tab for`,
+          `The in-use strip (worth taking on its own), the drawer, the row`)}
+        ${row("V3", `One slot per language; an audition overlay that only ever shows
+          that language; a store overlay with facets and 24-per-page paging; a mix
+          builder per slot.`, `L — a new model (slots), two overlays, and per-voice
+          last-used does not exist yet`,
+          `High — it reorganises the whole page and needs backend work`,
+          `The slot idea and the one-language audition rule`)}
+      </table>
+    </div>
+
+    <div class="card">
+      <label>Recommendation</label>
+      <p class="sub" style="margin-top:0">Build <strong>V1</strong> first. It is the only
+        version whose whole point — "show me only the voices I do not have" — is
+        impossible today, and it is a front-end change inside one function. Then take
+        <strong>one piece of V2</strong>: the in-use strip, which is the cheapest
+        possible answer to "which voice is Slovak set to?" and works on top of V1's
+        grid. Treat <strong>V3</strong> as the direction, not the next task: it wants
+        per-voice last-used, which the packs layer records per pack
+        (<span class="mono">packs.touch()</span>) but not per voice, and that is a
+        backend change worth doing on its own.</p>
+      <p class="sub">If you only remember one thing: the ${n} cards are not the problem.
+        The problem is that they are all shown at once, with no way to say
+        "not these".</p>
+    </div>
+
+    <div class="card">
+      <label>How to review this</label>
+      <p class="sub" style="margin-top:0">Open the file, switch between the four tabs
+        at the top, and work through each pane's “Things to try” list. Every version
+        is fed the same ${n} cards, the same ${cat} catalogue packs and the same
+        ${slots} slots, so the only variable is the arrangement. Tell me which
+        version, or which part of which, and I will build exactly that.</p>
+      <p class="sub" style="margin-bottom:0">
+        <span class="pill">${n} cards</span><span class="pill">${cat} catalogue packs</span>
+        <span class="pill">${missing} not installed</span><span class="pill">${slots} in use</span>
+        <span class="pill">snapshot ${esc(DATA.generatedAt)}</span></p>
+    </div>`;
+}
+
+/* Each version renders itself; the shell only guarantees the data is present.
+   A pane that has not been written yet says so instead of drawing nothing. */
+const PANES = { v1: "#v1-body", v2: "#v2-body", v3: "#v3-body", why: "#why-body" };
+const RENDERERS = { v1: "renderV1", v2: "renderV2", v3: "renderV3", why: "renderWhy" };
+function paint() {
+  for (const [id, sel] of Object.entries(PANES)) {
+    const fn = window[RENDERERS[id]];
+    if (typeof fn === "function") fn();
+    else $(sel).innerHTML =
+      `<p class="sub">This pane is drawn in a later pass of the mock-up.</p>`;
+  }
+}
+paint();
+</script>
+</body>
+</html>

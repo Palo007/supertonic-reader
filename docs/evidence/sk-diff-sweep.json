@@ -1,0 +1,6758 @@
+{
+ "date": "2026-11-16",
+ "limit": 200,
+ "search_cap": 40,
+ "voices": [
+  "F1",
+  "M1"
+ ],
+ "candidate_stats": {
+  "fixed": 72,
+  "gold": 4,
+  "staged": 0,
+  "not_loan": 27919,
+  "no_auto_hard": 327,
+  "qualified": 126
+ },
+ "detect_only": false,
+ "candidates": [
+  {
+   "word": "telefón",
+   "rank": 697,
+   "count": 7242,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefóne",
+   "rank": 2491,
+   "count": 1615,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 6,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ],
+     "auto_hard": false
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefonát",
+   "rank": 3149,
+   "count": 1247,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefónu",
+   "rank": 3399,
+   "count": 1141,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefónne",
+   "rank": 3999,
+   "count": 958,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "internet",
+   "rank": 4070,
+   "count": 942,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 5,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     },
+     {
+      "ordinal": 1,
+      "start": 5,
+      "letters": "ne",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "internete",
+   "rank": 4325,
+   "count": 879,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 5,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 2,
+     "start": 7,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ],
+     "auto_hard": false
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     },
+     {
+      "ordinal": 1,
+      "start": 5,
+      "letters": "ne",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "televízii",
+   "rank": 4681,
+   "count": 803,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 0,
+      "soft_frac": null,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "generácie",
+   "rank": 5133,
+   "count": 721,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ne",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefóny",
+   "rank": 5228,
+   "count": 706,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "politika",
+   "rank": 5609,
+   "count": 653,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefonáty",
+   "rank": 6045,
+   "count": 602,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "televíziu",
+   "rank": 7716,
+   "count": 457,
+   "loan_score": 0.85,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "televízor",
+   "rank": 7903,
+   "count": 445,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "neobvyklé",
+   "rank": 7945,
+   "count": 443,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     0
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "ne",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "organizácie",
+   "rank": 8164,
+   "count": 428,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ni",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "politiku",
+   "rank": 8311,
+   "count": 419,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "komunikáciu",
+   "rank": 8664,
+   "count": 400,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ni",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "organizácia",
+   "rank": 9014,
+   "count": 380,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ni",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "automaticky",
+   "rank": 9057,
+   "count": 378,
+   "loan_score": 0.85,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 6,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 6,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "technika",
+   "rank": 9155,
+   "count": 373,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 4,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     },
+     {
+      "ordinal": 1,
+      "start": 4,
+      "letters": "ni",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "politike",
+   "rank": 9165,
+   "count": 373,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "komunikácia",
+   "rank": 9871,
+   "count": 341,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ni",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "generácia",
+   "rank": 10081,
+   "count": 332,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ne",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "techniku",
+   "rank": 10260,
+   "count": 326,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 4,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     },
+     {
+      "ordinal": 1,
+      "start": 4,
+      "letters": "ni",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "kliniku",
+   "rank": 10292,
+   "count": 325,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 3,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     3
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 3,
+      "letters": "ni",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "teroristov",
+   "rank": 10360,
+   "count": 322,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     0
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "klinike",
+   "rank": 10443,
+   "count": 319,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 3,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     3
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 3,
+      "letters": "ni",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "politiky",
+   "rank": 10513,
+   "count": 316,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "televízie",
+   "rank": 10667,
+   "count": 311,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "komunikácie",
+   "rank": 10770,
+   "count": 308,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ni",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "pneumatiky",
+   "rank": 10849,
+   "count": 305,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 1,
+     "letters": "neu",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 6,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 1,
+      "letters": "neu",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     },
+     {
+      "ordinal": 1,
+      "start": 6,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefonátov",
+   "rank": 10965,
+   "count": 301,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "techniky",
+   "rank": 11735,
+   "count": 276,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 4,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     4
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     },
+     {
+      "ordinal": 1,
+      "start": 4,
+      "letters": "ni",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "mechanizmus",
+   "rank": 11987,
+   "count": 269,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 5,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 5,
+      "letters": "ni",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "televízia",
+   "rank": 12093,
+   "count": 266,
+   "loan_score": 0.85,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "antibiotiká",
+   "rank": 12457,
+   "count": 257,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 7,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     },
+     {
+      "ordinal": 1,
+      "start": 7,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telegram",
+   "rank": 12562,
+   "count": 255,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefonoval",
+   "rank": 12830,
+   "count": 249,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefónom",
+   "rank": 13271,
+   "count": 237,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "internetu",
+   "rank": 13364,
+   "count": 236,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 5,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     },
+     {
+      "ordinal": 1,
+      "start": 5,
+      "letters": "ne",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "generáciu",
+   "rank": 13542,
+   "count": 232,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ne",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "organizáciu",
+   "rank": 14229,
+   "count": 218,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ni",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "taktika",
+   "rank": 14233,
+   "count": 218,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 3,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 3,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "tendenciu",
+   "rank": 14572,
+   "count": 212,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 3,
+     "letters": "de",
+     "consonant": "d",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     },
+     {
+      "ordinal": 1,
+      "start": 3,
+      "letters": "de",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "klinika",
+   "rank": 14668,
+   "count": 210,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 3,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     3
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 3,
+      "letters": "ni",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "organizmus",
+   "rank": 15370,
+   "count": 198,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ni",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "matematiky",
+   "rank": 15578,
+   "count": 195,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 6,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     },
+     {
+      "ordinal": 1,
+      "start": 6,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefónny",
+   "rank": 15858,
+   "count": 191,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "kliniky",
+   "rank": 16195,
+   "count": 186,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 3,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     3
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 3,
+      "letters": "ni",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "inteligenciu",
+   "rank": 16397,
+   "count": 183,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "antici",
+   "rank": 16520,
+   "count": 182,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "interpol",
+   "rank": 16804,
+   "count": 178,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "inteligencia",
+   "rank": 16847,
+   "count": 178,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "neurobia",
+   "rank": 17512,
+   "count": 169,
+   "loan_score": 0.6,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "neu",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     0
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "neu",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefonovala",
+   "rank": 17600,
+   "count": 168,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "inteligencie",
+   "rank": 17819,
+   "count": 166,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "matematika",
+   "rank": 17858,
+   "count": 165,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 6,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     },
+     {
+      "ordinal": 1,
+      "start": 6,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "taktiku",
+   "rank": 18555,
+   "count": 158,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 3,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 3,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "teroristami",
+   "rank": 18561,
+   "count": 158,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     0
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "neostane",
+   "rank": 18909,
+   "count": 154,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 6,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ],
+     "auto_hard": false
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     0
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "ne",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "neudrel",
+   "rank": 18952,
+   "count": 154,
+   "loan_score": 0.6,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "neu",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     0
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "neu",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "neostalo",
+   "rank": 19146,
+   "count": 152,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     0
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "ne",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "antikov",
+   "rank": 19217,
+   "count": 151,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "automatické",
+   "rank": 19318,
+   "count": 150,
+   "loan_score": 0.85,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 6,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 6,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "televízne",
+   "rank": 19736,
+   "count": 147,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 7,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ],
+     "auto_hard": false
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefónnej",
+   "rank": 20350,
+   "count": 141,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "veronika",
+   "rank": 20857,
+   "count": 137,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ni",
+      "soft": 2,
+      "hard": 2,
+      "soft_frac": 0.5,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefónov",
+   "rank": 21095,
+   "count": 135,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "kritiku",
+   "rank": 21187,
+   "count": 134,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 3,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 3,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "televízny",
+   "rank": 21188,
+   "count": 134,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "literatúry",
+   "rank": 21358,
+   "count": 132,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefonovali",
+   "rank": 21359,
+   "count": 132,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "motiváciu",
+   "rank": 21632,
+   "count": 130,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "internátnej",
+   "rank": 21716,
+   "count": 130,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 8,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ],
+     "auto_hard": false
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "literatúru",
+   "rank": 21732,
+   "count": 129,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "atlantiku",
+   "rank": 21820,
+   "count": 129,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 5,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 5,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telepatov",
+   "rank": 22053,
+   "count": 127,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "neobyčajné",
+   "rank": 22288,
+   "count": 125,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 8,
+     "letters": "né",
+     "consonant": "n",
+     "vowel": "é",
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ],
+     "auto_hard": false
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     0
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "ne",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefonuje",
+   "rank": 22607,
+   "count": 123,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "romantika",
+   "rank": 22819,
+   "count": 121,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 5,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 5,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefónna",
+   "rank": 22856,
+   "count": 121,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "neozbrojený",
+   "rank": 22919,
+   "count": 121,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     0
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "ne",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "komunista",
+   "rank": 23002,
+   "count": 120,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ni",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "neostáva",
+   "rank": 23043,
+   "count": 120,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     0
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "ne",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "teroristu",
+   "rank": 23263,
+   "count": 118,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     0
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "kritika",
+   "rank": 23309,
+   "count": 118,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 3,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 3,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "rezidencia",
+   "rank": 23509,
+   "count": 117,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "de",
+     "consonant": "d",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "de",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "matematiku",
+   "rank": 23607,
+   "count": 116,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 6,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     },
+     {
+      "ordinal": 1,
+      "start": 6,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "motivácia",
+   "rank": 23937,
+   "count": 114,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "klimatizáciu",
+   "rank": 24230,
+   "count": 112,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 5,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 5,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "generácií",
+   "rank": 24273,
+   "count": 112,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ne",
+      "soft": 0,
+      "hard": 0,
+      "soft_frac": null,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "televízna",
+   "rank": 24557,
+   "count": 110,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "mechanika",
+   "rank": 24590,
+   "count": 110,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 5,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 5,
+      "letters": "ni",
+      "soft": 2,
+      "hard": 2,
+      "soft_frac": 0.5,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "televíznej",
+   "rank": 24640,
+   "count": 110,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 7,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ],
+     "auto_hard": false
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "federácie",
+   "rank": 24902,
+   "count": 109,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "de",
+     "consonant": "d",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "de",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "optimista",
+   "rank": 25073,
+   "count": 108,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "matiky",
+   "rank": 25113,
+   "count": 107,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "internáte",
+   "rank": 25217,
+   "count": 107,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 7,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ],
+     "auto_hard": false
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "aktivácia",
+   "rank": 25483,
+   "count": 105,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "neuspel",
+   "rank": 25495,
+   "count": 105,
+   "loan_score": 0.6,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "neu",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     0
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "neu",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "pneumatiku",
+   "rank": 25942,
+   "count": 103,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 1,
+     "letters": "neu",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 6,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     1
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 1,
+      "letters": "neu",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     },
+     {
+      "ordinal": 1,
+      "start": 6,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "politikou",
+   "rank": 25989,
+   "count": 102,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 0,
+      "soft_frac": null,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "matiku",
+   "rank": 26066,
+   "count": 102,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "romantiku",
+   "rank": 26204,
+   "count": 101,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 5,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 5,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "automatický",
+   "rank": 26583,
+   "count": 99,
+   "loan_score": 0.85,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 6,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 6,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "matematike",
+   "rank": 26781,
+   "count": 98,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 6,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     },
+     {
+      "ordinal": 1,
+      "start": 6,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefónnych",
+   "rank": 27456,
+   "count": 95,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "matika",
+   "rank": 27532,
+   "count": 95,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefon",
+   "rank": 27644,
+   "count": 94,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "neobyčajne",
+   "rank": 27890,
+   "count": 93,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 8,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ],
+     "auto_hard": false
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     0
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "ne",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefonujem",
+   "rank": 27952,
+   "count": 93,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "teleport",
+   "rank": 27994,
+   "count": 93,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "manipulácia",
+   "rank": 28058,
+   "count": 93,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ni",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "zneužívania",
+   "rank": 28180,
+   "count": 92,
+   "loan_score": 0.6,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 1,
+     "letters": "neu",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 8,
+     "letters": "nia",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "hold-ear",
+     "agreed": "hard",
+     "families": [
+      "R"
+     ],
+     "auto_hard": false
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     1
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 1,
+      "letters": "neu",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "internetové",
+   "rank": 28422,
+   "count": 91,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    },
+    {
+     "ordinal": 1,
+     "start": 5,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     },
+     {
+      "ordinal": 1,
+      "start": 5,
+      "letters": "ne",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "optimizmus",
+   "rank": 28961,
+   "count": 89,
+   "loan_score": 0.8,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "telefónnu",
+   "rank": 28974,
+   "count": 89,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "komunistov",
+   "rank": 29161,
+   "count": 88,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ni",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "neostal",
+   "rank": 29176,
+   "count": 88,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     0
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "ne",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "organizácií",
+   "rank": 29297,
+   "count": 88,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R",
+      "W"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ni",
+      "soft": 0,
+      "hard": 0,
+      "soft_frac": null,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "televíznych",
+   "rank": 29344,
+   "count": 87,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "te",
+     "consonant": "t",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "te",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "neobyčajný",
+   "rank": 29369,
+   "count": 87,
+   "loan_score": 0.55,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "ne",
+     "consonant": "n",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     0
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "ne",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "dekorácie",
+   "rank": 29433,
+   "count": 87,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 0,
+     "letters": "de",
+     "consonant": "d",
+     "vowel": "e",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 0,
+      "letters": "de",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "manikúru",
+   "rank": 29733,
+   "count": 86,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 2,
+     "letters": "ni",
+     "consonant": "n",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": true,
+    "flagged_starts": [
+     2
+    ],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 2,
+      "letters": "ni",
+      "soft": 4,
+      "hard": 0,
+      "soft_frac": 1.0,
+      "flagged": true
+     }
+    ],
+    "renders": 4
+   }
+  },
+  {
+   "word": "praktiky",
+   "rank": 29970,
+   "count": 85,
+   "loan_score": 0.5,
+   "sites": [
+    {
+     "ordinal": 0,
+     "start": 4,
+     "letters": "ti",
+     "consonant": "t",
+     "vowel": "i",
+     "status": "auto",
+     "agreed": "hard",
+     "families": [
+      "C",
+      "R"
+     ],
+     "auto_hard": true
+    }
+   ],
+   "detection": {
+    "flagged": false,
+    "flagged_starts": [],
+    "sites": [
+     {
+      "ordinal": 0,
+      "start": 4,
+      "letters": "ti",
+      "soft": 0,
+      "hard": 4,
+      "soft_frac": 0.0,
+      "flagged": false
+     }
+    ],
+    "renders": 4
+   }
+  }
+ ],
+ "detect_totals": {
+  "renders": 168,
+  "failed": 0
+ },
+ "measurements": {
+  "neobvyklé": {
+   "word": "neobvyklé",
+   "flagged_starts": [
+    0
+   ],
+   "unflagged": [],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "nèobvyklé",
+     "stage1": {
+      "n": 12,
+      "right": 7,
+      "right_frac": 0.5833333333333334,
+      "soft_frac": [
+       0.4166666666666667
+      ],
+      "mean_margin": [
+       -3.3363590138135155
+      ]
+     }
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "nèobvyklé",
+    "right_frac": 0.5833333333333334,
+    "n": 12,
+    "pass": false
+   },
+   "status": "failed"
+  },
+  "kliniku": {
+   "word": "kliniku",
+   "flagged_starts": [
+    3
+   ],
+   "unflagged": [],
+   "candidates": [
+    {
+     "label": "cap",
+     "spell": "kliNiku",
+     "stage1": {
+      "n": 12,
+      "right": 12,
+      "right_frac": 1.0,
+      "soft_frac": [
+       0.0
+      ],
+      "mean_margin": [
+       -3.6841214167030607
+      ]
+     },
+     "stage2": {
+      "n": 30,
+      "right": 28,
+      "right_frac": 0.9333333333333333,
+      "soft_frac": [
+       0.06666666666666667
+      ],
+      "mean_margin": [
+       -3.826209387656676
+      ]
+     },
+     "unflagged_worse": [],
+     "pass": true
+    },
+    {
+     "label": "lever",
+     "spell": "klinyku",
+     "stage1": {
+      "n": 12,
+      "right": 10,
+      "right_frac": 0.8333333333333334,
+      "soft_frac": [
+       0.16666666666666666
+      ],
+      "mean_margin": [
+       -3.7990019149025684
+      ]
+     }
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "cap",
+    "spell": "kliNiku",
+    "right_frac": 0.9333333333333333,
+    "n": 30,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "teroristov": {
+   "word": "teroristov",
+   "flagged_starts": [
+    0
+   ],
+   "unflagged": [],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "tèroristov",
+     "stage1": {
+      "n": 12,
+      "right": 12,
+      "right_frac": 1.0,
+      "soft_frac": [
+       0.0
+      ],
+      "mean_margin": [
+       -7.381681560727632
+      ]
+     },
+     "stage2": {
+      "n": 30,
+      "right": 30,
+      "right_frac": 1.0,
+      "soft_frac": [
+       0.0
+      ],
+      "mean_margin": [
+       -7.351794406355665
+      ]
+     },
+     "unflagged_worse": [],
+     "pass": true
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "tèroristov",
+    "right_frac": 1.0,
+    "n": 30,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "klinike": {
+   "word": "klinike",
+   "flagged_starts": [
+    3
+   ],
+   "unflagged": [],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "klinyke",
+     "stage1": {
+      "n": 12,
+      "right": 12,
+      "right_frac": 1.0,
+      "soft_frac": [
+       0.0
+      ],
+      "mean_margin": [
+       -3.972728102914832
+      ]
+     },
+     "stage2": {
+      "n": 30,
+      "right": 28,
+      "right_frac": 0.9333333333333333,
+      "soft_frac": [
+       0.06666666666666667
+      ],
+      "mean_margin": [
+       -3.951575548323745
+      ]
+     },
+     "unflagged_worse": [],
+     "pass": true
+    },
+    {
+     "label": "cap",
+     "spell": "kliNike",
+     "stage1": {
+      "n": 12,
+      "right": 12,
+      "right_frac": 1.0,
+      "soft_frac": [
+       0.0
+      ],
+      "mean_margin": [
+       -4.23587545203767
+      ]
+     }
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "klinyke",
+    "right_frac": 0.9333333333333333,
+    "n": 30,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "techniky": {
+   "word": "techniky",
+   "flagged_starts": [
+    4
+   ],
+   "unflagged": [
+    {
+     "pos": 0,
+     "start": 0,
+     "want": "H"
+    }
+   ],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "technyky",
+     "stage1": {
+      "n": 12,
+      "right": 10,
+      "right_frac": 0.8333333333333334,
+      "soft_frac": [
+       0.0,
+       0.16666666666666666
+      ],
+      "mean_margin": [
+       -7.4970829669448955,
+       -3.9396561165759088
+      ]
+     },
+     "stage2": {
+      "n": 30,
+      "right": 27,
+      "right_frac": 0.9,
+      "soft_frac": [
+       0.0,
+       0.1
+      ],
+      "mean_margin": [
+       -7.5124272500236495,
+       -4.123954189739674
+      ]
+     },
+     "unflagged_worse": [],
+     "pass": true
+    },
+    {
+     "label": "cap",
+     "spell": "techNiky",
+     "stage1": {
+      "n": 12,
+      "right": 2,
+      "right_frac": 0.16666666666666666,
+      "soft_frac": [
+       0.0,
+       0.8333333333333334
+      ],
+      "mean_margin": [
+       -7.376462334769922,
+       -0.3869808737753819
+      ]
+     }
+    }
+   ],
+   "raw": {
+    "n": 12,
+    "right": 3,
+    "right_frac": 0.25,
+    "soft_frac": [
+     0.0,
+     0.75
+    ],
+    "mean_margin": [
+     -7.409746268308322,
+     -0.5264531129747767
+    ]
+   },
+   "best": {
+    "label": "lever",
+    "spell": "technyky",
+    "right_frac": 0.9,
+    "n": 30,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "klinika": {
+   "word": "klinika",
+   "flagged_starts": [
+    3
+   ],
+   "unflagged": [],
+   "candidates": [
+    {
+     "label": "cap",
+     "spell": "kliNika",
+     "stage1": {
+      "n": 12,
+      "right": 11,
+      "right_frac": 0.9166666666666666,
+      "soft_frac": [
+       0.08333333333333333
+      ],
+      "mean_margin": [
+       -3.9352294080605996
+      ]
+     },
+     "stage2": {
+      "n": 30,
+      "right": 28,
+      "right_frac": 0.9333333333333333,
+      "soft_frac": [
+       0.06666666666666667
+      ],
+      "mean_margin": [
+       -4.156380996565553
+      ]
+     },
+     "unflagged_worse": [],
+     "pass": true
+    },
+    {
+     "label": "lever",
+     "spell": "klinyka",
+     "stage1": {
+      "n": 12,
+      "right": 10,
+      "right_frac": 0.8333333333333334,
+      "soft_frac": [
+       0.16666666666666666
+      ],
+      "mean_margin": [
+       -4.020975192881723
+      ]
+     }
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "cap",
+    "spell": "kliNika",
+    "right_frac": 0.9333333333333333,
+    "n": 30,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "kliniky": {
+   "word": "kliniky",
+   "flagged_starts": [
+    3
+   ],
+   "unflagged": [],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "klinyky",
+     "stage1": {
+      "n": 12,
+      "right": 10,
+      "right_frac": 0.8333333333333334,
+      "soft_frac": [
+       0.16666666666666666
+      ],
+      "mean_margin": [
+       -3.540939688584365
+      ]
+     },
+     "stage2": {
+      "n": 30,
+      "right": 25,
+      "right_frac": 0.8333333333333334,
+      "soft_frac": [
+       0.16666666666666666
+      ],
+      "mean_margin": [
+       -3.4843248948986703
+      ]
+     },
+     "unflagged_worse": [],
+     "pass": true
+    },
+    {
+     "label": "cap",
+     "spell": "kliNiky",
+     "stage1": {
+      "n": 12,
+      "right": 10,
+      "right_frac": 0.8333333333333334,
+      "soft_frac": [
+       0.16666666666666666
+      ],
+      "mean_margin": [
+       -3.7765905857155553
+      ]
+     }
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "klinyky",
+    "right_frac": 0.8333333333333334,
+    "n": 30,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "neurobia": {
+   "word": "neurobia",
+   "flagged_starts": [
+    0
+   ],
+   "unflagged": [],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "nèurobia",
+     "stage1": {
+      "n": 12,
+      "right": 12,
+      "right_frac": 1.0,
+      "soft_frac": [
+       0.0
+      ],
+      "mean_margin": [
+       -5.864870800612159
+      ]
+     },
+     "stage2": {
+      "n": 30,
+      "right": 28,
+      "right_frac": 0.9333333333333333,
+      "soft_frac": [
+       0.06666666666666667
+      ],
+      "mean_margin": [
+       -5.624926739262259
+      ]
+     },
+     "unflagged_worse": [],
+     "pass": true
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "nèurobia",
+    "right_frac": 0.9333333333333333,
+    "n": 30,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "teroristami": {
+   "word": "teroristami",
+   "flagged_starts": [
+    0
+   ],
+   "unflagged": [],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "tèroristami",
+     "stage1": {
+      "n": 12,
+      "right": 12,
+      "right_frac": 1.0,
+      "soft_frac": [
+       0.0
+      ],
+      "mean_margin": [
+       -7.535352963998112
+      ]
+     },
+     "stage2": {
+      "n": 30,
+      "right": 30,
+      "right_frac": 1.0,
+      "soft_frac": [
+       0.0
+      ],
+      "mean_margin": [
+       -7.299234627109572
+      ]
+     },
+     "unflagged_worse": [],
+     "pass": true
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "tèroristami",
+    "right_frac": 1.0,
+    "n": 30,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "neostane": {
+   "word": "neostane",
+   "flagged_starts": [
+    0
+   ],
+   "unflagged": [
+    {
+     "pos": 1,
+     "start": 6,
+     "want": null
+    }
+   ],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "nèostane",
+     "stage1": {
+      "n": 12,
+      "right": 5,
+      "right_frac": 0.4166666666666667,
+      "soft_frac": [
+       0.5833333333333334,
+       1.0
+      ],
+      "mean_margin": [
+       -1.3691950296984077,
+       3.1524612304990747
+      ]
+     }
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "nèostane",
+    "right_frac": 0.4166666666666667,
+    "n": 12,
+    "pass": false
+   },
+   "status": "failed"
+  },
+  "neudrel": {
+   "word": "neudrel",
+   "flagged_starts": [
+    0
+   ],
+   "unflagged": [],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "nèudrel",
+     "stage1": {
+      "n": 12,
+      "right": 10,
+      "right_frac": 0.8333333333333334,
+      "soft_frac": [
+       0.16666666666666666
+      ],
+      "mean_margin": [
+       -5.155415922007436
+      ]
+     },
+     "stage2": {
+      "n": 30,
+      "right": 22,
+      "right_frac": 0.7333333333333333,
+      "soft_frac": [
+       0.26666666666666666
+      ],
+      "mean_margin": [
+       -4.714648534391255
+      ]
+     },
+     "unflagged_worse": [],
+     "pass": false
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "nèudrel",
+    "right_frac": 0.7333333333333333,
+    "n": 30,
+    "pass": false
+   },
+   "status": "failed"
+  },
+  "neostalo": {
+   "word": "neostalo",
+   "flagged_starts": [
+    0
+   ],
+   "unflagged": [],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "nèostalo",
+     "stage1": {
+      "n": 12,
+      "right": 4,
+      "right_frac": 0.3333333333333333,
+      "soft_frac": [
+       0.6666666666666666
+      ],
+      "mean_margin": [
+       -1.121116192575192
+      ]
+     }
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "nèostalo",
+    "right_frac": 0.3333333333333333,
+    "n": 12,
+    "pass": false
+   },
+   "status": "failed"
+  },
+  "neobyčajné": {
+   "word": "neobyčajné",
+   "flagged_starts": [
+    0
+   ],
+   "unflagged": [
+    {
+     "pos": 1,
+     "start": 8,
+     "want": null
+    }
+   ],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "nèobyčajné",
+     "stage1": {
+      "n": 12,
+      "right": 5,
+      "right_frac": 0.4166666666666667,
+      "soft_frac": [
+       0.5833333333333334,
+       0.0
+      ],
+      "mean_margin": [
+       -2.107643113425945,
+       -6.275352929337582
+      ]
+     }
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "nèobyčajné",
+    "right_frac": 0.4166666666666667,
+    "n": 12,
+    "pass": false
+   },
+   "status": "failed"
+  },
+  "neozbrojený": {
+   "word": "neozbrojený",
+   "flagged_starts": [
+    0
+   ],
+   "unflagged": [
+    {
+     "pos": 1,
+     "start": 9,
+     "want": "H"
+    }
+   ],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "nèozbrojený",
+     "stage1": {
+      "n": 12,
+      "right": 8,
+      "right_frac": 0.6666666666666666,
+      "soft_frac": [
+       0.3333333333333333,
+       0.08333333333333333
+      ],
+      "mean_margin": [
+       -3.3585176203206335,
+       -4.606742579751295
+      ]
+     }
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "nèozbrojený",
+    "right_frac": 0.6666666666666666,
+    "n": 12,
+    "pass": false
+   },
+   "status": "failed"
+  },
+  "neostáva": {
+   "word": "neostáva",
+   "flagged_starts": [
+    0
+   ],
+   "unflagged": [],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "nèostáva",
+     "stage1": {
+      "n": 12,
+      "right": 4,
+      "right_frac": 0.3333333333333333,
+      "soft_frac": [
+       0.6666666666666666
+      ],
+      "mean_margin": [
+       -0.3155703086056927
+      ]
+     }
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "nèostáva",
+    "right_frac": 0.3333333333333333,
+    "n": 12,
+    "pass": false
+   },
+   "status": "failed"
+  },
+  "teroristu": {
+   "word": "teroristu",
+   "flagged_starts": [
+    0
+   ],
+   "unflagged": [],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "tèroristu",
+     "stage1": {
+      "n": 12,
+      "right": 12,
+      "right_frac": 1.0,
+      "soft_frac": [
+       0.0
+      ],
+      "mean_margin": [
+       -6.877134285800839
+      ]
+     },
+     "stage2": {
+      "n": 30,
+      "right": 30,
+      "right_frac": 1.0,
+      "soft_frac": [
+       0.0
+      ],
+      "mean_margin": [
+       -7.020913450397162
+      ]
+     },
+     "unflagged_worse": [],
+     "pass": true
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "tèroristu",
+    "right_frac": 1.0,
+    "n": 30,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "neuspel": {
+   "word": "neuspel",
+   "flagged_starts": [
+    0
+   ],
+   "unflagged": [],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "nèuspel",
+     "stage1": {
+      "n": 12,
+      "right": 6,
+      "right_frac": 0.5,
+      "soft_frac": [
+       0.5
+      ],
+      "mean_margin": [
+       -1.577454323276168
+      ]
+     }
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "nèuspel",
+    "right_frac": 0.5,
+    "n": 12,
+    "pass": false
+   },
+   "status": "failed"
+  },
+  "pneumatiku": {
+   "word": "pneumatiku",
+   "flagged_starts": [
+    1
+   ],
+   "unflagged": [
+    {
+     "pos": 1,
+     "start": 6,
+     "want": "H"
+    }
+   ],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "pnèumatiku",
+     "stage1": {
+      "n": 12,
+      "right": 12,
+      "right_frac": 1.0,
+      "soft_frac": [
+       0.0,
+       0.0
+      ],
+      "mean_margin": [
+       -6.589430132922208,
+       -6.303779511093345
+      ]
+     },
+     "stage2": {
+      "n": 30,
+      "right": 30,
+      "right_frac": 1.0,
+      "soft_frac": [
+       0.0,
+       0.1
+      ],
+      "mean_margin": [
+       -6.570139000045115,
+       -6.271374183051909
+      ]
+     },
+     "unflagged_worse": [],
+     "pass": true
+    },
+    {
+     "label": "cap",
+     "spell": "pNeumatiku",
+     "stage1": {
+      "n": 12,
+      "right": 12,
+      "right_frac": 1.0,
+      "soft_frac": [
+       0.0,
+       0.0
+      ],
+      "mean_margin": [
+       -6.220363849789957,
+       -6.3451600852162775
+      ]
+     }
+    }
+   ],
+   "raw": {
+    "n": 12,
+    "right": 12,
+    "right_frac": 1.0,
+    "soft_frac": [
+     0.0,
+     0.0
+    ],
+    "mean_margin": [
+     -6.081235972755709,
+     -6.293385311315258
+    ]
+   },
+   "best": {
+    "label": "lever",
+    "spell": "pnèumatiku",
+    "right_frac": 1.0,
+    "n": 30,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "neobyčajne": {
+   "word": "neobyčajne",
+   "flagged_starts": [
+    0
+   ],
+   "unflagged": [
+    {
+     "pos": 1,
+     "start": 8,
+     "want": null
+    }
+   ],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "nèobyčajne",
+     "stage1": {
+      "n": 12,
+      "right": 4,
+      "right_frac": 0.3333333333333333,
+      "soft_frac": [
+       0.6666666666666666,
+       1.0
+      ],
+      "mean_margin": [
+       -1.1772766311688694,
+       2.7764605479992306
+      ]
+     }
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "nèobyčajne",
+    "right_frac": 0.3333333333333333,
+    "n": 12,
+    "pass": false
+   },
+   "status": "failed"
+  },
+  "zneužívania": {
+   "word": "zneužívania",
+   "flagged_starts": [
+    1
+   ],
+   "unflagged": [
+    {
+     "pos": 1,
+     "start": 8,
+     "want": null
+    }
+   ],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "znèužívania",
+     "stage1": {
+      "n": 12,
+      "right": 12,
+      "right_frac": 1.0,
+      "soft_frac": [
+       0.0,
+       1.0
+      ],
+      "mean_margin": [
+       -7.045276850596866,
+       1.625458304663576
+      ]
+     },
+     "stage2": {
+      "n": 30,
+      "right": 30,
+      "right_frac": 1.0,
+      "soft_frac": [
+       0.0,
+       1.0
+      ],
+      "mean_margin": [
+       -7.085548702693113,
+       1.7488644875685506
+      ]
+     },
+     "unflagged_worse": [],
+     "pass": true
+    },
+    {
+     "label": "cap",
+     "spell": "zNeužívania",
+     "stage1": {
+      "n": 12,
+      "right": 2,
+      "right_frac": 0.16666666666666666,
+      "soft_frac": [
+       0.8333333333333334,
+       1.0
+      ],
+      "mean_margin": [
+       -0.30320437889968943,
+       1.2814089922280787
+      ]
+     }
+    }
+   ],
+   "raw": {
+    "n": 12,
+    "right": 0,
+    "right_frac": 0.0,
+    "soft_frac": [
+     1.0,
+     1.0
+    ],
+    "mean_margin": [
+     2.091345666187438,
+     1.6840640513896818
+    ]
+   },
+   "best": {
+    "label": "lever",
+    "spell": "znèužívania",
+    "right_frac": 1.0,
+    "n": 30,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "neostal": {
+   "word": "neostal",
+   "flagged_starts": [
+    0
+   ],
+   "unflagged": [],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "nèostal",
+     "stage1": {
+      "n": 12,
+      "right": 4,
+      "right_frac": 0.3333333333333333,
+      "soft_frac": [
+       0.6666666666666666
+      ],
+      "mean_margin": [
+       -0.6010524115021841
+      ]
+     }
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "nèostal",
+    "right_frac": 0.3333333333333333,
+    "n": 12,
+    "pass": false
+   },
+   "status": "failed"
+  },
+  "neobyčajný": {
+   "word": "neobyčajný",
+   "flagged_starts": [
+    0
+   ],
+   "unflagged": [
+    {
+     "pos": 1,
+     "start": 8,
+     "want": "H"
+    }
+   ],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "nèobyčajný",
+     "stage1": {
+      "n": 12,
+      "right": 5,
+      "right_frac": 0.4166666666666667,
+      "soft_frac": [
+       0.5833333333333334,
+       0.0
+      ],
+      "mean_margin": [
+       -1.9438778874686544,
+       -5.1232530061543455
+      ]
+     }
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "nèobyčajný",
+    "right_frac": 0.4166666666666667,
+    "n": 12,
+    "pass": false
+   },
+   "status": "failed"
+  },
+  "manikúru": {
+   "word": "manikúru",
+   "flagged_starts": [
+    2
+   ],
+   "unflagged": [],
+   "candidates": [
+    {
+     "label": "lever",
+     "spell": "manykúru",
+     "stage1": {
+      "n": 12,
+      "right": 11,
+      "right_frac": 0.9166666666666666,
+      "soft_frac": [
+       0.08333333333333333
+      ],
+      "mean_margin": [
+       -4.409495153403049
+      ]
+     },
+     "stage2": {
+      "n": 30,
+      "right": 28,
+      "right_frac": 0.9333333333333333,
+      "soft_frac": [
+       0.06666666666666667
+      ],
+      "mean_margin": [
+       -4.517811874590218
+      ]
+     },
+     "unflagged_worse": [],
+     "pass": true
+    },
+    {
+     "label": "cap",
+     "spell": "maNikúru",
+     "stage1": {
+      "n": 12,
+      "right": 11,
+      "right_frac": 0.9166666666666666,
+      "soft_frac": [
+       0.08333333333333333
+      ],
+      "mean_margin": [
+       -4.352367392362541
+      ]
+     }
+    }
+   ],
+   "raw": null,
+   "best": {
+    "label": "lever",
+    "spell": "manykúru",
+    "right_frac": 0.9333333333333333,
+    "n": 30,
+    "pass": true
+   },
+   "status": "pass"
+  }
+ },
+ "staged": [
+  {
+   "word": "kliniku",
+   "say": "kliNiku",
+   "right_frac": 0.9333333333333333,
+   "lever": "cap",
+   "rank": 10292
+  },
+  {
+   "word": "teroristov",
+   "say": "tèroristov",
+   "right_frac": 1.0,
+   "lever": "è",
+   "rank": 10360
+  },
+  {
+   "word": "klinike",
+   "say": "klinyke",
+   "right_frac": 0.9333333333333333,
+   "lever": "y",
+   "rank": 10443
+  },
+  {
+   "word": "techniky",
+   "say": "technyky",
+   "right_frac": 0.9,
+   "lever": "y",
+   "rank": 11735
+  },
+  {
+   "word": "klinika",
+   "say": "kliNika",
+   "right_frac": 0.9333333333333333,
+   "lever": "cap",
+   "rank": 14668
+  },
+  {
+   "word": "kliniky",
+   "say": "klinyky",
+   "right_frac": 0.8333333333333334,
+   "lever": "y",
+   "rank": 16195
+  },
+  {
+   "word": "neurobia",
+   "say": "nèurobia",
+   "right_frac": 0.9333333333333333,
+   "lever": "è",
+   "rank": 17512
+  },
+  {
+   "word": "teroristami",
+   "say": "tèroristami",
+   "right_frac": 1.0,
+   "lever": "è",
+   "rank": 18561
+  },
+  {
+   "word": "teroristu",
+   "say": "tèroristu",
+   "right_frac": 1.0,
+   "lever": "è",
+   "rank": 23263
+  },
+  {
+   "word": "pneumatiku",
+   "say": "pnèumatiku",
+   "right_frac": 1.0,
+   "lever": "è",
+   "rank": 25942
+  },
+  {
+   "word": "zneužívania",
+   "say": "znèužívania",
+   "right_frac": 1.0,
+   "lever": "è",
+   "rank": 28180
+  },
+  {
+   "word": "manikúru",
+   "say": "manykúru",
+   "right_frac": 0.9333333333333333,
+   "lever": "y",
+   "rank": 29733
+  }
+ ],
+ "failed": [
+  {
+   "word": "neobvyklé",
+   "status": "failed",
+   "best": {
+    "label": "lever",
+    "spell": "nèobvyklé",
+    "right_frac": 0.5833333333333334,
+    "n": 12,
+    "pass": false
+   }
+  },
+  {
+   "word": "neostane",
+   "status": "failed",
+   "best": {
+    "label": "lever",
+    "spell": "nèostane",
+    "right_frac": 0.4166666666666667,
+    "n": 12,
+    "pass": false
+   }
+  },
+  {
+   "word": "neudrel",
+   "status": "failed",
+   "best": {
+    "label": "lever",
+    "spell": "nèudrel",
+    "right_frac": 0.7333333333333333,
+    "n": 30,
+    "pass": false
+   }
+  },
+  {
+   "word": "neostalo",
+   "status": "failed",
+   "best": {
+    "label": "lever",
+    "spell": "nèostalo",
+    "right_frac": 0.3333333333333333,
+    "n": 12,
+    "pass": false
+   }
+  },
+  {
+   "word": "neobyčajné",
+   "status": "failed",
+   "best": {
+    "label": "lever",
+    "spell": "nèobyčajné",
+    "right_frac": 0.4166666666666667,
+    "n": 12,
+    "pass": false
+   }
+  },
+  {
+   "word": "neozbrojený",
+   "status": "failed",
+   "best": {
+    "label": "lever",
+    "spell": "nèozbrojený",
+    "right_frac": 0.6666666666666666,
+    "n": 12,
+    "pass": false
+   }
+  },
+  {
+   "word": "neostáva",
+   "status": "failed",
+   "best": {
+    "label": "lever",
+    "spell": "nèostáva",
+    "right_frac": 0.3333333333333333,
+    "n": 12,
+    "pass": false
+   }
+  },
+  {
+   "word": "neuspel",
+   "status": "failed",
+   "best": {
+    "label": "lever",
+    "spell": "nèuspel",
+    "right_frac": 0.5,
+    "n": 12,
+    "pass": false
+   }
+  },
+  {
+   "word": "neobyčajne",
+   "status": "failed",
+   "best": {
+    "label": "lever",
+    "spell": "nèobyčajne",
+    "right_frac": 0.3333333333333333,
+    "n": 12,
+    "pass": false
+   }
+  },
+  {
+   "word": "neostal",
+   "status": "failed",
+   "best": {
+    "label": "lever",
+    "spell": "nèostal",
+    "right_frac": 0.3333333333333333,
+    "n": 12,
+    "pass": false
+   }
+  },
+  {
+   "word": "neobyčajný",
+   "status": "failed",
+   "best": {
+    "label": "lever",
+    "spell": "nèobyčajný",
+    "right_frac": 0.4166666666666667,
+    "n": 12,
+    "pass": false
+   }
+  }
+ ],
+ "not_searched": [],
+ "rejected": [],
+ "staged_rows_before": 30,
+ "staged_rows_after": 42,
+ "renders": {
+  "renders": 966,
+  "failed": 0
+ },
+ "seconds": 1250
+}

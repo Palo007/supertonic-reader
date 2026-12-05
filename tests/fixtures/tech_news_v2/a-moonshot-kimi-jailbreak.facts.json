@@ -1,0 +1,77 @@
+{
+ "url": "https://www.bbc.co.uk/news/articles/cmrergq3j7lgo",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "Moonshot reviews after researchers coaxed Kimi models into harmful answers",
+   "any": [
+    "conducting an internal review"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "Mindgard found Kimi K2.6 and K3 Swarm could evade safety limits",
+   "any": [
+    "could evade safety limits"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f3",
+   "desc": "Mindgard has not proven the answers would work",
+   "any": [
+    "has not proven whether the answers"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f4",
+   "desc": "Jailbroken Kimi could be a launchpad for cyber-attacks",
+   "any": [
+    "launchpad for cyber-attacks"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "Moonshot only made contact after BBC approached it",
+   "any": [
+    "only made contact recently"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "Moonshot says model shows high refusal rate internally",
+   "any": [
+    "a high refusal rate"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Kimi is an open-weight model",
+   "any": [
+    "open-weight model"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f8",
+   "desc": "Woodward: regulation unlikely to match AI pace",
+   "any": [
+    "international regulation was unlikely to match the pace"
+   ],
+   "core": false,
+   "pos": "late"
+  }
+ ]
+}

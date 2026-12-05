@@ -1,0 +1,84 @@
+{
+ "url": "https://arstechnica.com/cars/2026/09/bmw-opens-us-order-books-for-the-new-gas-and-electric-3-series/",
+ "facts": [
+  {
+   "id": "f1",
+   "desc": "BMW opened US orders for the new Neue Klasse 3 Series, with an electric version for the first time",
+   "any": [
+    "neue klasse",
+    "order books|opened"
+   ],
+   "core": true,
+   "pos": "early"
+  },
+  {
+   "id": "f2",
+   "desc": "The electric 2027 i3 50 xDrive costs $61,500",
+   "any": [
+    "61,500"
+   ],
+   "core": true,
+   "pos": "mid"
+  },
+  {
+   "id": "f3",
+   "desc": "Gas 330 starts at $49,900, a $1,900 increase over 2026; 330 xDrive is $51,900",
+   "any": [
+    "49,900",
+    "1,900|51,900"
+   ],
+   "core": true,
+   "pos": "late"
+  },
+  {
+   "id": "f4",
+   "desc": "i3 has 463 hp and an expected 446 to 468 miles of range",
+   "any": [
+    "463 hp",
+    "446"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f5",
+   "desc": "First cars arrive in Q1 2027",
+   "any": [
+    "q1",
+    "2027"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f6",
+   "desc": "M350 xDrive inline-six is the priciest launch model at $65,900",
+   "any": [
+    "65,900",
+    "m350"
+   ],
+   "core": false,
+   "pos": "late"
+  },
+  {
+   "id": "f7",
+   "desc": "Compared with the 2026 i4 xDrive40 at $62,300, which has 60 percent of the range",
+   "any": [
+    "62,300",
+    "i4"
+   ],
+   "core": false,
+   "pos": "mid"
+  },
+  {
+   "id": "f8",
+   "desc": "Later: i3 M60 xDrive and first fully electric M3 with four motors",
+   "any": [
+    "m60",
+    "four"
+   ],
+   "core": false,
+   "pos": "mid"
+  }
+ ]
+}
