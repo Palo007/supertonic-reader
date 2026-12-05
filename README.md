@@ -1,8 +1,57 @@
-# Supertonic TTS — local web app
+# Supertonic TTS
 
-Text to speech on this PC. Free. Offline after the first model download.
-Slovak (`sk`) plus 30 other languages, 10 voices. Auto-detect switches
-between English and Slovak on its own.
+**Hear any text in a natural voice. On your own PC. Free. Offline.**
+
+Select text in any program. Press `Ctrl`+`Alt`+`S`. You hear it in about a second.
+
+No account. No subscription. Your text never leaves your computer.
+
+## Why you will like it
+
+- **One key reads anything.** Select text in a web page, an e-mail or a PDF.
+  Press `Ctrl`+`Alt`+`S`. That is all.
+- **It starts talking at once.** It reads sentence by sentence. You hear the
+  first sentence in about a second, even when the text is very long.
+- **Slovak that sounds right.** Soft consonants, long vowels and hard words are
+  fixed by a built-in Slovak dictionary. Each fix was checked by ear and by an
+  automatic pronunciation tester.
+- **Two languages in one text? No problem.** It finds the language of each
+  sentence and changes the voice for you. English and Slovak, mixed freely.
+- **Too long to listen to? Hear the short version.** `Ctrl`+`Alt`+`A` makes a
+  summary and reads it to you. It works offline. AI summaries (Google Gemini,
+  OpenRouter, NVIDIA) are optional.
+- **Follow along with your eyes.** A small reading card shows the word you hear.
+  The browser extension lights up the words right on the web page.
+- **Whole books become one MP3.** Drop a `.txt` file into **Long text**. It
+  works in the background and survives a restart. Up to about 1,100 pages.
+- **You decide how words sound.** Add a word and how to say it in the
+  **Dictionary** tab. "napr." becomes "napríklad", "bln" becomes "billion".
+- **Numbers, dates and ALL CAPS read correctly.** "1." becomes "prvého",
+  "NASA" stays "NASA", and shouting text is read calmly.
+- **Many voices, 31 languages.** Supertonic, Kokoro and Piper voices run on your
+  PC. Google Cloud and Gemini voices are optional, with your own API key.
+- **Fast on a normal PC.** It uses your graphics card when it can, and the
+  processor when it cannot.
+
+## Who it is for
+
+- People who understand better when they listen.
+- People with dyslexia or tired eyes.
+- Anyone who wants to hear articles, mail or documents while they do something else.
+- Slovak speakers who are tired of robot pronunciation.
+
+## Get it
+
+- **Easy way:** download `SupertonicSetup-<version>.exe` from the
+  [Releases](../../releases) page. Install it. Start it.
+- **Build the installer yourself:** see [Build the installer yourself](#build-the-installer-yourself).
+- **Run from source:** see [Install](#install) below.
+
+Voices download once, the first time you use them. After that, no internet is needed.
+
+Windows 10 and 11 only.
+
+---
 
 ## Install
 
