@@ -46,4 +46,4 @@ jobs:
         run: |
           python -m pytest -q -p no:cacheprovider \
             --ignore=tests/test_pronunciation_api.py \
-            $(grep -v -e '^#' -e '^\s* .github/ci-deselect.txt | tr -d '\r' | sed 's/^/--deselect /')
+            $(grep -v -e '^#' -e '^\s*$' .github/ci-deselect.txt | tr -d '\r' | sed 's/^/--deselect /')
