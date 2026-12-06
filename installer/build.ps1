@@ -283,7 +283,7 @@ Pop-Location
 # below is the allow-list, and `tests/test_payload_trimming.py` pins it
 # against what the app really opens.
 $SkipDirs  = @("tests/", "ui_qt/", "scripts/", "tools/", "gate-samples/", "installer/", "out/",
-               ".omo/", ".cline/", ".kilo/", "jobs/", "data/", "docs/evidence/")
+               ".omo/", ".cline/", ".kilo/", ".github/", "jobs/", "data/", "docs/evidence/")
 $KeepData  = @("data/sk_hard_words.json", "data/sk_nouns_a.json", "data/sk_adj_plural.json",
                "data/sk_fixes.supertonic.json", "data/sk_fixes.supertonic.diff.json")
 $SkipFiles = @("CLAUDE.md", "CLAUDE.md.bkp", "AGENTS.md", "pytest.ini", "requirements.txt", "base.txt",
