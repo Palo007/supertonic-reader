@@ -34,16 +34,16 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install --no-deps -r requirements-lock.txt
 
-      # The deselected tests fail on every machine today (known issues, to fix).
+      # ffmpeg: the speed tests need a working one, as on a real PC.
+      - name: Install ffmpeg
+        run: choco install ffmpeg -y --no-progress
+
+      # .github/ci-deselect.txt lists the tests CI skips, and why.
       - name: Run tests
+        shell: bash
         env:
           PYTHONUTF8: "1"
-        run: >
-          python -m pytest -q -p no:cacheprovider
-          --ignore=tests/test_pronunciation_api.py
-          --deselect tests/test_slovak_supertonic_rules.py::test_lengthen
-          --deselect tests/test_sk_diff_apply_ear.py::test_unlengthen_inverts_the_supertonic_rule
-          --deselect tests/test_sk_diff_apply_ear.py::test_engine_text_equals_the_clip_word
-          --deselect tests/test_sk_diff_apply_ear.py::test_stage_ear_writes_only_the_staged_file_and_merges
-          --deselect tests/test_sk_supertonic.py::test_router_delivers_softened_text_to_supertonic
-          --deselect tests/test_rich_text_view.py::test_timings_w_sk_fixup_path_clean
+        run: |
+          python -m pytest -q -p no:cacheprovider \
+            --ignore=tests/test_pronunciation_api.py \
+            $(grep -v -e '^#' -e '^\s* .github/ci-deselect.txt | tr -d '\r' | sed 's/^/--deselect /')
